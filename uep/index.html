@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>UEP Edit Plan | Cornelius Chiemika</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1a0f1f;--ink:#fff;--mut:#cbbcd6;--rose:#ff8fa3;--dusk:#8f7aa8;--panel:#24162b;--line:#3a2844}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Inter Tight",Inter,sans-serif;line-height:1.04;text-wrap:balance;margin:0 0 .45em}
+h1{font-weight:300;font-size:clamp(38px,6vw,62px)}h1 b{font-weight:800;color:var(--rose)}
+h2{font-weight:600;font-size:clamp(28px,3.8vw,40px)}
+p{max-width:64ch;color:var(--mut)}strong{color:var(--ink)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px);border-top:1px solid var(--line)}.wrap{max-width:1200px;margin:0 auto}
+.hero{border:0}.by{color:var(--rose);font-weight:600;margin-bottom:12px}
+.tl{display:flex;gap:4px;margin-top:22px;height:84px}
+.seg{border:0;border-radius:10px;cursor:pointer;color:#1a0f1f;font:700 14px Inter;display:grid;place-items:center;transition:transform .2s,outline .2s;min-height:44px;padding:4px}
+.seg[aria-pressed=true]{outline:3px solid #fff;transform:translateY(-4px)}
+.ruler{display:flex;justify-content:space-between;color:var(--mut);font:12px ui-monospace,monospace;margin-top:6px}
+.note{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;margin-top:16px}
+.note h3{margin:0 0 6px;font:600 20px "Inter Tight"}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:36px;align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.chip{font:600 15px Inter;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--dusk);background:transparent;color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--rose);border-color:var(--rose);color:#1a0f1f}
+button:focus-visible,input:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.phone{width:min(260px,100%);aspect-ratio:9/16;margin:0 auto;border-radius:28px;border:6px solid #2e1f36;background:linear-gradient(160deg,#4b3a57,#20142a);position:relative;overflow:hidden}
+.phone .cap{position:absolute;left:8%;right:18%;font:800 clamp(16px,2.4vw,20px)/1.15 "Inter Tight";color:#fff;text-shadow:0 2px 10px #000a;transition:all .3s}
+.phone .ui{position:absolute;right:4%;bottom:14%;width:12%;display:grid;gap:12px}.phone .ui i{display:block;aspect-ratio:1;border-radius:50%;background:#ffffff55}
+.phone .bar{position:absolute;left:6%;right:22%;bottom:5%;height:9%;border-radius:8px;background:#ffffff22}
+input[type=range]{width:100%;accent-color:var(--rose);height:44px}
+.big{font:300 clamp(46px,7vw,68px)/1 "Inter Tight";color:var(--rose)}
+.meter{height:12px;border-radius:99px;background:#3a2844;overflow:hidden;margin:12px 0}.meter span{display:block;height:100%;transition:width .3s,background .3s}
+ul{padding-left:20px}li{margin-bottom:8px;color:var(--mut)}
+.close{font:300 clamp(26px,3.8vw,38px)/1.15 "Inter Tight";margin-top:22px}
+footer{padding:24px max(5vw,16px);color:var(--mut);font-size:13px;border-top:1px solid var(--line)}
+@media(max-width:820px){.grid2{grid-template-columns:minmax(0,1fr)}.seg{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<section class="band hero">
+ <div class="wrap">
+  <div class="by">For Upper Echelon Products · Cornelius Chiemika</div>
+  <h1>Raw footage in. <b>A reason to keep watching</b> out.</h1>
+  <p>Your brief asks for an editor who knows <em>why</em> a hook, a cut or an angle works, not just how to make one. Here is how I'd structure a 30 second UGC ad for a product like a seat cushion. Tap each block of the timeline.</p>
+  <div class="tl" id="tl" role="group" aria-label="Edit timeline"></div>
+  <div class="ruler"><span>0s</span><span>10s</span><span>20s</span><span>30s</span></div>
+  <div class="note" id="note"></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap grid2">
+  <div>
+   <h2>Three ways to open</h2>
+   <p>The first two seconds decide everything, so I cut three hook versions from the same footage and let your numbers pick the winner. Switch hooks to see each on screen.</p>
+   <div class="chips" id="hooks" role="group" aria-label="Hook type"></div>
+   <p id="why"></p>
+  </div>
+  <div class="phone" aria-hidden="true"><div class="cap" id="cap" style="top:16%"></div><div class="ui"><i></i><i></i><i></i></div><div class="bar"></div></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap grid2">
+  <div>
+   <h2>Edited, not over-edited</h2>
+   <p>Your post warns against over-editing. Slide the cut rate for a 30 second ad and watch where energy turns into noise.</p>
+   <label for="cuts"><strong>Cuts in 30 seconds: <span id="cv">12</span></strong></label>
+   <input type="range" id="cuts" min="3" max="40" value="12">
+  </div>
+  <div class="note" style="margin:0">
+   <div class="big" id="avg">2.5s</div>
+   <p style="margin:.3em 0 0;color:var(--ink)">average shot length</p>
+   <div class="meter"><span id="mb"></span></div>
+   <p id="verdict"></p>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap grid2">
+  <div><h2>Where I stand</h2><p>So you can judge fairly.</p></div>
+  <div class="note" style="margin:0">
+   <ul>
+    <li><strong>Product video:</strong> short-form ads for Crocs and Bloom on my Behance, built around a hook in the first two seconds and a clear product moment.</li>
+    <li><strong>Every cut includes:</strong> captions, sound design, music, B-roll where it helps, and exports for TikTok and Reels.</li>
+    <li><strong>Honest gap:</strong> my portfolio leans product and UGC style. Interview-led edits are less represented, so a paid test on one of your interview clips is the fairest way to judge me.</li>
+    <li><strong>Time zone:</strong> Lagos (UTC+1). Footage you send at the end of your day comes back as a first cut by your morning.</li>
+   </ul>
+  </div>
+ </div>
+ <div class="wrap"><p class="close">People don't skip ads. They skip the boring second.</p></div>
+</section>
+<footer>Cornelius Chiemika · CCD Concept · behance.net/cornelichiemik</footer>
+
+<script>
+{
+const S=[["Hook",2,"#ff8fa3","0 to 2s. A pattern interrupt: the most surprising frame from the footage, plus a caption that names the viewer's problem."],
+ ["Problem",5,"#f5b3c1","2 to 7s. The creator's real frustration in their own words, the strongest soundbite I can find, trimmed tight."],
+ ["Demo",10,"#c9a8e8","7 to 17s. The product doing its job. Close-ups, one clean zoom on the key feature, B-roll only where words need proof."],
+ ["Proof",8,"#8f7aa8","17 to 25s. Reaction, before and after, or a second voice. This is where retention is won."],
+ ["CTA",5,"#ffffff","25 to 30s. One clear next step, said and shown, with the product on screen."]];
+const tl=document.getElementById('tl'),note=document.getElementById('note');
+tl.innerHTML=S.map((s,i)=>`<button class="seg" data-i="${i}" style="flex:${s[1]};background:${s[2]}" aria-pressed="false">${s[0]}</button>`).join('');
+const pick=i=>{note.innerHTML=`<h3>${S[i][0]}</h3><p style="margin:0">${S[i][2]}</p>`;tl.querySelectorAll('.seg').forEach((b,j)=>b.setAttribute('aria-pressed',i===j))};
+tl.addEventListener('click',e=>{const b=e.target.closest('.seg');if(b)pick(+b.dataset.i)});pick(0);
+
+const H={"Pattern interrupt":["I sat on this for 8 hours straight.","Opens on the most unexpected frame, so the thumb stops before the brain decides."],
+ "Problem first":["My lower back was done by noon. Every day.","Names a pain the viewer already feels, so they stay to see the fix."],
+ "Result first":["Same chair. Zero back pain. Here's the swap.","Shows the payoff up front, then earns it with the demo."]};
+const hk=document.getElementById('hooks'),cap=document.getElementById('cap'),why=document.getElementById('why');
+hk.innerHTML=Object.keys(H).map(k=>`<button class="chip" data-k="${k}" aria-pressed="false">${k}</button>`).join('');
+const sh=k=>{cap.textContent=H[k][0];why.textContent=H[k][1];hk.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))};
+hk.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)sh(b.dataset.k)});sh("Pattern interrupt");
+
+const c=document.getElementById('cuts'),cv=document.getElementById('cv'),avg=document.getElementById('avg'),mb=document.getElementById('mb'),vd=document.getElementById('verdict');
+const up=()=>{const n=+c.value,a=30/n;cv.textContent=n;avg.textContent=a.toFixed(1)+'s';mb.style.width=Math.min(100,n/40*100)+'%';
+ const z=n<7?['#8f7aa8','<strong>Too slow.</strong> Viewers drift before the demo lands.']:n<=18?['#ff8fa3','<strong>Sweet spot.</strong> Fast enough to hold attention, slow enough to understand the product.']:['#e5484d','<strong>Over-edited.</strong> Every cut competes with the message.'];
+ mb.style.background=z[0];vd.innerHTML=z[1]};
+c.addEventListener('input',up);up();
+}
+</script>
+</body>
+</html>
