@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Wordmark to Sugar Packet | Cornelius Chiemika</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;800&family=Instrument+Serif:ital@0;1&family=Archivo+Black&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff8ef,#1b1413);--ink:light-dark(#1b1413,#fff3e6);--red:#e8432f;--cream:light-dark(#f3e6d3,#2a201e);--mut:light-dark(#5e504b,#c9b8ab)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Instrument Serif",serif;font-weight:400;line-height:1.02;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(42px,6.4vw,68px)}h1 em{color:var(--red)}h2{font-size:clamp(32px,4.2vw,46px)}
+p{max-width:64ch;color:var(--mut)}strong{color:var(--ink)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1200px;margin:0 auto}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.by{color:var(--red);font-weight:600;margin-bottom:12px}
+.stage{background:var(--cream);border-radius:24px;aspect-ratio:5/4;display:grid;place-items:center;overflow:hidden;position:relative}
+.obj{display:grid;place-items:center;transition:all .45s cubic-bezier(.3,1.3,.5,1);background:var(--red);color:#fff8ef;box-shadow:0 16px 30px #0002}
+.wm{font:800 1em "Bricolage Grotesque",sans-serif;letter-spacing:-.03em;white-space:nowrap;transition:font-size .45s}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.chip{font:600 15px Manrope;min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+button:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:36px;align-items:center}
+.pair{background:var(--cream);border-radius:20px;padding:28px}
+.pair .h{font-size:clamp(34px,5vw,52px);line-height:1;margin-bottom:12px}
+.pair .b{font-size:16px;color:var(--mut)}
+.deck{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:8px}
+.slide{flex:0 0 min(78%,420px);scroll-snap-align:start;aspect-ratio:16/10;border-radius:16px;background:var(--cream);padding:22px;display:grid;align-content:space-between}
+.slide b{font:400 clamp(24px,3vw,32px)/1.1 "Instrument Serif",serif}
+.slide small{color:var(--mut)}
+.nav{display:flex;gap:8px;margin-top:10px}
+.rate{background:var(--ink);color:var(--bg);border-radius:20px;padding:24px}
+.rate .big{font:400 clamp(48px,7vw,70px)/1 "Instrument Serif",serif;color:var(--red)}
+.rate p{color:inherit;opacity:.85}
+ul{padding-left:20px}li{margin-bottom:8px;color:var(--mut)}
+.close{font:italic 400 clamp(28px,4vw,40px)/1.15 "Instrument Serif",serif;margin-top:22px}
+footer{padding:24px max(5vw,16px);color:var(--mut);font-size:13px}
+@media(max-width:820px){.hero .wrap,.grid2{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<section class="band hero">
+ <div class="wrap">
+  <div>
+   <div class="by">For Zing Studios · Cornelius Chiemika</div>
+   <h1>From wordmark to <em>sugar packet</em>.</h1>
+   <p>Your post asks for someone who gets as excited about drawing a wordmark as about how it fits on a tiny sugar packet. Same here. Below is one placeholder café wordmark. Move it across applications and watch the type hold up, or not, at every size.</p>
+   <div class="chips" id="apps" role="group" aria-label="Application"></div>
+   <p id="an"></p>
+  </div>
+  <div class="stage"><div class="obj" id="obj"><span class="wm" id="wm">morrow</span></div></div>
+ </div>
+ <div class="wrap"><p style="font-size:13px">"morrow" is a made-up brand for this page.</p></div>
+</section>
+
+<section class="band" style="background:var(--cream)">
+ <div class="wrap grid2">
+  <div>
+   <h2>Type decides the brand</h2>
+   <p>The quickest way to change what a brand says is to change its type. Try three pairings on the same line.</p>
+   <div class="chips" id="pairs" role="group" aria-label="Type pairing"></div>
+  </div>
+  <div class="pair" style="background:var(--bg)"><div class="h" id="ph">Good mornings, slowly made.</div><div class="b" id="pb"></div></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>How I'd present a direction</h2>
+  <p>Your brief asks for presentations that make the thinking easy to follow. This is the flow I build in a shared Figma file. Swipe or use the buttons.</p>
+  <div class="deck" id="deck" tabindex="0" aria-label="Concept deck"></div>
+  <div class="nav"><button class="chip" id="pv">← Previous</button><button class="chip" id="nx">Next →</button></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap grid2">
+  <div>
+   <h2>Where I stand</h2>
+   <ul>
+    <li><strong>See first:</strong> my Koordi brand and product system on Behance. I designed the identity and carried it across the app and social.</li>
+    <li><strong>Tools:</strong> Figma daily, including shared files for concepts and presentations, plus Illustrator and Photoshop.</li>
+    <li><strong>Range:</strong> identity and social brand systems for Broadmoor Travel, Linea Nova, SFx Money and Imprints.</li>
+    <li><strong>Honest note:</strong> packaging is lighter in my portfolio than identity work. I'd welcome it as part of a retainer.</li>
+   </ul>
+  </div>
+  <div class="rate">
+   <div class="big">US$25/hr</div>
+   <p>or a monthly retainer from US$1,800 once the work is steady. Available to start this week, with a 4 to 5 hour overlap with US Eastern from Lagos (UTC+1).</p>
+  </div>
+ </div>
+ <div class="wrap"><p class="close">If it works on the sugar packet, it works everywhere.</p></div>
+</section>
+<footer>Cornelius Chiemika · CCD Concept · behance.net/cornelichiemik</footer>
+
+<script>
+{
+const A={"Billboard":{w:"92%",h:"52%",r:"6px",f:"clamp(48px,9vw,96px)",n:"Big and loose: this is where letter spacing gets tightened by eye, not by default."},
+ "Cup sleeve":{w:"36%",h:"62%",r:"10px 10px 26px 26px",f:"clamp(22px,3.4vw,34px)",n:"Curved and handled: the wordmark sits mid-height where a hand won't cover it."},
+ "Sugar packet":{w:"30%",h:"22%",r:"3px",f:"clamp(13px,1.8vw,18px)",n:"Tiny and cheap print: thin strokes disappear, so the wordmark needs a heavier cut at this size."},
+ "App icon":{w:"26%",h:"auto",r:"22%",f:"clamp(30px,5vw,48px)",n:"Square crop: the wordmark becomes a single letter mark, so it has to be drawn for that from day one."}};
+const apps=document.getElementById('apps'),obj=document.getElementById('obj'),wm=document.getElementById('wm'),an=document.getElementById('an');
+apps.innerHTML=Object.keys(A).map(k=>`<button class="chip" data-k="${k}" aria-pressed="false">${k}</button>`).join('');
+const go=k=>{const a=A[k];obj.style.width=a.w;obj.style.height=a.h;obj.style.aspectRatio=k==="App icon"?"1":"auto";obj.style.borderRadius=a.r;
+ wm.style.fontSize=a.f;wm.textContent=k==="App icon"?"m":"morrow";an.textContent=a.n;apps.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))};
+apps.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)go(b.dataset.k)});go("Billboard");
+
+const P={"Editorial":["400 clamp(34px,5vw,52px)/1 'Instrument Serif',serif","Instrument Serif with Manrope: calm, premium, made for slow mornings."],
+ "Bold modern":["800 clamp(32px,4.6vw,48px)/1 'Bricolage Grotesque',sans-serif","Bricolage Grotesque: loud and friendly, made for a crowded counter."],
+ "Poster":["400 clamp(30px,4.4vw,46px)/1 'Archivo Black',sans-serif","Archivo Black: punchy and graphic, made for merch and signage."]};
+const pr=document.getElementById('pairs'),ph=document.getElementById('ph'),pb=document.getElementById('pb');
+pr.innerHTML=Object.keys(P).map(k=>`<button class="chip" data-k="${k}" aria-pressed="false">${k}</button>`).join('');
+const pp=k=>{ph.style.font=P[k][0];pb.textContent=P[k][1];pr.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k))};
+pr.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)pp(b.dataset.k)});pp("Editorial");
+
+const S=[["01","The idea in one line","What the brand stands for, before any logo."],["02","Moodboard","References chosen for a reason, each one labelled."],["03","Wordmark","The mark, its construction and the one detail that makes it ownable."],["04","In the world","Packaging, web, merch: the direction on real objects."],["05","The system","Colour, type scale and rules your team can keep using."]];
+const dk=document.getElementById('deck');dk.innerHTML=S.map(s=>`<div class="slide"><small>${s[0]}</small><b>${s[1]}</b><small>${s[2]}</small></div>`).join('');
+const step=d=>{const w=dk.children[0].getBoundingClientRect().width+14;dk.scrollBy({left:d*w,behavior:'smooth'})};
+document.getElementById('nx').addEventListener('click',()=>step(1));document.getElementById('pv').addEventListener('click',()=>step(-1));
+dk.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+}
+</script>
+</body>
+</html>

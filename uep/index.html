@@ -107,7 +107,7 @@ const S=[["Hook",2,"#ff8fa3","0 to 2s. A pattern interrupt: the most surprising 
  ["CTA",5,"#ffffff","25 to 30s. One clear next step, said and shown, with the product on screen."]];
 const tl=document.getElementById('tl'),note=document.getElementById('note');
 tl.innerHTML=S.map((s,i)=>`<button class="seg" data-i="${i}" style="flex:${s[1]};background:${s[2]}" aria-pressed="false">${s[0]}</button>`).join('');
-const pick=i=>{note.innerHTML=`<h3>${S[i][0]}</h3><p style="margin:0">${S[i][2]}</p>`;tl.querySelectorAll('.seg').forEach((b,j)=>b.setAttribute('aria-pressed',i===j))};
+const pick=i=>{note.innerHTML=`<h3>${S[i][0]}</h3><p style="margin:0">${S[i][3]}</p>`;tl.querySelectorAll('.seg').forEach((b,j)=>b.setAttribute('aria-pressed',i===j))};
 tl.addEventListener('click',e=>{const b=e.target.closest('.seg');if(b)pick(+b.dataset.i)});pick(0);
 
 const H={"Pattern interrupt":["I sat on this for 8 hours straight.","Opens on the most unexpected frame, so the thumb stops before the brain decides."],
