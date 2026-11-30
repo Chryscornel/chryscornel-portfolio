@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>From rough mockup to finished spread · Plan for Kiley Butler</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;0,9..144,900;1,9..144,400&family=Inter:wght@400;500;600&family=Bebas+Neue&family=Playfair+Display:ital,wght@0,700;1,400&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f4efe6;--ink:#141414;--red:#d6402b;--muted:#6b645a;--line:#d9d1c3}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;line-height:1.55}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{padding:56px 0 40px;border-bottom:2px solid var(--ink)}
+.kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--red);font-weight:600}
+h1{font-family:Fraunces,serif;font-weight:900;font-size:clamp(40px,7vw,84px);line-height:.95;letter-spacing:-.02em;margin:14px 0 18px}
+h1 em{font-style:italic;font-weight:300;color:var(--red)}
+.lede{max-width:620px;font-size:18px;color:#2b2925}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+h2{font-family:Fraunces,serif;font-size:34px;font-weight:600;margin:6px 0 10px;letter-spacing:-.01em}
+.sub{color:var(--muted);max-width:640px;margin-bottom:26px}
+/* before/after */
+.ba{position:relative;aspect-ratio:16/10;border:2px solid var(--ink);overflow:hidden;background:#fff;user-select:none}
+.ba .layer{position:absolute;inset:0;display:grid;grid-template-columns:1fr 1fr}
+.page{position:relative;padding:5%;overflow:hidden}
+.page+.page{border-left:1px dashed #bbb}
+.rough{background:#fbfaf7;font-family:"Comic Sans MS","Marker Felt",cursive;color:#777}
+.rough .box{border:2px dashed #aaa;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:13px;text-align:center;padding:6px}
+.rough .scrib{height:6px;background:#ddd;border-radius:3px;margin:7px 0}
+.final{background:var(--paper)}
+.final .pg-l{background:linear-gradient(135deg,#2b2a28,#55493c);color:#f4efe6}
+.handle{position:absolute;top:0;bottom:0;width:3px;background:var(--red);cursor:ew-resize}
+.handle::after{content:"⇆";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--red);color:#fff;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:18px}
+.tag{position:absolute;top:12px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;background:var(--ink);color:var(--paper);padding:4px 8px;z-index:3}
+.big{font-family:Fraunces,serif;font-weight:900;font-size:clamp(28px,6vw,64px);line-height:.9;letter-spacing:-.03em}
+.collage{position:absolute;border:6px solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+/* type pairing */
+.pairs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.chip{border:1.5px solid var(--ink);background:transparent;padding:9px 16px;font:500 14px Inter;cursor:pointer;border-radius:30px}
+.chip.on{background:var(--ink);color:var(--paper)}
+.spec{display:grid;grid-template-columns:1.3fr 1fr;gap:28px;align-items:center;background:#fff;border:2px solid var(--ink);padding:32px}
+.spec .hd{font-size:clamp(34px,6vw,62px);line-height:.95;margin-bottom:14px;transition:all .3s}
+.spec .bd{font-size:15px;color:#333;columns:2;column-gap:20px;transition:all .3s}
+.spec .why{font-size:14px;color:var(--muted);border-left:3px solid var(--red);padding-left:14px}
+/* canva */
+.tpl{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{aspect-ratio:4/5;border:2px solid var(--ink);position:relative;overflow:hidden;padding:18px;display:flex;flex-direction:column;justify-content:space-between}
+.card .lock,.card .edit{font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding:3px 6px;position:absolute;right:8px;opacity:0;transition:.25s}
+.card .lock{background:#141414;color:#fff;top:8px}.card .edit{background:var(--red);color:#fff;bottom:8px}
+.show .lock,.show .edit{opacity:1}
+.show .ed{outline:2px dashed var(--red);outline-offset:3px}
+.toggle{display:flex;align-items:center;gap:12px;margin-bottom:18px;font-weight:500}
+.sw{width:50px;height:28px;border-radius:20px;background:#bbb;position:relative;cursor:pointer;border:0}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:.2s}
+.sw.on{background:var(--red)}.sw.on::after{left:25px}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:2px solid var(--ink)}
+.step{padding:22px;border-right:1px solid var(--ink);cursor:pointer;transition:.2s}
+.step:last-child{border-right:0}
+.step b{font-family:Fraunces,serif;font-size:42px;color:var(--red);display:block;line-height:1}
+.step.on{background:var(--ink);color:var(--paper)}
+.detail{margin-top:16px;background:#fff;border:1px solid var(--line);padding:18px 20px;min-height:72px}
+.price{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.p{border:2px solid var(--ink);padding:24px;background:#fff}
+.p.hi{background:var(--ink);color:var(--paper)}
+.p .amt{font-family:Fraunces,serif;font-size:40px;font-weight:900;margin:6px 0}
+.p ul{list-style:none;font-size:14px}.p li{padding:5px 0;border-top:1px solid rgba(128,128,128,.25)}
+footer{padding:36px 0 60px;font-size:13px;color:var(--muted)}
+footer a{color:var(--ink)}
+@media(max-width:760px){.spec,.price{grid-template-columns:1fr}.tpl{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.step:nth-child(2){border-right:0}.step:nth-child(-n+2){border-bottom:1px solid var(--ink)}.spec .bd{columns:1}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="kicker">A working plan for Kiley Butler</div>
+  <h1>Your sketch.<br><em>Finished spread.</em></h1>
+  <p class="lede">You already have the ideas, the inspiration and the rough mockups. My job is to make them look finished without losing what you were going for. Here is how I would do it, and what you would get.</p>
+</div></header>
+
+<section><div class="wrap">
+  <div class="kicker">01 · Mockup to spread</div>
+  <h2>Drag to see the translation</h2>
+  <p class="sub">On the left is the kind of rough layout you might send me. On the right is the same plan worked into a finished spread: real type, a collage built from your references and a clear reading order. The layout stays yours. I just finish it.</p>
+  <div class="ba" id="ba">
+    <span class="tag" style="left:12px">Your mockup</span>
+    <span class="tag" style="right:12px;background:var(--red)">Finished</span>
+    <div class="layer final">
+      <div class="page pg-l">
+        <div style="font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.7">Issue 01 · Feature</div>
+        <div class="big" style="margin-top:14%">The<br><i style="font-weight:300">quiet</i><br>season</div>
+        <div style="position:absolute;bottom:7%;left:7%;right:7%;font-size:12px;opacity:.85;border-top:1px solid rgba(255,255,255,.4);padding-top:8px">How slowing down became the boldest thing on the shelf.</div>
+      </div>
+      <div class="page">
+        <div class="collage" style="top:8%;left:10%;width:46%;height:38%;background:linear-gradient(160deg,#c9b59a,#7d6a52);transform:rotate(-4deg)"></div>
+        <div class="collage" style="top:22%;left:44%;width:44%;height:34%;background:linear-gradient(200deg,#d6402b,#8a2a1d);transform:rotate(3deg)"></div>
+        <div style="position:absolute;top:63%;left:9%;right:9%;font-family:Fraunces,serif;font-size:clamp(14px,2vw,20px);line-height:1.2"><span style="color:var(--red);font-size:2.4em;float:left;line-height:.8;margin-right:6px;font-weight:900">I</span>t started with a single page torn from an old catalogue, and a note in the margin.</div>
+      </div>
+    </div>
+    <div class="layer rough" id="rough">
+      <div class="page"><div class="box" style="height:16%;margin-bottom:8%">BIG TITLE here?</div><div class="scrib" style="width:70%"></div><div class="scrib" style="width:55%"></div><div class="box" style="position:absolute;bottom:7%;left:7%;right:7%;height:12%">intro line</div></div>
+      <div class="page"><div class="box" style="height:42%;transform:rotate(-2deg)">collage, warm + red, overlapping??</div><div class="scrib" style="width:90%;margin-top:14%"></div><div class="scrib" style="width:80%"></div><div class="scrib" style="width:60%"></div></div>
+    </div>
+    <div class="handle" id="h" style="left:50%"></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="kicker">02 · Type that does the talking</div>
+  <h2>A typography-led style</h2>
+  <p class="sub">You asked for editorial work that leads with type. Each issue or series gets one clear type pairing, so the spreads look like they belong together. Pick one to preview.</p>
+  <div class="pairs" id="pairs">
+    <button class="chip on" data-i="0">Literary</button>
+    <button class="chip" data-i="1">Loud editorial</button>
+    <button class="chip" data-i="2">Modern grotesk</button>
+  </div>
+  <div class="spec">
+    <div><div class="hd" id="hd">Notes from the in-between</div><div class="bd" id="bd">Every spread starts with the reader's eye. The headline sets the mood, the standfirst explains why it matters and the body type keeps people reading. Pull quotes, drop caps and captions give a long page room to breathe.</div></div>
+    <div class="why" id="why">A soft serif with italics. It works for personal essays, lifestyle features and anything that should feel calm and considered.</div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="kicker">03 · Canva templates you can actually reuse</div>
+  <h2>Locked where it matters, editable where you need it</h2>
+  <p class="sub">The templates should still look right after the tenth post. I lock the structure (grid, logo, frames) and leave the text, photos and colour blocks easy to swap. Turn on the switch to see which parts are which.</p>
+  <div class="toggle"><button class="sw" id="sw" aria-label="Show editable areas"></button> Show editable areas</div>
+  <div class="tpl" id="tpl">
+    <div class="card" style="background:var(--ink);color:var(--paper)"><span class="lock">Locked frame</span><div style="font-size:11px;letter-spacing:.18em;text-transform:uppercase">Feature</div><div class="ed" style="font-family:Fraunces,serif;font-size:30px;font-weight:900;line-height:.95">Headline goes right here</div><div class="ed" style="font-size:12px;opacity:.8">Swipe for the full story →</div><span class="edit">Edit text</span></div>
+    <div class="card" style="background:#fff"><span class="lock">Locked grid</span><div class="ed" style="flex:1;margin:-18px -18px 14px;background:linear-gradient(150deg,#c9b59a,#7d6a52)"></div><div class="ed" style="font-family:Fraunces,serif;font-style:italic;font-size:20px">"Pull quote, two lines at most."</div><span class="edit">Swap photo</span></div>
+    <div class="card" style="background:var(--red);color:#fff"><span class="lock">Locked type styles</span><div style="font-size:11px;letter-spacing:.18em;text-transform:uppercase">Issue 01</div><div class="ed" style="font-family:Fraunces,serif;font-size:62px;font-weight:900;line-height:.8">05</div><div class="ed" style="font-size:13px">Things we kept from this season</div><span class="edit">Edit text + colour</span></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="kicker">04 · How we work</div>
+  <h2>Four steps, no guessing</h2>
+  <div class="steps" id="steps">
+    <div class="step on" data-i="0"><b>1</b>Brief</div>
+    <div class="step" data-i="1"><b>2</b>First spread</div>
+    <div class="step" data-i="2"><b>3</b>The set</div>
+    <div class="step" data-i="3"><b>4</b>Handover</div>
+  </div>
+  <div class="detail" id="detail"></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="kicker">05 · Investment</div>
+  <h2>Start small, then scale</h2>
+  <p class="sub">Your budget is US$250 to 500, so here is how it could break down. We can adjust once I see how many spreads and templates you need.</p>
+  <div class="price">
+    <div class="p"><div class="kicker">Paid test</div><div class="amt">$40</div><ul><li>1 spread from one of your mockups</li><li>Shows you my type and collage work before you commit</li></ul></div>
+    <div class="p hi"><div class="kicker" style="color:#ff8a75">Starter set</div><div class="amt">$400</div><ul><li>6 finished magazine spreads</li><li>8 editable Canva social templates</li><li>2 revision rounds</li><li>Print PDF + Canva links</li></ul></div>
+    <div class="p"><div class="kicker">Ongoing</div><div class="amt">$45</div><ul><li>Per extra spread</li><li>$25 per extra Canva template</li><li>Same type system, so everything matches</li></ul></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">Cornelius Chiemika · CCD Concept · <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a></div></footer>
+
+<script>
+// before/after
+(function(){const ba=document.getElementById('ba'),r=document.getElementById('rough'),h=document.getElementById('h');let d=false;
+function set(x){const b=ba.getBoundingClientRect();let p=Math.min(Math.max((x-b.left)/b.width,0),1)*100;h.style.left=p+'%';r.style.clipPath='inset(0 '+(100-p)+'% 0 0)';}
+r.style.clipPath='inset(0 50% 0 0)';
+ba.addEventListener('pointerdown',e=>{d=true;set(e.clientX)});window.addEventListener('pointermove',e=>{if(d)set(e.clientX)});window.addEventListener('pointerup',()=>d=false);})();
+// pairs
+const P=[
+ {hf:"Fraunces, serif",hw:"300",hs:"italic",bf:"Fraunces, serif",t:"Notes from the in-between",why:"A soft serif with italics. It works for personal essays, lifestyle features and anything that should feel calm and considered."},
+ {hf:"'Playfair Display', serif",hw:"700",hs:"normal",bf:"Inter, sans-serif",t:"THE LOUDEST PAGE IN THE ROOM",why:"A high-contrast display serif over a clean sans. It suits fashion, culture and covers that need to stop the scroll."},
+ {hf:"'Space Grotesk', sans-serif",hw:"700",hs:"normal",bf:"Inter, sans-serif",t:"Made by hand, set by grid",why:"A modern grotesk on a strict grid. It works for design, tech and collage-heavy pages where the images do the decorating."}];
+document.querySelectorAll('#pairs .chip').forEach(b=>b.onclick=()=>{document.querySelectorAll('#pairs .chip').forEach(c=>c.classList.remove('on'));b.classList.add('on');const p=P[b.dataset.i],hd=document.getElementById('hd');hd.style.fontFamily=p.hf;hd.style.fontWeight=p.hw;hd.style.fontStyle=p.hs;hd.textContent=p.t;document.getElementById('bd').style.fontFamily=p.bf;document.getElementById('why').textContent=p.why;});
+(()=>{const hd=document.getElementById('hd');hd.style.fontFamily=P[0].hf;hd.style.fontWeight=P[0].hw;hd.style.fontStyle=P[0].hs;})();
+// switch
+const sw=document.getElementById('sw');sw.onclick=()=>{sw.classList.toggle('on');document.getElementById('tpl').classList.toggle('show');};
+// steps
+const S=["<b>Brief.</b> You send your inspiration, rough mockups and copy. I come back with a short summary of what I understood and the type pairing I would use, so we agree on direction before any design work starts.","<b>First spread.</b> I finish one spread end to end: type, collage and layout. This is the checkpoint where we lock in the style.","<b>The set.</b> I build the remaining spreads and the Canva templates in the same system, sending them in batches so you can give feedback as we go.","<b>Handover.</b> Print-ready PDFs for the spreads, shared Canva links for the templates with the right parts locked, and a one-page guide to using them."];
+const det=document.getElementById('detail');det.innerHTML=S[0];
+document.querySelectorAll('#steps .step').forEach(s=>s.onclick=()=>{document.querySelectorAll('#steps .step').forEach(x=>x.classList.remove('on'));s.classList.add('on');det.innerHTML=S[s.dataset.i];});
+</script>
+</body>
+</html>
