@@ -21,13 +21,13 @@ CLAIMS AND INTERACTIONS:
 6. Confidentiality is a sequence: four steps that lock in on scroll.
 STING: Three sample slides first, then you decide.
 COLOR JOBS: Red = what matters (signal, emphasis, the one number). Ink = structure and my commitments. Everything else is quiet paper.
-BRAND: Built in the client's identity. Logo is loaded from their own site. The exact red is not published, so one variable (--red) holds an illustrative value until their brand files arrive.
+BRAND: Built in the client's identity. Logo is loaded from their own site. The red is sampled from their logo (about #e4040c); one variable (--red) holds it, to be confirmed against their brand files.
 TYPE: Manrope for headings (confident, modern, reads well at distance), Inter for body (calm and neutral).
 -->
 <style>
 :root{
-  /* Shulman Advisory red: illustrative until the exact value arrives from their brand files. Change this one line. */
-  --red:#c8102e;
+  /* Shulman Advisory red, sampled from their logo. To be confirmed against their brand files. Change this one line. */
+  --red:#e4040c;
   --ink:#14161a; --soft:#5b5f68; --paper:#ffffff; --tint:#f4f4f1; --line:#e3e3de;
   --r:14px; --ease:cubic-bezier(.2,.7,.2,1);
 }
@@ -53,7 +53,7 @@ h2{font-size:clamp(26px,5vw,38px);font-weight:800;margin-bottom:14px}
 .hero{background:var(--ink);color:#fff;padding:88px 16px 72px;position:relative;overflow:hidden}
 .hero::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--red)}
 .hero h1{font-size:clamp(34px,7vw,60px);font-weight:800;max-width:700px;margin-bottom:20px}
-.hero h1 em{font-style:normal;color:var(--red);background:#fff;padding:0 .18em;border-radius:6px}
+.hero h1 em{font-style:normal;color:var(--red);background:#fff;padding:0 .18em;border-radius:6px;white-space:nowrap}
 .hero p{color:#c9ccd3;font-size:18px;max-width:580px;margin-bottom:32px}
 .hero .by{border-top:1px solid rgba(255,255,255,.18);padding-top:16px;font-size:14px;color:#aeb2bb;display:flex;flex-wrap:wrap;gap:8px 24px}
 .hero .by b{color:#fff;font-weight:600}
@@ -261,7 +261,7 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
       <input type="range" id="dial" min="0" max="100" value="22" aria-label="Share of slide that is red">
       <div class="verdict"><span class="badge ok" id="badge">Signal red</span><span id="vtext"></span></div>
     </div>
-    <p class="note">The red in these samples is illustrative. I will use your exact value from your brand files and business card SVGs.</p>
+    <p class="note">The red here is matched to your logo. I will confirm the exact value against your brand files and business card SVGs.</p>
   </div>
 </section>
 
