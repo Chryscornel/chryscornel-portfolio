@@ -10,97 +10,99 @@
 <meta property="og:image" content="https://englishcottagevacation.com/wp-content/uploads/2024/03/well-cottage-front1.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
 :root{
-  --cream:#F7F2E8;--paper:#FFFCF5;--ink:#26302A;--muted:#646B62;
-  --green:#2F4536;--green-2:#435E4B;--sage:#DCE3D3;
-  --thatch:#A9824A;--thatch-soft:#EFE4CF;--line:#E3D9C5;
+  /* English Cottage Vacation brand: Libre Baskerville, gold #B28C3B, slate #1E293B, yellow #FFCD57 */
+  --cream:#F7F7F7;--paper:#FFFFFF;--ink:#323232;--muted:#5E6470;
+  --green:#1E293B;--green-2:#2C3A52;--sage:#ECEFF3;
+  --thatch:#B28C3B;--thatch-soft:#F6EEDC;--line:#E6E2D8;--yellow:#FFCD57;
   --r:16px
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font:18px/1.7 "Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.1;margin:0;color:var(--green)}
+body{margin:0;background:#fff;color:var(--ink);font:16.5px/1.85 "Libre Baskerville",Georgia,serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Libre Baskerville",Georgia,serif;font-weight:400;line-height:1.2;margin:0;color:var(--green)}
 p{margin:0 0 14px}
 a{color:var(--green)}
 .wrap{max-width:760px;margin:0 auto;padding:0 22px}
 :focus-visible{outline:3px solid var(--thatch);outline-offset:3px}
 
 /* top bar */
-.bar{position:sticky;top:0;z-index:20;background:rgba(247,242,232,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .bar .in{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px}
 .mark{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--green)}
-.mark img{width:40px;height:40px;object-fit:contain;border-radius:50%}
-.mark span{font-family:"Cormorant Garamond",serif;font-size:19px;font-weight:600;letter-spacing:.02em;line-height:1.1}
+.mark img.logo{height:40px;width:auto;display:block}
+.mark span{font-family:"Libre Baskerville",serif;font-size:19px;font-weight:600;letter-spacing:.02em;line-height:1.1}
 .nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
 .nav::-webkit-scrollbar{display:none}
 .nav a{white-space:nowrap;text-decoration:none;font-size:14px;color:var(--muted);padding:6px 10px;border-radius:99px}
-.nav a.on{background:var(--green);color:var(--cream)}
+.nav a.on{background:var(--green);color:#fff}
 @media(max-width:700px){.nav{display:none}}
 
 /* hero */
-.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--green)}
+.hero{position:relative;min-height:86vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--green)}
 .hero .img{position:absolute;inset:0;background:var(--green) center/cover no-repeat;transform:scale(1.08);animation:drift 22s ease-out forwards}
-.hero .img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,38,31,.25) 0%,rgba(28,38,31,.35) 45%,rgba(28,38,31,.88) 100%)}
+.hero .img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,41,59,.25) 0%,rgba(30,41,59,.35) 45%,rgba(30,41,59,.88) 100%)}
 @keyframes drift{to{transform:scale(1)}}
 .hero .in{position:relative;width:100%;max-width:760px;margin:0 auto;padding:0 22px 64px}
 .kicker{font-size:13px;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:var(--thatch)}
-.hero .kicker{color:#E9D3A6}
-.hero h1{color:#fff;font-size:clamp(54px,13vw,104px);font-weight:500;margin:10px 0 14px}
-.hero h1 em{font-style:italic;color:#F1DDB5}
+.hero .kicker{color:#FFCD57}
+.hero h1{color:#fff;font-size:clamp(44px,11vw,84px);font-weight:400;margin:10px 0 14px}
+.hero h1 em{font-style:italic;color:#FFCD57}
+.hero .kicker::after{content:"";display:block;width:56px;height:2px;background:var(--thatch);margin-top:14px}
 .hero p{font-size:19px;max-width:30em;opacity:.95}
 .hero .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .chip{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(255,255,255,.45);border-radius:99px;padding:5px 14px;font-size:14px}
 .scroll{display:inline-block;margin-top:26px;color:#fff;text-decoration:none;font-size:15px;border-bottom:1px solid rgba(255,255,255,.5)}
 
 /* letter */
-.letter{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:30px 28px 14px;margin:-40px 0 0;position:relative;z-index:2;box-shadow:0 18px 40px rgba(38,48,42,.1)}
-.sign{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:30px;color:var(--green);margin-top:-4px}
+.letter{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:30px 28px 14px;margin:-40px 0 0;position:relative;z-index:2;box-shadow:0 18px 40px rgba(30,41,59,.1)}
+.sign{font-family:"Libre Baskerville",serif;font-style:italic;font-size:24px;color:var(--thatch);margin-top:-4px}
 
 section{padding:64px 0 10px}
 .num{display:flex;align-items:center;gap:12px;margin-bottom:10px}
-.num b{font-family:"Cormorant Garamond",serif;font-size:20px;color:var(--thatch);font-weight:600}
+.num b{font-family:"Libre Baskerville",serif;font-size:20px;color:var(--thatch);font-weight:600}
 .num i{flex:1;height:1px;background:var(--line)}
-h2{font-size:clamp(34px,7vw,48px);margin-bottom:14px}
-.lead{font-size:19px;color:var(--muted)}
+h2{font-size:clamp(28px,6vw,40px);margin-bottom:14px}
+.lead{font-size:17.5px;color:var(--muted)}
 
 /* brief cards */
 .brief{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
 @media(max-width:620px){.brief{grid-template-columns:1fr}}
-.bc{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;border-top:4px solid var(--thatch)}
-.bc h3{font-size:24px;margin-bottom:4px}
+.bc{background:var(--cream);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;border-top:4px solid var(--thatch)}
+.bc h3{font-size:20px;margin-bottom:4px}
 .bc p{font-size:16px;color:var(--muted);margin:0}
 
 /* promise */
-.promise{background:var(--green);color:var(--cream);border-radius:22px;padding:30px 28px 18px;margin-top:24px}
-.promise h3{color:var(--cream);font-size:28px;margin-bottom:12px}
+.promise{background:var(--green);color:#fff;border-radius:22px;padding:30px 28px 18px;margin-top:24px}
+.promise h3{color:#fff;font-size:24px;margin-bottom:12px}
 .promise ul{list-style:none;padding:0;margin:0}
-.promise li{display:flex;gap:12px;padding:10px 0;border-top:1px solid rgba(247,242,232,.18);font-size:17px}
+.promise li{display:flex;gap:12px;padding:10px 0;border-top:1px solid rgba(255,255,255,.18);font-size:17px}
 .promise li:first-child{border-top:0}
-.promise .x{flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid #E9D3A6;color:#E9D3A6;display:grid;place-items:center;font-size:14px;margin-top:2px}
+.promise .x{flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid #FFCD57;color:#FFCD57;display:grid;place-items:center;font-size:14px;margin-top:2px}
 
 /* player */
-.player{background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-top:24px;box-shadow:0 12px 30px rgba(38,48,42,.07)}
+.player{background:var(--cream);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-top:24px;box-shadow:0 12px 30px rgba(30,41,59,.07)}
 .screen{position:relative;aspect-ratio:16/9;background:var(--green) center/cover no-repeat;overflow:hidden}
 .screen .frame{position:absolute;inset:0;background:inherit;background-size:cover;background-position:center;transition:transform 6s linear,opacity .6s ease}
-.screen .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,38,31,0) 40%,rgba(28,38,31,.85) 100%)}
+.screen .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,41,59,0) 40%,rgba(30,41,59,.85) 100%)}
 .screen .cap{position:absolute;left:20px;right:20px;bottom:16px;color:#fff}
-.screen .cap small{display:block;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:#E9D3A6;font-weight:700}
-.screen .cap strong{font-family:"Cormorant Garamond",serif;font-size:clamp(26px,5vw,38px);font-weight:500;line-height:1.1}
-.screen .tag{position:absolute;top:14px;left:14px;background:rgba(247,242,232,.92);color:var(--green);font-size:13px;font-weight:700;border-radius:99px;padding:4px 12px}
+.screen .cap small{display:block;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:#FFCD57;font-weight:700}
+.screen .cap strong{font-family:"Libre Baskerville",serif;font-size:clamp(20px,4.4vw,30px);font-weight:400;line-height:1.1}
+.screen .tag{position:absolute;top:14px;left:14px;background:rgba(255,255,255,.92);color:var(--green);font-size:13px;font-weight:700;border-radius:99px;padding:4px 12px}
 .controls{padding:18px 20px 6px}
 .track{position:relative;display:flex;gap:4px;height:44px}
-.seg{flex:var(--w);border:0;border-radius:9px;background:var(--sage);color:var(--green);font:600 17px "Cormorant Garamond",serif;cursor:pointer;min-width:0;transition:background .2s}
-.seg[aria-pressed="true"]{background:var(--green);color:var(--cream)}
+.seg{flex:var(--w);border:0;border-radius:9px;background:var(--sage);color:var(--green);font:700 15px "Libre Baskerville",serif;cursor:pointer;min-width:0;transition:background .2s}
+.seg[aria-pressed="true"]{background:var(--green);color:#fff}
 .head{position:absolute;top:-6px;bottom:-6px;width:3px;background:var(--thatch);border-radius:2px;left:0;pointer-events:none}
 .row{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:14px 0 6px}
-.play{display:inline-flex;align-items:center;gap:10px;background:var(--thatch);color:#fff;border:0;border-radius:99px;padding:12px 22px;font:700 16px "Nunito Sans",sans-serif;cursor:pointer}
+.play{display:inline-flex;align-items:center;gap:10px;background:var(--thatch);color:#fff;border:0;border-radius:99px;padding:12px 22px;font:700 16px "Libre Baskerville",Georgia,serif;cursor:pointer}
 .play svg{width:16px;height:16px;fill:currentColor}
-.clock{font-family:"Cormorant Garamond",serif;font-size:22px;color:var(--muted)}
+.clock{font-family:"Libre Baskerville",serif;font-size:18px;color:var(--muted)}
 .shot{padding:4px 20px 22px}
-.shot .src{display:inline-block;background:var(--thatch-soft);color:#6E5428;border-radius:99px;padding:3px 12px;font-size:14px;font-weight:700;margin:6px 0 10px}
-.shot h3{font-size:30px;margin-bottom:6px}
+.shot .src{display:inline-block;background:var(--thatch-soft);color:#7A5D22;border-radius:99px;padding:3px 12px;font-size:14px;font-weight:700;margin:6px 0 10px}
+.shot h3{font-size:24px;margin-bottom:6px}
 .shot h3 span{font-size:18px;color:var(--thatch)}
 .shot dl{display:grid;grid-template-columns:76px 1fr;gap:6px 12px;margin:12px 0 0;font-size:16px}
 .shot dt{color:var(--muted);font-weight:700}.shot dd{margin:0}
@@ -109,16 +111,16 @@ h2{font-size:clamp(34px,7vw,48px);margin-bottom:14px}
 /* look & sound */
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
 @media(max-width:620px){.grid{grid-template-columns:1fr}}
-.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px}
+.card{background:var(--cream);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px}
 .card .ic{width:38px;height:38px;border-radius:50%;background:var(--sage);display:grid;place-items:center;margin-bottom:10px;font-size:18px}
-.card h3{font-size:25px;margin-bottom:4px}
+.card h3{font-size:21px;margin-bottom:4px}
 .card p{font-size:16px;color:var(--muted);margin:0}
 
 /* checklist */
 .prog{height:10px;border-radius:99px;background:var(--sage);overflow:hidden;margin:20px 0 6px}
 .prog i{display:block;height:100%;width:0;background:var(--green);transition:width .4s ease}
 .cnt{font-size:15px;color:var(--muted);font-weight:600}
-.check{list-style:none;padding:0;margin:14px 0 0;background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.check{list-style:none;padding:0;margin:14px 0 0;background:var(--cream);border:1px solid var(--line);border-radius:18px;overflow:hidden}
 .check li+li{border-top:1px solid var(--line)}
 .check label{display:flex;gap:14px;align-items:flex-start;padding:16px 20px;cursor:pointer}
 .check input{margin-top:6px;width:22px;height:22px;accent-color:var(--green);flex:none}
@@ -128,38 +130,38 @@ h2{font-size:clamp(34px,7vw,48px);margin-bottom:14px}
 
 /* details */
 .details{display:grid;gap:10px;margin-top:18px}
-.dq{background:var(--paper);border:1px solid var(--line);border-radius:14px}
+.dq{background:var(--cream);border:1px solid var(--line);border-radius:14px}
 .dq summary{list-style:none;cursor:pointer;padding:15px 20px;font-weight:700;display:flex;justify-content:space-between;gap:12px}
 .dq summary::-webkit-details-marker{display:none}
-.dq summary::after{content:"+";font-family:"Cormorant Garamond",serif;font-size:26px;line-height:1;color:var(--thatch)}
+.dq summary::after{content:"+";font-family:"Libre Baskerville",serif;font-size:26px;line-height:1;color:var(--thatch)}
 .dq[open] summary::after{content:"–"}
 .dq p{padding:0 20px 14px;margin:0;color:var(--muted);font-size:16px}
 
 /* steps */
 .steps{list-style:none;padding:0;margin:20px 0 0;position:relative}
 .steps li{display:grid;grid-template-columns:54px 1fr;gap:6px;padding:0 0 22px;position:relative}
-.steps li::before{content:attr(data-n);width:42px;height:42px;border-radius:50%;background:var(--paper);border:1.5px solid var(--thatch);color:var(--green);display:grid;place-items:center;font:600 22px "Cormorant Garamond",serif;position:relative;z-index:1}
+.steps li::before{content:attr(data-n);width:42px;height:42px;border-radius:50%;background:var(--paper);border:1.5px solid var(--thatch);color:var(--thatch);display:grid;place-items:center;font:400 19px "Libre Baskerville",serif;position:relative;z-index:1}
 .steps li:not(:last-child)::after{content:"";position:absolute;left:20px;top:42px;bottom:0;width:1.5px;background:var(--line)}
-.steps b{display:block;font-family:"Cormorant Garamond",serif;font-size:23px;color:var(--green);line-height:1.2;margin-top:6px}
+.steps b{display:block;font-family:"Libre Baskerville",serif;font-size:19px;color:var(--green);line-height:1.2;margin-top:6px}
 .steps span{color:var(--muted);font-size:16px}
 
 /* reply builder */
-.reply{background:var(--green);color:var(--cream);border-radius:24px;padding:34px 26px;margin-top:10px}
-.reply h2{color:var(--cream)}
-.reply .lead{color:rgba(247,242,232,.82)}
+.reply{background:var(--green);color:#fff;border-radius:24px;padding:34px 26px;margin-top:10px}
+.reply h2{color:#fff}
+.reply .lead{color:rgba(255,255,255,.82)}
 .q{margin-top:22px}
 .q > p{font-weight:700;margin-bottom:8px}
 .opts{display:flex;flex-wrap:wrap;gap:8px}
-.opt{border:1.5px solid rgba(247,242,232,.4);background:transparent;color:var(--cream);border-radius:99px;padding:9px 16px;font:600 15.5px "Nunito Sans",sans-serif;cursor:pointer}
-.opt[aria-pressed="true"]{background:#E9D3A6;border-color:#E9D3A6;color:var(--green)}
-.msg{margin-top:24px;background:var(--cream);color:var(--ink);border-radius:16px;padding:18px 20px;font-size:16.5px;white-space:pre-line;min-height:90px}
+.opt{border:1.5px solid rgba(255,255,255,.4);background:transparent;color:#fff;border-radius:99px;padding:9px 16px;font:600 15.5px "Libre Baskerville",Georgia,serif;cursor:pointer}
+.opt[aria-pressed="true"]{background:var(--thatch);border-color:var(--thatch);color:#fff}
+.msg{margin-top:24px;background:#fff;color:var(--ink);border-radius:16px;padding:18px 20px;font-size:16.5px;white-space:pre-line;min-height:90px}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
-.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:99px;padding:13px 22px;font:700 16px "Nunito Sans",sans-serif;cursor:pointer;text-decoration:none}
-.btn.gold{background:var(--thatch);color:#fff}
-.btn.ghost{background:transparent;color:var(--cream);border:1.5px solid rgba(247,242,232,.45)}
-.toast{font-size:14.5px;color:#E9D3A6;min-height:22px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:99px;padding:13px 22px;font:700 16px "Libre Baskerville",Georgia,serif;cursor:pointer;text-decoration:none}
+.btn.gold{background:var(--yellow);color:var(--green)}
+.btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.45)}
+.toast{font-size:14.5px;color:#FFCD57;min-height:22px;margin-top:8px}
 .final{text-align:center;padding:46px 0 10px}
-.final p{font-family:"Cormorant Garamond",serif;font-size:clamp(26px,5vw,34px);color:var(--green);line-height:1.25;margin:0}
+.final p{font-family:"Libre Baskerville",serif;font-size:clamp(21px,4.5vw,28px);color:var(--green);line-height:1.25;margin:0}
 
 footer{text-align:center;padding:34px 22px 50px;color:var(--muted);font-size:14px}
 footer a{color:var(--green)}
@@ -173,8 +175,8 @@ footer a{color:var(--green)}
 
 <div class="bar"><div class="in">
   <a class="mark" href="#top" aria-label="English Cottage Vacation, back to top">
-    <img src="https://englishcottagevacation.com/wp-content/uploads/2024/06/cropped-English_Cottage_Vacation_Logo-270x270.png" alt="" onerror="this.remove()">
-    <span>English Cottage<br>Vacation</span>
+    <img class="logo" src="https://englishcottagevacation.com/wp-content/uploads/2026/06/English-Cottage-Vacation-Logo-wide-440x74.png" alt="English Cottage Vacation" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'">
+    <span style="display:none">English Cottage Vacation</span>
   </a>
   <nav class="nav" aria-label="Sections">
     <a href="#brief">Your brief</a><a href="#idea">The idea</a><a href="#script">The script</a><a href="#feel">Look and sound</a><a href="#needs">What I need</a><a href="#reply">Approve</a>
@@ -303,7 +305,7 @@ footer a{color:var(--green)}
 
 <section id="reply" class="rv">
   <div class="reply">
-    <div class="kicker" style="color:#E9D3A6">Your reply</div>
+    <div class="kicker" style="color:#FFCD57">Your reply</div>
     <h2>Ready when you are</h2>
     <p class="lead">Pick your choices below and your reply is written for you. Copy it into our WhatsApp chat, or just send "Approved".</p>
 
@@ -340,7 +342,7 @@ footer a{color:var(--green)}
 <div class="final rv"><p>Nothing gets made until you approve.<br><em>Thank you, Laura.</em></p></div>
 </main>
 
-<footer>Prepared for English Cottage Vacation by Cornelius Chiemika · CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></footer>
+<footer><img src="https://englishcottagevacation.com/wp-content/uploads/2026/06/English-Cottage-Vacation-Logo-wide-440x74.png" alt="" style="height:44px;width:auto;margin:0 auto 14px;display:block" onerror="this.remove()">Prepared for English Cottage Vacation by Cornelius Chiemika · CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></footer>
 
 <script>
 (function(){
