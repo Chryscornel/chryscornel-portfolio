@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The First Look · A video concept for English Cottage Vacation</title>
+<meta property="og:title" content="The First Look · A video concept for English Cottage Vacation">
+<meta property="og:description" content="A 38 second teaser made only from the real Well Cottage. For Laura's approval.">
+<meta property="og:image" content="https://englishcottagevacation.com/wp-content/uploads/2024/03/well-cottage-front1.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cream:#F7F2E8;--paper:#FFFCF5;--ink:#26302A;--muted:#646B62;
+  --green:#2F4536;--green-2:#435E4B;--sage:#DCE3D3;
+  --thatch:#A9824A;--thatch-soft:#EFE4CF;--line:#E3D9C5;
+  --r:16px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:18px/1.7 "Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.1;margin:0;color:var(--green)}
+p{margin:0 0 14px}
+a{color:var(--green)}
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+:focus-visible{outline:3px solid var(--thatch);outline-offset:3px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:rgba(247,242,232,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--green)}
+.mark img{width:40px;height:40px;object-fit:contain;border-radius:50%}
+.mark span{font-family:"Cormorant Garamond",serif;font-size:19px;font-weight:600;letter-spacing:.02em;line-height:1.1}
+.nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{white-space:nowrap;text-decoration:none;font-size:14px;color:var(--muted);padding:6px 10px;border-radius:99px}
+.nav a.on{background:var(--green);color:var(--cream)}
+@media(max-width:700px){.nav{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--green)}
+.hero .img{position:absolute;inset:0;background:var(--green) center/cover no-repeat;transform:scale(1.08);animation:drift 22s ease-out forwards}
+.hero .img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,38,31,.25) 0%,rgba(28,38,31,.35) 45%,rgba(28,38,31,.88) 100%)}
+@keyframes drift{to{transform:scale(1)}}
+.hero .in{position:relative;width:100%;max-width:760px;margin:0 auto;padding:0 22px 64px}
+.kicker{font-size:13px;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:var(--thatch)}
+.hero .kicker{color:#E9D3A6}
+.hero h1{color:#fff;font-size:clamp(54px,13vw,104px);font-weight:500;margin:10px 0 14px}
+.hero h1 em{font-style:italic;color:#F1DDB5}
+.hero p{font-size:19px;max-width:30em;opacity:.95}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chip{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(255,255,255,.45);border-radius:99px;padding:5px 14px;font-size:14px}
+.scroll{display:inline-block;margin-top:26px;color:#fff;text-decoration:none;font-size:15px;border-bottom:1px solid rgba(255,255,255,.5)}
+
+/* letter */
+.letter{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:30px 28px 14px;margin:-40px 0 0;position:relative;z-index:2;box-shadow:0 18px 40px rgba(38,48,42,.1)}
+.sign{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:30px;color:var(--green);margin-top:-4px}
+
+section{padding:64px 0 10px}
+.num{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.num b{font-family:"Cormorant Garamond",serif;font-size:20px;color:var(--thatch);font-weight:600}
+.num i{flex:1;height:1px;background:var(--line)}
+h2{font-size:clamp(34px,7vw,48px);margin-bottom:14px}
+.lead{font-size:19px;color:var(--muted)}
+
+/* brief cards */
+.brief{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+@media(max-width:620px){.brief{grid-template-columns:1fr}}
+.bc{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;border-top:4px solid var(--thatch)}
+.bc h3{font-size:24px;margin-bottom:4px}
+.bc p{font-size:16px;color:var(--muted);margin:0}
+
+/* promise */
+.promise{background:var(--green);color:var(--cream);border-radius:22px;padding:30px 28px 18px;margin-top:24px}
+.promise h3{color:var(--cream);font-size:28px;margin-bottom:12px}
+.promise ul{list-style:none;padding:0;margin:0}
+.promise li{display:flex;gap:12px;padding:10px 0;border-top:1px solid rgba(247,242,232,.18);font-size:17px}
+.promise li:first-child{border-top:0}
+.promise .x{flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid #E9D3A6;color:#E9D3A6;display:grid;place-items:center;font-size:14px;margin-top:2px}
+
+/* player */
+.player{background:var(--paper);border:1px solid var(--line);border-radius:22px;overflow:hidden;margin-top:24px;box-shadow:0 12px 30px rgba(38,48,42,.07)}
+.screen{position:relative;aspect-ratio:16/9;background:var(--green) center/cover no-repeat;overflow:hidden}
+.screen .frame{position:absolute;inset:0;background:inherit;background-size:cover;background-position:center;transition:transform 6s linear,opacity .6s ease}
+.screen .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,38,31,0) 40%,rgba(28,38,31,.85) 100%)}
+.screen .cap{position:absolute;left:20px;right:20px;bottom:16px;color:#fff}
+.screen .cap small{display:block;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;color:#E9D3A6;font-weight:700}
+.screen .cap strong{font-family:"Cormorant Garamond",serif;font-size:clamp(26px,5vw,38px);font-weight:500;line-height:1.1}
+.screen .tag{position:absolute;top:14px;left:14px;background:rgba(247,242,232,.92);color:var(--green);font-size:13px;font-weight:700;border-radius:99px;padding:4px 12px}
+.controls{padding:18px 20px 6px}
+.track{position:relative;display:flex;gap:4px;height:44px}
+.seg{flex:var(--w);border:0;border-radius:9px;background:var(--sage);color:var(--green);font:600 17px "Cormorant Garamond",serif;cursor:pointer;min-width:0;transition:background .2s}
+.seg[aria-pressed="true"]{background:var(--green);color:var(--cream)}
+.head{position:absolute;top:-6px;bottom:-6px;width:3px;background:var(--thatch);border-radius:2px;left:0;pointer-events:none}
+.row{display:flex;align-items:center;justify-content:space-between;gap:14px;margin:14px 0 6px}
+.play{display:inline-flex;align-items:center;gap:10px;background:var(--thatch);color:#fff;border:0;border-radius:99px;padding:12px 22px;font:700 16px "Nunito Sans",sans-serif;cursor:pointer}
+.play svg{width:16px;height:16px;fill:currentColor}
+.clock{font-family:"Cormorant Garamond",serif;font-size:22px;color:var(--muted)}
+.shot{padding:4px 20px 22px}
+.shot .src{display:inline-block;background:var(--thatch-soft);color:#6E5428;border-radius:99px;padding:3px 12px;font-size:14px;font-weight:700;margin:6px 0 10px}
+.shot h3{font-size:30px;margin-bottom:6px}
+.shot h3 span{font-size:18px;color:var(--thatch)}
+.shot dl{display:grid;grid-template-columns:76px 1fr;gap:6px 12px;margin:12px 0 0;font-size:16px}
+.shot dt{color:var(--muted);font-weight:700}.shot dd{margin:0}
+.small{font-size:15px;color:var(--muted);margin-top:14px}
+
+/* look & sound */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+@media(max-width:620px){.grid{grid-template-columns:1fr}}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px}
+.card .ic{width:38px;height:38px;border-radius:50%;background:var(--sage);display:grid;place-items:center;margin-bottom:10px;font-size:18px}
+.card h3{font-size:25px;margin-bottom:4px}
+.card p{font-size:16px;color:var(--muted);margin:0}
+
+/* checklist */
+.prog{height:10px;border-radius:99px;background:var(--sage);overflow:hidden;margin:20px 0 6px}
+.prog i{display:block;height:100%;width:0;background:var(--green);transition:width .4s ease}
+.cnt{font-size:15px;color:var(--muted);font-weight:600}
+.check{list-style:none;padding:0;margin:14px 0 0;background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.check li+li{border-top:1px solid var(--line)}
+.check label{display:flex;gap:14px;align-items:flex-start;padding:16px 20px;cursor:pointer}
+.check input{margin-top:6px;width:22px;height:22px;accent-color:var(--green);flex:none}
+.check b{font-weight:700}
+.check small{display:block;color:var(--muted);font-size:15px;line-height:1.5}
+.check li.done b{text-decoration:line-through;text-decoration-color:var(--thatch);color:var(--muted)}
+
+/* details */
+.details{display:grid;gap:10px;margin-top:18px}
+.dq{background:var(--paper);border:1px solid var(--line);border-radius:14px}
+.dq summary{list-style:none;cursor:pointer;padding:15px 20px;font-weight:700;display:flex;justify-content:space-between;gap:12px}
+.dq summary::-webkit-details-marker{display:none}
+.dq summary::after{content:"+";font-family:"Cormorant Garamond",serif;font-size:26px;line-height:1;color:var(--thatch)}
+.dq[open] summary::after{content:"–"}
+.dq p{padding:0 20px 14px;margin:0;color:var(--muted);font-size:16px}
+
+/* steps */
+.steps{list-style:none;padding:0;margin:20px 0 0;position:relative}
+.steps li{display:grid;grid-template-columns:54px 1fr;gap:6px;padding:0 0 22px;position:relative}
+.steps li::before{content:attr(data-n);width:42px;height:42px;border-radius:50%;background:var(--paper);border:1.5px solid var(--thatch);color:var(--green);display:grid;place-items:center;font:600 22px "Cormorant Garamond",serif;position:relative;z-index:1}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:20px;top:42px;bottom:0;width:1.5px;background:var(--line)}
+.steps b{display:block;font-family:"Cormorant Garamond",serif;font-size:23px;color:var(--green);line-height:1.2;margin-top:6px}
+.steps span{color:var(--muted);font-size:16px}
+
+/* reply builder */
+.reply{background:var(--green);color:var(--cream);border-radius:24px;padding:34px 26px;margin-top:10px}
+.reply h2{color:var(--cream)}
+.reply .lead{color:rgba(247,242,232,.82)}
+.q{margin-top:22px}
+.q > p{font-weight:700;margin-bottom:8px}
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{border:1.5px solid rgba(247,242,232,.4);background:transparent;color:var(--cream);border-radius:99px;padding:9px 16px;font:600 15.5px "Nunito Sans",sans-serif;cursor:pointer}
+.opt[aria-pressed="true"]{background:#E9D3A6;border-color:#E9D3A6;color:var(--green)}
+.msg{margin-top:24px;background:var(--cream);color:var(--ink);border-radius:16px;padding:18px 20px;font-size:16.5px;white-space:pre-line;min-height:90px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:99px;padding:13px 22px;font:700 16px "Nunito Sans",sans-serif;cursor:pointer;text-decoration:none}
+.btn.gold{background:var(--thatch);color:#fff}
+.btn.ghost{background:transparent;color:var(--cream);border:1.5px solid rgba(247,242,232,.45)}
+.toast{font-size:14.5px;color:#E9D3A6;min-height:22px;margin-top:8px}
+.final{text-align:center;padding:46px 0 10px}
+.final p{font-family:"Cormorant Garamond",serif;font-size:clamp(26px,5vw,34px);color:var(--green);line-height:1.25;margin:0}
+
+footer{text-align:center;padding:34px 22px 50px;color:var(--muted);font-size:14px}
+footer a{color:var(--green)}
+
+.rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero .img{animation:none;transform:none}.rv{opacity:1;transform:none;transition:none}.screen .frame{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="bar"><div class="in">
+  <a class="mark" href="#top" aria-label="English Cottage Vacation, back to top">
+    <img src="https://englishcottagevacation.com/wp-content/uploads/2024/06/cropped-English_Cottage_Vacation_Logo-270x270.png" alt="" onerror="this.remove()">
+    <span>English Cottage<br>Vacation</span>
+  </a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#brief">Your brief</a><a href="#idea">The idea</a><a href="#script">The script</a><a href="#feel">Look and sound</a><a href="#needs">What I need</a><a href="#reply">Approve</a>
+  </nav>
+</div></div>
+
+<header class="hero" id="top">
+  <div class="img" style="background-image:url('https://englishcottagevacation.com/wp-content/uploads/2024/03/well-cottage-front1.jpg')"></div>
+  <div class="in">
+    <div class="kicker">A video concept for Laura and Nathan</div>
+    <h1>The First <em>Look</em></h1>
+    <p>A 38 second teaser about the moment your guests arrive at Well Cottage, made only from your real photos and videos.</p>
+    <div class="meta"><span class="chip">Well Cottage, North Dorset</span><span class="chip">About 38 seconds</span><span class="chip">No AI people</span></div>
+    <a class="scroll" href="#brief">Read the plan ↓</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+<div class="letter rv">
+  <p><strong>Dear Laura,</strong></p>
+  <p>Thank you for the call. It really helped me understand what matters to you and your guests.</p>
+  <p>This page shows exactly what I plan to make, shot by shot, and everything I need from you. At the end you can pick a few options and send me your reply in one tap. Nothing gets made until you approve it.</p>
+  <p class="sign">Cornelius</p>
+</div>
+
+<section id="brief" class="rv">
+  <div class="num"><b>01</b><i></i></div>
+  <h2>Your brief, in my words</h2>
+  <p class="lead">Here is what I heard on our call. If I've got anything wrong, tell me and I'll change it.</p>
+  <div class="brief">
+    <div class="bc"><h3>It must be your cottage</h3><p>Your real photos and videos. Nothing added, nothing changed, nothing that looks like AI.</p></div>
+    <div class="bc"><h3>It must feel right for your guests</h3><p>Mostly 60 and over, sometimes grandparents travelling with their children and grandchildren.</p></div>
+    <div class="bc"><h3>Arriving matters most</h3><p>The feeling of pulling up to Well Cottage, which a single photograph can't fully carry.</p></div>
+    <div class="bc"><h3>England has to be exactly right</h3><p>I'll check every detail with you rather than guess.</p></div>
+  </div>
+</section>
+
+<section id="idea" class="rv">
+  <div class="num"><b>02</b><i></i></div>
+  <h2>One moment: the first look</h2>
+  <p>The teaser follows your guests from the lane to the front of the thatch, through the front door and out to the view. Warm music, the sounds of arriving, and nothing rushed.</p>
+  <p>You mentioned faces and emotion. For this first sample I suggest <strong>no people at all</strong>. A computer made face is the quickest way for a video to look like AI, and your guests would notice. When you love the result, we can talk about adding real guests or the two of you as a separate step.</p>
+  <div class="promise">
+    <h3>What will not happen</h3>
+    <ul>
+      <li><span class="x">✕</span>Nothing added to or changed in your cottage, rooms, garden or views</li>
+      <li><span class="x">✕</span>No AI people in this first video</li>
+      <li><span class="x">✕</span>No fast cuts, trends or flashy effects</li>
+      <li><span class="x">✕</span>No logo or words on screen unless you want an end card</li>
+    </ul>
+  </div>
+</section>
+
+<section id="script" class="rv">
+  <div class="num"><b>03</b><i></i></div>
+  <h2>Six shots, 38 seconds</h2>
+  <p class="lead">Press play to feel the timing, or tap any numbered shot. The label on each one shows which of your own footage it comes from.</p>
+  <div class="player">
+    <div class="screen" id="screen">
+      <div class="frame" id="frame"></div>
+      <div class="shade"></div>
+      <span class="tag" id="tag">Your real footage</span>
+      <div class="cap"><small id="capk">Shot 1</small><strong id="capt">Turning in</strong></div>
+    </div>
+    <div class="controls">
+      <div class="track" id="track" aria-label="Timeline of six shots"><div class="head" id="head"></div></div>
+      <div class="row">
+        <button class="play" id="play" type="button"><svg id="pi" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg><span id="plabel">Play preview</span></button>
+        <span class="clock" id="clock">0:00 / 0:38</span>
+      </div>
+    </div>
+    <div class="shot" id="shot" aria-live="polite"></div>
+  </div>
+  <p class="small">The preview uses the photo of your cottage from your website to show the timing and pace. The real shots will come from the files you send, and I'll confirm the final list with you first.</p>
+</section>
+
+<section id="feel" class="rv">
+  <div class="num"><b>04</b><i></i></div>
+  <h2>How it will look and sound</h2>
+  <div class="grid">
+    <div class="card"><div class="ic">◐</div><h3>Look</h3><p>True colours, exactly as your footage shows them. Slow, steady movement and gentle cuts, like a guest taking it all in.</p></div>
+    <div class="card"><div class="ic">♪</div><h3>Music</h3><p>Soft piano or warm acoustic guitar, no vocals. I'll send you a short sample to approve before I use it.</p></div>
+    <div class="card"><div class="ic">▭</div><h3>Format</h3><p>Wide suits your website. Upright suits Instagram and Facebook. Choose below and I can supply both.</p></div>
+    <div class="card"><div class="ic">✓</div><h3>How it's made</h3><p>Your photos get slow, gentle camera movement, then I edit everything myself in Premiere Pro. I check every shot against your original.</p></div>
+  </div>
+</section>
+
+<section id="needs" class="rv">
+  <div class="num"><b>05</b><i></i></div>
+  <h2>What I need from you</h2>
+  <p>Please put everything in a shared Dropbox folder so no quality is lost. I'll send you the link once you approve. Tick things off as you go, and this page will remember your ticks.</p>
+  <div class="prog"><i id="bar"></i></div>
+  <div class="cnt" id="cnt">0 of 6 ready</div>
+  <ul class="check" id="needs-list">
+    <li><label><input type="checkbox" data-k="van"><span><b>The van arrival video</b><small>The original file from your phone or camera, not a WhatsApp copy.</small></span></label></li>
+    <li><label><input type="checkbox" data-k="pan"><span><b>The pan across the front of the cottage</b><small>The original file, please.</small></span></label></li>
+    <li><label><input type="checkbox" data-k="photos"><span><b>20 to 30 of your best photos</b><small>Send more than you think. I'll choose the strongest so you don't have to.</small></span></label></li>
+    <li><label><input type="checkbox" data-k="where"><span><b>Where you'll use it</b><small>Your website, Instagram, Facebook, or all of them. You can choose below.</small></span></label></li>
+    <li><label><input type="checkbox" data-k="logo"><span><b>Your logo file</b><small>Only if you'd like an end card with your name and website.</small></span></label></li>
+    <li><label><input type="checkbox" data-k="details"><span><b>The details below</b><small>Typed or a quick voice note, whichever is easier.</small></span></label></li>
+  </ul>
+
+  <h3 style="font-size:28px;margin-top:40px">England details to confirm</h3>
+  <p class="lead" style="font-size:17px">Tap any line to see why I'm asking.</p>
+  <div class="details">
+    <details class="dq"><summary>The season and weather in your footage</summary><p>So every shot matches. A summer garden next to a frosty doorway would feel wrong straight away.</p></details>
+    <details class="dq"><summary>The van: which footage is best</summary><p>Your guests are collected and driven by Nathan, so the van is part of the welcome. I want to show it the way you'd like it seen.</p></details>
+    <details class="dq"><summary>What the welcome looks like</summary><p>Luggage carried in, the door opened for guests, fresh flowers, afternoon tea. If any of it is on video, I'd use it in shot 3.</p></details>
+    <details class="dq"><summary>The rooms and details guests mention most</summary><p>The things people write about in reviews, such as the snug, the courtyard or the thatch, are the ones I'll give the most time.</p></details>
+    <details class="dq"><summary>Anything that must never appear</summary><p>Neighbours' houses, number plates, personal items, or anything else you'd rather keep private.</p></details>
+    <details class="dq"><summary>The exact wording for an end card</summary><p>Your name, website and any line you love, written exactly as you want it.</p></details>
+  </div>
+</section>
+
+<section id="process" class="rv">
+  <div class="num"><b>06</b><i></i></div>
+  <h2>How we'll work</h2>
+  <ol class="steps">
+    <li data-n="1"><div><b>You approve this concept</b><span>Or tell me what you'd change. Anything here can change, including the length and the shots.</span></div></li>
+    <li data-n="2"><div><b>You send your files</b><span>I send back the final shot list so you know exactly what's going in.</span></div></li>
+    <li data-n="3"><div><b>I make the teaser</b><span>With a short music sample for you to approve first.</span></div></li>
+    <li data-n="4"><div><b>You review it</b><span>I make one round of changes, and I'll confirm the delivery date once I have your files.</span></div></li>
+  </ol>
+</section>
+
+<section id="reply" class="rv">
+  <div class="reply">
+    <div class="kicker" style="color:#E9D3A6">Your reply</div>
+    <h2>Ready when you are</h2>
+    <p class="lead">Pick your choices below and your reply is written for you. Copy it into our WhatsApp chat, or just send "Approved".</p>
+
+    <div class="q"><p>The concept</p><div class="opts" data-q="concept">
+      <button class="opt" type="button" aria-pressed="true" data-v="Approved">Approved</button>
+      <button class="opt" type="button" aria-pressed="false" data-v="I'd like a few changes">I'd like a few changes</button>
+    </div></div>
+
+    <div class="q"><p>Where it will be used</p><div class="opts" data-q="format" data-multi="1">
+      <button class="opt" type="button" aria-pressed="false" data-v="my website (wide)">Website (wide)</button>
+      <button class="opt" type="button" aria-pressed="false" data-v="Instagram and Facebook (upright)">Instagram and Facebook (upright)</button>
+    </div></div>
+
+    <div class="q"><p>Music</p><div class="opts" data-q="music">
+      <button class="opt" type="button" aria-pressed="false" data-v="soft piano">Soft piano</button>
+      <button class="opt" type="button" aria-pressed="false" data-v="acoustic guitar">Acoustic guitar</button>
+      <button class="opt" type="button" aria-pressed="true" data-v="whichever you think suits it best">You choose</button>
+    </div></div>
+
+    <div class="q"><p>End card with our name and website</p><div class="opts" data-q="card">
+      <button class="opt" type="button" aria-pressed="false" data-v="yes">Yes please</button>
+      <button class="opt" type="button" aria-pressed="false" data-v="no">No, just the cottage</button>
+    </div></div>
+
+    <div class="msg" id="msg"></div>
+    <div class="acts">
+      <button class="btn gold" id="copy" type="button">Copy my reply</button>
+      <a class="btn ghost" id="wa" href="#" target="_blank" rel="noopener">Open WhatsApp</a>
+    </div>
+    <div class="toast" id="toast" aria-live="polite"></div>
+  </div>
+</section>
+
+<div class="final rv"><p>Nothing gets made until you approve.<br><em>Thank you, Laura.</em></p></div>
+</main>
+
+<footer>Prepared for English Cottage Vacation by Cornelius Chiemika · CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></footer>
+
+<script>
+(function(){
+var IMG="https://englishcottagevacation.com/wp-content/uploads/2024/03/well-cottage-front1.jpg";
+var beats=[
+ {t:"Turning in",s:0,e:5,src:"Your van arrival video",d:"The van comes along the lane toward the cottage.",snd:"Tyres on gravel and birdsong. Soft music begins.",f:"Nearly there.",pos:"20% 60%",z:1.25},
+ {t:"The first sight",s:5,e:12,src:"Your pan across the front of the cottage",d:"The van pulls in and the thatch and front of the cottage come into view.",snd:"The engine stops. The music rises gently.",f:"“Oh, this is lovely.”",pos:"50% 40%",z:1.05},
+ {t:"The doorway",s:12,e:18,src:"A photo of your entrance, or a welcome video",d:"A slow move toward the front door. If you have luggage being carried in on video, I'd use that instead.",snd:"A soft door latch, if your footage has it.",f:"You're expected, and looked after.",pos:"50% 55%",z:1.4},
+ {t:"The first look inside",s:18,e:27,src:"Photos of your sitting room, dining room and a bedroom",d:"Three short shots, each a slow camera move within the room as you photographed it. We never travel through rooms I haven't seen.",snd:"The music builds a little. Nothing else.",f:"Warm, calm and unhurried.",pos:"70% 50%",z:1.3},
+ {t:"The view",s:27,e:34,src:"Your garden or countryside footage",d:"Slow and wide, so it has room to breathe.",snd:"Birdsong returns under the music.",f:"Peace. This is why people come.",pos:"50% 20%",z:1.15},
+ {t:"The last look",s:34,e:38,src:"Your best photo of the outside",d:"Held still, then a soft fade. An end card with your name and website is optional.",snd:"The music settles and fades out.",f:"“I want to be there.”",pos:"50% 45%",z:1}
+];
+var total=38,track=document.getElementById('track'),head=document.getElementById('head'),shot=document.getElementById('shot'),clock=document.getElementById('clock'),btn=document.getElementById('play'),plabel=document.getElementById('plabel'),pi=document.getElementById('pi'),frame=document.getElementById('frame'),capk=document.getElementById('capk'),capt=document.getElementById('capt'),tag=document.getElementById('tag');
+frame.style.backgroundImage="url('"+IMG+"')";
+var segs=[],cur=-1,playing=false,raf=null,pos=0,last=0;
+var PLAY='<path d="M3 1.5v13l11-6.5z"/>',PAUSE='<path d="M3 1.5h3.5v13H3zM9.5 1.5H13v13H9.5z"/>';
+beats.forEach(function(b,i){var x=document.createElement('button');x.type='button';x.className='seg';x.style.setProperty('--w',b.e-b.s);x.textContent=i+1;x.setAttribute('aria-pressed','false');x.setAttribute('aria-label','Shot '+(i+1)+': '+b.t);x.addEventListener('click',function(){stop();pos=b.s;render()});track.insertBefore(x,head);segs.push(x)});
+function fmt(s){s=Math.floor(s);return '0:'+(s<10?'0':'')+s}
+function render(){
+ var idx=0;for(var i=0;i<beats.length;i++){if(pos>=beats[i].s&&pos<beats[i].e)idx=i}
+ if(pos>=total)idx=beats.length-1;
+ if(idx!==cur){cur=idx;var b=beats[idx];
+  shot.innerHTML='<span class="src">From: '+b.src+'</span><h3>'+(idx+1)+'. '+b.t+' <span>'+fmt(b.s)+' to '+fmt(b.e)+'</span></h3><p>'+b.d+'</p><dl><dt>Sound</dt><dd>'+b.snd+'</dd><dt>Feeling</dt><dd>'+b.f+'</dd></dl>';
+  capk.textContent='Shot '+(idx+1)+' of 6';capt.textContent=b.t;tag.textContent=b.src;
+  frame.style.transition='none';frame.style.backgroundPosition=b.pos;frame.style.transform='scale('+b.z+')';
+  void frame.offsetWidth;frame.style.transition='';
+  if(playing){frame.style.transform='scale('+(b.z+0.08)+')'}
+  segs.forEach(function(s,j){s.setAttribute('aria-pressed',j===idx?'true':'false')})}
+ head.style.left='calc('+(Math.min(pos,total)/total*100)+'% - 1.5px)';clock.textContent=fmt(pos)+' / 0:38'}
+function tick(now){if(!playing)return;pos+=(now-last)/1000;last=now;if(pos>=total){pos=total;render();stop();return}render();raf=requestAnimationFrame(tick)}
+function stop(){playing=false;if(raf)cancelAnimationFrame(raf);plabel.textContent=pos>=total?'Play again':'Play preview';pi.innerHTML=PLAY}
+btn.addEventListener('click',function(){if(playing){stop();return}if(pos>=total)pos=0;playing=true;cur=-1;plabel.textContent='Pause';pi.innerHTML=PAUSE;last=performance.now();render();raf=requestAnimationFrame(tick)});
+render();
+
+/* checklist with memory */
+var KEY='ecv-first-look-needs',saved={};
+try{saved=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+var boxes=document.querySelectorAll('#needs-list input'),bar=document.getElementById('bar'),cnt=document.getElementById('cnt');
+function upd(){var n=0,st={};boxes.forEach(function(b){if(b.checked)n++;st[b.dataset.k]=b.checked;b.closest('li').classList.toggle('done',b.checked)});
+ bar.style.width=(n/boxes.length*100)+'%';cnt.textContent=n===boxes.length?'Everything is ready. Thank you!':n+' of '+boxes.length+' ready';
+ try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}}
+boxes.forEach(function(b){b.checked=!!saved[b.dataset.k];b.addEventListener('change',upd)});upd();
+
+/* reply builder */
+var groups=document.querySelectorAll('.opts'),msg=document.getElementById('msg'),wa=document.getElementById('wa'),toast=document.getElementById('toast');
+function val(q){var g=document.querySelector('.opts[data-q="'+q+'"]');var v=[];g.querySelectorAll('.opt[aria-pressed="true"]').forEach(function(o){v.push(o.dataset.v)});return v}
+function build(){
+ var c=val('concept')[0]||'Approved',f=val('format'),m=val('music')[0],k=val('card')[0];
+ var t='Hi Cornelius, '+(c==='Approved'?'Approved! Please send the Dropbox link.':'I’d like a few changes to the concept: ');
+ if(f.length)t+='\nWe’ll use it on '+f.join(' and ')+'.';
+ if(m)t+='\nMusic: '+m+'.';
+ if(k)t+='\nEnd card: '+(k==='yes'?'yes please, with our name and website.':'no, just the cottage.');
+ t+='\nLaura';
+ msg.textContent=t;wa.href='https://wa.me/?text='+encodeURIComponent(t);return t}
+groups.forEach(function(g){var multi=g.dataset.multi;g.querySelectorAll('.opt').forEach(function(o){o.addEventListener('click',function(){
+ if(multi){o.setAttribute('aria-pressed',o.getAttribute('aria-pressed')==='true'?'false':'true')}
+ else{g.querySelectorAll('.opt').forEach(function(x){x.setAttribute('aria-pressed','false')});o.setAttribute('aria-pressed','true')}
+ if(g.dataset.q==='format'){var w=document.querySelector('[data-k="where"]');if(w&&val('format').length){w.checked=true;upd()}}
+ build()})})});
+build();
+document.getElementById('copy').addEventListener('click',function(){var t=build();
+ function ok(){toast.textContent='Copied. Paste it into our WhatsApp chat.'}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,fb)}else fb();
+ function fb(){var r=document.createRange();r.selectNodeContents(msg);var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand('copy');ok()}catch(e){toast.textContent='Select the text above and copy it.'}}});
+
+/* nav + reveal */
+var links=document.querySelectorAll('.nav a');
+if('IntersectionObserver' in window){
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+ document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+ var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+ document.querySelectorAll('section[id]').forEach(function(s){so.observe(s)});
+}else{document.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')})}
+})();
+</script>
+</body>
+</html>
