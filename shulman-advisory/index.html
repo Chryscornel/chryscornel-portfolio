@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>Credentials Deck Strategy · Plan for Shulman Advisory</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<!-- design-decisions
+ROLE: A private proposal strategy page for one client, a Tokyo energy consultancy, read in about five minutes by a partner who will judge whether the designer understands their world.
+STANCE: A credentials deck is read by a foreign energy executive deciding whether to trust you with Japan market entry. Most firms lose that reader by shouting with their brand color instead of using it as a signal.
+CLAIMS AND INTERACTIONS:
+1. The reader asks, the deck answers: a conversation that builds as each question is asked.
+2. Premium is restraint: a dial that floods a sample slide with red, with the sweet spot marked.
+3. One master, many layouts: an explorer that redraws a sample slide using Shulman Advisory's own wording.
+4. One master, two platforms: a toggle that swaps what I check in PowerPoint and Google Slides.
+5. Two milestones, three revision rounds: a scrubber through the project that releases each payment.
+6. Confidentiality is a sequence: four steps that lock in on scroll.
+STING: Three sample slides first, then you decide.
+COLOR JOBS: Red = what matters (signal, emphasis, the one number). Ink = structure and my commitments. Everything else is quiet paper.
+BRAND: Built in the client's identity. Logo is loaded from their own site. The exact red is not published, so one variable (--red) holds an illustrative value until their brand files arrive.
+TYPE: Manrope for headings (confident, modern, reads well at distance), Inter for body (calm and neutral).
+-->
+<style>
+:root{
+  /* Shulman Advisory red: illustrative until the exact value arrives from their brand files. Change this one line. */
+  --red:#c8102e;
+  --ink:#14161a; --soft:#5b5f68; --paper:#ffffff; --tint:#f4f4f1; --line:#e3e3de;
+  --r:14px; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.12}
+section{padding:72px 16px}
+.wrap{max-width:780px;margin:0 auto}
+.eyebrow{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--red);margin-bottom:12px}
+h2{font-size:clamp(26px,5vw,38px);font-weight:800;margin-bottom:14px}
+.lede{color:var(--soft);font-size:17px;max-width:640px;margin-bottom:32px}
+.rule{width:44px;height:3px;background:var(--red);border-radius:2px;margin-bottom:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.alt{background:var(--tint)}
+
+/* TOP BAR + HERO */
+.bar{background:var(--paper);border-bottom:1px solid var(--line);padding:14px 16px}
+.bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.bar img{height:38px;width:auto;display:block}
+.bar .wm{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:.14em;font-size:15px}
+.bar .for{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);text-align:right}
+.hero{background:var(--ink);color:#fff;padding:88px 16px 72px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--red)}
+.hero h1{font-size:clamp(34px,7vw,60px);font-weight:800;max-width:700px;margin-bottom:20px}
+.hero h1 em{font-style:normal;color:var(--red);background:#fff;padding:0 .18em;border-radius:6px}
+.hero p{color:#c9ccd3;font-size:18px;max-width:580px;margin-bottom:32px}
+.hero .by{border-top:1px solid rgba(255,255,255,.18);padding-top:16px;font-size:14px;color:#aeb2bb;display:flex;flex-wrap:wrap;gap:8px 24px}
+.hero .by b{color:#fff;font-weight:600}
+.hero a{color:#fff}
+
+/* READER THREAD */
+.thread{display:grid;gap:10px;margin-bottom:16px;min-height:20px}
+.b{max-width:88%;padding:12px 16px;border-radius:16px;font-size:15.5px;animation:pop .45s var(--ease)}
+.b.q{justify-self:end;background:var(--ink);color:#fff;border-bottom-right-radius:4px}
+.b.a{justify-self:start;background:var(--tint);border:1px solid var(--line);border-bottom-left-radius:4px}
+.b.a small{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--red);font-weight:600;margin-bottom:4px}
+.b.a em{font-style:normal;display:block;margin-top:6px;color:var(--soft);font-size:14.5px}
+@keyframes pop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.asks{display:flex;flex-wrap:wrap;gap:8px}
+.ask{font:inherit;font-size:14px;background:var(--paper);color:var(--ink);border:1px solid var(--ink);border-radius:999px;padding:9px 15px;cursor:pointer;transition:all .25s var(--ease)}
+.ask:hover{background:var(--ink);color:#fff}
+.ask[disabled]{opacity:.3;cursor:default;background:var(--paper);color:var(--ink)}
+.done{margin-top:16px;font-family:Manrope,sans-serif;font-weight:700;font-size:18px}
+.reset{font:inherit;font-size:13px;background:none;border:0;color:var(--soft);text-decoration:underline;cursor:pointer;margin-left:8px}
+
+/* BRIEF LIST */
+.brief{display:grid;gap:0;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--paper)}
+.brief div{display:grid;gap:4px;padding:16px 18px;border-bottom:1px solid var(--line)}
+.brief div:last-child{border-bottom:0}
+.brief q{font-family:Manrope,sans-serif;font-weight:700;quotes:"\201C" "\201D";font-size:16px}
+.brief span{color:var(--soft);font-size:15px}
+@media(min-width:700px){.brief div{grid-template-columns:260px 1fr;gap:24px;align-items:start}}
+
+/* RED DIAL */
+.slide{position:relative;aspect-ratio:16/9;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.slide .panel{position:absolute;left:0;top:0;bottom:0;background:var(--red);width:22%;transition:width .15s linear}
+.slide .ln{position:absolute;height:3.2%;border-radius:2px;background:var(--ink);opacity:.85}
+.slide .ln.g{background:var(--soft);opacity:.35;height:2.4%}
+.slide .acc{position:absolute;left:58%;top:22%;width:7%;height:1.4%;background:var(--red)}
+.dial{margin-top:20px}
+.dial label{display:flex;justify-content:space-between;font-size:14px;color:var(--soft);margin-bottom:8px}
+.dial label b{color:var(--ink);font-family:Manrope,sans-serif}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:12px;border-radius:999px;outline:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:var(--ink);border:4px solid var(--red)}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--ink);border:4px solid var(--red)}
+#dial{background:linear-gradient(90deg,var(--line) 0 15%,var(--red) 15% 35%,var(--line) 35% 100%)}
+.verdict{margin-top:16px;display:flex;gap:12px;align-items:flex-start}
+.badge{flex:none;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--tint);color:var(--ink);border:1px solid var(--line);transition:all .25s var(--ease)}
+.badge.ok{background:var(--red);color:#fff;border-color:var(--red)}
+.badge.bad{background:var(--ink);color:#fff;border-color:var(--ink)}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+
+/* LAYOUT EXPLORER */
+.explorer{display:grid;gap:16px}
+.lbtns{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.lbtn{font:inherit;font-size:14px;text-align:left;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:10px 12px;cursor:pointer;display:flex;gap:8px;align-items:center;transition:all .25s var(--ease)}
+.lbtn span{font-family:Manrope,sans-serif;color:var(--red);font-weight:800;font-size:13px}
+.lbtn[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.lbtn[aria-pressed="true"] span{color:#fff}
+.wf{position:relative;aspect-ratio:16/9;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;container-type:inline-size}
+.wf div{position:absolute;border-radius:3px}
+.wf .tx{border-radius:0;font-family:Manrope,sans-serif;line-height:1.12;font-weight:800;letter-spacing:-.01em}
+.wf .tx.n{font-family:Inter,sans-serif;font-weight:400;letter-spacing:0;line-height:1.35}
+.tk-ink{color:var(--ink)}.tk-white{color:#fff}.tk-soft{color:var(--soft)}.tk-red{color:var(--red)}.tk-ws{color:rgba(255,255,255,.75)}
+.red{background:var(--red)}.ink{background:var(--ink);opacity:.85}.grey{background:var(--soft);opacity:.3}
+.img{background:repeating-linear-gradient(135deg,var(--line) 0 8px,var(--tint) 8px 16px)}
+.light{background:var(--tint)}.ghost{border:1.5px dashed var(--soft);opacity:.6}
+.white{background:#fff}.whitesoft{background:rgba(255,255,255,.55)}
+.redsoft{background:color-mix(in srgb,var(--red) 16%,#fff)}
+.lcap{display:grid;gap:8px}
+.lcap h3{font-size:18px;font-weight:800}
+.lcap .row{display:flex;gap:8px;align-items:flex-start;font-size:15px;color:var(--soft)}
+.lcap .row b{color:var(--ink)}
+.lcap .row i{width:16px;height:16px;color:var(--red);flex:none;margin-top:5px}
+@media(min-width:640px){.lbtns{grid-template-columns:repeat(4,1fr)}}
+
+/* PLATFORM TOGGLE */
+.toggle{position:relative;display:grid;grid-template-columns:1fr 1fr;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px;max-width:420px;margin-bottom:20px}
+.toggle .pill{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);background:var(--ink);border-radius:999px;transition:transform .35s var(--ease)}
+.toggle[data-p="gs"] .pill{transform:translateX(100%)}
+.toggle button{position:relative;z-index:1;font:inherit;font-weight:500;font-size:14px;background:none;border:0;padding:10px;cursor:pointer;color:var(--soft);transition:color .25s}
+.toggle button[aria-pressed="true"]{color:#fff}
+.checks{display:grid;gap:8px}
+.check{display:flex;gap:12px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px}
+.check i{width:20px;height:20px;color:#fff;background:var(--red);border-radius:50%;padding:3px;flex:none;margin-top:2px}
+.check b{font-family:Manrope,sans-serif;display:block;font-size:15px}
+.check span{color:var(--soft);font-size:14.5px;transition:opacity .2s}
+.check.swap span{opacity:0}
+.sum{margin-top:16px;font-family:Manrope,sans-serif;font-weight:700;font-size:18px}
+
+/* TIMELINE */
+.tl{position:relative;margin:8px 0 20px}
+.segs{display:flex;height:44px;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.segs div{display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;border-right:1px solid var(--paper);overflow:hidden;white-space:nowrap;transition:background .25s}
+.segs div.on{background:var(--ink);color:#fff}
+.segs div:not(.on){background:var(--tint);color:var(--ink)}
+#tl{position:absolute;inset:0;width:100%;height:44px;background:transparent}
+#tl::-webkit-slider-thumb{width:6px;height:52px;border-radius:3px;border:0;background:var(--red);box-shadow:0 0 0 2px #fff}
+#tl::-moz-range-thumb{width:6px;height:52px;border-radius:3px;border:0;background:var(--red)}
+.tlcard{display:grid;gap:8px}
+.tlcard .top{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.tlcard h3{font-size:20px;font-weight:800}
+.day{font-family:Manrope,sans-serif;color:var(--red);font-weight:700;font-size:14px}
+.tlcard p{color:var(--soft)}
+.money{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.money div{border:1px solid var(--line);border-radius:10px;padding:12px;background:var(--paper);transition:all .35s var(--ease)}
+.money div b{display:block;font-family:Manrope,sans-serif;font-weight:800;font-size:22px}
+.money div span{font-size:13px;color:var(--soft)}
+.money div.paid{background:var(--ink);border-color:var(--ink)}
+.money div.paid b,.money div.paid span{color:#fff}
+
+/* CONFIDENTIALITY */
+.steps{display:grid;gap:14px}
+.step{display:flex;gap:16px;align-items:flex-start;opacity:.35;transform:translateY(10px);transition:all .6s var(--ease)}
+.step.in{opacity:1;transform:none}
+.step .n{flex:none;width:40px;height:40px;border-radius:50%;background:var(--paper);border:1px solid var(--line);display:grid;place-items:center;transition:all .5s var(--ease)}
+.step.in .n{background:var(--ink);border-color:var(--ink)}
+.step .n i{width:18px;height:18px;color:var(--soft)}
+.step.in .n i{color:#fff}
+.step h3{font-size:17px;font-weight:800;margin-bottom:2px}
+.step p{color:var(--soft);font-size:15px}
+
+/* EXPERIENCE */
+.exp{display:grid;gap:12px}
+@media(min-width:700px){.exp{grid-template-columns:repeat(3,1fr)}}
+.exp .card h3{font-size:16px;font-weight:800;margin-bottom:8px}
+.exp .card p{font-size:14.5px;color:var(--soft)}
+.exp .k{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--red);font-weight:600;margin-bottom:8px}
+
+/* CLOSE */
+.close{background:var(--ink);color:#fff;padding:88px 16px;position:relative}
+.close::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--red)}
+.close h2{color:#fff;font-size:clamp(30px,6vw,48px);max-width:660px}
+.close h2 em{font-style:normal;color:#fff;background:var(--red);padding:0 .18em;border-radius:6px}
+.close p{color:#c9ccd3;max-width:560px;margin-bottom:28px}
+.next{display:grid;gap:10px;margin-bottom:36px}
+.next div{display:flex;gap:14px;align-items:center;border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:14px 16px}
+.next b{font-family:Manrope,sans-serif;font-weight:800;color:var(--red);font-size:18px;width:20px}
+.sign{border-top:1px solid rgba(255,255,255,.18);padding-top:20px;font-size:14px;color:#aeb2bb}
+.sign b{display:block;color:#fff;letter-spacing:.06em;font-size:15px;margin-bottom:2px}
+.sign a{color:#fff}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="wrap">
+    <img src="https://shulman-advisory.com/wp-content/uploads/2021/10/SAGK_Logo.png" alt="Shulman Advisory" id="logo">
+    <div class="for">Credentials deck strategy</div>
+  </div>
+</div>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>A credentials deck that earns trust before <em>the first call</em>.</h1>
+    <p>How I would design and build the Shulman Advisory company introduction and credentials deck, about 28 to 32 slides, ready to edit in both Google Slides and PowerPoint.</p>
+    <div class="by">
+      <span>Prepared for <b>Shulman Advisory, Tokyo</b></span>
+      <span>By <b>Cornelius Chiemika</b>, Chryscornel Design</span>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Who reads the deck</div>
+    <h2>Every slide answers a question the reader already has</h2>
+    <div class="rule"></div>
+    <p class="lede">Your reader is an international energy company deciding whether to trust you with its entry into Japan's power market. Ask the questions they would ask, in any order, and see how the deck answers.</p>
+    <div class="thread" id="thread" aria-live="polite"></div>
+    <div class="asks" id="asks"></div>
+    <div class="done" id="done"></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">What I heard</div>
+    <h2>Your brief, in your words</h2>
+    <div class="rule"></div>
+    <div class="brief">
+      <div><q>premium and credible, like an established consultancy</q><span>Premium here means restraint. Generous space, a disciplined grid, and your red used as a signal. No decoration doing a job the work should do.</span></div>
+      <div><q>editable in both Google Slides and PowerPoint</q><span>I build for both from day one and check every slide in both apps, so no one on your team gets the version that breaks.</span></div>
+      <div><q>a reusable master template</q><span>The deck is the first output. The master is the second. It lets your team build a version for each client without calling a designer.</span></div>
+      <div><q>a few sample slides before the full build</q><span>Three sample slides and an agreed direction come first, so you see the look before thirty slides depend on it.</span></div>
+      <div><q>three rounds of revisions</q><span>Planned in, not fought over. Each round has a two working day turnaround, and all three sit inside the price.</span></div>
+      <div><q>sign our NDA before we share</q><span>Signed before any file moves. Your team, client names, and service IP stay in one private working folder.</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">The look</div>
+    <h2>Your red is your signature. Use it like one.</h2>
+    <div class="rule"></div>
+    <p class="lede">The fastest way to lose the authority of a brand color is to use too much of it. Drag the dial and watch what happens to a sample slide.</p>
+    <div class="slide" aria-label="Sample slide with adjustable amount of red">
+      <div class="panel" id="panel"></div>
+      <div class="acc"></div>
+      <div class="ln" style="left:58%;top:30%;width:34%"></div>
+      <div class="ln" style="left:58%;top:38%;width:26%"></div>
+      <div class="ln g" style="left:58%;top:52%;width:34%"></div>
+      <div class="ln g" style="left:58%;top:58%;width:34%"></div>
+      <div class="ln g" style="left:58%;top:64%;width:22%"></div>
+    </div>
+    <div class="dial">
+      <label for="dial"><span>Share of the slide that is red</span><b id="pct">22%</b></label>
+      <input type="range" id="dial" min="0" max="100" value="22" aria-label="Share of slide that is red">
+      <div class="verdict"><span class="badge ok" id="badge">Signal red</span><span id="vtext"></span></div>
+    </div>
+    <p class="note">The red in these samples is illustrative. I will use your exact value from your brand files and business card SVGs.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">The system</div>
+    <h2>One master, built for every kind of slide</h2>
+    <div class="rule"></div>
+    <p class="lede">The reusable master is what lets your team build a version for each client without calling a designer. Pick a layout to see a sample slide in your own words, how it is built, and how your team uses it. Your slide by slide spec will set the final list.</p>
+    <div class="explorer">
+      <div class="lbtns" id="lbtns"></div>
+      <div class="wf" id="wf"></div>
+      <div class="lcap" id="lcap"></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Two platforms</div>
+    <h2>Built once, checked in both</h2>
+    <div class="rule"></div>
+    <p class="lede">Slides that look perfect in one app and break in the other are the usual failure. Flip between the two to see what I check before anything reaches you.</p>
+    <div class="toggle" id="toggle" data-p="pp">
+      <div class="pill"></div>
+      <button id="bpp" aria-pressed="true">PowerPoint</button>
+      <button id="bgs" aria-pressed="false">Google Slides</button>
+    </div>
+    <div class="checks" id="checks"></div>
+    <p class="sum">One master. Verified in both. Nothing left for your team to repair.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">The plan</div>
+    <h2>Two milestones, three revision rounds</h2>
+    <div class="rule"></div>
+    <p class="lede">You asked for a concept phase first, then the full build. Drag through the project to see what happens when, and when each payment is released. Days are working days.</p>
+    <div class="tl">
+      <div class="segs" id="segs"></div>
+      <input type="range" id="tl" min="0" max="20" value="0" aria-label="Project day">
+    </div>
+    <div class="card tlcard" id="tlcard" aria-live="polite"></div>
+    <div class="money">
+      <div id="m1"><b>$350</b><span>Milestone 1: Concept</span><br><span>Released when direction is agreed</span></div>
+      <div id="m2"><b>$800</b><span>Milestone 2: Full build</span><br><span>Includes all three revision rounds</span></div>
+    </div>
+    <p class="note">Fixed price, $1,150 in total. Timing assumes feedback within one to two working days. Tokyo is eight hours ahead of me, so each update lands before your working day begins. I can start the day your NDA is signed.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Confidentiality</div>
+    <h2>Your clients stay your clients</h2>
+    <div class="rule"></div>
+    <p class="lede">Your materials include your team, client names, and service IP. This is the order I work in.</p>
+    <div class="steps" id="steps">
+      <div class="step"><div class="n"><i data-lucide="file-signature"></i></div><div><h3>NDA first</h3><p>I sign yours before a single file is shared. Nothing moves until that is done.</p></div></div>
+      <div class="step"><div class="n"><i data-lucide="lock"></i></div><div><h3>One working folder</h3><p>Your files stay in a single private working folder. They are not copied into samples, portfolios, or tools that keep them.</p></div></div>
+      <div class="step"><div class="n"><i data-lucide="list-checks"></i></div><div><h3>Only your sanitized list</h3><p>Client names on slides come from the sanitized logo list you give me, and nowhere else.</p></div></div>
+      <div class="step"><div class="n"><i data-lucide="trash-2"></i></div><div><h3>Clean close</h3><p>When the project ends, I return or delete the working files if you ask me to.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">Relevant experience</div>
+    <h2>Decks built for a credible first impression</h2>
+    <div class="rule"></div>
+    <p class="lede">Corporate decks, not marketing one pagers. Examples are attached to my proposal.</p>
+    <div class="exp">
+      <div class="card"><div class="k">Real estate</div><h3>Luxury Living Developments</h3><p>Premium investor pitch decks, company profile presentations, and corporate presentations for a property developer.</p></div>
+      <div class="card"><div class="k">Enterprise AI</div><h3>Sovereign AI compliance product</h3><p>An 18 slide enterprise sales deck, with the content and the visual narrative reworked for enterprise outreach.</p></div>
+      <div class="card"><div class="k">SaaS</div><h3>Vertex SaaS Labs</h3><p>Product launch presentations introducing cloud platforms and enterprise tools to business buyers.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <div class="eyebrow" style="color:#fff;opacity:.7">Next step</div>
+    <h2>Your next client meets the deck <em>before</em> they meet you.</h2>
+    <p>Three sample slides first. You see the direction, then you decide.</p>
+    <div class="next">
+      <div><b>1</b><span>You send the NDA and I sign it the same day.</span></div>
+      <div><b>2</b><span>You share the slide spec, content, logo, team photos, and brand files.</span></div>
+      <div><b>3</b><span>Three sample slides and the master direction reach you within three working days.</span></div>
+    </div>
+    <div class="sign">
+      <b>CORNELIUS CHIEMIKA</b>
+      Brand and Content Designer, Chryscornel Design<br>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a>
+    </div>
+  </div>
+</section>
+
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" onerror="this.remove()"></script>
+<script>
+(function(){
+  /* logo fallback */
+  var lg=document.getElementById('logo');
+  lg.addEventListener('error',function(){var w=document.createElement('div');w.className='wm';w.textContent='SHULMAN ADVISORY';lg.replaceWith(w)});
+
+  /* 1. READER THREAD */
+  var QA=[
+    ["Can you get us licensed and trading?","Access slides","A clear step path from first memberships to live trading, so the route to wholesale market access reads at a glance instead of in paragraphs."],
+    ["Do you understand where policy is heading?","Market intelligence slide","One chart or table per slide, one number highlighted in red, and a source line every time. Your monthly market briefs show the depth, so the slide shows it quickly."],
+    ["Have you done this for companies like ours?","Case study slides","Challenge, approach, and result in three blocks, followed by a clean wall of client logos from your sanitized list."],
+    ["Who will I actually work with?","Team slides","Consistent portrait crops, name, role, and one line of specialty each. Your bilingual team is a selling point, so it gets a slide of its own."],
+    ["How do we begin?","Closing slide","Three clear ways to start, such as market entry strategy and feasibility assessment, PPA structuring, and partner introductions, each with one next step."]
+  ];
+  var th=document.getElementById('thread'),as=document.getElementById('asks'),dn=document.getElementById('done'),asked=0;
+  function bubble(c,h){var d=document.createElement('div');d.className='b '+c;d.innerHTML=h;th.appendChild(d)}
+  QA.forEach(function(q,i){
+    var b=document.createElement('button');b.className='ask';b.textContent=q[0];
+    b.addEventListener('click',function(){
+      b.disabled=true;asked++;
+      bubble('q',q[0]);
+      setTimeout(function(){
+        bubble('a','<small>'+q[1]+'</small>'+q[2]);
+        if(asked===QA.length){
+          dn.innerHTML='That is the whole deck: five questions, five answers, nothing decorative.<button class="reset" id="reset">Start over</button>';
+          document.getElementById('reset').addEventListener('click',function(){
+            th.innerHTML='';dn.innerHTML='';asked=0;
+            Array.prototype.forEach.call(as.children,function(x){x.disabled=false});
+          });
+        }
+      },350);
+    });
+    as.appendChild(b);
+  });
+
+  /* 2. RED DIAL */
+  var dial=document.getElementById('dial'),panel=document.getElementById('panel'),pct=document.getElementById('pct'),badge=document.getElementById('badge'),vtext=document.getElementById('vtext');
+  function upd(){
+    var v=+dial.value;panel.style.width=v+'%';pct.textContent=v+'%';
+    var b,t,c;
+    if(v<15){b='Too quiet';c='';t='Safe, and forgettable. Your red is your signature, and here nobody sees it.'}
+    else if(v<=35){b='Signal red';c='ok';t='Titles, rules, and one highlight. This is where established firms sit, and where I would design your deck.'}
+    else if(v<=65){b='Getting loud';c='bad';t='The red starts competing with your content. Text now has to fight for attention.'}
+    else{b='Wallpaper';c='bad';t='This reads as a sales flyer, not a credentials deck. Text that overlaps the red is already unreadable.'}
+    badge.textContent=b;badge.className='badge '+c;vtext.textContent=t;
+  }
+  dial.addEventListener('input',upd);upd();
+
+  /* 3. LAYOUTS, sample content taken from the client's own site wording */
+  var L=[
+    {n:'Cover',s:[[0,0,3,100,'red'],[58,0,42,100,'img']],
+     t:[[8,9,44,'SHULMAN ADVISORY',1.9,'tk-ink',0],[8,30,46,'Your objectives in the Japanese power market',4.6,'tk-ink',0],[8,68,44,'Company introduction and credentials',1.9,'tk-soft',1]],
+     use:'Opening slide for every version of the deck.',edit:'Swap the title, date, and cover image. The logo and red bar stay locked.'},
+    {n:'Section divider',s:[[0,0,100,100,'red']],
+     t:[[8,18,30,'02',6,'tk-ws',0],[8,40,70,'Services',7,'tk-white',0],[8,62,60,'What we do for clients in Japan',2.2,'tk-ws',1]],
+     use:'Moves the reader from one part of the story to the next.',edit:'Change the section number and title. Everything else is fixed.'},
+    {n:'Statement',s:[[10,20,8,1.4,'red']],
+     t:[[10,28,78,'Even small errors can lead to long delays, costing both time and opportunity.',4.3,'tk-ink',0],[10,80,60,'Shulman Advisory, wholesale market access',1.8,'tk-soft',1]],
+     use:'One strong claim, given room to land.',edit:'Type the statement and the source line. The size adjusts to fit.'},
+    {n:'Two columns',s:[[6,18,6,1.2,'red'],[6,30,40,2.4,'grey'],[6,37,40,2.4,'grey'],[6,44,40,2.4,'grey'],[6,51,32,2.4,'grey'],[54,12,40,76,'img']],
+     t:[[6,7,44,'Market entry',3.6,'tk-ink',0]],
+     use:'Service descriptions and explanations with a supporting image.',edit:'Edit the text and replace the image in its frame. Crops stay clean.'},
+    {n:'Data and table',s:[[6,18,6,1.2,'red'],[6,28,88,8,'redsoft'],[6,38,88,7,'light'],[6,46,88,7,'light'],[6,54,88,7,'light'],[6,62,88,7,'light'],[70,46,24,7,'red']],
+     t:[[6,7,60,'Market mapping',3.6,'tk-ink',0],[8,29.5,20,'Segment',1.5,'tk-ink',1],[38,29.5,20,'Metric',1.5,'tk-ink',1],[70,29.5,20,'Note',1.5,'tk-ink',1]],
+     use:'Numbers, comparisons, and market data.',edit:'Edit the table in place. The red cell marks the number that matters most.'},
+    {n:'Case study',s:[[6,8,14,4,'redsoft'],[6,28,48,2.4,'grey'],[6,34,48,2.4,'grey'],[6,40,40,2.4,'grey'],[62,8,32,42,'img'],[6,60,26,28,'light'],[37,60,26,28,'light'],[68,60,26,28,'light'],[6,60,26,1.6,'red'],[37,60,26,1.6,'red'],[68,60,26,1.6,'red']],
+     t:[[7.2,9.2,14,'CASE STUDY',1.3,'tk-red',0],[6,15,52,'Client name, one line result',3.2,'tk-ink',0],[8,64,22,'Challenge',1.8,'tk-ink',0],[39,64,22,'Approach',1.8,'tk-ink',0],[70,64,22,'Result',1.8,'tk-ink',0]],
+     use:'A credential told as challenge, approach, and result.',edit:'Fill in the three blocks and the story. Add or remove a block without breaking alignment.'},
+    {n:'Team grid',s:[[6,18,6,1.2,'red'],[6,28,20,38,'img'],[28,28,20,38,'img'],[50,28,20,38,'img'],[72,28,20,38,'img'],[6,76,12,2.2,'grey'],[28,76,12,2.2,'grey'],[50,76,12,2.2,'grey'],[72,76,12,2.2,'grey']],
+     t:[[6,7,40,'Our team',3.6,'tk-ink',0],[6,69,20,'Name',1.7,'tk-ink',0],[28,69,20,'Name',1.7,'tk-ink',0],[50,69,20,'Name',1.7,'tk-ink',0],[72,69,20,'Name',1.7,'tk-ink',0]],
+     use:'Introduces the people behind the work.',edit:'Drop in a photo, name, and role. Photos crop to one consistent shape.'},
+    {n:'Client logos',s:[[6,18,6,1.2,'red'],[6,30,20,18,'ghost'],[28,30,20,18,'ghost'],[50,30,20,18,'ghost'],[72,30,20,18,'ghost'],[6,56,20,18,'ghost'],[28,56,20,18,'ghost'],[50,56,20,18,'ghost'],[72,56,20,18,'ghost']],
+     t:[[6,7,60,'Companies we have supported',3.6,'tk-ink',0]],
+     use:'A clean wall of client logos from your sanitized list.',edit:'Drop each logo into a frame. Each logo is sized to the same visual weight.'}
+  ];
+  var lb=document.getElementById('lbtns'),wf=document.getElementById('wf'),lc=document.getElementById('lcap');
+  function showL(i){
+    Array.prototype.forEach.call(lb.children,function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false')});
+    var h='';
+    L[i].s.forEach(function(e){h+='<div class="'+e[4]+'" style="left:'+e[0]+'%;top:'+e[1]+'%;width:'+e[2]+'%;height:'+e[3]+'%"></div>'});
+    L[i].t.forEach(function(e){h+='<div class="tx '+(e[6]?'n ':'')+e[5]+'" style="left:'+e[0]+'%;top:'+e[1]+'%;width:'+e[2]+'%;font-size:'+e[4]+'cqw">'+e[3]+'</div>'});
+    wf.innerHTML=h;
+    lc.innerHTML='<h3>'+(i+1)+'. '+L[i].n+'</h3><div class="row"><i data-lucide="layout-template"></i><span><b>Used for:</b> '+L[i].use+'</span></div><div class="row"><i data-lucide="pencil"></i><span><b>Your team edits:</b> '+L[i].edit+'</span></div>';
+    if(window.lucide&&lucide.createIcons)lucide.createIcons();
+  }
+  L.forEach(function(l,i){
+    var b=document.createElement('button');b.className='lbtn';b.innerHTML='<span>'+(i+1)+'</span>'+l.n;
+    b.addEventListener('click',function(){showL(i)});lb.appendChild(b);
+  });
+  showL(0);
+
+  /* 4. PLATFORM TOGGLE */
+  var checks=[
+    ['Fonts',{pp:'Two font families chosen from Google Fonts, with installed copies supplied so every machine matches.',gs:'The same two families, available inside Google Slides, so nothing is swapped on import.'}],
+    ['Layouts',{pp:'Layouts live in the Slide Master, named by purpose: Cover, Section, Statement, and the rest.',gs:'The same layouts appear in the Layout menu, so a new slide takes two clicks.'}],
+    ['Placeholders',{pp:'Title, text, and image placeholders, so content drops in without breaking alignment.',gs:'Placeholders carry over, and I check each one after the move.'}],
+    ['Charts and tables',{pp:'Native tables and simple shapes, editable in place by anyone on your team.',gs:'Built to survive the move: simple tables and shapes, not effects that flatten into pictures.'}],
+    ['Final check',{pp:'Every slide opened and checked on a clean copy before delivery.',gs:'Every slide opened and checked in Google Slides before delivery.'}]
+  ];
+  var cd=document.getElementById('checks'),tg=document.getElementById('toggle'),bpp=document.getElementById('bpp'),bgs=document.getElementById('bgs');
+  checks.forEach(function(c){
+    var d=document.createElement('div');d.className='check';
+    d.innerHTML='<i data-lucide="check"></i><div><b>'+c[0]+'</b><span></span></div>';cd.appendChild(d);
+  });
+  function setP(p,first){
+    tg.setAttribute('data-p',p);
+    bpp.setAttribute('aria-pressed',p==='pp'?'true':'false');
+    bgs.setAttribute('aria-pressed',p==='gs'?'true':'false');
+    Array.prototype.forEach.call(cd.children,function(el,i){
+      var s=el.querySelector('span');
+      if(first){s.textContent=checks[i][1][p];return}
+      el.classList.add('swap');
+      setTimeout(function(){s.textContent=checks[i][1][p];el.classList.remove('swap')},180+i*40);
+    });
+  }
+  bpp.addEventListener('click',function(){setP('pp')});
+  bgs.addEventListener('click',function(){setP('gs')});
+  setP('pp',true);
+
+  /* 5. TIMELINE */
+  var segData=[['Start',1],['Concept',3],['Review',1],['Build',9],['Revisions',6],['Done',1]];
+  var segs=document.getElementById('segs');
+  segData.forEach(function(s){var d=document.createElement('div');d.style.flex=s[1];d.textContent=s[1]>2?s[0]:'';d.title=s[0];segs.appendChild(d)});
+  function phase(d){
+    if(d===0)return {i:0,t:'NDA signed, materials arrive',p:'You send the slide spec, written content, logo, team photos, brand files, and business card SVGs. I read everything and plan the master.'};
+    if(d<=3)return {i:1,t:'Concept phase',p:'I design the master direction and three sample slides: a cover, a content slide, and a data slide. Built in your red, in the grid your team will keep using.'};
+    if(d===4)return {i:2,t:'You review, we agree the direction',p:'You look at the three samples and tell me what to adjust. Once the direction is agreed, Milestone 1 is released and the full build begins.'};
+    if(d<=13)return {i:3,t:'Full build, 28 to 32 slides',p:'I build the full deck and the reusable master. The first half reaches you around day 9 so you can react early, and the second half follows by day 13.'};
+    if(d<=19){var r=Math.floor((d-14)/2)+1;return {i:4,t:'Revision round '+r+' of 3',p:'You send consolidated feedback and I turn each round around in two working days. All three rounds are included in the price.'};}
+    return {i:5,t:'Final delivery',p:'You receive the finished deck and the reusable master template, checked in both Google Slides and PowerPoint. Milestone 2 is released.'};
+  }
+  var tl=document.getElementById('tl'),tc=document.getElementById('tlcard'),m1=document.getElementById('m1'),m2=document.getElementById('m2');
+  function updTL(){
+    var d=+tl.value,ph=phase(d);
+    Array.prototype.forEach.call(segs.children,function(s,k){s.classList.toggle('on',k===ph.i)});
+    tc.innerHTML='<div class="top"><h3>'+ph.t+'</h3><span class="day">Day '+d+' of 20</span></div><p>'+ph.p+'</p>';
+    m1.classList.toggle('paid',d>=4);m2.classList.toggle('paid',d>=20);
+  }
+  tl.addEventListener('input',updTL);updTL();
+
+  /* 6. CONFIDENTIALITY */
+  var steps=document.querySelectorAll('.step');
+  if('IntersectionObserver' in window){
+    steps.forEach(function(s,i){s.style.transitionDelay=(i*120)+'ms'});
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.4});
+    steps.forEach(function(s){io.observe(s)});
+  }else{steps.forEach(function(s){s.classList.add('in')})}
+
+  if(window.lucide&&lucide.createIcons)lucide.createIcons();
+})();
+</script>
+</body>
+</html>
