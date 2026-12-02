@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CityDrinks, on screen in 20 seconds — Cornelius Chiemika</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#14100f;color:#f5efe6;font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+  .wrap{max-width:720px;margin:0 auto;padding:28px 20px 64px}
+  .eyebrow{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#c9a227}
+  h1{font-size:38px;line-height:1.12;margin:14px 0 14px;font-weight:700}
+  h1 em{color:#d98a94;font-style:normal}
+  .lede{font-size:18px;color:#e8ddd2}
+  .lede strong{color:#fff}
+  .note{background:#221a18;border:1px solid #4a2c2e;border-left:4px solid #c9a227;border-radius:10px;padding:16px;margin:22px 0}
+  .note p{font-size:15px}
+  section{margin-top:44px}
+  .num{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.2em;color:#c9a227;text-transform:uppercase}
+  h2{font-size:26px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:#cfc2b4;font-size:16px;margin-bottom:16px}
+  .card{background:#221a18;border:1px solid #3d2b29;border-radius:14px;padding:18px}
+  button{font-family:system-ui,sans-serif;cursor:pointer}
+  .pillars{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+  .pillars button{background:#2e211f;color:#f5efe6;border:1px solid #5a3a38;border-radius:999px;padding:9px 14px;font-size:14px}
+  .pillars button.active{background:#7a1f2b;border-color:#c9a227;color:#fff}
+  .pillar-body h3{font-size:19px;margin-bottom:6px}
+  .pillar-body p{font-size:15px;color:#e8ddd2}
+  .pillar-body .idea{margin-top:10px;font-size:14px;color:#c9a227;font-family:system-ui,sans-serif}
+  .weeks{display:flex;gap:8px;margin-bottom:14px}
+  .weeks button{flex:1;background:#2e211f;color:#f5efe6;border:1px solid #5a3a38;border-radius:10px;padding:10px 4px;font-size:14px}
+  .weeks button.active{background:#7a1f2b;border-color:#c9a227}
+  .week-body ul{list-style:none}
+  .week-body li{padding:8px 0;border-bottom:1px solid #3d2b29;font-size:15px}
+  .week-body li:last-child{border-bottom:0}
+  .week-body li b{color:#c9a227;font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;display:block}
+  .ba{position:relative;border-radius:14px;overflow:hidden;border:1px solid #3d2b29;height:260px;background:#1c1512}
+  .ba .side{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:22px}
+  .ba .before{background:#2b211d}
+  .ba .after{background:linear-gradient(135deg,#7a1f2b,#3d1220 60%,#14100f);clip-path:inset(0 0 0 50%)}
+  .ba h3{font-size:22px;margin-bottom:8px}
+  .ba p{font-size:15px;color:#e8ddd2;max-width:280px}
+  .ba .tag{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#c9a227;margin-bottom:8px}
+  .ba input{position:absolute;left:0;right:0;bottom:14px;width:92%;margin:0 4%;accent-color:#c9a227}
+  .ba .hint{text-align:center;font-family:system-ui,sans-serif;font-size:12px;color:#cfc2b4;margin-top:10px}
+  .steps{display:flex;flex-direction:column;gap:0}
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid #3d2b29;cursor:pointer}
+  .step:last-child{border-bottom:0}
+  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:#7a1f2b;color:#fff;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
+  .step h3{font-size:17px}
+  .step p{font-size:14px;color:#cfc2b4;display:none}
+  .step.open p{display:block}
+  .stand{background:#221a18;border:1px solid #4a2c2e;border-radius:14px;padding:18px}
+  .stand li{font-size:15px;margin:8px 0 8px 18px}
+  .role{background:linear-gradient(135deg,#7a1f2b,#2a0f16);border:1px solid #c9a227;border-radius:14px;padding:20px}
+  .role .big{font-size:26px;font-weight:700}
+  .role p{font-size:15px;color:#f0e6da}
+  .role ul{list-style:none;margin-top:10px}
+  .role li{font-size:15px;padding:5px 0}
+  .closing{margin-top:48px;text-align:center}
+  .closing h2{font-size:30px}
+  .closing p{color:#cfc2b4}
+  footer{margin-top:36px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:#9c8f82;line-height:1.8}
+  footer a{color:#c9a227}
+  a{color:#c9a227}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="eyebrow">A plan for CityDrinks &middot; prepared by Cornelius Chiemika</p>
+  <h1>CityDrinks, <em>on screen in 20 seconds.</em></h1>
+  <p class="lede">You already win on speed and range: <strong>2,500 products, delivery in under two hours, seven days a week.</strong> The next win is social that sells the occasion, not just the bottle. A Bordeaux night, a beer tasting, a Christmas gift set, each one a short video before anyone taps shop.</p>
+
+  <div class="note">
+    <p><strong>Hi Mylene.</strong> I looked at citydrinks.com, your app, and your press on Genie, the AI Sommelier, and the Middle East&rsquo;s largest beer range. This page is my plan for owning your marketing, content, and video as your full time Marketing Specialist, Creative Director and Brand lead, working remotely from Lagos.</p>
+  </div>
+
+  <section>
+    <p class="num">01 &middot; Content pillars</p>
+    <h2>Four reasons to stop scrolling</h2>
+    <p class="sub">Tap a pillar to see what it becomes on social.</p>
+    <div class="card">
+      <div class="pillars" id="pillars">
+        <button class="active" data-p="0">The Occasion</button>
+        <button data-p="1">The Discovery</button>
+        <button data-p="2">The Gift</button>
+        <button data-p="3">The Range</button>
+      </div>
+      <div class="pillar-body" id="pillarBody"></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">02 &middot; A realistic month</p>
+    <h2>Three posts a week, every week</h2>
+    <p class="sub">Tap a week to see the rhythm. No burst, then silence. A calendar your customers can learn to expect.</p>
+    <div class="card">
+      <div class="weeks" id="weeks">
+        <button class="active" data-w="0">Week 1</button>
+        <button data-w="1">Week 2</button>
+        <button data-w="2">Week 3</button>
+        <button data-w="3">Week 4</button>
+      </div>
+      <div class="week-body" id="weekBody"></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">03 &middot; Video first</p>
+    <h2>From a product photo to a story</h2>
+    <p class="sub">Drag the slider. The photo tells you what it is. The video tells you why tonight is the night.</p>
+    <div class="ba" id="ba">
+      <div class="side before">
+        <p class="tag">Before &middot; a product photo</p>
+        <h3>A bottle on a white shelf</h3>
+        <p>Price, size, and a buy button. Useful, but easy to scroll past.</p>
+      </div>
+      <div class="side after" id="afterSide">
+        <p class="tag">After &middot; a 20 second AI video</p>
+        <h3>The night it belongs to</h3>
+        <p>Glasses poured, friends arriving, the city at dusk. Made from your own photos, no shoot day, no crew.</p>
+      </div>
+      <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Compare before and after">
+    </div>
+    <p class="hint">Made the way I made video for Habitat Noosa and Avilo, and product ads in the Crocs and Bloom style. Bloom was a spec ad, made to show what I can do, not a client commission.</p>
+  </section>
+
+  <section>
+    <p class="num">04 &middot; How we would work</p>
+    <h2>Four weeks to a calendar that runs itself</h2>
+    <p class="sub">Tap a step to open it.</p>
+    <div class="card steps" id="steps">
+      <div class="step open"><div class="dot">1</div><div><h3>Week 1 &middot; Audit and first videos</h3><p>I review your site, app, and social, pick the ten products and occasions that deserve video first, and deliver the first three AI videos from your photos.</p></div></div>
+      <div class="step"><div class="dot">2</div><div><h3>Week 2 &middot; Genie on camera</h3><p>Short demo videos for Genie, the AI Sommelier: ask Genie, get a pairing, tap to order. Plus a beer range series from your 250 plus varieties.</p></div></div>
+      <div class="step"><div class="dot">3</div><div><h3>Week 3 &middot; The calendar goes live</h3><p>Content calendar, brand collateral, and festive gift guides, all in one look, with captions and posting times set for Abu Dhabi and Dubai.</p></div></div>
+      <div class="step"><div class="dot">4</div><div><h3>Week 4 &middot; Review and repeat</h3><p>We look at what people watched, saved, and ordered from, keep what worked, and plan the next month around it.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">Where I stand</p>
+    <h2>Honest, before we start</h2>
+    <div class="stand">
+      <ul>
+        <li>I am based in Lagos, Nigeria, and I work remotely. Abu Dhabi is three hours ahead of me, so your mornings are my early mornings, and I plan around that.</li>
+        <li>I have not worked for an alcohol brand before. My product video work includes Crocs and a Bloom spec ad, which I label as a spec ad, plus hospitality video for Habitat Noosa and explainer video for Avilo.</li>
+        <li>I cannot shoot on location in Abu Dhabi. What I do, and do well, is AI video made from your photos, social branding, and design, plus the calendar and collateral that hold it together.</li>
+        <li>I know the rules matter here: 21 plus only, licensed and legal, responsible drinking. Every video would respect that.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="role">
+      <p class="num">The role, as posted</p>
+      <p class="big">$2,000 to $3,000 per month &middot; Full time &middot; Remote</p>
+      <p>Marketing strategy and campaigns, social content and calendar, photography and video production, graphic design, and brand collateral, all owned by one person who answers for the result.</p>
+      <ul>
+        <li>&#10003; First 30 days: audit, first videos live, calendar running, Genie demos filmed</li>
+        <li>&#10003; Every week: 3 posts, 1 video led campaign, 1 review of what worked</li>
+        <li>&#10003; One clear yes from you at each stage, before we move on</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="closing">
+    <p class="num">One last line</p>
+    <h2>Your next order starts with a story, not a shelf.</h2>
+    <p>Reply on Behance and I will walk you through this plan on a short call this week.</p>
+  </div>
+
+  <footer>
+    Cornelius Chiemika &middot; Social Media Branding and AI Video Creator<br>
+    Lagos, Nigeria &middot; working remotely, GST 3 hours ahead<br>
+    <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a> &middot; <a href="https://chryscorneldesign.site">chryscorneldesign.site</a><br>
+    Prepared 2 December 2026 for CD General Trading, CityDrinks, Abu Dhabi
+  </footer>
+
+</div>
+<script>
+var pillars=[
+ {t:"The Occasion",d:"Every drink CityDrinks sells belongs to a night: a dinner, a birthday, a quiet Friday in. We film the night, and the bottle follows naturally.",i:"Video idea: a 20 second Bordeaux evening, from the first pour to the last glass, ending on the bottle and the delivery time."},
+ {t:"The Discovery",d:"Genie, the AI Sommelier, is your most original asset, and it is hidden inside the app. We bring it out onto social as short, useful demos.",i:"Video idea: Ask Genie for a pairing for grilled fish. Genie answers. The bottle is in the basket in one tap."},
+ {t:"The Gift",d:"Fine wine, rare bottles, and gift sets are your highest value orders, and December is your season. Gift guides turn browsing into giving.",i:"Video idea: three gifts, three budgets, one minute. A host gift, a thank you gift, and the one that makes the room stop."},
+ {t:"The Range",d:"2,500 products and the Middle East's largest beer range, with more than 250 varieties, is a story of choice. We make choice feel exciting, not overwhelming.",i:"Video idea: one beer a week, one country, one food pairing. A series people come back for."}
+];
+var pillarBody=document.getElementById('pillarBody');
+function showPillar(i){
+  document.querySelectorAll('#pillars button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  pillarBody.innerHTML='<h3>'+pillars[i].t+'</h3><p>'+pillars[i].d+'</p><p class="idea">'+pillars[i].i+'</p>';
+}
+document.querySelectorAll('#pillars button').forEach(function(b){b.addEventListener('click',function(){showPillar(+b.dataset.p)})});
+showPillar(0);
+
+var weeks=[
+ '<ul><li><b>Reel</b>The Occasion: a Bordeaux evening in 20 seconds</li><li><b>Carousel</b>Three gifts, three budgets, for December</li><li><b>Story</b>Ask Genie: what pairs with grilled fish?</li></ul>',
+ '<ul><li><b>Reel</b>Beer of the week: one country, one pairing</li><li><b>Post</b>City Savers: premium, but not pricey, in one image</li><li><b>Story</b>Delivery in under two hours, filmed from order to door</li></ul>',
+ '<ul><li><b>Reel</b>Genie demo: a Christmas champagne, chosen in seconds</li><li><b>Carousel</b>Rare fine wines, explained simply, bottle by bottle</li><li><b>Story</b>What is back in stock this week</li></ul>',
+ '<ul><li><b>Reel</b>The gift set, unwrapped, in 20 seconds</li><li><b>Post</b>Your month in drinks: the most loved bottles of December</li><li><b>Story</b>Ask Genie anything, and we answer the best one on camera</li></ul>'
+];
+var weekBody=document.getElementById('weekBody');
+function showWeek(i){
+  document.querySelectorAll('#weeks button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  weekBody.innerHTML=weeks[i];
+}
+document.querySelectorAll('#weeks button').forEach(function(b){b.addEventListener('click',function(){showWeek(+b.dataset.w)})});
+showWeek(0);
+
+var range=document.getElementById('baRange'), after=document.getElementById('afterSide');
+range.addEventListener('input',function(){after.style.clipPath='inset(0 0 0 '+range.value+'%)'});
+
+document.querySelectorAll('.step').forEach(function(s){s.addEventListener('click',function(){
+  document.querySelectorAll('.step').forEach(function(x){x.classList.remove('open')});
+  s.classList.add('open');
+})});
+</script>
+</body>
+</html>
