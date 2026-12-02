@@ -3,95 +3,158 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clean, compliant, premium — Cornelius Chiemika for Peak Medias</title>
+<title>Clean, compliant, premium, Cornelius Chiemika for Peak Medias</title>
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
-  body{background:#0d2118;color:#f4efe4;font-family:Georgia,'Times New Roman',serif;line-height:1.6}
-  .wrap{max-width:720px;margin:0 auto;padding:28px 20px 64px}
-  .eyebrow{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#d4a94e}
-  h1{font-size:38px;line-height:1.12;margin:14px 0;font-weight:700}
-  h1 em{color:#8fce9b;font-style:normal}
-  .lede{font-size:18px;color:#e3dcc8}
-  .lede strong{color:#fff}
-  .note{background:#143325;border:1px solid #2e5c40;border-left:4px solid #d4a94e;border-radius:10px;padding:16px;margin:22px 0}
-  .note p{font-size:15px}
-  section{margin-top:44px}
-  .num{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.2em;color:#d4a94e;text-transform:uppercase}
-  h2{font-size:26px;line-height:1.25;margin:6px 0 10px}
-  .sub{color:#c9c0a4;font-size:16px;margin-bottom:16px}
-  .card{background:#143325;border:1px solid #2e5c40;border-radius:14px;padding:18px}
+  :root{--navy:#0d2118;--green:#143325;--gold:#d4a94e;--cream:#faf7ef;--ink:#1c241e;--muted:#5f6b5e;--card:#ffffff;--line:#e6e0cf}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+  a{color:#2e5c40}
+  header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+  .brand{font-family:Georgia,serif;font-weight:700;font-size:19px;color:var(--navy);text-decoration:none;letter-spacing:.02em}
+  .brand span{color:var(--gold)}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;color:var(--ink);text-decoration:none;padding:7px 10px;border-radius:999px}
+  nav a.active{background:var(--navy);color:#fff}
+  .approve-pill{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;background:var(--navy);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{background:linear-gradient(180deg,#0d2118,#143325 70%,#0d2118);color:#f4efe4;padding:52px 20px 0;text-align:center}
+  .eyebrow{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+  .hero h1{font-size:44px;line-height:1.1;margin:16px auto 14px;max-width:760px}
+  .hero h1 em{color:#8fce9b;font-style:normal}
+  .hero .lede{font-size:18px;color:#e3dcc8;max-width:680px;margin:0 auto}
+  .hero .lede strong{color:#fff}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+  .facts span{font-family:system-ui,sans-serif;font-size:13px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px}
+  .gold-btn{display:inline-block;font-family:system-ui,sans-serif;font-weight:700;background:var(--gold);color:#0d2118;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+  .hero-img{max-width:980px;margin:0 auto}
+  .hero-img img{width:100%;height:auto;display:block;border-radius:16px 16px 0 0;object-fit:cover;max-height:420px}
+  .hero-img figcaption{font-family:system-ui,sans-serif;font-size:12px;color:#c9c0a4;padding:10px 0 22px}
+  .wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+  .letter{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+  .letter p{font-size:17px}
+  .letter .sign{font-style:italic;margin-top:10px}
+  section{margin-top:52px}
+  .num{font-size:52px;line-height:1;color:#e8d9a8;font-weight:700}
+  .sec-label{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.2em;color:#8a6d1f;text-transform:uppercase}
+  h2{font-size:28px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
   button{font-family:system-ui,sans-serif;cursor:pointer}
   .ads{display:grid;grid-template-columns:1fr;gap:10px;margin-bottom:14px}
-  .ads button{background:#1b4230;color:#f4efe4;border:1px solid #3a7a52;border-radius:12px;padding:16px;font-size:15px;text-align:left}
-  .ads button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#d4a94e;margin-bottom:4px}
-  .ads button.active{background:#d4a94e;border-color:#f4efe4;color:#0d2118}
+  .ads button{background:#f6f2e6;color:var(--ink);border:1px solid #d9cfae;border-radius:12px;padding:16px;font-size:15px;text-align:left}
+  .ads button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8a6d1f;margin-bottom:4px}
+  .ads button.active{background:var(--gold);border-color:var(--navy);color:#0d2118}
   .ads button.active b{color:#0d2118}
-  .verdict{background:#0a1a12;border:1px solid #2e5c40;border-radius:12px;padding:16px;font-family:system-ui,sans-serif}
-  .verdict h3{font-size:18px;margin-bottom:6px}
+  .verdict{background:#0a1a12;border:1px solid #2e5c40;border-radius:12px;padding:16px;font-family:system-ui,sans-serif;color:#f4efe4}
+  .verdict h3{font-size:18px;margin-bottom:6px;color:#fff}
   .verdict p{font-size:15px;color:#e3dcc8}
   .verdict .score{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#8fce9b;margin-top:10px}
   .tabs{display:flex;gap:8px;margin-bottom:14px;overflow-x:auto}
-  .tabs button{flex:0 0 auto;background:#1b4230;color:#f4efe4;border:1px solid #3a7a52;border-radius:10px;padding:10px 12px;font-size:14px}
-  .tabs button.active{background:#d4a94e;border-color:#f4efe4;color:#0d2118}
+  .tabs button{flex:0 0 auto;background:#f6f2e6;color:var(--ink);border:1px solid #d9cfae;border-radius:10px;padding:10px 12px;font-size:14px}
+  .tabs button.active{background:var(--gold);border-color:var(--navy);color:#0d2118}
   .tab-body h3{font-size:19px;margin-bottom:6px}
-  .tab-body p{font-size:15px;color:#e3dcc8}
-  .tab-body .time{font-family:system-ui,sans-serif;font-size:13px;color:#d4a94e;letter-spacing:.1em;text-transform:uppercase}
-  .ba{position:relative;border-radius:14px;overflow:hidden;border:1px solid #2e5c40;height:250px;background:#1b4230}
+  .tab-body p{font-size:15px}
+  .tab-body .time{font-family:system-ui,sans-serif;font-size:13px;color:#8a6d1f;letter-spacing:.1em;text-transform:uppercase}
+  .ba{position:relative;border-radius:14px;overflow:hidden;border:1px solid #d9cfae;height:250px;background:#1b4230;color:#f4efe4}
   .ba .side{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:22px}
   .ba .before{background:#33241a}
   .ba .after{background:linear-gradient(135deg,#143325,#0d2118 60%,#0a1a12);clip-path:inset(0 0 0 50%)}
-  .ba h3{font-size:22px;margin-bottom:8px}
+  .ba h3{font-size:22px;margin-bottom:8px;color:#fff}
   .ba p{font-size:15px;color:#e3dcc8;max-width:300px}
-  .ba .tag{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#d4a94e;margin-bottom:8px}
-  .ba input{position:absolute;left:0;right:0;bottom:14px;width:92%;margin:0 4%;accent-color:#d4a94e}
-  .ba .hint{text-align:center;font-family:system-ui,sans-serif;font-size:12px;color:#c9c0a4;margin-top:10px}
+  .ba .tag{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .ba input{position:absolute;left:0;right:0;bottom:14px;width:92%;margin:0 4%;accent-color:var(--gold)}
+  .hint{text-align:center;font-family:system-ui,sans-serif;font-size:12px;color:var(--muted);margin-top:10px}
   .delivs{display:flex;gap:10px;margin-bottom:14px}
-  .delivs button{flex:1;border-radius:12px;padding:14px 6px;font-size:14px;border:2px solid #3a7a52;background:#1b4230;color:#f4efe4;font-weight:700}
-  .delivs button.active{border-color:#f4efe4;background:#d4a94e;color:#0d2118}
-  .mock{border-radius:14px;padding:22px;text-align:center;background:linear-gradient(135deg,#1b4230,#0d2118);border:3px solid #d4a94e}
+  .delivs button{flex:1;border-radius:12px;padding:14px 6px;font-size:14px;border:2px solid #3a7a52;background:#f6f2e6;color:var(--ink);font-weight:700}
+  .delivs button.active{border-color:var(--navy);background:var(--gold);color:#0d2118}
+  .mock{border-radius:14px;padding:22px;text-align:center;background:linear-gradient(135deg,#1b4230,#0d2118);border:3px solid var(--gold);color:#f4efe4}
   .mock .kicker{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#8fce9b}
-  .mock h3{font-size:26px;margin:8px 0 4px;letter-spacing:.02em}
+  .mock h3{font-size:26px;margin:8px 0 4px;letter-spacing:.02em;color:#fff}
   .mock p{font-size:15px;color:#e3dcc8}
-  .mock .cta{display:inline-block;margin-top:14px;font-family:system-ui,sans-serif;font-size:14px;font-weight:700;background:#d4a94e;color:#0d2118;border-radius:8px;padding:10px 18px}
-  .steps{display:flex;flex-direction:column;gap:0}
-  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid #2e5c40;cursor:pointer}
+  .mock .cta{display:inline-block;margin-top:14px;font-family:system-ui,sans-serif;font-size:14px;font-weight:700;background:var(--gold);color:#0d2118;border-radius:8px;padding:10px 18px}
+  .steps{display:flex;flex-direction:column}
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
   .step:last-child{border-bottom:0}
-  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:#d4a94e;color:#0d2118;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
+  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:var(--gold);color:#0d2118;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
   .step h3{font-size:17px}
-  .step p{font-size:14px;color:#c9c0a4;display:none}
+  .step p{font-size:14px;color:var(--muted);display:none}
   .step.open p{display:block}
-  .stand{background:#143325;border:1px solid #2e5c40;border-radius:14px;padding:18px}
+  .check{list-style:none}
+  .check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .check li:last-child{border-bottom:0}
+  .check input{margin-top:4px;accent-color:#2e5c40;width:18px;height:18px}
+  .counter{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;color:#2e5c40}
+  .acc{border-top:1px solid var(--line)}
+  .acc-item{border-bottom:1px solid var(--line)}
+  .acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;font-family:Georgia,serif;color:var(--ink);display:flex;justify-content:space-between;gap:12px}
+  .acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+  .acc-item.open .ans{display:block}
+  .stand{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:20px}
   .stand li{font-size:15px;margin:8px 0 8px 18px}
-  .role{background:linear-gradient(135deg,#d4a94e,#7a5c14);border:1px solid #f4efe4;border-radius:14px;padding:20px;color:#0d2118}
+  .role{background:linear-gradient(135deg,#d4a94e,#7a5c14);border:1px solid var(--navy);border-radius:14px;padding:22px;color:#0d2118}
   .role .big{font-size:26px;font-weight:700}
   .role p{font-size:15px}
   .role ul{list-style:none;margin-top:10px}
   .role li{font-size:15px;padding:5px 0}
-  .closing{margin-top:48px;text-align:center}
+  .approval{background:var(--navy);color:#f4efe4;border-radius:16px;padding:24px;margin-top:52px}
+  .approval h2{color:#fff}
+  .approval p{font-size:15px;color:#e3dcc8}
+  .choice-group{margin:16px 0}
+  .choice-group p{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .choice-group button{background:rgba(255,255,255,.12);color:#f4efe4;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+  .choice-group button.active{background:var(--gold);color:#0d2118;border-color:var(--gold)}
+  .reply-box{background:#fff;color:var(--ink);border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+  .approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+  .approval .actions button,.approval .actions a{font-family:system-ui,sans-serif;font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+  .copy-btn{background:var(--gold);color:#0d2118;border:0}
+  .wa-btn{background:transparent;color:#f4efe4;border:1px solid #f4efe4}
+  .closing{margin-top:52px;text-align:center}
   .closing h2{font-size:30px}
-  .closing p{color:#c9c0a4}
-  footer{margin-top:36px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:#a89a78;line-height:1.8}
-  footer a{color:#d4a94e}
-  a{color:#d4a94e}
+  .closing p{color:var(--muted)}
+  footer{margin-top:40px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+  footer .foot-logo{font-family:Georgia,serif;font-size:20px;font-weight:700;color:var(--navy)}
+  @media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}}
 </style>
 </head>
 <body>
-<div class="wrap">
+<header>
+  <a class="brand" href="#top">Peak<span> Medias</span></a>
+  <nav id="mainNav">
+    <a href="#eye">The eye test</a>
+    <a href="#sameday">Same day ad</a>
+    <a href="#compliant">Compliant</a>
+    <a href="#work">How we work</a>
+    <a href="#need">What I need</a>
+  </nav>
+  <a class="approve-pill" href="#approve">Approve</a>
+</header>
 
-  <p class="eyebrow">A plan for Peak Medias &middot; prepared by Cornelius Chiemika</p>
+<div class="hero" id="top">
+  <p class="eyebrow">A plan for Peak Medias, United States</p>
   <h1>Clean, compliant, <em>premium.</em> And still converting.</h1>
   <p class="lede">You run campaigns where most agencies do not get in, for brands that cannot afford a sloppy ad. The design has to do three jobs at once: <strong>look premium, stay inside the rules, and make someone tap</strong>. That is the work I do.</p>
+  <div class="facts"><span>Paid ads, emails, landing pages</span><span>Legal cannabis, CBD and hemp</span><span>Same day delivery</span></div>
+  <a class="gold-btn" href="#eye">Read the plan</a>
+  <figure class="hero-img">
+    <img src="https://cdn.prod.website-files.com/687d529e60465ada5ae9003f/6a108f578c1784fc366a3b41_fcczk69alruioqg5nnvn-p-800.webp" alt="Royal Smoke campaign from peakmedias.com">
+    <figcaption>Royal Smoke campaign, from peakmedias.com</figcaption>
+  </figure>
+</div>
 
-  <div class="note">
-    <p><strong>Hi Aashish.</strong> I read the brief for the part-time Graphic Designer role and I read what Peak Medias does: performance marketing for premium brands in legal cannabis, CBD and hemp. This page is my plan for your paid ads, emails and landing pages, and a working sample of the eye you asked for.</p>
+<div class="wrap">
+  <div class="letter">
+    <p><strong>Dear Aashish,</strong></p>
+    <p>I read the brief for the part-time Graphic Designer role and I read what Peak Medias does: performance marketing for premium brands in legal cannabis, CBD and hemp. This page is my plan for your paid ads, emails and landing pages, and a working sample of the eye you asked for.</p>
+    <p class="sign">Cornelius</p>
   </div>
 
-  <section>
-    <p class="num">01 &middot; The eye test</p>
+  <section id="eye">
+    <p class="num">01</p>
+    <p class="sec-label">The eye test</p>
     <h2>Spot the ad that would not ship</h2>
     <p class="sub">Tap an ad. I will say what is wrong with it, and what I would do instead.</p>
     <div class="card">
-      <div class="ads" id="ads">
+      <div class="ads" id="adsBtns">
         <button class="active" data-a="0"><b>Ad A</b>Biggest sale ever. Everything must go.</button>
         <button data-a="1"><b>Ad B</b>Quiet premium. One product, one promise.</button>
         <button data-a="2"><b>Ad C</b>Five claims, three fonts, one small logo.</button>
@@ -100,12 +163,13 @@
     </div>
   </section>
 
-  <section>
-    <p class="num">02 &middot; A same-day ad, hour by hour</p>
+  <section id="sameday">
+    <p class="num">02</p>
+    <p class="sec-label">A same-day ad, hour by hour</p>
     <h2>Brief in the morning, live by evening</h2>
     <p class="sub">Tap a time to walk through how a same-day ad gets made without getting sloppy.</p>
     <div class="card">
-      <div class="tabs" id="tabs">
+      <div class="tabs" id="tabsBtns">
         <button class="active" data-t="0">09:00</button>
         <button data-t="1">11:00</button>
         <button data-t="2">14:00</button>
@@ -116,19 +180,20 @@
     </div>
   </section>
 
-  <section>
-    <p class="num">03 &middot; Compliant does not mean dull</p>
+  <section id="compliant">
+    <p class="num">03</p>
+    <p class="sec-label">Compliant does not mean dull</p>
     <h2>The same product, two very different ads</h2>
     <p class="sub">Drag the slider. On the left, the ad platforms reject. On the right, the ad they approve.</p>
     <div class="card">
       <div class="ba" id="ba">
         <div class="side before">
-          <p class="tag">Before &middot; loud and risky</p>
+          <p class="tag">Before, loud and risky</p>
           <h3>BUY NOW! 50% OFF!</h3>
           <p>Shouting, medical claims, and a promise no platform will let through.</p>
         </div>
         <div class="side after" id="afterSide">
-          <p class="tag">After &middot; clean and premium</p>
+          <p class="tag">After, clean and premium</p>
           <h3>Calm, in a bottle.</h3>
           <p>One product, one honest line, room to breathe. It reads premium and it clears compliance.</p>
         </div>
@@ -139,17 +204,18 @@
   </section>
 
   <section>
-    <p class="num">04 &middot; One week of output</p>
+    <p class="num">04</p>
+    <p class="sec-label">One week of output</p>
     <h2>Ads, emails, landing pages, same hand</h2>
     <p class="sub">Tap a deliverable to see what a week of part-time work looks like.</p>
     <div class="card">
-      <div class="delivs" id="delivs">
+      <div class="delivs" id="delivsBtns">
         <button class="active" data-d="0">Paid ads</button>
         <button data-d="1">Emails</button>
         <button data-d="2">Landing pages</button>
       </div>
       <div class="mock" id="mock">
-        <div class="kicker" id="mockKicker">Paid social &middot; Meta and Instagram</div>
+        <div class="kicker" id="mockKicker">Paid social, Meta and Instagram</div>
         <h3 id="mockTitle">Calm, in a bottle.</h3>
         <p id="mockText">One product, one honest line, and a layout that holds up at thumb speed. Built in Photoshop, sized for feed, story and square.</p>
         <span class="cta" id="mockCta">Shop the drop</span>
@@ -157,8 +223,9 @@
     </div>
   </section>
 
-  <section>
-    <p class="num">05 &middot; How we would work</p>
+  <section id="work">
+    <p class="num">05</p>
+    <p class="sec-label">How we would work</p>
     <h2>From the paid test to the long term</h2>
     <p class="sub">Tap a step to open it.</p>
     <div class="card steps" id="steps">
@@ -169,8 +236,30 @@
     </div>
   </section>
 
+  <section id="need">
+    <p class="num">06</p>
+    <p class="sec-label">What I need from you</p>
+    <h2>Five things, then we start</h2>
+    <p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+    <div class="card">
+      <ul class="check" id="checklist">
+        <li><input type="checkbox"><span>Approve the concept on this page</span></li>
+        <li><input type="checkbox"><span>Send your current ads for the 15 minute eye check</span></li>
+        <li><input type="checkbox"><span>Share your brand guidelines and compliance rules</span></li>
+        <li><input type="checkbox"><span>Confirm the first brief for the paid 2 hour test</span></li>
+        <li><input type="checkbox"><span>Confirm my backup power setup before the trial starts</span></li>
+      </ul>
+      <div class="acc">
+        <div class="acc-item"><button type="button">Have you designed for a cannabis or CBD brand before? <span>+</span></button><p class="ans">I have not designed for a cannabis or CBD brand before. What I have done is premium product and wellness ad design, social brand systems, and short AI video ads, and the brief here is a design eye first, which is my ground. My Bloom Nutrition piece is a spec ad, a personal concept, not a client commission, and I say so plainly.</p></div>
+        <div class="acc-item"><button type="button">How do you work with AI tools? <span>+</span></button><p class="ans">I use AI tools to work faster, then finish everything by hand in Photoshop, so the eye stays mine and the files stay clean.</p></div>
+        <div class="acc-item"><button type="button">What about backup power? <span>+</span></button><p class="ans">You asked for a backup power supply as well: I will confirm my exact backup setup with you directly before the trial starts, so it is settled, not assumed.</p></div>
+      </div>
+    </div>
+  </section>
+
   <section>
-    <p class="num">Where I stand</p>
+    <p class="num">07</p>
+    <p class="sec-label">Where I stand</p>
     <h2>Honest, before we start</h2>
     <div class="stand">
       <ul>
@@ -183,31 +272,58 @@
 
   <section>
     <div class="role">
-      <p class="num">The role, as posted</p>
-      <p class="big">US$1,000 per month &middot; Part-time, about 20 hours a week &middot; Remote, Anywhere</p>
+      <p class="sec-label" style="color:#0d2118">The role, as posted</p>
+      <p class="big">US$1,000 per month, Part-time, about 20 hours a week, Remote, Anywhere</p>
       <p>Clean, premium designs for paid ads, emails and landing pages, mostly for legal cannabis, CBD and hemp brands, usually same-day.</p>
       <ul>
-        <li>&#10003; I accept the posted rate of US$1,000 per month for the part-time role</li>
-        <li>&#10003; I am ready for the 15-minute eye check, then the paid 2-hour test</li>
-        <li>&#10003; First ad set free in the trial week, so you judge the system on live work</li>
+        <li>✓ I accept the posted rate of US$1,000 per month for the part-time role</li>
+        <li>✓ I am ready for the 15-minute eye check, then the paid 2-hour test</li>
+        <li>✓ First ad set free in the trial week, so you judge the system on live work</li>
       </ul>
     </div>
   </section>
 
+  <div class="approval" id="approve">
+    <p class="sec-label">Ready when you are</p>
+    <h2>Approve the plan, and send me the eye check</h2>
+    <p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+    <div class="choice-group" data-key="concept">
+      <p>The concept</p>
+      <button class="active" data-v="Approved">Approved</button>
+      <button data-v="A few changes, please">A few changes, please</button>
+    </div>
+    <div class="choice-group" data-key="eye">
+      <p>The eye check</p>
+      <button class="active" data-v="Yes, send the eye check this week">Yes, this week</button>
+      <button data-v="Yes, send the eye check next week">Next week</button>
+    </div>
+    <div class="choice-group" data-key="test">
+      <p>After the eye check</p>
+      <button class="active" data-v="the paid 2 hour test">Paid 2 hour test</button>
+      <button data-v="a short call first">A short call first</button>
+    </div>
+    <div class="reply-box" id="replyBox"></div>
+    <div class="actions">
+      <button class="copy-btn" id="copyBtn" type="button">Copy my reply</button>
+      <a class="wa-btn" href="https://www.peakmedias.com/">Peak Medias website</a>
+    </div>
+  </div>
+
   <div class="closing">
-    <p class="num">One last line</p>
+    <p class="sec-label">One last line</p>
     <h2>In a regulated market, the cleanest ad wins.</h2>
     <p>Send me the eye check and I will show you what I see in your ads, in fifteen minutes.</p>
   </div>
 
   <footer>
-    Cornelius Chiemika &middot; Social Media Branding and AI Video Creator<br>
-    Lagos, Nigeria &middot; working remotely<br>
-    <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a> &middot; <a href="https://chryscorneldesign.site">chryscorneldesign.site</a><br>
-    Prepared 2 December 2026 for Peak Medias, United States
+    <p>Nothing gets made until you approve. Thank you, Aashish.</p>
+    <p class="foot-logo">Peak Medias</p>
+    <p>Prepared for Peak Medias, United States by Cornelius Chiemika, CCD Concept<br>
+    <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a> · <a href="https://chryscorneldesign.site">chryscorneldesign.site</a><br>
+    Prepared 2 December 2026. Lagos, Nigeria, working remotely.</p>
   </footer>
-
 </div>
+
 <script>
 var verdicts=[
  {h:"Ad A would not ship.",d:"It shouts, it promises everything, and it gives compliance three reasons to reject it before anyone reads the brand name. The discount is the whole idea, and a discount is not a brand.",s:"Verdict: reject and rebuild"},
@@ -216,12 +332,11 @@ var verdicts=[
 ];
 var verdict=document.getElementById('verdict');
 function showAd(i){
-  document.querySelectorAll('#ads button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  document.querySelectorAll('#adsBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
   verdict.innerHTML='<h3>'+verdicts[i].h+'</h3><p>'+verdicts[i].d+'</p><p class="score">'+verdicts[i].s+'</p>';
 }
-document.querySelectorAll('#ads button').forEach(function(b){b.addEventListener('click',function(){showAd(+b.dataset.a)})});
+document.querySelectorAll('#adsBtns button').forEach(function(b){b.addEventListener('click',function(){showAd(+b.dataset.a)})});
 showAd(0);
-
 var tabs=[
  {t:"09:00",h:"The brief lands",d:"I read the brief, the brand rules and the compliance limits before I open Photoshop. In regulated work, the limits come first, not last."},
  {t:"11:00",h:"The eye decides",d:"Two or three directions, sketched fast. I pick the one with the clearest hierarchy and kill the rest, so the afternoon is spent finishing, not choosing."},
@@ -231,33 +346,56 @@ var tabs=[
 ];
 var tabBody=document.getElementById('tabBody');
 function showTab(i){
-  document.querySelectorAll('#tabs button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  document.querySelectorAll('#tabsBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
   tabBody.innerHTML='<p class="time">'+tabs[i].t+'</p><h3>'+tabs[i].h+'</h3><p>'+tabs[i].d+'</p>';
 }
-document.querySelectorAll('#tabs button').forEach(function(b){b.addEventListener('click',function(){showTab(+b.dataset.t)})});
+document.querySelectorAll('#tabsBtns button').forEach(function(b){b.addEventListener('click',function(){showTab(+b.dataset.t)})});
 showTab(0);
-
 var range=document.getElementById('baRange'), after=document.getElementById('afterSide');
-range.addEventListener('input',function(){after.style.clipPath='inset(0 0 0 '+range.value+'%)'});
-
+if(range){range.addEventListener('input',function(){after.style.clipPath='inset(0 0 0 '+range.value+'%)'})}
 var delivs=[
- {k:"Paid social · Meta and Instagram",t:"Calm, in a bottle.",x:"One product, one honest line, and a layout that holds up at thumb speed. Built in Photoshop, sized for feed, story and square.",c:"Shop the drop"},
- {k:"Email · welcome and drops",t:"Worth opening.",x:"A subject line that earns the open, then one clear story and one clear button. No clutter, no shouting, and the brand does the talking.",c:"Read the story"},
- {k:"Landing page · one product, one job",t:"From tap to checkout.",x:"The ad makes the promise and the page keeps it: the same product, the same words, and a checkout that is never more than one scroll away.",c:"See the product"}
+ {k:"Paid social, Meta and Instagram",t:"Calm, in a bottle.",x:"One product, one honest line, and a layout that holds up at thumb speed. Built in Photoshop, sized for feed, story and square.",c:"Shop the drop"},
+ {k:"Email, welcome and drops",t:"Worth opening.",x:"A subject line that earns the open, then one clear story and one clear button. No clutter, no shouting, and the brand does the talking.",c:"Read the story"},
+ {k:"Landing page, one product, one job",t:"From tap to checkout.",x:"The ad makes the promise and the page keeps it: the same product, the same words, and a checkout that is never more than one scroll away.",c:"See the product"}
 ];
 function showDeliv(i){
-  document.querySelectorAll('#delivs button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  document.querySelectorAll('#delivsBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
   document.getElementById('mockKicker').textContent=delivs[i].k;
   document.getElementById('mockTitle').textContent=delivs[i].t;
   document.getElementById('mockText').textContent=delivs[i].x;
   document.getElementById('mockCta').textContent=delivs[i].c;
 }
-document.querySelectorAll('#delivs button').forEach(function(b){b.addEventListener('click',function(){showDeliv(+b.dataset.d)})});
-
+document.querySelectorAll('#delivsBtns button').forEach(function(b){b.addEventListener('click',function(){showDeliv(+b.dataset.d)})});
 document.querySelectorAll('.step').forEach(function(s){s.addEventListener('click',function(){
   document.querySelectorAll('.step').forEach(function(x){x.classList.remove('open')});
   s.classList.add('open');
 })});
+document.querySelectorAll('.acc-item button').forEach(function(b){b.addEventListener('click',function(){b.parentElement.classList.toggle('open')})});
+var boxes=document.querySelectorAll('#checklist input'), counter=document.getElementById('counter');
+function updateCounter(){var n=0;boxes.forEach(function(c){if(c.checked)n++});counter.textContent=n+' of 5 ready'}
+boxes.forEach(function(c){c.addEventListener('change',updateCounter)});
+var choices={concept:'Approved',eye:'Yes, send the eye check this week',test:'the paid 2 hour test'};
+function renderReply(){
+  var c=choices.concept==='Approved' ? 'Approved! ' : 'I would like a few changes first. ';
+  document.getElementById('replyBox').textContent='Hi Cornelius, '+c+choices.eye+'. After that, '+choices.test+'. Aashish';
+}
+document.querySelectorAll('.choice-group button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var g=b.parentElement; g.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active'); choices[g.dataset.key]=b.dataset.v; renderReply();
+  });
+});
+renderReply();
+document.getElementById('copyBtn').addEventListener('click',function(){
+  var t=document.getElementById('replyBox').textContent;
+  if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){document.getElementById('copyBtn').textContent='Copied'});}
+});
+var navLinks=document.querySelectorAll('#mainNav a'), sections=['eye','sameday','compliant','work','need'];
+window.addEventListener('scroll',function(){
+  var pos=window.scrollY+140, current=sections[0];
+  sections.forEach(function(id){var el=document.getElementById(id); if(el && el.offsetTop<=pos) current=id;});
+  navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+current)});
+},{passive:true});
 </script>
 </body>
 </html>

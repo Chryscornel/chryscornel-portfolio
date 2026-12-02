@@ -3,85 +3,148 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CityDrinks, on screen in 20 seconds — Cornelius Chiemika</title>
+<title>CityDrinks, on screen in 20 seconds, Cornelius Chiemika</title>
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
-  body{background:#14100f;color:#f5efe6;font-family:Georgia,'Times New Roman',serif;line-height:1.6}
-  .wrap{max-width:720px;margin:0 auto;padding:28px 20px 64px}
-  .eyebrow{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#c9a227}
-  h1{font-size:38px;line-height:1.12;margin:14px 0 14px;font-weight:700}
-  h1 em{color:#d98a94;font-style:normal}
-  .lede{font-size:18px;color:#e8ddd2}
-  .lede strong{color:#fff}
-  .note{background:#221a18;border:1px solid #4a2c2e;border-left:4px solid #c9a227;border-radius:10px;padding:16px;margin:22px 0}
-  .note p{font-size:15px}
-  section{margin-top:44px}
-  .num{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.2em;color:#c9a227;text-transform:uppercase}
-  h2{font-size:26px;line-height:1.25;margin:6px 0 10px}
-  .sub{color:#cfc2b4;font-size:16px;margin-bottom:16px}
-  .card{background:#221a18;border:1px solid #3d2b29;border-radius:14px;padding:18px}
+  :root{--navy:#3d1220;--wine:#7a1f2b;--cream:#faf6ef;--gold:#c9a227;--ink:#241a16;--muted:#6b5d52;--card:#ffffff;--line:#e8ddd0}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+  a{color:var(--wine)}
+  header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+  .brand{font-family:Georgia,serif;font-weight:700;font-size:20px;color:var(--wine);text-decoration:none;letter-spacing:.02em}
+  .brand span{color:var(--gold)}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;color:var(--ink);text-decoration:none;padding:7px 10px;border-radius:999px}
+  nav a.active{background:var(--navy);color:#fff}
+  .approve-pill{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;background:var(--navy);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{background:linear-gradient(180deg,#3d1220,#5c1a24 70%,#3d1220);color:#f5efe6;padding:52px 20px 0;text-align:center}
+  .eyebrow{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+  .hero h1{font-size:44px;line-height:1.1;margin:16px auto 14px;max-width:760px}
+  .hero h1 em{color:#d98a94;font-style:normal}
+  .hero .lede{font-size:18px;color:#e8ddd2;max-width:680px;margin:0 auto}
+  .hero .lede strong{color:#fff}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+  .facts span{font-family:system-ui,sans-serif;font-size:13px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px}
+  .gold-btn{display:inline-block;font-family:system-ui,sans-serif;font-weight:700;background:var(--gold);color:#241a16;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+  .hero-img{max-width:980px;margin:0 auto}
+  .hero-img img{width:100%;height:auto;display:block;border-radius:16px 16px 0 0;object-fit:cover;max-height:420px}
+  .hero-img figcaption{font-family:system-ui,sans-serif;font-size:12px;color:#d9c8b8;padding:10px 0 22px}
+  .wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+  .letter{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+  .letter p{font-size:17px}
+  .letter .sign{font-style:italic;margin-top:10px}
+  section{margin-top:52px}
+  .num{font-size:52px;line-height:1;color:#e8d9a8;font-weight:700}
+  .sec-label{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+  h2{font-size:28px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
   button{font-family:system-ui,sans-serif;cursor:pointer}
   .pillars{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
-  .pillars button{background:#2e211f;color:#f5efe6;border:1px solid #5a3a38;border-radius:999px;padding:9px 14px;font-size:14px}
-  .pillars button.active{background:#7a1f2b;border-color:#c9a227;color:#fff}
+  .pillars button{background:#f6efe3;color:var(--ink);border:1px solid #d9c8a8;border-radius:999px;padding:9px 14px;font-size:14px}
+  .pillars button.active{background:var(--wine);border-color:var(--gold);color:#fff}
   .pillar-body h3{font-size:19px;margin-bottom:6px}
-  .pillar-body p{font-size:15px;color:#e8ddd2}
-  .pillar-body .idea{margin-top:10px;font-size:14px;color:#c9a227;font-family:system-ui,sans-serif}
-  .weeks{display:flex;gap:8px;margin-bottom:14px}
-  .weeks button{flex:1;background:#2e211f;color:#f5efe6;border:1px solid #5a3a38;border-radius:10px;padding:10px 4px;font-size:14px}
-  .weeks button.active{background:#7a1f2b;border-color:#c9a227}
+  .pillar-body p{font-size:15px}
+  .pillar-body .idea{margin-top:10px;font-size:14px;color:var(--wine);font-family:system-ui,sans-serif}
+  .weeks{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+  .weeks button{flex:1;min-width:70px;background:#f6efe3;color:var(--ink);border:1px solid #d9c8a8;border-radius:10px;padding:10px 4px;font-size:14px}
+  .weeks button.active{background:var(--wine);border-color:var(--gold);color:#fff}
   .week-body ul{list-style:none}
-  .week-body li{padding:8px 0;border-bottom:1px solid #3d2b29;font-size:15px}
+  .week-body li{padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
   .week-body li:last-child{border-bottom:0}
-  .week-body li b{color:#c9a227;font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;display:block}
-  .ba{position:relative;border-radius:14px;overflow:hidden;border:1px solid #3d2b29;height:260px;background:#1c1512}
+  .week-body li b{color:var(--wine);font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;display:block}
+  .ba{position:relative;border-radius:14px;overflow:hidden;border:1px solid #d9c8a8;height:260px;background:#2b211d;color:#f5efe6}
   .ba .side{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:22px}
   .ba .before{background:#2b211d}
   .ba .after{background:linear-gradient(135deg,#7a1f2b,#3d1220 60%,#14100f);clip-path:inset(0 0 0 50%)}
-  .ba h3{font-size:22px;margin-bottom:8px}
-  .ba p{font-size:15px;color:#e8ddd2;max-width:280px}
-  .ba .tag{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#c9a227;margin-bottom:8px}
-  .ba input{position:absolute;left:0;right:0;bottom:14px;width:92%;margin:0 4%;accent-color:#c9a227}
-  .ba .hint{text-align:center;font-family:system-ui,sans-serif;font-size:12px;color:#cfc2b4;margin-top:10px}
-  .steps{display:flex;flex-direction:column;gap:0}
-  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid #3d2b29;cursor:pointer}
+  .ba h3{font-size:22px;margin-bottom:8px;color:#fff}
+  .ba p{font-size:15px;color:#e8ddd2;max-width:300px}
+  .ba .tag{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .ba input{position:absolute;left:0;right:0;bottom:14px;width:92%;margin:0 4%;accent-color:var(--gold)}
+  .hint{text-align:center;font-family:system-ui,sans-serif;font-size:12px;color:var(--muted);margin-top:10px}
+  .steps{display:flex;flex-direction:column}
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
   .step:last-child{border-bottom:0}
-  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:#7a1f2b;color:#fff;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
+  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:var(--wine);color:#fff;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
   .step h3{font-size:17px}
-  .step p{font-size:14px;color:#cfc2b4;display:none}
+  .step p{font-size:14px;color:var(--muted);display:none}
   .step.open p{display:block}
-  .stand{background:#221a18;border:1px solid #4a2c2e;border-radius:14px;padding:18px}
+  .check{list-style:none}
+  .check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .check li:last-child{border-bottom:0}
+  .check input{margin-top:4px;accent-color:var(--wine);width:18px;height:18px}
+  .counter{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;color:var(--wine)}
+  .acc{border-top:1px solid var(--line)}
+  .acc-item{border-bottom:1px solid var(--line)}
+  .acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;font-family:Georgia,serif;color:var(--ink);display:flex;justify-content:space-between;gap:12px}
+  .acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+  .acc-item.open .ans{display:block}
+  .stand{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:20px}
   .stand li{font-size:15px;margin:8px 0 8px 18px}
-  .role{background:linear-gradient(135deg,#7a1f2b,#2a0f16);border:1px solid #c9a227;border-radius:14px;padding:20px}
+  .role{background:linear-gradient(135deg,#7a1f2b,#2a0f16);border:1px solid var(--gold);border-radius:14px;padding:22px;color:#f5efe6}
   .role .big{font-size:26px;font-weight:700}
   .role p{font-size:15px;color:#f0e6da}
   .role ul{list-style:none;margin-top:10px}
   .role li{font-size:15px;padding:5px 0}
-  .closing{margin-top:48px;text-align:center}
+  .approval{background:var(--navy);color:#f5efe6;border-radius:16px;padding:24px;margin-top:52px}
+  .approval h2{color:#fff}
+  .approval p{font-size:15px;color:#e8ddd2}
+  .choice-group{margin:16px 0}
+  .choice-group p{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .choice-group button{background:rgba(255,255,255,.12);color:#f5efe6;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+  .choice-group button.active{background:var(--gold);color:#241a16;border-color:var(--gold)}
+  .reply-box{background:#fff;color:var(--ink);border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+  .approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+  .approval .actions button,.approval .actions a{font-family:system-ui,sans-serif;font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+  .copy-btn{background:var(--gold);color:#241a16;border:0}
+  .wa-btn{background:transparent;color:#f5efe6;border:1px solid #f5efe6}
+  .closing{margin-top:52px;text-align:center}
   .closing h2{font-size:30px}
-  .closing p{color:#cfc2b4}
-  footer{margin-top:36px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:#9c8f82;line-height:1.8}
-  footer a{color:#c9a227}
-  a{color:#c9a227}
+  .closing p{color:var(--muted)}
+  footer{margin-top:40px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+  footer .foot-logo{font-family:Georgia,serif;font-size:20px;font-weight:700;color:var(--wine)}
+  @media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}}
 </style>
 </head>
 <body>
-<div class="wrap">
+<header>
+  <a class="brand" href="#top">City<span>Drinks</span></a>
+  <nav id="mainNav">
+    <a href="#pillars">Pillars</a>
+    <a href="#month">The month</a>
+    <a href="#video">Video first</a>
+    <a href="#work">How we work</a>
+    <a href="#need">What I need</a>
+  </nav>
+  <a class="approve-pill" href="#approve">Approve</a>
+</header>
 
-  <p class="eyebrow">A plan for CityDrinks &middot; prepared by Cornelius Chiemika</p>
+<div class="hero" id="top">
+  <p class="eyebrow">A plan for CityDrinks, Abu Dhabi</p>
   <h1>CityDrinks, <em>on screen in 20 seconds.</em></h1>
   <p class="lede">You already win on speed and range: <strong>2,500 products, delivery in under two hours, seven days a week.</strong> The next win is social that sells the occasion, not just the bottle. A Bordeaux night, a beer tasting, a Christmas gift set, each one a short video before anyone taps shop.</p>
+  <div class="facts"><span>2,500 products</span><span>Delivery in under two hours</span><span>Seven days a week</span></div>
+  <a class="gold-btn" href="#pillars">Read the plan</a>
+  <figure class="hero-img">
+    <img src="https://citydrinks.com/cdn-cgi/image/fit=cover,height=888,quality=90,width=1920,format=auto/https://s3.ap-south-1.amazonaws.com/catalog-india.citydrinks.com/categories/fbea3d38-5666-405b-8b7d-4cc291c51891.jpg" alt="CityDrinks banner from citydrinks.com">
+    <figcaption>Banner from citydrinks.com</figcaption>
+  </figure>
+</div>
 
-  <div class="note">
-    <p><strong>Hi Mylene.</strong> I looked at citydrinks.com, your app, and your press on Genie, the AI Sommelier, and the Middle East&rsquo;s largest beer range. This page is my plan for owning your marketing, content, and video as your full time Marketing Specialist, Creative Director and Brand lead, working remotely from Lagos.</p>
+<div class="wrap">
+  <div class="letter">
+    <p><strong>Dear Mylene,</strong></p>
+    <p>I looked at citydrinks.com, your app, and your press on Genie, the AI Sommelier, and the Middle East's largest beer range. This page is my plan for owning your marketing, content, and video as your full time Marketing Specialist, Creative Director and Brand lead, working remotely from Lagos.</p>
+    <p class="sign">Cornelius</p>
   </div>
 
-  <section>
-    <p class="num">01 &middot; Content pillars</p>
+  <section id="pillars">
+    <p class="num">01</p>
+    <p class="sec-label">Content pillars</p>
     <h2>Four reasons to stop scrolling</h2>
     <p class="sub">Tap a pillar to see what it becomes on social.</p>
     <div class="card">
-      <div class="pillars" id="pillars">
+      <div class="pillars" id="pillarsBtns">
         <button class="active" data-p="0">The Occasion</button>
         <button data-p="1">The Discovery</button>
         <button data-p="2">The Gift</button>
@@ -91,12 +154,13 @@
     </div>
   </section>
 
-  <section>
-    <p class="num">02 &middot; A realistic month</p>
+  <section id="month">
+    <p class="num">02</p>
+    <p class="sec-label">A realistic month</p>
     <h2>Three posts a week, every week</h2>
     <p class="sub">Tap a week to see the rhythm. No burst, then silence. A calendar your customers can learn to expect.</p>
     <div class="card">
-      <div class="weeks" id="weeks">
+      <div class="weeks" id="weeksBtns">
         <button class="active" data-w="0">Week 1</button>
         <button data-w="1">Week 2</button>
         <button data-w="2">Week 3</button>
@@ -106,18 +170,19 @@
     </div>
   </section>
 
-  <section>
-    <p class="num">03 &middot; Video first</p>
+  <section id="video">
+    <p class="num">03</p>
+    <p class="sec-label">Video first</p>
     <h2>From a product photo to a story</h2>
     <p class="sub">Drag the slider. The photo tells you what it is. The video tells you why tonight is the night.</p>
     <div class="ba" id="ba">
       <div class="side before">
-        <p class="tag">Before &middot; a product photo</p>
+        <p class="tag">Before, a product photo</p>
         <h3>A bottle on a white shelf</h3>
         <p>Price, size, and a buy button. Useful, but easy to scroll past.</p>
       </div>
       <div class="side after" id="afterSide">
-        <p class="tag">After &middot; a 20 second AI video</p>
+        <p class="tag">After, a 20 second AI video</p>
         <h3>The night it belongs to</h3>
         <p>Glasses poured, friends arriving, the city at dusk. Made from your own photos, no shoot day, no crew.</p>
       </div>
@@ -126,20 +191,43 @@
     <p class="hint">Made the way I made video for Habitat Noosa and Avilo, and product ads in the Crocs and Bloom style. Bloom was a spec ad, made to show what I can do, not a client commission.</p>
   </section>
 
-  <section>
-    <p class="num">04 &middot; How we would work</p>
+  <section id="work">
+    <p class="num">04</p>
+    <p class="sec-label">How we would work</p>
     <h2>Four weeks to a calendar that runs itself</h2>
     <p class="sub">Tap a step to open it.</p>
     <div class="card steps" id="steps">
-      <div class="step open"><div class="dot">1</div><div><h3>Week 1 &middot; Audit and first videos</h3><p>I review your site, app, and social, pick the ten products and occasions that deserve video first, and deliver the first three AI videos from your photos.</p></div></div>
-      <div class="step"><div class="dot">2</div><div><h3>Week 2 &middot; Genie on camera</h3><p>Short demo videos for Genie, the AI Sommelier: ask Genie, get a pairing, tap to order. Plus a beer range series from your 250 plus varieties.</p></div></div>
-      <div class="step"><div class="dot">3</div><div><h3>Week 3 &middot; The calendar goes live</h3><p>Content calendar, brand collateral, and festive gift guides, all in one look, with captions and posting times set for Abu Dhabi and Dubai.</p></div></div>
-      <div class="step"><div class="dot">4</div><div><h3>Week 4 &middot; Review and repeat</h3><p>We look at what people watched, saved, and ordered from, keep what worked, and plan the next month around it.</p></div></div>
+      <div class="step open"><div class="dot">1</div><div><h3>Week 1, Audit and first videos</h3><p>I review your site, app, and social, pick the ten products and occasions that deserve video first, and deliver the first three AI videos from your photos.</p></div></div>
+      <div class="step"><div class="dot">2</div><div><h3>Week 2, Genie on camera</h3><p>Short demo videos for Genie, the AI Sommelier: ask Genie, get a pairing, tap to order. Plus a beer range series from your 250 plus varieties.</p></div></div>
+      <div class="step"><div class="dot">3</div><div><h3>Week 3, The calendar goes live</h3><p>Content calendar, brand collateral, and festive gift guides, all in one look, with captions and posting times set for Abu Dhabi and Dubai.</p></div></div>
+      <div class="step"><div class="dot">4</div><div><h3>Week 4, Review and repeat</h3><p>We look at what people watched, saved, and ordered from, keep what worked, and plan the next month around it.</p></div></div>
+    </div>
+  </section>
+
+  <section id="need">
+    <p class="num">05</p>
+    <p class="sec-label">What I need from you</p>
+    <h2>Five things, then we start</h2>
+    <p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+    <div class="card">
+      <ul class="check" id="checklist">
+        <li><input type="checkbox"><span>Approve the concept on this page</span></li>
+        <li><input type="checkbox"><span>Send your product photos for the first videos</span></li>
+        <li><input type="checkbox"><span>Share your brand assets and logo files</span></li>
+        <li><input type="checkbox"><span>Confirm how Genie should appear in the demos</span></li>
+        <li><input type="checkbox"><span>Confirm the posting times for Abu Dhabi and Dubai</span></li>
+      </ul>
+      <div class="acc">
+        <div class="acc-item"><button type="button">How will the three hour time difference work? <span>+</span></button><p class="ans">I am based in Lagos, Nigeria, and I work remotely. Abu Dhabi is three hours ahead of me, so your mornings are my early mornings, and I plan around that.</p></div>
+        <div class="acc-item"><button type="button">Can you shoot on location in Abu Dhabi? <span>+</span></button><p class="ans">I cannot shoot on location in Abu Dhabi. What I do, and do well, is AI video made from your photos, social branding, and design, plus the calendar and collateral that hold it together.</p></div>
+        <div class="acc-item"><button type="button">What about the drinking rules? <span>+</span></button><p class="ans">I know the rules matter here: 21 plus only, licensed and legal, responsible drinking. Every video would respect that.</p></div>
+      </div>
     </div>
   </section>
 
   <section>
-    <p class="num">Where I stand</p>
+    <p class="num">06</p>
+    <p class="sec-label">Where I stand</p>
     <h2>Honest, before we start</h2>
     <div class="stand">
       <ul>
@@ -153,31 +241,58 @@
 
   <section>
     <div class="role">
-      <p class="num">The role, as posted</p>
-      <p class="big">$2,000 to $3,000 per month &middot; Full time &middot; Remote</p>
+      <p class="sec-label" style="color:#c9a227">The role, as posted</p>
+      <p class="big">$2,000 to $3,000 per month, Full time, Remote</p>
       <p>Marketing strategy and campaigns, social content and calendar, photography and video production, graphic design, and brand collateral, all owned by one person who answers for the result.</p>
       <ul>
-        <li>&#10003; First 30 days: audit, first videos live, calendar running, Genie demos filmed</li>
-        <li>&#10003; Every week: 3 posts, 1 video led campaign, 1 review of what worked</li>
-        <li>&#10003; One clear yes from you at each stage, before we move on</li>
+        <li>✓ First 30 days: audit, first videos live, calendar running, Genie demos filmed</li>
+        <li>✓ Every week: 3 posts, 1 video led campaign, 1 review of what worked</li>
+        <li>✓ One clear yes from you at each stage, before we move on</li>
       </ul>
     </div>
   </section>
 
+  <div class="approval" id="approve">
+    <p class="sec-label">Ready when you are</p>
+    <h2>Approve the plan, and I will start</h2>
+    <p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+    <div class="choice-group" data-key="concept">
+      <p>The concept</p>
+      <button class="active" data-v="Approved">Approved</button>
+      <button data-v="A few changes, please">A few changes, please</button>
+    </div>
+    <div class="choice-group" data-key="start">
+      <p>When we start</p>
+      <button class="active" data-v="December campaigns">December campaigns</button>
+      <button data-v="January">January</button>
+    </div>
+    <div class="choice-group" data-key="call">
+      <p>A short call</p>
+      <button class="active" data-v="this week">This week</button>
+      <button data-v="next week">Next week</button>
+    </div>
+    <div class="reply-box" id="replyBox"></div>
+    <div class="actions">
+      <button class="copy-btn" id="copyBtn" type="button">Copy my reply</button>
+      <a class="wa-btn" href="https://www.behance.net/joblist?sort=recent&amp;page=3&amp;jobId=373441">Reply on Behance</a>
+    </div>
+  </div>
+
   <div class="closing">
-    <p class="num">One last line</p>
+    <p class="sec-label">One last line</p>
     <h2>Your next order starts with a story, not a shelf.</h2>
     <p>Reply on Behance and I will walk you through this plan on a short call this week.</p>
   </div>
 
   <footer>
-    Cornelius Chiemika &middot; Social Media Branding and AI Video Creator<br>
-    Lagos, Nigeria &middot; working remotely, GST 3 hours ahead<br>
-    <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a> &middot; <a href="https://chryscorneldesign.site">chryscorneldesign.site</a><br>
-    Prepared 2 December 2026 for CD General Trading, CityDrinks, Abu Dhabi
+    <p>Nothing gets made until you approve. Thank you, Mylene.</p>
+    <p class="foot-logo">CityDrinks</p>
+    <p>Prepared for CD General Trading, CityDrinks, Abu Dhabi by Cornelius Chiemika, CCD Concept<br>
+    <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a> · <a href="https://chryscorneldesign.site">chryscorneldesign.site</a><br>
+    Prepared 2 December 2026. Lagos, Nigeria, working remotely, GST 3 hours ahead.</p>
   </footer>
-
 </div>
+
 <script>
 var pillars=[
  {t:"The Occasion",d:"Every drink CityDrinks sells belongs to a night: a dinner, a birthday, a quiet Friday in. We film the night, and the bottle follows naturally.",i:"Video idea: a 20 second Bordeaux evening, from the first pour to the last glass, ending on the bottle and the delivery time."},
@@ -187,12 +302,11 @@ var pillars=[
 ];
 var pillarBody=document.getElementById('pillarBody');
 function showPillar(i){
-  document.querySelectorAll('#pillars button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  document.querySelectorAll('#pillarsBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
   pillarBody.innerHTML='<h3>'+pillars[i].t+'</h3><p>'+pillars[i].d+'</p><p class="idea">'+pillars[i].i+'</p>';
 }
-document.querySelectorAll('#pillars button').forEach(function(b){b.addEventListener('click',function(){showPillar(+b.dataset.p)})});
+document.querySelectorAll('#pillarsBtns button').forEach(function(b){b.addEventListener('click',function(){showPillar(+b.dataset.p)})});
 showPillar(0);
-
 var weeks=[
  '<ul><li><b>Reel</b>The Occasion: a Bordeaux evening in 20 seconds</li><li><b>Carousel</b>Three gifts, three budgets, for December</li><li><b>Story</b>Ask Genie: what pairs with grilled fish?</li></ul>',
  '<ul><li><b>Reel</b>Beer of the week: one country, one pairing</li><li><b>Post</b>City Savers: premium, but not pricey, in one image</li><li><b>Story</b>Delivery in under two hours, filmed from order to door</li></ul>',
@@ -201,19 +315,43 @@ var weeks=[
 ];
 var weekBody=document.getElementById('weekBody');
 function showWeek(i){
-  document.querySelectorAll('#weeks button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  document.querySelectorAll('#weeksBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
   weekBody.innerHTML=weeks[i];
 }
-document.querySelectorAll('#weeks button').forEach(function(b){b.addEventListener('click',function(){showWeek(+b.dataset.w)})});
+document.querySelectorAll('#weeksBtns button').forEach(function(b){b.addEventListener('click',function(){showWeek(+b.dataset.w)})});
 showWeek(0);
-
 var range=document.getElementById('baRange'), after=document.getElementById('afterSide');
-range.addEventListener('input',function(){after.style.clipPath='inset(0 0 0 '+range.value+'%)'});
-
+if(range){range.addEventListener('input',function(){after.style.clipPath='inset(0 0 0 '+range.value+'%)'})}
 document.querySelectorAll('.step').forEach(function(s){s.addEventListener('click',function(){
   document.querySelectorAll('.step').forEach(function(x){x.classList.remove('open')});
   s.classList.add('open');
 })});
+document.querySelectorAll('.acc-item button').forEach(function(b){b.addEventListener('click',function(){b.parentElement.classList.toggle('open')})});
+var boxes=document.querySelectorAll('#checklist input'), counter=document.getElementById('counter');
+function updateCounter(){var n=0;boxes.forEach(function(c){if(c.checked)n++});counter.textContent=n+' of 5 ready'}
+boxes.forEach(function(c){c.addEventListener('change',updateCounter)});
+var choices={concept:'Approved',start:'December campaigns',call:'this week'};
+function renderReply(){
+  var c=choices.concept==='Approved' ? 'Approved! Please start with the December campaigns.' : 'I would like a few changes first. Please let me know the next step.';
+  document.getElementById('replyBox').textContent='Hi Cornelius, '+c+' A short call '+choices.call+' works to walk through the plan. Mylene';
+}
+document.querySelectorAll('.choice-group button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var g=b.parentElement; g.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active'); choices[g.dataset.key]=b.dataset.v; renderReply();
+  });
+});
+renderReply();
+document.getElementById('copyBtn').addEventListener('click',function(){
+  var t=document.getElementById('replyBox').textContent;
+  if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){document.getElementById('copyBtn').textContent='Copied'});}
+});
+var navLinks=document.querySelectorAll('#mainNav a'), sections=['pillars','month','video','work','need'];
+window.addEventListener('scroll',function(){
+  var pos=window.scrollY+140, current=sections[0];
+  sections.forEach(function(id){var el=document.getElementById(id); if(el && el.offsetTop<=pos) current=id;});
+  navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+current)});
+},{passive:true});
 </script>
 </body>
 </html>
