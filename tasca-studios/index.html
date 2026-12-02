@@ -3,40 +3,66 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The click happens before the play button — Cornelius Chiemika for Tasca Studios</title>
+<title>The click happens before the play button, Cornelius Chiemika for Tasca Studios</title>
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
-  body{background:#0d0d0f;color:#f5f2ee;font-family:Georgia,'Times New Roman',serif;line-height:1.6}
-  .wrap{max-width:720px;margin:0 auto;padding:28px 20px 64px}
-  .eyebrow{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#ff4d4d}
-  h1{font-size:38px;line-height:1.12;margin:14px 0 14px;font-weight:700}
-  h1 em{color:#ff4d4d;font-style:normal}
-  .lede{font-size:18px;color:#e8e2da}
-  .lede strong{color:#fff}
-  .note{background:#1a1a1e;border:1px solid #4a4a52;border-left:4px solid #ff4d4d;border-radius:10px;padding:16px;margin:22px 0}
-  .note p{font-size:15px}
-  section{margin-top:44px}
-  .num{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.2em;color:#ff4d4d;text-transform:uppercase}
-  h2{font-size:26px;line-height:1.25;margin:6px 0 10px}
-  .sub{color:#c9c2b8;font-size:16px;margin-bottom:16px}
-  .card{background:#1a1a1e;border:1px solid #4a4a52;border-radius:14px;padding:18px}
+  :root{--navy:#0d0d0f;--red:#ff4d4d;--gold:#c9a227;--cream:#faf6ef;--ink:#1a1a1e;--muted:#6b5d52;--card:#ffffff;--line:#e8ddd0}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+  a{color:var(--red)}
+  header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+  .brand{font-family:Georgia,serif;font-weight:700;font-size:20px;color:var(--red);text-decoration:none;letter-spacing:.02em}
+  .brand span{color:var(--ink)}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;color:var(--ink);text-decoration:none;padding:7px 10px;border-radius:999px}
+  nav a.active{background:var(--navy);color:#fff}
+  .approve-pill{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;background:var(--navy);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{background:linear-gradient(180deg,#0d0d0f,#2b0505 70%,#0d0d0f);color:#f5efe6;padding:52px 20px 0;text-align:center}
+  .eyebrow{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+  .hero h1{font-size:44px;line-height:1.1;margin:16px auto 14px;max-width:760px}
+  .hero h1 em{color:#ff8a8a;font-style:normal}
+  .hero .lede{font-size:18px;color:#e8ddd2;max-width:680px;margin:0 auto}
+  .hero .lede strong{color:#fff}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+  .facts span{font-family:system-ui,sans-serif;font-size:13px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px}
+  .gold-btn{display:inline-block;font-family:system-ui,sans-serif;font-weight:700;background:var(--gold);color:#241a16;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+  .hero-img{max-width:980px;margin:0 auto}
+  .hero-thumb{background:linear-gradient(135deg,#2b0505,#0d0d0f 70%);border:3px solid #ff2d2d;border-radius:16px 16px 0 0;padding:34px 22px;text-align:center}
+  .hero-thumb .glyph{font-size:44px;line-height:1}
+  .hero-thumb h3{font-size:34px;color:#ff4d4d;text-transform:uppercase;line-height:1.05;margin:10px 0 8px}
+  .hero-thumb p{font-size:15px;color:#e8e2da}
+  .hero-thumb .tag{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#c9c2b8;margin-top:12px}
+  .hero-img figcaption{font-family:system-ui,sans-serif;font-size:12px;color:#d9c8b8;padding:14px 0 10px}
+  .clients{display:flex;gap:18px;justify-content:center;align-items:center;flex-wrap:wrap;padding:0 0 22px}
+  .clients img{height:34px;width:auto;background:#fff;border-radius:8px;padding:4px 10px}
+  .clients span{font-family:system-ui,sans-serif;font-size:12px;color:#d9c8b8}
+  .wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+  .letter{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+  .letter p{font-size:17px}
+  .letter .sign{font-style:italic;margin-top:10px}
+  section{margin-top:52px}
+  .num{font-size:52px;line-height:1;color:#e8d9a8;font-weight:700}
+  .sec-label{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+  h2{font-size:28px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
   button{font-family:system-ui,sans-serif;cursor:pointer}
   .concepts{display:flex;gap:8px;margin-bottom:14px;overflow-x:auto}
-  .concepts button{flex:0 0 auto;background:#26262c;color:#f5f2ee;border:1px solid #6b6b76;border-radius:10px;padding:10px 12px;font-size:14px}
-  .concepts button.active{background:#ff4d4d;border-color:#ffb3b3;color:#1a0505}
+  .concepts button{flex:0 0 auto;background:#f6efe3;color:var(--ink);border:1px solid #d9c8a8;border-radius:10px;padding:10px 12px;font-size:14px}
+  .concepts button.active{background:var(--red);border-color:var(--gold);color:#fff}
   .concept-body h3{font-size:19px;margin-bottom:6px}
-  .concept-body p{font-size:15px;color:#e8e2da}
-  .concept-body .spec{font-family:system-ui,sans-serif;font-size:13px;color:#ff8a8a;letter-spacing:.1em;text-transform:uppercase;margin-top:8px}
+  .concept-body p{font-size:15px}
+  .concept-body .spec{font-family:system-ui,sans-serif;font-size:13px;color:var(--red);letter-spacing:.1em;text-transform:uppercase;margin-top:8px}
   .zones{display:flex;flex-direction:column;gap:0}
-  .zone{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid #4a4a52;cursor:pointer}
+  .zone{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
   .zone:last-child{border-bottom:0}
-  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:#ff4d4d;color:#1a0505;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
+  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:var(--red);color:#fff;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
   .zone h3{font-size:17px}
-  .zone p{font-size:14px;color:#c9c2b8;display:none}
+  .zone p{font-size:14px;color:var(--muted);display:none}
   .zone.open p{display:block}
   .swatches{display:flex;gap:10px;margin-bottom:14px}
   .swatches button{flex:1;border-radius:12px;padding:14px 6px;font-size:14px;border:2px solid transparent;color:#fff;font-weight:700}
-  .swatches button.active{border-color:#f5f2ee}
+  .swatches button.active{border-color:var(--ink)}
   .sw-neon{background:linear-gradient(135deg,#ff2d2d,#ff7a00)}
   .sw-gold{background:linear-gradient(135deg,#ffd166,#b8860b);color:#1a1200}
   .sw-mono{background:linear-gradient(135deg,#f5f2ee,#8a8a92);color:#111}
@@ -51,60 +77,115 @@
   .mock.mono h3{color:#f5f2ee}
   .mock p{font-size:15px;color:#e8e2da}
   .mock .tag{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#c9c2b8;margin-top:10px}
-  .ba{position:relative;border-radius:14px;overflow:hidden;border:1px solid #4a4a52;height:250px;background:#141416}
+  .ba{position:relative;border-radius:14px;overflow:hidden;border:1px solid #d9c8a8;height:260px;background:#141416;color:#f5f2ee}
   .ba .side{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:22px}
   .ba .before{background:#141416}
   .ba .after{background:linear-gradient(135deg,#ff2d2d,#7a0d0d 60%,#0d0d0f);clip-path:inset(0 0 0 50%)}
-  .ba h3{font-size:22px;margin-bottom:8px}
-  .ba p{font-size:15px;color:#e8e2da;max-width:300px}
+  .ba h3{font-size:22px;margin-bottom:8px;color:#fff}
+  .ba p{font-size:15px;color:#e8ddd2;max-width:300px}
   .ba .tag{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#ff8a8a;margin-bottom:8px}
-  .ba input{position:absolute;left:0;right:0;bottom:14px;width:92%;margin:0 4%;accent-color:#ff4d4d}
-  .ba .hint{text-align:center;font-family:system-ui,sans-serif;font-size:12px;color:#c9c2b8;margin-top:10px}
+  .ba input{position:absolute;left:0;right:0;bottom:14px;width:92%;margin:0 4%;accent-color:var(--red)}
+  .hint{text-align:center;font-family:system-ui,sans-serif;font-size:12px;color:var(--muted);margin-top:10px}
   .slider-wrap{margin-top:6px}
-  .slider-wrap label{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#ff8a8a}
-  .slider-wrap input{width:100%;accent-color:#ff4d4d;margin:10px 0 14px}
+  .slider-wrap label{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+  .slider-wrap input{width:100%;accent-color:var(--red);margin:10px 0 14px}
   .type-mock{border-radius:14px;padding:22px;text-align:center;background:linear-gradient(135deg,#2b0505,#0d0d0f 70%);border:3px solid #ff2d2d}
   .type-mock h3{color:#ff4d4d;text-transform:uppercase;line-height:1.02;letter-spacing:.01em}
   .type-mock p{font-size:14px;color:#e8e2da;margin-top:8px}
-  .steps{display:flex;flex-direction:column;gap:0}
-  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid #4a4a52;cursor:pointer}
+  .steps{display:flex;flex-direction:column}
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
   .step:last-child{border-bottom:0}
   .step .dot{background:#f5f2ee;color:#0d0d0f}
   .step h3{font-size:17px}
-  .step p{font-size:14px;color:#c9c2b8;display:none}
+  .step p{font-size:14px;color:var(--muted);display:none}
   .step.open p{display:block}
-  .stand{background:#1a1a1e;border:1px solid #4a4a52;border-radius:14px;padding:18px}
+  .check{list-style:none}
+  .check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .check li:last-child{border-bottom:0}
+  .check input{margin-top:4px;accent-color:var(--red);width:18px;height:18px}
+  .counter{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;color:var(--red)}
+  .acc{border-top:1px solid var(--line)}
+  .acc-item{border-bottom:1px solid var(--line)}
+  .acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;font-family:Georgia,serif;color:var(--ink);display:flex;justify-content:space-between;gap:12px}
+  .acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+  .acc-item.open .ans{display:block}
+  .stand{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:20px}
   .stand li{font-size:15px;margin:8px 0 8px 18px}
-  .role{background:linear-gradient(135deg,#ff2d2d,#7a0d0d);border:1px solid #ffb3b3;border-radius:14px;padding:20px}
+  .role{background:linear-gradient(135deg,#ff2d2d,#7a0d0d);border:1px solid var(--gold);border-radius:14px;padding:22px;color:#f5efe6}
   .role .big{font-size:26px;font-weight:700}
-  .role p{font-size:15px;color:#f5f2ee}
+  .role p{font-size:15px;color:#f0e6da}
   .role ul{list-style:none;margin-top:10px}
   .role li{font-size:15px;padding:5px 0}
-  .closing{margin-top:48px;text-align:center}
+  .approval{background:var(--navy);color:#f5efe6;border-radius:16px;padding:24px;margin-top:52px}
+  .approval h2{color:#fff}
+  .approval p{font-size:15px;color:#e8ddd2}
+  .choice-group{margin:16px 0}
+  .choice-group p{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .choice-group button{background:rgba(255,255,255,.12);color:#f5efe6;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+  .choice-group button.active{background:var(--gold);color:#241a16;border-color:var(--gold)}
+  .reply-box{background:#fff;color:var(--ink);border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+  .approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+  .approval .actions button,.approval .actions a{font-family:system-ui,sans-serif;font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+  .copy-btn{background:var(--gold);color:#241a16;border:0}
+  .wa-btn{background:transparent;color:#f5efe6;border:1px solid #f5efe6}
+  .closing{margin-top:52px;text-align:center}
   .closing h2{font-size:30px}
-  .closing p{color:#c9c2b8}
-  footer{margin-top:36px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:#8f8a82;line-height:1.8}
-  footer a{color:#ff4d4d}
-  a{color:#ff4d4d}
+  .closing p{color:var(--muted)}
+  footer{margin-top:40px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+  footer .foot-logo{font-family:Georgia,serif;font-size:20px;font-weight:700;color:var(--red)}
+  @media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}.hero-thumb h3{font-size:26px}}
 </style>
 </head>
 <body>
-<div class="wrap">
+<header>
+  <a class="brand" href="#top">Tasca <span>Studios</span></a>
+  <nav id="mainNav">
+    <a href="#concepts">Concepts</a>
+    <a href="#anatomy">Anatomy</a>
+    <a href="#look">The look</a>
+    <a href="#work">How we work</a>
+    <a href="#need">What I need</a>
+  </nav>
+  <a class="approve-pill" href="#approve">Approve</a>
+</header>
 
-  <p class="eyebrow">A plan for Tasca Studios &middot; prepared by Cornelius Chiemika</p>
+<div class="hero" id="top">
+  <p class="eyebrow">A plan for Tasca Studios, West Palm Beach, Florida</p>
   <h1>The click happens <em>before the play button.</em></h1>
   <p class="lede">Your videos run one to two hours and go deep, so the thumbnail has to do the selling in half a second. One clear idea, huge type, and contrast that holds up at phone size. That is the whole job, and <strong>it is a design job, not a decoration job</strong>.</p>
+  <div class="facts"><span>Long form finance videos</span><span>One to two hours, in depth</span><span>One batch a week</span></div>
+  <a class="gold-btn" href="#concepts">Read the plan</a>
+  <figure class="hero-img">
+    <div class="hero-thumb">
+      <div class="glyph">&#128176;</div>
+      <h3>Your money is lying to you</h3>
+      <p>Why you had more savings when you earned less.</p>
+      <div class="tag">Tasca Studios, 1280 by 720</div>
+    </div>
+    <figcaption>A concept thumbnail, built from your brief: one idea, huge type, red neon. No usable hero photograph was exposed on tascastudios.com, so the thumbnail itself is the hero image.</figcaption>
+  </figure>
+  <div class="clients">
+    <span>Brands Tasca Studios has worked with, from tascastudios.com:</span>
+    <img src="https://cdn.prod.website-files.com/5ef90a6d7ec8d17104670a05/69f9942b741a6a977be9b73e_23c9b9f46f0da39eed8e94348e1c2f0b_Teachable%20Logo.webp" alt="Teachable logo, from tascastudios.com">
+    <img src="https://cdn.prod.website-files.com/5ef90a6d7ec8d17104670a05/69f99403fb7b3c8924d7750d_e95f80130552e34b1f2d1c3de62dd869_Celsius-Logo.png" alt="Celsius logo, from tascastudios.com">
+    <img src="https://cdn.prod.website-files.com/5ef90a6d7ec8d17104670a05/6337ae32e851f0caddd2f8f6_pga.png" alt="PGA National Resort logo, from tascastudios.com">
+  </div>
+</div>
 
-  <div class="note">
-    <p><strong>Hi Rodrigo.</strong> I watched your channel, from the long finance explainers to the money stories, and I read your brief: minimalist, bold typography, dark and energetic backgrounds, high contrast, one batch a week. This page is my plan for thumbnails that stop the scroll for men aged 25 to 44 who care about money and business.</p>
+<div class="wrap">
+  <div class="letter">
+    <p><strong>Dear Rodrigo,</strong></p>
+    <p>I watched your channel, from the long finance explainers to the money stories, and I read your brief: minimalist, bold typography, dark and energetic backgrounds, high contrast, one batch a week. This page is my plan for thumbnails that stop the scroll for men aged 25 to 44 who care about money and business.</p>
+    <p class="sign">Cornelius</p>
   </div>
 
-  <section>
-    <p class="num">01 &middot; Two concepts, one video</p>
+  <section id="concepts">
+    <p class="num">01</p>
+    <p class="sec-label">Two concepts, one video</p>
     <h2>Every video gets two ways in</h2>
     <p class="sub">Tap a concept. Both follow your brief, and they fight for the click in different ways.</p>
     <div class="card">
-      <div class="concepts" id="concepts">
+      <div class="concepts" id="conceptsBtns">
         <button class="active" data-c="0">The Split</button>
         <button data-c="1">The Jump</button>
         <button data-c="2">The Trap</button>
@@ -113,8 +194,9 @@
     </div>
   </section>
 
-  <section>
-    <p class="num">02 &middot; Anatomy of a thumbnail</p>
+  <section id="anatomy">
+    <p class="num">02</p>
+    <p class="sec-label">Anatomy of a thumbnail</p>
     <h2>Four things the eye reads first</h2>
     <p class="sub">Tap a zone to see what it has to do.</p>
     <div class="card zones" id="zones">
@@ -125,8 +207,9 @@
     </div>
   </section>
 
-  <section>
-    <p class="num">03 &middot; The look</p>
+  <section id="look">
+    <p class="num">03</p>
+    <p class="sec-label">The look</p>
     <h2>One channel, three energies</h2>
     <p class="sub">Tap a mood. The same headline, three different ways to dress it.</p>
     <div class="card">
@@ -139,23 +222,24 @@
         <div class="glyph">&#128176;</div>
         <h3>Your money is lying to you</h3>
         <p>Why you had more savings when you earned less.</p>
-        <div class="tag">Tasca Studios &middot; 1280 by 720</div>
+        <div class="tag">Tasca Studios, 1280 by 720</div>
       </div>
     </div>
   </section>
 
-  <section>
-    <p class="num">04 &middot; Plain card to thumbnail</p>
+  <section id="video">
+    <p class="num">04</p>
+    <p class="sec-label">Plain card to thumbnail</p>
     <h2>The difference is not a filter</h2>
     <p class="sub">Drag the slider. On the left, a title on a background. On the right, a thumbnail.</p>
     <div class="ba" id="ba">
       <div class="side before">
-        <p class="tag">Before &middot; a title card</p>
+        <p class="tag">Before, a title card</p>
         <h3>Why You Had More Savings When You Earned Less</h3>
         <p>Readable, but it could belong to any finance channel, any week.</p>
       </div>
       <div class="side after" id="afterSide">
-        <p class="tag">After &middot; the thumbnail</p>
+        <p class="tag">After, the thumbnail</p>
         <h3>YOUR MONEY IS LYING TO YOU</h3>
         <p>One idea, huge type, a face, and red neon. The title finishes the story the image starts.</p>
       </div>
@@ -164,8 +248,9 @@
     <p class="hint">The same craft behind my social design work: the Linea Nova social set, the Sentra campaign, and the Travel 88 templates.</p>
   </section>
 
-  <section>
-    <p class="num">05 &middot; Type that survives phone size</p>
+  <section id="type">
+    <p class="num">05</p>
+    <p class="sec-label">Type that survives phone size</p>
     <h2>How big is big enough?</h2>
     <p class="sub">Drag the slider. Watch the headline grow until it can be read from across the room.</p>
     <div class="card slider-wrap">
@@ -178,8 +263,9 @@
     </div>
   </section>
 
-  <section>
-    <p class="num">06 &middot; How we would work</p>
+  <section id="work">
+    <p class="num">06</p>
+    <p class="sec-label">How we would work</p>
     <h2>One batch a week, every week</h2>
     <p class="sub">Tap a step to open it.</p>
     <div class="card steps" id="steps">
@@ -190,8 +276,30 @@
     </div>
   </section>
 
+  <section id="need">
+    <p class="num">07</p>
+    <p class="sec-label">What I need from you</p>
+    <h2>Five things, then we start</h2>
+    <p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+    <div class="card">
+      <ul class="check" id="checklist">
+        <li><input type="checkbox"><span>Approve the concept on this page</span></li>
+        <li><input type="checkbox"><span>Send the titles and notes for the next videos</span></li>
+        <li><input type="checkbox"><span>Send a video still or link for the first thumbnail</span></li>
+        <li><input type="checkbox"><span>Confirm which mood you like best: Red Neon, Gold Rush, or Black and White</span></li>
+        <li><input type="checkbox"><span>Confirm the weekly batch day</span></li>
+      </ul>
+      <div class="acc">
+        <div class="acc-item"><button type="button">How do you design without a studio visit? <span>+</span></button><p class="ans">Your videos are long form and in depth, so I will design from your titles, notes and video stills, not from a studio visit. I work remotely from Lagos, Nigeria, and I work in your hours for reviews.</p></div>
+        <div class="acc-item"><button type="button">What files do I get? <span>+</span></button><p class="ans">3 to 5 thumbnails per batch in 2 to 3 days, at 1280 by 720, as high quality JPG or PNG files, with the source files so nothing is locked away.</p></div>
+        <div class="acc-item"><button type="button">What if the first thumbnail does not earn the click? <span>+</span></button><p class="ans">That is why the first thumbnail is free. If it does not earn the click, you find out before you pay for it.</p></div>
+      </div>
+    </div>
+  </section>
+
   <section>
-    <p class="num">Where I stand</p>
+    <p class="num">08</p>
+    <p class="sec-label">Where I stand</p>
     <h2>Honest, before we start</h2>
     <div class="stand">
       <ul>
@@ -204,8 +312,8 @@
 
   <section>
     <div class="role">
-      <p class="num">The role, as posted</p>
-      <p class="big">US$250 to $500 &middot; Freelance &middot; Remote</p>
+      <p class="sec-label" style="color:#c9a227">The role, as posted</p>
+      <p class="big">US$250 to $500, Freelance, Remote</p>
       <p>10 thumbnails for long form YouTube videos, one batch per week, for a personal finance and online business channel.</p>
       <ul>
         <li>&#10003; My rate: inside your posted range, agreed on the weekly batch</li>
@@ -215,20 +323,48 @@
     </div>
   </section>
 
+  <div class="approval" id="approve">
+    <p class="sec-label">Ready when you are</p>
+    <h2>Approve the plan, and I will start</h2>
+    <p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+    <div class="choice-group" data-key="concept">
+      <p>The concept</p>
+      <button class="active" data-v="Approved">Approved</button>
+      <button data-v="A few changes, please">A few changes, please</button>
+    </div>
+    <div class="choice-group" data-key="mood">
+      <p>The mood</p>
+      <button class="active" data-v="Red Neon">Red Neon</button>
+      <button data-v="Gold Rush">Gold Rush</button>
+      <button data-v="Black and White">Black and White</button>
+    </div>
+    <div class="choice-group" data-key="call">
+      <p>A short call</p>
+      <button class="active" data-v="this week">This week</button>
+      <button data-v="next week">Next week</button>
+    </div>
+    <div class="reply-box" id="replyBox"></div>
+    <div class="actions">
+      <button class="copy-btn" id="copyBtn" type="button">Copy my reply</button>
+      <a class="wa-btn" href="https://www.behance.net/joblist/freelance/577971/YouTube-Thumbnail-Designer-(Typography-Concept)">Reply on Behance</a>
+    </div>
+  </div>
+
   <div class="closing">
-    <p class="num">One last line</p>
+    <p class="sec-label">One last line</p>
     <h2>Your videos do the teaching. Let the thumbnail do the inviting.</h2>
     <p>Reply on Behance and I will send the first thumbnail, free, built from one of your real titles.</p>
   </div>
 
   <footer>
-    Cornelius Chiemika &middot; Social Media Branding and AI Video Creator<br>
-    Lagos, Nigeria &middot; working remotely<br>
+    <p>Nothing gets made until you approve. Thank you, Rodrigo.</p>
+    <p class="foot-logo">Tasca Studios</p>
+    <p>Prepared for Tasca Studios, West Palm Beach, Florida by Cornelius Chiemika, CCD Concept<br>
     <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a> &middot; <a href="https://chryscorneldesign.site">chryscorneldesign.site</a><br>
-    Prepared 2 December 2026 for Tasca Studios
+    Prepared 2 December 2026. Lagos, Nigeria, working remotely. Tasca Studios, tascastudios.com, and the Rodrigo Tasca YouTube channel, youtube.com/rodrigo-tasca.</p>
   </footer>
-
 </div>
+
 <script>
 var concepts=[
  {h:"The Split",d:"Your idea, built as written: one side, you in a suit with a soft glow, calm and in control. The other side, chaos, red neon and fire. The split is the story. Order against the mess money makes.",s:"Best for: explainer videos where the lesson is the contrast."},
@@ -237,34 +373,55 @@ var concepts=[
 ];
 var conceptBody=document.getElementById('conceptBody');
 function showConcept(i){
-  document.querySelectorAll('#concepts button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  document.querySelectorAll('#conceptsBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
   conceptBody.innerHTML='<h3>'+concepts[i].h+'</h3><p>'+concepts[i].d+'</p><p class="spec">'+concepts[i].s+'</p>';
 }
-document.querySelectorAll('#concepts button').forEach(function(b){b.addEventListener('click',function(){showConcept(+b.dataset.c)})});
+document.querySelectorAll('#conceptsBtns button').forEach(function(b){b.addEventListener('click',function(){showConcept(+b.dataset.c)})});
 showConcept(0);
-
 document.querySelectorAll('.zone').forEach(function(z){z.addEventListener('click',function(){
   document.querySelectorAll('.zone').forEach(function(x){x.classList.remove('open')});
   z.classList.add('open');
 })});
-
 var mock=document.getElementById('mock');
 document.querySelectorAll('#swatches button').forEach(function(b){b.addEventListener('click',function(){
   document.querySelectorAll('#swatches button').forEach(function(x){x.classList.remove('active')});
   b.classList.add('active');
   mock.className='mock '+b.dataset.s;
 })});
-
 var range=document.getElementById('baRange'), after=document.getElementById('afterSide');
-range.addEventListener('input',function(){after.style.clipPath='inset(0 0 0 '+range.value+'%)'});
-
+if(range){range.addEventListener('input',function(){after.style.clipPath='inset(0 0 0 '+range.value+'%)'})}
 var typeRange=document.getElementById('typeRange'), typeHead=document.getElementById('typeHead');
-typeRange.addEventListener('input',function(){typeHead.style.fontSize=typeRange.value+'px'});
-
+if(typeRange){typeRange.addEventListener('input',function(){typeHead.style.fontSize=typeRange.value+'px'})}
 document.querySelectorAll('.step').forEach(function(s){s.addEventListener('click',function(){
   document.querySelectorAll('.step').forEach(function(x){x.classList.remove('open')});
   s.classList.add('open');
 })});
+document.querySelectorAll('.acc-item button').forEach(function(b){b.addEventListener('click',function(){b.parentElement.classList.toggle('open')})});
+var boxes=document.querySelectorAll('#checklist input'), counter=document.getElementById('counter');
+function updateCounter(){var n=0;boxes.forEach(function(c){if(c.checked)n++});counter.textContent=n+' of 5 ready'}
+boxes.forEach(function(c){c.addEventListener('change',updateCounter)});
+var choices={concept:'Approved',mood:'Red Neon',call:'this week'};
+function renderReply(){
+  var c=choices.concept==='Approved' ? 'Approved! I like the '+choices.mood+' mood. Please send the first thumbnail.' : 'I would like a few changes first. Please let me know the next step.';
+  document.getElementById('replyBox').textContent='Hi Cornelius, '+c+' A short call '+choices.call+' works to walk through the plan. Rodrigo';
+}
+document.querySelectorAll('.choice-group button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var g=b.parentElement; g.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active'); choices[g.dataset.key]=b.dataset.v; renderReply();
+  });
+});
+renderReply();
+document.getElementById('copyBtn').addEventListener('click',function(){
+  var t=document.getElementById('replyBox').textContent;
+  if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){document.getElementById('copyBtn').textContent='Copied'});}
+});
+var navLinks=document.querySelectorAll('#mainNav a'), sections=['concepts','anatomy','look','work','need'];
+window.addEventListener('scroll',function(){
+  var pos=window.scrollY+140, current=sections[0];
+  sections.forEach(function(id){var el=document.getElementById(id); if(el && el.offsetTop<=pos) current=id;});
+  navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+current)});
+},{passive:true});
 </script>
 </body>
 </html>

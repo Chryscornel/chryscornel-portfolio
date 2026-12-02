@@ -3,40 +3,65 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your feed should look like a brand, not a chore — Cornelius Chiemika for Akhil Imark</title>
+<title>Your feed should look like a brand, not a chore, Cornelius Chiemika for Akhil Imark</title>
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
-  body{background:#150e2e;color:#f4efff;font-family:Georgia,'Times New Roman',serif;line-height:1.6}
-  .wrap{max-width:720px;margin:0 auto;padding:28px 20px 64px}
-  .eyebrow{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#c9a7ff}
-  h1{font-size:38px;line-height:1.12;margin:14px 0 14px;font-weight:700}
-  h1 em{color:#ff6b9d;font-style:normal}
-  .lede{font-size:18px;color:#e3d9ff}
-  .lede strong{color:#fff}
-  .note{background:#221640;border:1px solid #5b3a9e;border-left:4px solid #ff6b9d;border-radius:10px;padding:16px;margin:22px 0}
-  .note p{font-size:15px}
-  section{margin-top:44px}
-  .num{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.2em;color:#c9a7ff;text-transform:uppercase}
-  h2{font-size:26px;line-height:1.25;margin:6px 0 10px}
-  .sub{color:#cfc2f2;font-size:16px;margin-bottom:16px}
-  .card{background:#221640;border:1px solid #5b3a9e;border-radius:14px;padding:18px}
+  :root{--navy:#150e2e;--violet:#7b2fbf;--pink:#ff6b9d;--cream:#faf6ef;--gold:#c9a227;--ink:#241a2e;--muted:#6b5d52;--card:#ffffff;--line:#e8ddd0}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+  a{color:var(--violet)}
+  header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+  .brand{font-family:Georgia,serif;font-weight:700;font-size:20px;color:var(--violet);text-decoration:none;letter-spacing:.02em}
+  .brand span{color:var(--pink)}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;color:var(--ink);text-decoration:none;padding:7px 10px;border-radius:999px}
+  nav a.active{background:var(--navy);color:#fff}
+  .approve-pill{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;background:var(--navy);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{background:linear-gradient(180deg,#150e2e,#33225e 70%,#150e2e);color:#f5efe6;padding:52px 20px 0;text-align:center}
+  .eyebrow{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+  .hero h1{font-size:44px;line-height:1.1;margin:16px auto 14px;max-width:760px}
+  .hero h1 em{color:#ff9ec0;font-style:normal}
+  .hero .lede{font-size:18px;color:#e8ddd2;max-width:680px;margin:0 auto}
+  .hero .lede strong{color:#fff}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+  .facts span{font-family:system-ui,sans-serif;font-size:13px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px}
+  .gold-btn{display:inline-block;font-family:system-ui,sans-serif;font-weight:700;background:var(--gold);color:#241a16;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+  .hero-img{max-width:980px;margin:0 auto}
+  .hero-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:left}
+  .hero-card{background:linear-gradient(135deg,#33225e,#150e2e);border:2px solid #ff6b9d;border-radius:14px;padding:18px;min-height:170px}
+  .hero-card:nth-child(2){border-color:#7fe3d0}
+  .hero-card:nth-child(3){border-color:#ffd166}
+  .hero-card .tag{font-family:system-ui,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#c9a7ff}
+  .hero-card h3{font-size:19px;color:#fff;line-height:1.25;margin:8px 0 6px}
+  .hero-card p{font-size:13px;color:#e3d9ff}
+  .hero-img figcaption{font-family:system-ui,sans-serif;font-size:12px;color:#d9c8b8;padding:14px 0 22px}
+  .wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+  .letter{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+  .letter p{font-size:17px}
+  .letter .sign{font-style:italic;margin-top:10px}
+  section{margin-top:52px}
+  .num{font-size:52px;line-height:1;color:#e8d9a8;font-weight:700}
+  .sec-label{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+  h2{font-size:28px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
   button{font-family:system-ui,sans-serif;cursor:pointer}
   .tabs{display:flex;gap:8px;margin-bottom:14px;overflow-x:auto}
-  .tabs button{flex:0 0 auto;background:#33225e;color:#f4efff;border:1px solid #7a5cc0;border-radius:10px;padding:10px 12px;font-size:14px}
-  .tabs button.active{background:#ff6b9d;border-color:#ffb3cd;color:#2a0a1a}
+  .tabs button{flex:0 0 auto;background:#f6efe3;color:var(--ink);border:1px solid #d9c8a8;border-radius:10px;padding:10px 12px;font-size:14px}
+  .tabs button.active{background:var(--violet);border-color:var(--gold);color:#fff}
   .tab-body h3{font-size:19px;margin-bottom:6px}
-  .tab-body p{font-size:15px;color:#e3d9ff}
-  .tab-body .spec{font-family:system-ui,sans-serif;font-size:13px;color:#c9a7ff;letter-spacing:.1em;text-transform:uppercase;margin-top:8px}
+  .tab-body p{font-size:15px}
+  .tab-body .spec{font-family:system-ui,sans-serif;font-size:13px;color:var(--violet);letter-spacing:.1em;text-transform:uppercase;margin-top:8px}
   .days{display:flex;flex-direction:column;gap:0}
-  .day{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid #5b3a9e;cursor:pointer}
+  .day{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
   .day:last-child{border-bottom:0}
-  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:#ff6b9d;color:#2a0a1a;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
+  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:var(--pink);color:#2a0a1a;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
   .day h3{font-size:17px}
-  .day p{font-size:14px;color:#cfc2f2;display:none}
+  .day p{font-size:14px;color:var(--muted);display:none}
   .day.open p{display:block}
   .swatches{display:flex;gap:10px;margin-bottom:14px}
   .swatches button{flex:1;border-radius:12px;padding:14px 6px;font-size:14px;border:2px solid transparent;color:#1d120b;font-weight:700}
-  .swatches button.active{border-color:#f4efff}
+  .swatches button.active{border-color:var(--ink)}
   .sw-violet{background:linear-gradient(135deg,#c9a7ff,#ff6b9d)}
   .sw-teal{background:linear-gradient(135deg,#7fe3d0,#2b7a6e);color:#fff}
   .sw-amber{background:linear-gradient(135deg,#ffd166,#c25e00);color:#fff}
@@ -45,53 +70,101 @@
   .mock.teal{background:linear-gradient(135deg,#123f38,#0b1f1c);border:3px solid #7fe3d0}
   .mock.amber{background:linear-gradient(135deg,#4a2c05,#1d120b);border:3px solid #ffd166}
   .mock .glyph{font-size:44px;line-height:1}
-  .mock h3{font-size:26px;margin:8px 0 4px;letter-spacing:.04em}
+  .mock h3{font-size:26px;margin:8px 0 4px;letter-spacing:.04em;color:#fff}
   .mock p{font-size:15px;color:#e3d9ff}
   .mock .cta{font-family:system-ui,sans-serif;font-size:14px;font-weight:700;color:#ff6b9d;margin-top:10px}
-  .ba{position:relative;border-radius:14px;overflow:hidden;border:1px solid #5b3a9e;height:250px;background:#1c1238}
+  .ba{position:relative;border-radius:14px;overflow:hidden;border:1px solid #d9c8a8;height:260px;background:#2b211d;color:#f5efe6}
   .ba .side{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:22px}
-  .ba .before{background:#1c1238}
+  .ba .before{background:#2b211d}
   .ba .after{background:linear-gradient(135deg,#7b2fbf,#ff6b9d 60%,#150e2e);clip-path:inset(0 0 0 50%)}
-  .ba h3{font-size:22px;margin-bottom:8px}
-  .ba p{font-size:15px;color:#e3d9ff;max-width:300px}
-  .ba .tag{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#c9a7ff;margin-bottom:8px}
-  .ba input{position:absolute;left:0;right:0;bottom:14px;width:92%;margin:0 4%;accent-color:#ff6b9d}
-  .ba .hint{text-align:center;font-family:system-ui,sans-serif;font-size:12px;color:#cfc2f2;margin-top:10px}
-  .steps{display:flex;flex-direction:column;gap:0}
-  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid #5b3a9e;cursor:pointer}
+  .ba h3{font-size:22px;margin-bottom:8px;color:#fff}
+  .ba p{font-size:15px;color:#e8ddd2;max-width:300px}
+  .ba .tag{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .ba input{position:absolute;left:0;right:0;bottom:14px;width:92%;margin:0 4%;accent-color:var(--pink)}
+  .hint{text-align:center;font-family:system-ui,sans-serif;font-size:12px;color:var(--muted);margin-top:10px}
+  .steps{display:flex;flex-direction:column}
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
   .step:last-child{border-bottom:0}
   .step .dot{background:#c9a7ff;color:#150e2e}
   .step h3{font-size:17px}
-  .step p{font-size:14px;color:#cfc2f2;display:none}
+  .step p{font-size:14px;color:var(--muted);display:none}
   .step.open p{display:block}
-  .stand{background:#221640;border:1px solid #5b3a9e;border-radius:14px;padding:18px}
+  .check{list-style:none}
+  .check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .check li:last-child{border-bottom:0}
+  .check input{margin-top:4px;accent-color:var(--violet);width:18px;height:18px}
+  .counter{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;color:var(--violet)}
+  .acc{border-top:1px solid var(--line)}
+  .acc-item{border-bottom:1px solid var(--line)}
+  .acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;font-family:Georgia,serif;color:var(--ink);display:flex;justify-content:space-between;gap:12px}
+  .acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+  .acc-item.open .ans{display:block}
+  .stand{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:20px}
   .stand li{font-size:15px;margin:8px 0 8px 18px}
-  .role{background:linear-gradient(135deg,#7b2fbf,#ff6b9d);border:1px solid #ffb3cd;border-radius:14px;padding:20px}
+  .role{background:linear-gradient(135deg,#7b2fbf,#2a0f16);border:1px solid var(--gold);border-radius:14px;padding:22px;color:#f5efe6}
   .role .big{font-size:26px;font-weight:700}
-  .role p{font-size:15px;color:#f4efff}
+  .role p{font-size:15px;color:#f0e6da}
   .role ul{list-style:none;margin-top:10px}
   .role li{font-size:15px;padding:5px 0}
-  .closing{margin-top:48px;text-align:center}
+  .approval{background:var(--navy);color:#f5efe6;border-radius:16px;padding:24px;margin-top:52px}
+  .approval h2{color:#fff}
+  .approval p{font-size:15px;color:#e8ddd2}
+  .choice-group{margin:16px 0}
+  .choice-group p{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .choice-group button{background:rgba(255,255,255,.12);color:#f5efe6;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+  .choice-group button.active{background:var(--gold);color:#241a16;border-color:var(--gold)}
+  .reply-box{background:#fff;color:var(--ink);border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+  .approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+  .approval .actions button,.approval .actions a{font-family:system-ui,sans-serif;font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+  .copy-btn{background:var(--gold);color:#241a16;border:0}
+  .wa-btn{background:transparent;color:#f5efe6;border:1px solid #f5efe6}
+  .closing{margin-top:52px;text-align:center}
   .closing h2{font-size:30px}
-  .closing p{color:#cfc2f2}
-  footer{margin-top:36px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:#a893d8;line-height:1.8}
-  footer a{color:#ff6b9d}
-  a{color:#ff6b9d}
+  .closing p{color:var(--muted)}
+  footer{margin-top:40px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+  footer .foot-logo{font-family:Georgia,serif;font-size:20px;font-weight:700;color:var(--violet)}
+  @media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}.hero-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
-<div class="wrap">
+<header>
+  <a class="brand" href="#top">Akhil <span>Imark</span></a>
+  <nav id="mainNav">
+    <a href="#system">The system</a>
+    <a href="#week">The week</a>
+    <a href="#look">The look</a>
+    <a href="#work">How we work</a>
+    <a href="#need">What I need</a>
+  </nav>
+  <a class="approve-pill" href="#approve">Approve</a>
+</header>
 
-  <p class="eyebrow">A plan for Akhil Imark &middot; prepared by Cornelius Chiemika</p>
+<div class="hero" id="top">
+  <p class="eyebrow">A plan for Akhil Imark</p>
   <h1>Your feed should look like a brand, <em>not a chore.</em></h1>
   <p class="lede">You need ongoing social content with professionally designed visuals, built in Adobe tools, with editable source files you keep. The work is not one post at a time. It is <strong>a system your feed runs on</strong>, so every graphic looks like it came from the same brand, even on your busiest week.</p>
+  <div class="facts"><span>Ongoing social content</span><span>Adobe source files you keep</span><span>First three graphics free</span></div>
+  <a class="gold-btn" href="#system">Read the plan</a>
+  <figure class="hero-img">
+    <div class="hero-grid">
+      <div class="hero-card"><p class="tag">Announcement</p><h3>The week, announced</h3><p>One message, one image, a headline big enough to read at thumb size.</p></div>
+      <div class="hero-card"><p class="tag">Offer</p><h3>One price, one deadline</h3><p>One call to action, never three, in the same place every time.</p></div>
+      <div class="hero-card"><p class="tag">Reel cover</p><h3>The grid, protected</h3><p>A cover that matches the feed and still earns the tap.</p></div>
+    </div>
+    <figcaption>A sample feed grid, in the Violet Pop system. No public brand site or logo was found for Akhil Imark, so the feed itself is the brand image here.</figcaption>
+  </figure>
+</div>
 
-  <div class="note">
-    <p><strong>Hi Akhil.</strong> I read your brief for social media management and Adobe graphic creation, and I built this page around the two things that matter most to you: graphics that look professional, and source files you can reuse. This is how I would run your feed.</p>
+<div class="wrap">
+  <div class="letter">
+    <p><strong>Dear Akhil,</strong></p>
+    <p>I read your brief for social media management and Adobe graphic creation, and I built this page around the two things that matter most to you: graphics that look professional, and source files you can reuse. This is how I would run your feed.</p>
+    <p class="sign">Cornelius</p>
   </div>
 
-  <section>
-    <p class="num">01 &middot; The feed, as a system</p>
+  <section id="system">
+    <p class="num">01</p>
+    <p class="sec-label">The feed, as a system</p>
     <h2>Four post types, one recognisable brand</h2>
     <p class="sub">Tap a post type. Each one has a job, a look, and a rule that keeps it on brand.</p>
     <div class="card">
@@ -105,8 +178,9 @@
     </div>
   </section>
 
-  <section>
-    <p class="num">02 &middot; A week of content</p>
+  <section id="week">
+    <p class="num">02</p>
+    <p class="sec-label">A week of content</p>
     <h2>What ships, and when</h2>
     <p class="sub">Tap a day to see the plan for it.</p>
     <div class="card days" id="days">
@@ -118,8 +192,9 @@
     </div>
   </section>
 
-  <section>
-    <p class="num">03 &middot; The look</p>
+  <section id="look">
+    <p class="num">03</p>
+    <p class="sec-label">The look</p>
     <h2>One brand, three moods to choose from</h2>
     <p class="sub">Tap a palette. The same post, three different energies.</p>
     <div class="card">
@@ -137,18 +212,19 @@
     </div>
   </section>
 
-  <section>
-    <p class="num">04 &middot; Plain post to brand post</p>
+  <section id="video">
+    <p class="num">04</p>
+    <p class="sec-label">Plain post to brand post</p>
     <h2>The difference is not a filter</h2>
     <p class="sub">Drag the slider. On the left, words on a background. On the right, a brand.</p>
     <div class="ba" id="ba">
       <div class="side before">
-        <p class="tag">Before &middot; a plain post</p>
+        <p class="tag">Before, a plain post</p>
         <h3>New offer this week</h3>
         <p>Readable, but it could belong to any account, any week.</p>
       </div>
       <div class="side after" id="afterSide">
-        <p class="tag">After &middot; the system</p>
+        <p class="tag">After, the system</p>
         <h3>New offer, on brand</h3>
         <p>One type family, one palette, one clear call to action. Your followers recognise it before they read it.</p>
       </div>
@@ -157,8 +233,9 @@
     <p class="hint">The same craft behind my social design work: the Linea Nova social set, the Sentra campaign, and the Travel 88 templates.</p>
   </section>
 
-  <section>
-    <p class="num">05 &middot; How we would work</p>
+  <section id="work">
+    <p class="num">05</p>
+    <p class="sec-label">How we would work</p>
     <h2>From brief to a feed that runs itself</h2>
     <p class="sub">Tap a step to open it.</p>
     <div class="card steps" id="steps">
@@ -169,8 +246,30 @@
     </div>
   </section>
 
+  <section id="need">
+    <p class="num">06</p>
+    <p class="sec-label">What I need from you</p>
+    <h2>Five things, then we start</h2>
+    <p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+    <div class="card">
+      <ul class="check" id="checklist">
+        <li><input type="checkbox"><span>Approve the concept on this page</span></li>
+        <li><input type="checkbox"><span>Send the brief for your next posts</span></li>
+        <li><input type="checkbox"><span>Share your brand assets and logo files</span></li>
+        <li><input type="checkbox"><span>Confirm which palette you like best</span></li>
+        <li><input type="checkbox"><span>Confirm your posting schedule for the week</span></li>
+      </ul>
+      <div class="acc">
+        <div class="acc-item"><button type="button">How do the weekly batches work? <span>+</span></button><p class="ans">Each week I deliver the graphics for the week ahead, as editable Adobe source files, ready to publish on your schedule.</p></div>
+        <div class="acc-item"><button type="button">What counts as an editable source file? <span>+</span></button><p class="ans">The Adobe source files for every graphic, so your feed stays consistent long after the first post, and your team can reuse any of it.</p></div>
+        <div class="acc-item"><button type="button">What if the style is wrong for my feed? <span>+</span></button><p class="ans">That is why the first three graphics are free. If the style is wrong for your feed, you find out before you pay for it.</p></div>
+      </div>
+    </div>
+  </section>
+
   <section>
-    <p class="num">Where I stand</p>
+    <p class="num">07</p>
+    <p class="sec-label">Where I stand</p>
     <h2>Honest, before we start</h2>
     <div class="stand">
       <ul>
@@ -183,8 +282,8 @@
 
   <section>
     <div class="role">
-      <p class="num">The role, as posted</p>
-      <p class="big">US$250 to $500 &middot; Freelance &middot; Remote</p>
+      <p class="sec-label" style="color:#c9a227">The role, as posted</p>
+      <p class="big">US$250 to $500, Freelance, Remote</p>
       <p>Social media management and Adobe graphic creation, with ongoing social content and editable source files.</p>
       <ul>
         <li>&#10003; My rate: inside your posted range, agreed on the weekly rhythm</li>
@@ -194,20 +293,47 @@
     </div>
   </section>
 
+  <div class="approval" id="approve">
+    <p class="sec-label">Ready when you are</p>
+    <h2>Approve the plan, and I will start</h2>
+    <p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+    <div class="choice-group" data-key="concept">
+      <p>The concept</p>
+      <button class="active" data-v="Approved">Approved</button>
+      <button data-v="A few changes, please">A few changes, please</button>
+    </div>
+    <div class="choice-group" data-key="start">
+      <p>When we start</p>
+      <button class="active" data-v="with the first three graphics">With the first three graphics</button>
+      <button data-v="with weekly batches">With weekly batches</button>
+    </div>
+    <div class="choice-group" data-key="call">
+      <p>A short call</p>
+      <button class="active" data-v="this week">This week</button>
+      <button data-v="next week">Next week</button>
+    </div>
+    <div class="reply-box" id="replyBox"></div>
+    <div class="actions">
+      <button class="copy-btn" id="copyBtn" type="button">Copy my reply</button>
+      <a class="wa-btn" href="https://www.behance.net/joblist/freelance/578261/Graphic-Designer-and-Video-Editor">Reply on Behance</a>
+    </div>
+  </div>
+
   <div class="closing">
-    <p class="num">One last line</p>
+    <p class="sec-label">One last line</p>
     <h2>A feed people recognise is a feed people return to.</h2>
     <p>Reply on Behance and I will send the first three graphics, free, so you can see them on your own feed.</p>
   </div>
 
   <footer>
-    Cornelius Chiemika &middot; Social Media Branding and AI Video Creator<br>
-    Lagos, Nigeria &middot; working remotely<br>
+    <p>Nothing gets made until you approve. Thank you, Akhil.</p>
+    <p class="foot-logo">Akhil Imark</p>
+    <p>Prepared for Akhil Imark by Cornelius Chiemika, CCD Concept<br>
     <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a> &middot; <a href="https://chryscorneldesign.site">chryscorneldesign.site</a><br>
-    Prepared 2 December 2026 for Akhil Imark
+    Prepared 2 December 2026. Lagos, Nigeria, working remotely.</p>
   </footer>
-
 </div>
+
 <script>
 var tabs=[
  {h:"Announcement",d:"The post that opens the week. One message, one image, and a headline big enough to read at thumb size. Announcements set expectations, so they use your strongest colour and your calmest layout.",s:"Format: square and story versions, same design, same day."},
@@ -222,26 +348,48 @@ function showTab(i){
 }
 document.querySelectorAll('#tabs button').forEach(function(b){b.addEventListener('click',function(){showTab(+b.dataset.t)})});
 showTab(0);
-
 document.querySelectorAll('.day').forEach(function(d){d.addEventListener('click',function(){
   document.querySelectorAll('.day').forEach(function(x){x.classList.remove('open')});
   d.classList.add('open');
 })});
-
 var mock=document.getElementById('mock');
 document.querySelectorAll('#swatches button').forEach(function(b){b.addEventListener('click',function(){
   document.querySelectorAll('#swatches button').forEach(function(x){x.classList.remove('active')});
   b.classList.add('active');
   mock.className='mock '+b.dataset.s;
 })});
-
 var range=document.getElementById('baRange'), after=document.getElementById('afterSide');
-range.addEventListener('input',function(){after.style.clipPath='inset(0 0 0 '+range.value+'%)'});
-
+if(range){range.addEventListener('input',function(){after.style.clipPath='inset(0 0 0 '+range.value+'%)'})}
 document.querySelectorAll('.step').forEach(function(s){s.addEventListener('click',function(){
   document.querySelectorAll('.step').forEach(function(x){x.classList.remove('open')});
   s.classList.add('open');
 })});
+document.querySelectorAll('.acc-item button').forEach(function(b){b.addEventListener('click',function(){b.parentElement.classList.toggle('open')})});
+var boxes=document.querySelectorAll('#checklist input'), counter=document.getElementById('counter');
+function updateCounter(){var n=0;boxes.forEach(function(c){if(c.checked)n++});counter.textContent=n+' of 5 ready'}
+boxes.forEach(function(c){c.addEventListener('change',updateCounter)});
+var choices={concept:'Approved',start:'with the first three graphics',call:'this week'};
+function renderReply(){
+  var c=choices.concept==='Approved' ? 'Approved! Please start ' + choices.start + '.' : 'I would like a few changes first. Please let me know the next step.';
+  document.getElementById('replyBox').textContent='Hi Cornelius, '+c+' A short call '+choices.call+' works to walk through the plan. Akhil';
+}
+document.querySelectorAll('.choice-group button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var g=b.parentElement; g.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active'); choices[g.dataset.key]=b.dataset.v; renderReply();
+  });
+});
+renderReply();
+document.getElementById('copyBtn').addEventListener('click',function(){
+  var t=document.getElementById('replyBox').textContent;
+  if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){document.getElementById('copyBtn').textContent='Copied'});}
+});
+var navLinks=document.querySelectorAll('#mainNav a'), sections=['system','week','look','work','need'];
+window.addEventListener('scroll',function(){
+  var pos=window.scrollY+140, current=sections[0];
+  sections.forEach(function(id){var el=document.getElementById(id); if(el && el.offsetTop<=pos) current=id;});
+  navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+current)});
+},{passive:true});
 </script>
 </body>
 </html>
