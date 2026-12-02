@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your feed should look like a brand, not a chore — Cornelius Chiemika for Akhil Imark</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#150e2e;color:#f4efff;font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+  .wrap{max-width:720px;margin:0 auto;padding:28px 20px 64px}
+  .eyebrow{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#c9a7ff}
+  h1{font-size:38px;line-height:1.12;margin:14px 0 14px;font-weight:700}
+  h1 em{color:#ff6b9d;font-style:normal}
+  .lede{font-size:18px;color:#e3d9ff}
+  .lede strong{color:#fff}
+  .note{background:#221640;border:1px solid #5b3a9e;border-left:4px solid #ff6b9d;border-radius:10px;padding:16px;margin:22px 0}
+  .note p{font-size:15px}
+  section{margin-top:44px}
+  .num{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.2em;color:#c9a7ff;text-transform:uppercase}
+  h2{font-size:26px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:#cfc2f2;font-size:16px;margin-bottom:16px}
+  .card{background:#221640;border:1px solid #5b3a9e;border-radius:14px;padding:18px}
+  button{font-family:system-ui,sans-serif;cursor:pointer}
+  .tabs{display:flex;gap:8px;margin-bottom:14px;overflow-x:auto}
+  .tabs button{flex:0 0 auto;background:#33225e;color:#f4efff;border:1px solid #7a5cc0;border-radius:10px;padding:10px 12px;font-size:14px}
+  .tabs button.active{background:#ff6b9d;border-color:#ffb3cd;color:#2a0a1a}
+  .tab-body h3{font-size:19px;margin-bottom:6px}
+  .tab-body p{font-size:15px;color:#e3d9ff}
+  .tab-body .spec{font-family:system-ui,sans-serif;font-size:13px;color:#c9a7ff;letter-spacing:.1em;text-transform:uppercase;margin-top:8px}
+  .days{display:flex;flex-direction:column;gap:0}
+  .day{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid #5b3a9e;cursor:pointer}
+  .day:last-child{border-bottom:0}
+  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:#ff6b9d;color:#2a0a1a;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
+  .day h3{font-size:17px}
+  .day p{font-size:14px;color:#cfc2f2;display:none}
+  .day.open p{display:block}
+  .swatches{display:flex;gap:10px;margin-bottom:14px}
+  .swatches button{flex:1;border-radius:12px;padding:14px 6px;font-size:14px;border:2px solid transparent;color:#1d120b;font-weight:700}
+  .swatches button.active{border-color:#f4efff}
+  .sw-violet{background:linear-gradient(135deg,#c9a7ff,#ff6b9d)}
+  .sw-teal{background:linear-gradient(135deg,#7fe3d0,#2b7a6e);color:#fff}
+  .sw-amber{background:linear-gradient(135deg,#ffd166,#c25e00);color:#fff}
+  .mock{border-radius:14px;padding:22px;text-align:center;transition:background .3s}
+  .mock.violet{background:linear-gradient(135deg,#33225e,#150e2e);border:3px solid #ff6b9d}
+  .mock.teal{background:linear-gradient(135deg,#123f38,#0b1f1c);border:3px solid #7fe3d0}
+  .mock.amber{background:linear-gradient(135deg,#4a2c05,#1d120b);border:3px solid #ffd166}
+  .mock .glyph{font-size:44px;line-height:1}
+  .mock h3{font-size:26px;margin:8px 0 4px;letter-spacing:.04em}
+  .mock p{font-size:15px;color:#e3d9ff}
+  .mock .cta{font-family:system-ui,sans-serif;font-size:14px;font-weight:700;color:#ff6b9d;margin-top:10px}
+  .ba{position:relative;border-radius:14px;overflow:hidden;border:1px solid #5b3a9e;height:250px;background:#1c1238}
+  .ba .side{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:22px}
+  .ba .before{background:#1c1238}
+  .ba .after{background:linear-gradient(135deg,#7b2fbf,#ff6b9d 60%,#150e2e);clip-path:inset(0 0 0 50%)}
+  .ba h3{font-size:22px;margin-bottom:8px}
+  .ba p{font-size:15px;color:#e3d9ff;max-width:300px}
+  .ba .tag{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#c9a7ff;margin-bottom:8px}
+  .ba input{position:absolute;left:0;right:0;bottom:14px;width:92%;margin:0 4%;accent-color:#ff6b9d}
+  .ba .hint{text-align:center;font-family:system-ui,sans-serif;font-size:12px;color:#cfc2f2;margin-top:10px}
+  .steps{display:flex;flex-direction:column;gap:0}
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid #5b3a9e;cursor:pointer}
+  .step:last-child{border-bottom:0}
+  .step .dot{background:#c9a7ff;color:#150e2e}
+  .step h3{font-size:17px}
+  .step p{font-size:14px;color:#cfc2f2;display:none}
+  .step.open p{display:block}
+  .stand{background:#221640;border:1px solid #5b3a9e;border-radius:14px;padding:18px}
+  .stand li{font-size:15px;margin:8px 0 8px 18px}
+  .role{background:linear-gradient(135deg,#7b2fbf,#ff6b9d);border:1px solid #ffb3cd;border-radius:14px;padding:20px}
+  .role .big{font-size:26px;font-weight:700}
+  .role p{font-size:15px;color:#f4efff}
+  .role ul{list-style:none;margin-top:10px}
+  .role li{font-size:15px;padding:5px 0}
+  .closing{margin-top:48px;text-align:center}
+  .closing h2{font-size:30px}
+  .closing p{color:#cfc2f2}
+  footer{margin-top:36px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:#a893d8;line-height:1.8}
+  footer a{color:#ff6b9d}
+  a{color:#ff6b9d}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="eyebrow">A plan for Akhil Imark &middot; prepared by Cornelius Chiemika</p>
+  <h1>Your feed should look like a brand, <em>not a chore.</em></h1>
+  <p class="lede">You need ongoing social content with professionally designed visuals, built in Adobe tools, with editable source files you keep. The work is not one post at a time. It is <strong>a system your feed runs on</strong>, so every graphic looks like it came from the same brand, even on your busiest week.</p>
+
+  <div class="note">
+    <p><strong>Hi Akhil.</strong> I read your brief for social media management and Adobe graphic creation, and I built this page around the two things that matter most to you: graphics that look professional, and source files you can reuse. This is how I would run your feed.</p>
+  </div>
+
+  <section>
+    <p class="num">01 &middot; The feed, as a system</p>
+    <h2>Four post types, one recognisable brand</h2>
+    <p class="sub">Tap a post type. Each one has a job, a look, and a rule that keeps it on brand.</p>
+    <div class="card">
+      <div class="tabs" id="tabs">
+        <button class="active" data-t="0">Announcement</button>
+        <button data-t="1">Offer</button>
+        <button data-t="2">Story</button>
+        <button data-t="3">Reel cover</button>
+      </div>
+      <div class="tab-body" id="tabBody"></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">02 &middot; A week of content</p>
+    <h2>What ships, and when</h2>
+    <p class="sub">Tap a day to see the plan for it.</p>
+    <div class="card days" id="days">
+      <div class="day open"><div class="dot">M</div><div><h3>Monday: the week, announced</h3><p>One announcement graphic that sets the tone for the week, plus the story version of the same message, so nothing is designed twice.</p></div></div>
+      <div class="day"><div class="dot">T</div><div><h3>Tuesday: the useful post</h3><p>A tip, a fact, or a how it works graphic. This is the post people save, and saves are what the algorithm rewards.</p></div></div>
+      <div class="day"><div class="dot">W</div><div><h3>Wednesday: the offer</h3><p>Midweek is when the offer lands, with a clear price, a clear deadline, and one call to action, never three.</p></div></div>
+      <div class="day"><div class="dot">T</div><div><h3>Thursday: the proof</h3><p>A result, a testimonial, or a before and after. Proof posts do the selling so the offer posts do not have to shout.</p></div></div>
+      <div class="day"><div class="dot">F</div><div><h3>Friday: the reel cover</h3><p>The week closes with a reel, and the cover is designed to match the feed grid, so the grid never looks broken.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">03 &middot; The look</p>
+    <h2>One brand, three moods to choose from</h2>
+    <p class="sub">Tap a palette. The same post, three different energies.</p>
+    <div class="card">
+      <div class="swatches" id="swatches">
+        <button class="sw-violet active" data-s="violet">Violet Pop</button>
+        <button class="sw-teal" data-s="teal">Fresh Teal</button>
+        <button class="sw-amber" data-s="amber">Warm Amber</button>
+      </div>
+      <div class="mock violet" id="mock">
+        <div class="glyph">&#10022;</div>
+        <h3>THIS WEEK, DONE RIGHT</h3>
+        <p>Three graphics, one system, zero guesswork.</p>
+        <div class="cta">Tap to see the plan &rarr;</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">04 &middot; Plain post to brand post</p>
+    <h2>The difference is not a filter</h2>
+    <p class="sub">Drag the slider. On the left, words on a background. On the right, a brand.</p>
+    <div class="ba" id="ba">
+      <div class="side before">
+        <p class="tag">Before &middot; a plain post</p>
+        <h3>New offer this week</h3>
+        <p>Readable, but it could belong to any account, any week.</p>
+      </div>
+      <div class="side after" id="afterSide">
+        <p class="tag">After &middot; the system</p>
+        <h3>New offer, on brand</h3>
+        <p>One type family, one palette, one clear call to action. Your followers recognise it before they read it.</p>
+      </div>
+      <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Compare before and after">
+    </div>
+    <p class="hint">The same craft behind my social design work: the Linea Nova social set, the Sentra campaign, and the Travel 88 templates.</p>
+  </section>
+
+  <section>
+    <p class="num">05 &middot; How we would work</p>
+    <h2>From brief to a feed that runs itself</h2>
+    <p class="sub">Tap a step to open it.</p>
+    <div class="card steps" id="steps">
+      <div class="step open"><div class="dot">1</div><div><h3>Three graphics free</h3><p>I design three graphics from your next posts and send them before you commit. You judge the style on your own feed, not on a promise.</p></div></div>
+      <div class="step"><div class="dot">2</div><div><h3>The system, agreed</h3><p>One palette, one type family, one set of templates for your four post types, so every week looks planned even when it is not.</p></div></div>
+      <div class="step"><div class="dot">3</div><div><h3>Weekly batches</h3><p>Each week I deliver the graphics for the week ahead, as editable Adobe source files, ready to publish on your schedule.</p></div></div>
+      <div class="step"><div class="dot">4</div><div><h3>One review round</h3><p>You check the batch, we fix what jars, and the final files ship with the source files so your team can reuse any of it.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">Where I stand</p>
+    <h2>Honest, before we start</h2>
+    <div class="stand">
+      <ul>
+        <li>I have not designed for your brand before. What I have done is social design systems for brands like Linea Nova and Sentra, and the brief here is a design system first, which is my ground.</li>
+        <li>I work remotely from Lagos, Nigeria, and I work in your hours for reviews. The graphics are built in Adobe tools and delivered as editable source files, as your brief asks.</li>
+        <li>I will not dress a guess up as experience. That is why the first three graphics are free: if the style is wrong for your feed, you find out before you pay for it.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="role">
+      <p class="num">The role, as posted</p>
+      <p class="big">US$250 to $500 &middot; Freelance &middot; Remote</p>
+      <p>Social media management and Adobe graphic creation, with ongoing social content and editable source files.</p>
+      <ul>
+        <li>&#10003; My rate: inside your posted range, agreed on the weekly rhythm</li>
+        <li>&#10003; First three graphics free, delivered within 3 days of the brief</li>
+        <li>&#10003; Weekly batches after that, with editable Adobe source files included</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="closing">
+    <p class="num">One last line</p>
+    <h2>A feed people recognise is a feed people return to.</h2>
+    <p>Reply on Behance and I will send the first three graphics, free, so you can see them on your own feed.</p>
+  </div>
+
+  <footer>
+    Cornelius Chiemika &middot; Social Media Branding and AI Video Creator<br>
+    Lagos, Nigeria &middot; working remotely<br>
+    <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a> &middot; <a href="https://chryscorneldesign.site">chryscorneldesign.site</a><br>
+    Prepared 2 December 2026 for Akhil Imark
+  </footer>
+
+</div>
+<script>
+var tabs=[
+ {h:"Announcement",d:"The post that opens the week. One message, one image, and a headline big enough to read at thumb size. Announcements set expectations, so they use your strongest colour and your calmest layout.",s:"Format: square and story versions, same design, same day."},
+ {h:"Offer",d:"The post that sells. One price, one deadline, one call to action. Offers fail when they try to say everything, so this template says one thing and says it clearly.",s:"Format: square, with the price and deadline in the same place every time."},
+ {h:"Story",d:"The post that keeps you in the feed between posts. Polls, questions, and quick updates, all in the same visual language, so a story never looks like an afterthought.",s:"Format: vertical 9:16, built from the same templates as the feed."},
+ {h:"Reel cover",d:"The post that protects the grid. A reel cover is a thumbnail with a job to do: it must match the feed and still earn the tap. Same palette, same type, one frame that promises the video.",s:"Format: 1080 by 1350 cover, drawn from a frame of the reel itself."}
+];
+var tabBody=document.getElementById('tabBody');
+function showTab(i){
+  document.querySelectorAll('#tabs button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  tabBody.innerHTML='<h3>'+tabs[i].h+'</h3><p>'+tabs[i].d+'</p><p class="spec">'+tabs[i].s+'</p>';
+}
+document.querySelectorAll('#tabs button').forEach(function(b){b.addEventListener('click',function(){showTab(+b.dataset.t)})});
+showTab(0);
+
+document.querySelectorAll('.day').forEach(function(d){d.addEventListener('click',function(){
+  document.querySelectorAll('.day').forEach(function(x){x.classList.remove('open')});
+  d.classList.add('open');
+})});
+
+var mock=document.getElementById('mock');
+document.querySelectorAll('#swatches button').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('#swatches button').forEach(function(x){x.classList.remove('active')});
+  b.classList.add('active');
+  mock.className='mock '+b.dataset.s;
+})});
+
+var range=document.getElementById('baRange'), after=document.getElementById('afterSide');
+range.addEventListener('input',function(){after.style.clipPath='inset(0 0 0 '+range.value+'%)'});
+
+document.querySelectorAll('.step').forEach(function(s){s.addEventListener('click',function(){
+  document.querySelectorAll('.step').forEach(function(x){x.classList.remove('open')});
+  s.classList.add('open');
+})});
+</script>
+</body>
+</html>
