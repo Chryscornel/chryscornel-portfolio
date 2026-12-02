@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The door stays shut. The poster opens it. Cornelius Chiemika for Hang Six Films</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--deep:#0d0d0d;--ink:#1a1a1a;--door:#2e3a33;--amber:#e8a94e;--gold:#c8a96b;--red:#c1272d;--cream:#f7f3ea;--muted:#5d6b6a;--card:#ffffff;--line:#e3ddd0}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+  a{color:#8a6d2b}
+  header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .logo-chip{background:#000;border-radius:8px;padding:4px 8px;display:flex;align-items:center}
+  .logo-chip img{height:30px;display:block}
+  .brand-name{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-weight:800;font-size:15px;letter-spacing:.12em;color:#111}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;color:var(--ink);text-decoration:none;padding:7px 10px;border-radius:999px}
+  nav a.active{background:var(--deep);color:#fff}
+  .approve-pill{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;background:var(--deep);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{background:radial-gradient(ellipse 90% 60% at 85% 0%,rgba(232,169,78,.28),transparent 55%),linear-gradient(180deg,#0d0d0d,#1c1f1a 60%,#101210);color:#f5efe6;padding:52px 20px 0;text-align:center;overflow:hidden}
+  .eyebrow{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--amber)}
+  .hero h1{font-size:44px;line-height:1.1;margin:16px auto 14px;max-width:760px}
+  .hero h1 em{color:var(--amber);font-style:normal}
+  .hero .lede{font-size:18px;color:#d8d5c9;max-width:680px;margin:0 auto}
+  .hero .lede strong{color:#fff}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+  .facts span{font-family:system-ui,sans-serif;font-size:13px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px}
+  .gold-btn{display:inline-block;font-family:system-ui,sans-serif;font-weight:700;background:var(--amber);color:#141414;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+  .hero-img{max-width:980px;margin:0 auto}
+  .hero-img figcaption{font-family:system-ui,sans-serif;font-size:12px;color:#b9bdb2;padding:14px 0 22px}
+  .poster-sketch{max-width:520px;margin:0 auto;background:linear-gradient(160deg,#20261f,#0d0d0d 70%);border:1px solid #3a3f38;border-radius:10px;padding:26px 22px 18px;text-align:center;position:relative;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+  .poster-sketch:before{content:"";position:absolute;top:0;right:0;width:65%;height:45%;background:radial-gradient(ellipse at top right,rgba(232,169,78,.35),transparent 70%);pointer-events:none}
+  .poster-sketch .tagline{font-family:system-ui,sans-serif;font-size:11px;letter-spacing:.28em;color:#e8e6da;text-transform:uppercase}
+  .poster-sketch .title{font-size:52px;line-height:.95;color:#f2ede0;margin:14px 0 6px;letter-spacing:.02em;transform:rotate(-1.2deg)}
+  .poster-sketch .title small{display:block;font-size:36px}
+  .poster-sketch .sign{display:inline-block;background:#fff;color:#111;border:2px solid var(--red);border-radius:3px;font-family:system-ui,sans-serif;font-size:10px;font-weight:700;line-height:1.5;padding:6px 10px;margin:14px 0 10px;text-align:left}
+  .poster-sketch .sign b{display:block;background:var(--red);color:#fff;margin:-6px -10px 4px;padding:2px 10px}
+  .poster-sketch .mat{background:#8a6f4d;border-radius:4px;color:#141414;font-family:system-ui,sans-serif;font-weight:800;letter-spacing:.2em;font-size:13px;padding:10px;margin:8px auto 4px;max-width:340px}
+  .poster-sketch .shoes{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+  .poster-sketch .shoes span{font-family:system-ui,sans-serif;font-size:10px;font-weight:700;border-radius:999px;padding:5px 9px;color:#fff}
+  .sh1{background:linear-gradient(90deg,#e2556b,#f2c14e,#4ea88a)} .sh2{background:#222} .sh3{background:#5b7a8c} .sh4{background:#c1272d} .sh5{background:#7a7a7a} .sh6{background:#e8b7c4;color:#5a2a35!important}
+  .poster-sketch .coming{font-family:system-ui,sans-serif;font-size:11px;letter-spacing:.3em;color:#e8e6da;margin-top:12px;text-transform:uppercase}
+  .wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+  .letter{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+  .letter p{font-size:17px}
+  .letter .sign{font-style:italic;margin-top:10px}
+  section{margin-top:52px}
+  .num{font-size:52px;line-height:1;color:#d8cfb8;font-weight:700}
+  .sec-label{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.2em;color:#8a6d2b;text-transform:uppercase}
+  h2{font-size:28px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  button{font-family:system-ui,sans-serif;cursor:pointer}
+  .tabs{display:flex;gap:8px;margin-bottom:14px;overflow-x:auto}
+  .tabs button{flex:0 0 auto;background:#f2efe6;color:var(--ink);border:1px solid #d9c8a8;border-radius:10px;padding:10px 12px;font-size:14px}
+  .tabs button.active{background:var(--deep);border-color:var(--deep);color:#fff}
+  .tab-body h3{font-size:19px;margin-bottom:6px}
+  .tab-body p{font-size:15px}
+  .tab-body .spec{font-family:system-ui,sans-serif;font-size:13px;color:#8a6d2b;letter-spacing:.1em;text-transform:uppercase;margin-top:8px}
+  .scalebox{text-align:center;padding:18px 0 6px}
+  .scalebox .bigmark{font-size:64px;line-height:1;color:var(--deep);letter-spacing:.02em;transition:font-size .15s;transform:rotate(-1.2deg)}
+  .scalebox p{font-size:14px;color:var(--muted);margin-top:10px}
+  input[type=range]{width:100%;accent-color:#8a6d2b}
+  .swatches{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+  .swatches button{flex:1;min-width:110px;border-radius:12px;padding:14px 6px;font-size:14px;border:2px solid transparent;font-weight:700}
+  .swatches button.active{border-color:var(--ink)}
+  .sw-black{background:#141414;color:#fff}
+  .sw-amber{background:#e8a94e;color:#141414}
+  .sw-door{background:#2e3a33;color:#fff}
+  .sw-red{background:#c1272d;color:#fff}
+  .mock{border-radius:14px;padding:26px 22px;text-align:center;transition:background .3s}
+  .mock.black{background:linear-gradient(160deg,#222,#0d0d0d);border:3px solid #e8a94e}
+  .mock.amber{background:linear-gradient(160deg,#f2c14e,#e8a94e);border:3px solid #141414}
+  .mock.door{background:linear-gradient(160deg,#3d4a40,#2e3a33);border:3px solid #e8a94e}
+  .mock.red{background:linear-gradient(160deg,#a11f24,#c1272d);border:3px solid #141414}
+  .mock h3{font-size:26px;margin:8px 0 4px;letter-spacing:.06em}
+  .mock p{font-size:15px}
+  .mock.black h3,.mock.black p{color:#f5efe6}
+  .mock.amber h3,.mock.amber p{color:#141414}
+  .mock.door h3,.mock.door p{color:#f5efe6}
+  .mock.red h3,.mock.red p{color:#fff}
+  .fmt-btns{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+  .fmt-btns button{background:#f2efe6;color:var(--ink);border:1px solid #d9c8a8;border-radius:999px;padding:9px 13px;font-size:13px}
+  .fmt-btns button.active{background:var(--deep);border-color:var(--deep);color:#fff}
+  .fmt-stage{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+  .fmt-frame{background:linear-gradient(160deg,#20261f,#0d0d0d);border:2px solid #8a6d2b;border-radius:6px;color:#f5efe6;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10px;margin:0 auto;transition:width .25s,height .25s}
+  .fmt-frame .ft{font-size:15px;font-weight:700;letter-spacing:.06em;line-height:1.1}
+  .fmt-frame .fs{font-family:system-ui,sans-serif;font-size:10px;letter-spacing:.2em;color:var(--amber);margin-top:4px;text-transform:uppercase}
+  .fmt-info{flex:1;min-width:220px}
+  .fmt-info h3{font-size:19px;margin-bottom:6px}
+  .fmt-info p{font-size:15px;color:var(--muted)}
+  .steps{display:flex;flex-direction:column}
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+  .step:last-child{border-bottom:0}
+  .step .dot{flex:0 0 34px;height:34px;border-radius:50%;background:var(--amber);color:#141414;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
+  .step h3{font-size:17px}
+  .step p{font-size:14px;color:var(--muted);display:none}
+  .step.open p{display:block}
+  .check{list-style:none}
+  .check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .check li:last-child{border-bottom:0}
+  .check input{margin-top:4px;accent-color:#8a6d2b;width:18px;height:18px}
+  .counter{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;color:#8a6d2b}
+  .acc{border-top:1px solid var(--line)}
+  .acc-item{border-bottom:1px solid var(--line)}
+  .acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;font-family:Georgia,serif;color:var(--ink);display:flex;justify-content:space-between;gap:12px}
+  .acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+  .acc-item.open .ans{display:block}
+  .stand{background:#fff;border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:14px;padding:20px}
+  .stand li{font-size:15px;margin:8px 0 8px 18px}
+  .role{background:linear-gradient(135deg,#141414,#0d0d0d);border:1px solid var(--amber);border-radius:14px;padding:22px;color:#f5efe6}
+  .role .big{font-size:26px;font-weight:700}
+  .role p{font-size:15px;color:#e8e6da}
+  .role ul{list-style:none;margin-top:10px}
+  .role li{font-size:15px;padding:5px 0}
+  .approval{background:var(--deep);color:#f5efe6;border-radius:16px;padding:24px;margin-top:52px}
+  .approval h2{color:#fff}
+  .approval p{font-size:15px;color:#d8d5c9}
+  .choice-group{margin:16px 0}
+  .choice-group p{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);margin-bottom:8px}
+  .choice-group button{background:rgba(255,255,255,.12);color:#f5efe6;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+  .choice-group button.active{background:var(--amber);color:#141414;border-color:var(--amber)}
+  .reply-box{background:#fff;color:var(--ink);border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+  .approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+  .approval .actions button,.approval .actions a{font-family:system-ui,sans-serif;font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+  .copy-btn{background:var(--amber);color:#141414;border:0}
+  .wa-btn{background:transparent;color:#f5efe6;border:1px solid #f5efe6}
+  .closing{margin-top:52px;text-align:center}
+  .closing h2{font-size:30px}
+  .closing p{color:var(--muted)}
+  footer{margin-top:40px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+  footer .foot-logo{display:inline-block;background:#000;border-radius:8px;padding:6px 10px}
+  footer .foot-logo img{height:34px;display:block}
+  @media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}.poster-sketch .title{font-size:40px}.poster-sketch .title small{font-size:28px}.brand-name{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top"><span class="logo-chip"><img src="https://images.squarespace-cdn.com/content/v1/6a0cfbff8169f61b482e701b/63074588-465e-4795-978a-211d82c0be0b/Hang+6+Logo+.jpg?format=1500w" alt="Hang 6 Films logo"></span><span class="brand-name">HANG SIX FILMS</span></a>
+  <nav id="mainNav">
+    <a href="#composition">Composition</a>
+    <a href="#title">Title</a>
+    <a href="#colour">Colour</a>
+    <a href="#formats">Formats</a>
+    <a href="#need">What I need</a>
+  </nav>
+  <a class="approve-pill" href="#approve">Approve</a>
+</header>
+
+<div class="hero" id="top">
+  <p class="eyebrow">A plan for Hang Six Films</p>
+  <h1>The door stays shut. <em>The poster opens it.</em></h1>
+  <p class="lede">Stockholm Squad is a dark comedy about six kidnapped strangers who build a life in the basement they are locked in. Your mock-up already tells that whole story in one image, and my job is to make it sharper, more theatrical, and ready for every screen and wall it will meet. <strong>Same composition. A finish worthy of a theatrical one-sheet.</strong></p>
+  <div class="facts"><span>Official poster for Stockholm Squad</span><span>7 formats, print to Stories</span><span>First concept free</span></div>
+  <a class="gold-btn" href="#composition">Read the plan</a>
+  <figure class="hero-img">
+    <div class="poster-sketch">
+      <p class="tagline">We all feel a bit<br>trapped sometimes.</p>
+      <p class="title">STOCKHOLM<br><small>SQUAD</small></p>
+      <div class="sign"><b>All kidnap victims</b>Must remove shoes<br>before entering<br>the basement</div>
+      <div class="mat">WELCOME &#9786;</div>
+      <div class="shoes"><span class="sh1">Tie-dye clogs</span><span class="sh2">Black boots</span><span class="sh3">Grey slip-ons</span><span class="sh4">Red heels</span><span class="sh5">Trainers</span><span class="sh6">Mary Janes</span></div>
+      <p class="coming">Coming soon.</p>
+    </div>
+    <figcaption>A sketch of your mock-up composition, not the finished poster. The door, the keys at the left edge, the red sign, the six pairs of shoes on the WELCOME mat, and the warm light from the top right, all stay exactly where you put them.</figcaption>
+  </figure>
+</div>
+
+<div class="wrap">
+  <div class="letter">
+    <p><strong>Dear Alec,</strong></p>
+    <p>I read your brief for Stockholm Squad, and I watched the story behind it: six strangers, one basement, and a comedy about hope in the last place anyone would look for it. A poster for this film should feel like the basement door itself, heavy, a little funny, and impossible to walk past without wondering what is behind it.</p>
+    <p class="sign">Cornelius</p>
+  </div>
+
+  <section id="composition">
+    <p class="num">01</p>
+    <p class="sec-label">Your composition, kept</p>
+    <h2>Four anchors that already work</h2>
+    <p class="sub">Tap an anchor. Each one is a part of your mock-up that does real storytelling work, and each one stays in the finished poster.</p>
+    <div class="card">
+      <div class="tabs" id="tabs">
+        <button class="active" data-t="0">The door</button>
+        <button data-t="1">The six shoes</button>
+        <button data-t="2">The red sign</button>
+        <button data-t="3">The amber light</button>
+      </div>
+      <div class="tab-body" id="tabBody"></div>
+    </div>
+  </section>
+
+  <section id="title">
+    <p class="num">02</p>
+    <p class="sec-label">The title, and how it reads</p>
+    <h2>Hand painted, not ransom note</h2>
+    <p class="sub">Drag the slider. The title must read from across a cinema lobby and still feel hand made at phone size. Your film site uses a ransom note style, but the mock-up title is hand painted chalk on the door, and that is the one that belongs on the poster.</p>
+    <div class="card">
+      <div class="scalebox">
+        <div class="bigmark" id="bigMark">STOCKHOLM<br>SQUAD</div>
+        <p id="scaleLabel">Lobby size, 64px. Try it smaller.</p>
+      </div>
+      <input type="range" min="18" max="84" value="64" id="scaleRange" aria-label="Change title size">
+      <p style="font-size:15px;color:var(--muted);margin-top:12px">The tagline stays small and letter spaced above the title, exactly as in your mock-up: WE ALL FEEL A BIT TRAPPED SOMETIMES. The billing block sits small at the bottom, once you share the real credits.</p>
+    </div>
+  </section>
+
+  <section id="colour">
+    <p class="num">03</p>
+    <p class="sec-label">Colour, from your mock-up</p>
+    <h2>Dark basement, one warm light</h2>
+    <p class="sub">Tap a colour. The poster lives in shadow, and the amber light is what makes it feel warm instead of only dark.</p>
+    <div class="card">
+      <div class="swatches" id="swatches">
+        <button class="sw-black active" data-s="black">Basement Black</button>
+        <button class="sw-amber" data-s="amber">Amber Light</button>
+        <button class="sw-door" data-s="door">Door Green</button>
+        <button class="sw-red" data-s="red">Sign Red</button>
+      </div>
+      <div class="mock black" id="mock">
+        <h3>STOCKHOLM SQUAD</h3>
+        <p>Dark comedy. Six strangers. One basement.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="formats">
+    <p class="num">04</p>
+    <p class="sec-label">One poster, seven formats</p>
+    <h2>Every size your brief asks for</h2>
+    <p class="sub">Tap a format. The composition is rebuilt for each shape, so the door, the title and the shoes never get cropped by accident.</p>
+    <div class="card">
+      <div class="fmt-btns" id="fmtBtns">
+        <button class="active" data-f="0">Theatrical one-sheet</button>
+        <button data-f="1">Standard poster</button>
+        <button data-f="2">Digital poster</button>
+        <button data-f="3">Instagram portrait</button>
+        <button data-f="4">Instagram square</button>
+        <button data-f="5">Instagram Stories</button>
+        <button data-f="6">Landscape key art</button>
+      </div>
+      <div class="fmt-stage">
+        <div class="fmt-frame" id="fmtFrame" style="width:150px;height:222px"><span class="ft">STOCKHOLM<br>SQUAD</span><span class="fs">Coming soon.</span></div>
+        <div class="fmt-info" id="fmtInfo"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <p class="num">05</p>
+    <p class="sec-label">How we would work</p>
+    <h2>From mock-up to a finished poster</h2>
+    <p class="sub">Tap a step to open it.</p>
+    <div class="card steps" id="steps">
+      <div class="step open"><div class="dot">1</div><div><h3>First concept free</h3><p>I design the first poster concept from your mock-up and send it before you commit. You judge it on your film, not on a promise.</p></div></div>
+      <div class="step"><div class="dot">2</div><div><h3>Two routes, one choice</h3><p>You see the faithful route, close to the mock-up, and a bolder route, same composition with a stronger illustrated finish, side by side.</p></div></div>
+      <div class="step"><div class="dot">3</div><div><h3>Refinement, with the cast in mind</h3><p>We refine the chosen route through two review rounds, keeping the title, the sign and the shoes exactly where they tell the story best.</p></div></div>
+      <div class="step"><div class="dot">4</div><div><h3>All seven formats, delivered</h3><p>The finished poster ships in every size in your brief, print ready where it needs to be, plus the landscape key art for streaming and press.</p></div></div>
+    </div>
+  </section>
+
+  <section id="need">
+    <p class="num">06</p>
+    <p class="sec-label">What I need from you</p>
+    <h2>Five things, then we start</h2>
+    <p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+    <div class="card">
+      <ul class="check" id="checklist">
+        <li><input type="checkbox"><span>Approve the plan on this page</span></li>
+        <li><input type="checkbox"><span>Share the mock-up file at full resolution, so the composition stays exact</span></li>
+        <li><input type="checkbox"><span>Share the real billing block credits for the bottom of the poster</span></li>
+        <li><input type="checkbox"><span>Confirm whether the six shoes map to the six cast members, or stay anonymous</span></li>
+        <li><input type="checkbox"><span>Confirm the release window, so COMING SOON can become a date when you are ready</span></li>
+      </ul>
+      <div class="acc">
+        <div class="acc-item"><button type="button">What files do I receive at the end? <span>+</span></button><p class="ans">The finished poster in all seven formats in your brief: the theatrical one-sheet, the standard poster, the digital poster, the three Instagram sizes, and the landscape key art, plus the layered source file.</p></div>
+        <div class="acc-item"><button type="button">What if the first concept is wrong? <span>+</span></button><p class="ans">That is why the first concept is free. If it is wrong for the film, you find out before you pay for it, and we try the other route.</p></div>
+        <div class="acc-item"><button type="button">How long does the poster take? <span>+</span></button><p class="ans">The first concept arrives within 3 days of the mock-up file. The full set follows after the route is chosen, with two review rounds built in.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">07</p>
+    <p class="sec-label">Where I stand</p>
+    <h2>Honest, before we start</h2>
+    <div class="stand">
+      <ul>
+        <li>I have not designed a feature film poster before. What I have done is poster and identity work that has to read at a glance, including the FUTO talent show identity, Broadmoor Travel, and the DB Flyers series, and a poster that tells its story in one image is my ground.</li>
+        <li>Your brief says the composition should match the mock-up, but not necessarily the art style, so I will keep your composition exact and bring my own finish to it. The first concept is free, so you can judge the finish on your film before you commit.</li>
+        <li>The billing block in the mock-up is small placeholder text that cannot be read, so I will not invent credits. I need the real names and billing order from you before the final files.</li>
+        <li>I work remotely from Lagos, Nigeria, and I work in your hours for reviews. The poster is designed in Adobe tools and delivered with editable source files.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="role">
+      <p class="sec-label" style="color:#e8a94e">The role, as posted</p>
+      <p class="big">US$500 to $1,000, Freelance, Remote</p>
+      <p>Graphic Designer and Illustrator for a movie poster, Hang Six Films, for the film Stockholm Squad. Creative fields: poster design, AI assisted.</p>
+      <ul>
+        <li>&#10003; My rate: inside your posted range, agreed on the chosen route</li>
+        <li>&#10003; First poster concept free, delivered within 3 days of the mock-up file</li>
+        <li>&#10003; All seven formats in your brief, print ready and social ready</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="approval" id="approve">
+    <p class="sec-label">Ready when you are</p>
+    <h2>Approve the plan, and I will start</h2>
+    <p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+    <div class="choice-group" data-key="route">
+      <p>The route</p>
+      <button class="active" data-v="the faithful route, close to the mock-up">Faithful to the mock-up</button>
+      <button data-v="the bolder illustrated route">Bolder illustrated finish</button>
+    </div>
+    <div class="choice-group" data-key="start">
+      <p>When we start</p>
+      <button class="active" data-v="with the first concept, free">With the first concept, free</button>
+      <button data-v="with both routes">With both routes</button>
+    </div>
+    <div class="choice-group" data-key="call">
+      <p>A short call</p>
+      <button class="active" data-v="this week">This week</button>
+      <button data-v="next week">Next week</button>
+    </div>
+    <div class="reply-box" id="replyBox"></div>
+    <div class="actions">
+      <button class="copy-btn" id="copyBtn" type="button">Copy my reply</button>
+      <a class="wa-btn" href="https://www.behance.net/joblist/freelance/577939/Graphic-Designer-for-a-Movie-Poster">Reply on Behance</a>
+    </div>
+  </div>
+
+  <div class="closing">
+    <p class="sec-label">One last line</p>
+    <h2>Six strangers found a way in. Your poster should make everyone else want to knock.</h2>
+    <p>Reply on Behance and I will send the first concept, free, so you can see it on your film before you commit.</p>
+  </div>
+
+  <footer>
+    <p>Nothing gets made until you approve. Thank you, Alec.</p>
+    <p><span class="foot-logo"><img src="https://images.squarespace-cdn.com/content/v1/6a0cfbff8169f61b482e701b/63074588-465e-4795-978a-211d82c0be0b/Hang+6+Logo+.jpg?format=1500w" alt="Hang 6 Films logo"></span></p>
+    <p>Prepared for Hang Six Films by Cornelius Chiemika, CCD Concept<br>
+    <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a> &middot; <a href="https://chryscorneldesign.site">chryscorneldesign.site</a><br>
+    Prepared 2 December 2026. Lagos, Nigeria, working remotely.</p>
+  </footer>
+</div>
+
+<script>
+var tabs=[
+ {h:"The door",d:"A weathered grey green metal door fills the frame, with the tagline above the title and the title painted on it in chalk. The door is the poster. Everything else is a detail on it, so I will rebuild it clean, with the scuffs and the handle kept, and the title given room to breathe.",s:"Stays: the door as the whole field, the tagline, the hand painted title."},
+ {h:"The six shoes",d:"Six pairs of shoes on the WELCOME mat stand in for six people we never see: tie-dye clogs, black boots, grey slip-ons with a white cross, red heels, trainers, and small pink Mary Janes. Each pair is a character, and the joke lands because the shoes are so different. I will draw each pair cleanly, at the same scale, so the set reads as six strangers at a glance.",s:"Stays: all six pairs, two rows of three, toe forward on the mat."},
+ {h:"The red sign",d:"ALL KIDNAP VICTIMS MUST REMOVE SHOES BEFORE ENTERING THE BASEMENT. It is the funniest line on the poster, and the red and white sign is the only hard colour besides the shoes. I will keep the wording exactly as written, including KIDNAP, and keep it small, at mid right, so it rewards a second look instead of shouting.",s:"Stays: the sign, the wording, the place on the wall."},
+ {h:"The amber light",d:"One warm shaft of light falls from the top right across an otherwise dark, wet concrete basement. It is what makes the poster feel warm instead of only dark, and it matches the hope at the centre of the film. I will grade the light the same way, warm amber against deep shadow, on every format.",s:"Stays: warm light from the top right, deep shadow everywhere else."}
+];
+var tabBody=document.getElementById('tabBody');
+function showTab(i){
+  document.querySelectorAll('#tabs button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  tabBody.innerHTML='<h3>'+tabs[i].h+'</h3><p>'+tabs[i].d+'</p><p class="spec">'+tabs[i].s+'</p>';
+}
+document.querySelectorAll('#tabs button').forEach(function(b){b.addEventListener('click',function(){showTab(+b.dataset.t)})});
+showTab(0);
+var scaleRange=document.getElementById('scaleRange'), bigMark=document.getElementById('bigMark'), scaleLabel=document.getElementById('scaleLabel');
+if(scaleRange){scaleRange.addEventListener('input',function(){
+  var v=+scaleRange.value;
+  bigMark.style.fontSize=v+'px';
+  scaleLabel.textContent = v>=60 ? 'Lobby size, '+v+'px. Try it smaller.' : (v>=34 ? 'Poster size, '+v+'px. Still clear.' : 'Phone size, '+v+'px. Still readable.');
+});}
+var mock=document.getElementById('mock');
+var mockCopy={
+ black:{h:"STOCKHOLM SQUAD",p:"Dark comedy. Six strangers. One basement."},
+ amber:{h:"STOCKHOLM SQUAD",p:"The warm light becomes the whole poster."},
+ door:{h:"STOCKHOLM SQUAD",p:"The door green, deep and weathered."},
+ red:{h:"STOCKHOLM SQUAD",p:"The sign red, used sparingly, never as a background."}
+};
+document.querySelectorAll('#swatches button').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('#swatches button').forEach(function(x){x.classList.remove('active')});
+  b.classList.add('active');
+  mock.className='mock '+b.dataset.s;
+  mock.innerHTML='<h3>'+mockCopy[b.dataset.s].h+'</h3><p>'+mockCopy[b.dataset.s].p+'</p>';
+})});
+var fmts=[
+ {n:"Theatrical one-sheet",s:"27 by 40 in",w:150,h:222,d:"The cinema lobby poster. The full composition at its largest, with the billing block legible and the title painted big on the door."},
+ {n:"Standard poster",s:"24 by 36 in",w:148,h:222,d:"The retail and festival poster. Same composition, slightly tighter, built for print shops and merch tables."},
+ {n:"Digital poster",s:"2000 by 3000 px",w:148,h:222,d:"The online one-sheet. Full resolution for press kits, the film site, and festival listings."},
+ {n:"Instagram portrait",s:"1080 by 1350 px",w:178,h:222,d:"The feed poster. The door and the shoes stay in frame, the title stays whole, and the sign keeps its place."},
+ {n:"Instagram square",s:"1080 by 1080 px",w:200,h:200,d:"The square crop. The composition is rebuilt around the door and the title, with the shoes kept as a single row."},
+ {n:"Instagram Stories",s:"1080 by 1920 px",w:125,h:222,d:"The tall crop. The door runs full height, the title sits high, and the mat and shoes anchor the bottom."},
+ {n:"Landscape key art",s:"3840 by 2160 px",w:222,h:125,d:"The wide key art for streaming, press and the film site. The door moves right, the title holds centre, and the shoes lead the eye across."}
+];
+var fmtFrame=document.getElementById('fmtFrame'), fmtInfo=document.getElementById('fmtInfo');
+function showFmt(i){
+  document.querySelectorAll('#fmtBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  fmtFrame.style.width=fmts[i].w+'px'; fmtFrame.style.height=fmts[i].h+'px';
+  fmtInfo.innerHTML='<h3>'+fmts[i].n+'</h3><p>'+fmts[i].s+'. '+fmts[i].d+'</p>';
+}
+document.querySelectorAll('#fmtBtns button').forEach(function(b){b.addEventListener('click',function(){showFmt(+b.dataset.f)})});
+showFmt(0);
+document.querySelectorAll('.step').forEach(function(s){s.addEventListener('click',function(){
+  document.querySelectorAll('.step').forEach(function(x){x.classList.remove('open')});
+  s.classList.add('open');
+})});
+document.querySelectorAll('.acc-item button').forEach(function(b){b.addEventListener('click',function(){b.parentElement.classList.toggle('open')})});
+var boxes=document.querySelectorAll('#checklist input'), counter=document.getElementById('counter');
+function updateCounter(){var n=0;boxes.forEach(function(c){if(c.checked)n++});counter.textContent=n+' of 5 ready'}
+boxes.forEach(function(c){c.addEventListener('change',updateCounter)});
+var choices={route:'the faithful route, close to the mock-up',start:'with the first concept, free',call:'this week'};
+function renderReply(){
+  document.getElementById('replyBox').textContent='Hi Cornelius, I like '+choices.route+'. Please start '+choices.start+'. A short call '+choices.call+' works to walk through the plan. Alec';
+}
+document.querySelectorAll('.choice-group button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var g=b.parentElement; g.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active'); choices[g.dataset.key]=b.dataset.v; renderReply();
+  });
+});
+renderReply();
+document.getElementById('copyBtn').addEventListener('click',function(){
+  var t=document.getElementById('replyBox').textContent;
+  if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){document.getElementById('copyBtn').textContent='Copied'});}
+});
+var navLinks=document.querySelectorAll('#mainNav a'), sections=['composition','title','colour','formats','need'];
+window.addEventListener('scroll',function(){
+  var pos=window.scrollY+140, current=sections[0];
+  sections.forEach(function(id){var el=document.getElementById(id); if(el && el.offsetTop<=pos) current=id;});
+  navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+current)});
+},{passive:true});
+</script>
+</body>
+</html>
