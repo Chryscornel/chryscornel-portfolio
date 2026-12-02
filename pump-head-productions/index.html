@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The show starts before the first bet — Cornelius Chiemika for Pump Head Productions</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#1d120b;color:#fdf3dc;font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+  .wrap{max-width:720px;margin:0 auto;padding:28px 20px 64px}
+  .eyebrow{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#f2b705}
+  h1{font-size:38px;line-height:1.12;margin:14px 0 14px;font-weight:700}
+  h1 em{color:#ff7a1a;font-style:normal}
+  .lede{font-size:18px;color:#f3e3c2}
+  .lede strong{color:#fff}
+  .note{background:#2a1a10;border:1px solid #6b3f1d;border-left:4px solid #f2b705;border-radius:10px;padding:16px;margin:22px 0}
+  .note p{font-size:15px}
+  section{margin-top:44px}
+  .num{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.2em;color:#f2b705;text-transform:uppercase}
+  h2{font-size:26px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:#d9c39a;font-size:16px;margin-bottom:16px}
+  .card{background:#2a1a10;border:1px solid #6b3f1d;border-radius:14px;padding:18px}
+  button{font-family:system-ui,sans-serif;cursor:pointer}
+  .bets{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+  .bets button{background:#3a2413;color:#fdf3dc;border:1px solid #8a5a2b;border-radius:12px;padding:14px 10px;font-size:15px;text-align:left}
+  .bets button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#f2b705;margin-bottom:4px}
+  .bets button.active{background:#ff7a1a;border-color:#f2b705;color:#1d120b}
+  .bets button.active b{color:#1d120b}
+  .board{background:#160d06;border:1px solid #6b3f1d;border-radius:12px;padding:16px;font-family:system-ui,sans-serif}
+  .board .row{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px dashed #6b3f1d;font-size:15px}
+  .board .row:last-child{border-bottom:0}
+  .board .row .odds{color:#f2b705;font-weight:700}
+  .board .foot{font-size:13px;color:#d9c39a;margin-top:10px}
+  .frames{display:flex;gap:8px;margin-bottom:14px;overflow-x:auto}
+  .frames button{flex:0 0 auto;background:#3a2413;color:#fdf3dc;border:1px solid #8a5a2b;border-radius:10px;padding:10px 12px;font-size:14px}
+  .frames button.active{background:#ff7a1a;border-color:#f2b705;color:#1d120b}
+  .frame-body h3{font-size:19px;margin-bottom:6px}
+  .frame-body p{font-size:15px;color:#f3e3c2}
+  .frame-body .time{font-family:system-ui,sans-serif;font-size:13px;color:#f2b705;letter-spacing:.1em;text-transform:uppercase}
+  .swatches{display:flex;gap:10px;margin-bottom:14px}
+  .swatches button{flex:1;border-radius:12px;padding:14px 6px;font-size:14px;border:2px solid transparent;color:#1d120b;font-weight:700}
+  .swatches button.active{border-color:#fdf3dc}
+  .sw-harvest{background:linear-gradient(135deg,#f2b705,#ff7a1a)}
+  .sw-gold{background:linear-gradient(135deg,#e8c468,#b5651d);color:#fff}
+  .sw-avocado{background:linear-gradient(135deg,#8a9a3b,#4c6b2f);color:#fff}
+  .mock{border-radius:14px;padding:22px;text-align:center;transition:background .3s}
+  .mock.harvest{background:linear-gradient(135deg,#3a2413,#1d120b);border:3px solid #f2b705}
+  .mock.gold{background:linear-gradient(135deg,#4a3410,#1d120b);border:3px solid #e8c468}
+  .mock.avocado{background:linear-gradient(135deg,#2c3d1e,#141a0c);border:3px solid #8a9a3b}
+  .mock .star{font-size:44px;line-height:1}
+  .mock h3{font-size:26px;margin:8px 0 4px;letter-spacing:.04em}
+  .mock p{font-size:15px;color:#f3e3c2}
+  .mock .odds-big{font-family:system-ui,sans-serif;font-size:34px;font-weight:800;color:#f2b705;margin-top:10px}
+  .ba{position:relative;border-radius:14px;overflow:hidden;border:1px solid #6b3f1d;height:250px;background:#241708}
+  .ba .side{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:22px}
+  .ba .before{background:#2b1d10}
+  .ba .after{background:linear-gradient(135deg,#ff7a1a,#7a2d05 60%,#1d120b);clip-path:inset(0 0 0 50%)}
+  .ba h3{font-size:22px;margin-bottom:8px}
+  .ba p{font-size:15px;color:#f3e3c2;max-width:300px}
+  .ba .tag{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#f2b705;margin-bottom:8px}
+  .ba input{position:absolute;left:0;right:0;bottom:14px;width:92%;margin:0 4%;accent-color:#f2b705}
+  .ba .hint{text-align:center;font-family:system-ui,sans-serif;font-size:12px;color:#d9c39a;margin-top:10px}
+  .steps{display:flex;flex-direction:column;gap:0}
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid #6b3f1d;cursor:pointer}
+  .step:last-child{border-bottom:0}
+  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:#ff7a1a;color:#1d120b;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
+  .step h3{font-size:17px}
+  .step p{font-size:14px;color:#d9c39a;display:none}
+  .step.open p{display:block}
+  .stand{background:#2a1a10;border:1px solid #6b3f1d;border-radius:14px;padding:18px}
+  .stand li{font-size:15px;margin:8px 0 8px 18px}
+  .role{background:linear-gradient(135deg,#ff7a1a,#5c2203);border:1px solid #f2b705;border-radius:14px;padding:20px}
+  .role .big{font-size:26px;font-weight:700}
+  .role p{font-size:15px;color:#fdf3dc}
+  .role ul{list-style:none;margin-top:10px}
+  .role li{font-size:15px;padding:5px 0}
+  .closing{margin-top:48px;text-align:center}
+  .closing h2{font-size:30px}
+  .closing p{color:#d9c39a}
+  footer{margin-top:36px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:#b39a72;line-height:1.8}
+  footer a{color:#f2b705}
+  a{color:#f2b705}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="eyebrow">A plan for Pump Head Productions &middot; prepared by Cornelius Chiemika</p>
+  <h1>The show starts <em>before the first bet.</em></h1>
+  <p class="lede">Your film asks the audience at home to bet on what a stranger does next, while he has no idea the cameras are there. The graphics have to do two jobs at once: <strong>read clearly in a single glance, and feel like 1974</strong>, warm colour, chunky type, a studio that smiles while something darker hums underneath.</p>
+
+  <div class="note">
+    <p><strong>Hi Landon.</strong> I watched how Pump Head tells stories, from Autumn Serenade to Guys Only Want One Thing, and I read the brief for the game show film now in post production. This page is my plan for the betting screens and the show intro, built to feel like a real 1970s broadcast, not a filter on top of one.</p>
+  </div>
+
+  <section>
+    <p class="num">01 &middot; The betting screens</p>
+    <h2>Odds the audience can read in a glance</h2>
+    <p class="sub">Tap a bet. The board answers the way it would on air.</p>
+    <div class="card">
+      <div class="bets" id="bets">
+        <button class="active" data-b="0"><b>Bet 01</b>He makes coffee first</button>
+        <button data-b="1"><b>Bet 02</b>He checks the front door</button>
+        <button data-b="2"><b>Bet 03</b>He turns the TV on</button>
+        <button data-b="3"><b>Bet 04</b>He leaves the flat</button>
+      </div>
+      <div class="board" id="board"></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">02 &middot; The intro</p>
+    <h2>Twelve seconds that set the trap</h2>
+    <p class="sub">Tap a frame to walk the intro beat by beat.</p>
+    <div class="card">
+      <div class="frames" id="frames">
+        <button class="active" data-f="0">0:00</button>
+        <button data-f="1">0:03</button>
+        <button data-f="2">0:06</button>
+        <button data-f="3">0:09</button>
+        <button data-f="4">0:12</button>
+      </div>
+      <div class="frame-body" id="frameBody"></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">03 &middot; The look</p>
+    <h2>One show, three ways to dress it</h2>
+    <p class="sub">Tap a palette. The same screen, three different 1970s moods.</p>
+    <div class="card">
+      <div class="swatches" id="swatches">
+        <button class="sw-harvest active" data-s="harvest">Harvest</button>
+        <button class="sw-gold" data-s="gold">Studio Gold</button>
+        <button class="sw-avocado" data-s="avocado">Avocado</button>
+      </div>
+      <div class="mock harvest" id="mock">
+        <div class="star">&#10022;</div>
+        <h3>WILL HE STAY IN?</h3>
+        <p>Place your bet before the kettle boils.</p>
+        <div class="odds-big">3 TO 1</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">04 &middot; Plain type to show type</p>
+    <h2>The difference is not a filter</h2>
+    <p class="sub">Drag the slider. On the left, words on a screen. On the right, a show.</p>
+    <div class="ba" id="ba">
+      <div class="side before">
+        <p class="tag">Before &middot; plain type</p>
+        <h3>Bet now</h3>
+        <p>Readable, but it could belong to any film, any year.</p>
+      </div>
+      <div class="side after" id="afterSide">
+        <p class="tag">After &middot; the show package</p>
+        <h3>Bet now, 1974</h3>
+        <p>Chunky lettering, warm colour, a starburst, and a clock that keeps the tension moving.</p>
+      </div>
+      <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Compare before and after">
+    </div>
+    <p class="hint">The same craft I bring to event and brand identities: the FUTO talent show identity, the Linea Nova social set, and flyer work for D&rsquo;B Exchange.</p>
+  </section>
+
+  <section>
+    <p class="num">05 &middot; How we would work</p>
+    <h2>From brief to broadcast files</h2>
+    <p class="sub">Tap a step to open it.</p>
+    <div class="card steps" id="steps">
+      <div class="step open"><div class="dot">1</div><div><h3>First frame free</h3><p>I build one betting screen from your footage stills and send it before you commit. You judge the style on your own film, not on a promise.</p></div></div>
+      <div class="step"><div class="dot">2</div><div><h3>The system, agreed</h3><p>One palette, one type family, one set of rules for odds, names and clocks, so every screen matches the intro and the intro matches the film.</p></div></div>
+      <div class="step"><div class="dot">3</div><div><h3>Every screen, built</h3><p>Betting screens for each beat of the film, plus the full intro sequence, delivered as layered files your editor can drop straight into the cut.</p></div></div>
+      <div class="step"><div class="dot">4</div><div><h3>One review round</h3><p>You watch the package on your edit, we fix what jars, and the final files ship with a short guide so nothing gets lost in the grade.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">Where I stand</p>
+    <h2>Honest, before we start</h2>
+    <div class="stand">
+      <ul>
+        <li>I have not made game show graphics for a film before. What I have done is bold graphic identity work, event branding, social design and AI video, and the brief here is a graphic system first, which is my ground.</li>
+        <li>I work remotely from Lagos, Nigeria, and I work in your hours for reviews. The film is in post production, so I will build from stills and your edit notes, not from a set visit.</li>
+        <li>I will not dress a guess up as experience. That is why the first betting screen is free: if the style is wrong for your film, you find out before you pay for it.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="role">
+      <p class="num">The role, as posted</p>
+      <p class="big">$20 to $30 per hour &middot; Contract &middot; Remote, Anywhere</p>
+      <p>1970s game show graphics for the betting screens and the show intro, for a short film now in post production.</p>
+      <ul>
+        <li>&#10003; My rate: $25 per hour, inside your posted range</li>
+        <li>&#10003; First betting screen free, delivered within 3 days of the brief</li>
+        <li>&#10003; Full package in about a week, with one review round included</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="closing">
+    <p class="num">One last line</p>
+    <h2>The cameras are already rolling. Make the graphics worthy of the bet.</h2>
+    <p>Reply on Behance and I will send the first betting screen, free, so you can see it on your own footage.</p>
+  </div>
+
+  <footer>
+    Cornelius Chiemika &middot; Social Media Branding and AI Video Creator<br>
+    Lagos, Nigeria &middot; working remotely<br>
+    <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a> &middot; <a href="https://chryscorneldesign.site">chryscorneldesign.site</a><br>
+    Prepared 2 December 2026 for Pump Head Productions, New York
+  </footer>
+
+</div>
+<script>
+var bets=[
+ {rows:[["He makes coffee first","3 to 1"],["He checks the front door","5 to 1"],["He turns the TV on","2 to 1"],["He leaves the flat","8 to 1"]],foot:"Most of the audience backs coffee. The smart money waits for the door."},
+ {rows:[["He checks the front door","5 to 1"],["He makes coffee first","3 to 1"],["He turns the TV on","2 to 1"],["He leaves the flat","8 to 1"]],foot:"The door check pays five to one. Paranoia is a popular bet."},
+ {rows:[["He turns the TV on","2 to 1"],["He makes coffee first","3 to 1"],["He checks the front door","5 to 1"],["He leaves the flat","8 to 1"]],foot:"The favourite. Everyone expects him to reach for the remote."},
+ {rows:[["He leaves the flat","8 to 1"],["He makes coffee first","3 to 1"],["He checks the front door","5 to 1"],["He turns the TV on","2 to 1"]],foot:"Eight to one, and the room goes quiet if he reaches for his coat."}
+];
+var board=document.getElementById('board');
+function showBet(i){
+  document.querySelectorAll('#bets button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  var html='';
+  bets[i].rows.forEach(function(r){html+='<div class="row"><span>'+r[0]+'</span><span class="odds">'+r[1]+'</span></div>'});
+  html+='<p class="foot">'+bets[i].foot+'</p>';
+  board.innerHTML=html;
+}
+document.querySelectorAll('#bets button').forEach(function(b){b.addEventListener('click',function(){showBet(+b.dataset.b)})});
+showBet(0);
+
+var frames=[
+ {t:"0:00",h:"The studio wakes up",d:"A dark screen, a single warm light, then the starburst blooms. No faces yet, only the promise of a show."},
+ {t:"0:03",h:"The title lands",d:"The show name drops in chunky 1970s lettering, with a soft bounce that says variety hour, not warning sign."},
+ {t:"0:06",h:"The house, from above",d:"A slow push over the flat, the cameras hidden in plain sight. The audience knows what he does not."},
+ {t:"0:09",h:"The bets open",d:"The odds board slides in, bright and calm, like any game show. The menace is in what is being bet on."},
+ {t:"0:12",h:"Place your bets",d:"The clock starts. The audience has ten seconds to choose, and the film has them exactly where it wants them."}
+];
+var frameBody=document.getElementById('frameBody');
+function showFrame(i){
+  document.querySelectorAll('#frames button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  frameBody.innerHTML='<p class="time">'+frames[i].t+'</p><h3>'+frames[i].h+'</h3><p>'+frames[i].d+'</p>';
+}
+document.querySelectorAll('#frames button').forEach(function(b){b.addEventListener('click',function(){showFrame(+b.dataset.f)})});
+showFrame(0);
+
+var mock=document.getElementById('mock');
+document.querySelectorAll('#swatches button').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('#swatches button').forEach(function(x){x.classList.remove('active')});
+  b.classList.add('active');
+  mock.className='mock '+b.dataset.s;
+})});
+
+var range=document.getElementById('baRange'), after=document.getElementById('afterSide');
+range.addEventListener('input',function(){after.style.clipPath='inset(0 0 0 '+range.value+'%)'});
+
+document.querySelectorAll('.step').forEach(function(s){s.addEventListener('click',function(){
+  document.querySelectorAll('.step').forEach(function(x){x.classList.remove('open')});
+  s.classList.add('open');
+})});
+</script>
+</body>
+</html>
