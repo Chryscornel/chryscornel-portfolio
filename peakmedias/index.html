@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clean, compliant, premium — Cornelius Chiemika for Peak Medias</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#0d2118;color:#f4efe4;font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+  .wrap{max-width:720px;margin:0 auto;padding:28px 20px 64px}
+  .eyebrow{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#d4a94e}
+  h1{font-size:38px;line-height:1.12;margin:14px 0;font-weight:700}
+  h1 em{color:#8fce9b;font-style:normal}
+  .lede{font-size:18px;color:#e3dcc8}
+  .lede strong{color:#fff}
+  .note{background:#143325;border:1px solid #2e5c40;border-left:4px solid #d4a94e;border-radius:10px;padding:16px;margin:22px 0}
+  .note p{font-size:15px}
+  section{margin-top:44px}
+  .num{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.2em;color:#d4a94e;text-transform:uppercase}
+  h2{font-size:26px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:#c9c0a4;font-size:16px;margin-bottom:16px}
+  .card{background:#143325;border:1px solid #2e5c40;border-radius:14px;padding:18px}
+  button{font-family:system-ui,sans-serif;cursor:pointer}
+  .ads{display:grid;grid-template-columns:1fr;gap:10px;margin-bottom:14px}
+  .ads button{background:#1b4230;color:#f4efe4;border:1px solid #3a7a52;border-radius:12px;padding:16px;font-size:15px;text-align:left}
+  .ads button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#d4a94e;margin-bottom:4px}
+  .ads button.active{background:#d4a94e;border-color:#f4efe4;color:#0d2118}
+  .ads button.active b{color:#0d2118}
+  .verdict{background:#0a1a12;border:1px solid #2e5c40;border-radius:12px;padding:16px;font-family:system-ui,sans-serif}
+  .verdict h3{font-size:18px;margin-bottom:6px}
+  .verdict p{font-size:15px;color:#e3dcc8}
+  .verdict .score{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#8fce9b;margin-top:10px}
+  .tabs{display:flex;gap:8px;margin-bottom:14px;overflow-x:auto}
+  .tabs button{flex:0 0 auto;background:#1b4230;color:#f4efe4;border:1px solid #3a7a52;border-radius:10px;padding:10px 12px;font-size:14px}
+  .tabs button.active{background:#d4a94e;border-color:#f4efe4;color:#0d2118}
+  .tab-body h3{font-size:19px;margin-bottom:6px}
+  .tab-body p{font-size:15px;color:#e3dcc8}
+  .tab-body .time{font-family:system-ui,sans-serif;font-size:13px;color:#d4a94e;letter-spacing:.1em;text-transform:uppercase}
+  .ba{position:relative;border-radius:14px;overflow:hidden;border:1px solid #2e5c40;height:250px;background:#1b4230}
+  .ba .side{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:22px}
+  .ba .before{background:#33241a}
+  .ba .after{background:linear-gradient(135deg,#143325,#0d2118 60%,#0a1a12);clip-path:inset(0 0 0 50%)}
+  .ba h3{font-size:22px;margin-bottom:8px}
+  .ba p{font-size:15px;color:#e3dcc8;max-width:300px}
+  .ba .tag{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#d4a94e;margin-bottom:8px}
+  .ba input{position:absolute;left:0;right:0;bottom:14px;width:92%;margin:0 4%;accent-color:#d4a94e}
+  .ba .hint{text-align:center;font-family:system-ui,sans-serif;font-size:12px;color:#c9c0a4;margin-top:10px}
+  .delivs{display:flex;gap:10px;margin-bottom:14px}
+  .delivs button{flex:1;border-radius:12px;padding:14px 6px;font-size:14px;border:2px solid #3a7a52;background:#1b4230;color:#f4efe4;font-weight:700}
+  .delivs button.active{border-color:#f4efe4;background:#d4a94e;color:#0d2118}
+  .mock{border-radius:14px;padding:22px;text-align:center;background:linear-gradient(135deg,#1b4230,#0d2118);border:3px solid #d4a94e}
+  .mock .kicker{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#8fce9b}
+  .mock h3{font-size:26px;margin:8px 0 4px;letter-spacing:.02em}
+  .mock p{font-size:15px;color:#e3dcc8}
+  .mock .cta{display:inline-block;margin-top:14px;font-family:system-ui,sans-serif;font-size:14px;font-weight:700;background:#d4a94e;color:#0d2118;border-radius:8px;padding:10px 18px}
+  .steps{display:flex;flex-direction:column;gap:0}
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid #2e5c40;cursor:pointer}
+  .step:last-child{border-bottom:0}
+  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:#d4a94e;color:#0d2118;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
+  .step h3{font-size:17px}
+  .step p{font-size:14px;color:#c9c0a4;display:none}
+  .step.open p{display:block}
+  .stand{background:#143325;border:1px solid #2e5c40;border-radius:14px;padding:18px}
+  .stand li{font-size:15px;margin:8px 0 8px 18px}
+  .role{background:linear-gradient(135deg,#d4a94e,#7a5c14);border:1px solid #f4efe4;border-radius:14px;padding:20px;color:#0d2118}
+  .role .big{font-size:26px;font-weight:700}
+  .role p{font-size:15px}
+  .role ul{list-style:none;margin-top:10px}
+  .role li{font-size:15px;padding:5px 0}
+  .closing{margin-top:48px;text-align:center}
+  .closing h2{font-size:30px}
+  .closing p{color:#c9c0a4}
+  footer{margin-top:36px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:#a89a78;line-height:1.8}
+  footer a{color:#d4a94e}
+  a{color:#d4a94e}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <p class="eyebrow">A plan for Peak Medias &middot; prepared by Cornelius Chiemika</p>
+  <h1>Clean, compliant, <em>premium.</em> And still converting.</h1>
+  <p class="lede">You run campaigns where most agencies do not get in, for brands that cannot afford a sloppy ad. The design has to do three jobs at once: <strong>look premium, stay inside the rules, and make someone tap</strong>. That is the work I do.</p>
+
+  <div class="note">
+    <p><strong>Hi Aashish.</strong> I read the brief for the part-time Graphic Designer role and I read what Peak Medias does: performance marketing for premium brands in legal cannabis, CBD and hemp. This page is my plan for your paid ads, emails and landing pages, and a working sample of the eye you asked for.</p>
+  </div>
+
+  <section>
+    <p class="num">01 &middot; The eye test</p>
+    <h2>Spot the ad that would not ship</h2>
+    <p class="sub">Tap an ad. I will say what is wrong with it, and what I would do instead.</p>
+    <div class="card">
+      <div class="ads" id="ads">
+        <button class="active" data-a="0"><b>Ad A</b>Biggest sale ever. Everything must go.</button>
+        <button data-a="1"><b>Ad B</b>Quiet premium. One product, one promise.</button>
+        <button data-a="2"><b>Ad C</b>Five claims, three fonts, one small logo.</button>
+      </div>
+      <div class="verdict" id="verdict"></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">02 &middot; A same-day ad, hour by hour</p>
+    <h2>Brief in the morning, live by evening</h2>
+    <p class="sub">Tap a time to walk through how a same-day ad gets made without getting sloppy.</p>
+    <div class="card">
+      <div class="tabs" id="tabs">
+        <button class="active" data-t="0">09:00</button>
+        <button data-t="1">11:00</button>
+        <button data-t="2">14:00</button>
+        <button data-t="3">16:00</button>
+        <button data-t="4">18:00</button>
+      </div>
+      <div class="tab-body" id="tabBody"></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">03 &middot; Compliant does not mean dull</p>
+    <h2>The same product, two very different ads</h2>
+    <p class="sub">Drag the slider. On the left, the ad platforms reject. On the right, the ad they approve.</p>
+    <div class="card">
+      <div class="ba" id="ba">
+        <div class="side before">
+          <p class="tag">Before &middot; loud and risky</p>
+          <h3>BUY NOW! 50% OFF!</h3>
+          <p>Shouting, medical claims, and a promise no platform will let through.</p>
+        </div>
+        <div class="side after" id="afterSide">
+          <p class="tag">After &middot; clean and premium</p>
+          <h3>Calm, in a bottle.</h3>
+          <p>One product, one honest line, room to breathe. It reads premium and it clears compliance.</p>
+        </div>
+        <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Compare before and after">
+      </div>
+      <p class="hint">The same craft behind my wellness product ads and social brand sets: clean type, honest claims, and a layout that survives a two-second scroll.</p>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">04 &middot; One week of output</p>
+    <h2>Ads, emails, landing pages, same hand</h2>
+    <p class="sub">Tap a deliverable to see what a week of part-time work looks like.</p>
+    <div class="card">
+      <div class="delivs" id="delivs">
+        <button class="active" data-d="0">Paid ads</button>
+        <button data-d="1">Emails</button>
+        <button data-d="2">Landing pages</button>
+      </div>
+      <div class="mock" id="mock">
+        <div class="kicker" id="mockKicker">Paid social &middot; Meta and Instagram</div>
+        <h3 id="mockTitle">Calm, in a bottle.</h3>
+        <p id="mockText">One product, one honest line, and a layout that holds up at thumb speed. Built in Photoshop, sized for feed, story and square.</p>
+        <span class="cta" id="mockCta">Shop the drop</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">05 &middot; How we would work</p>
+    <h2>From the paid test to the long term</h2>
+    <p class="sub">Tap a step to open it.</p>
+    <div class="card steps" id="steps">
+      <div class="step open"><div class="dot">1</div><div><h3>The 15-minute eye check</h3><p>I tell you what is good and what is not in your current ads, and why, in plain words. You hear the eye before you pay for it.</p></div></div>
+      <div class="step"><div class="dot">2</div><div><h3>The paid 2-hour test</h3><p>A real brief, a real ad, delivered the same day. If it is not clean and premium, you have spent two hours finding out, not two weeks.</p></div></div>
+      <div class="step"><div class="dot">3</div><div><h3>The paid 2-week trial</h3><p>About 20 hours a week, Monday to Friday, on your live campaigns. Same-day delivery on ads, emails and landing pages, with a short daily check-in so nothing waits on me.</p></div></div>
+      <div class="step"><div class="dot">4</div><div><h3>The long-term rhythm</h3><p>One shared board, one brand system for every client, and a weekly set of tested variations, so the work keeps getting sharper instead of just getting done.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">Where I stand</p>
+    <h2>Honest, before we start</h2>
+    <div class="stand">
+      <ul>
+        <li>I have not designed for a cannabis or CBD brand before. What I have done is premium product and wellness ad design, social brand systems, and short AI video ads, and the brief here is a design eye first, which is my ground. My Bloom Nutrition piece is a spec ad, a personal concept, not a client commission, and I say so plainly.</li>
+        <li>I work remotely from Lagos, Nigeria, in your hours for reviews, with stable internet. You asked for a backup power supply as well: I will confirm my exact backup setup with you directly before the trial starts, so it is settled, not assumed.</li>
+        <li>I use AI tools to work faster, then finish everything by hand in Photoshop, so the eye stays mine and the files stay clean. I will not dress a guess up as experience. That is why the paid test comes first: judge the work on a real brief, not on a promise.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="role">
+      <p class="num">The role, as posted</p>
+      <p class="big">US$1,000 per month &middot; Part-time, about 20 hours a week &middot; Remote, Anywhere</p>
+      <p>Clean, premium designs for paid ads, emails and landing pages, mostly for legal cannabis, CBD and hemp brands, usually same-day.</p>
+      <ul>
+        <li>&#10003; I accept the posted rate of US$1,000 per month for the part-time role</li>
+        <li>&#10003; I am ready for the 15-minute eye check, then the paid 2-hour test</li>
+        <li>&#10003; First ad set free in the trial week, so you judge the system on live work</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="closing">
+    <p class="num">One last line</p>
+    <h2>In a regulated market, the cleanest ad wins.</h2>
+    <p>Send me the eye check and I will show you what I see in your ads, in fifteen minutes.</p>
+  </div>
+
+  <footer>
+    Cornelius Chiemika &middot; Social Media Branding and AI Video Creator<br>
+    Lagos, Nigeria &middot; working remotely<br>
+    <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a> &middot; <a href="https://chryscorneldesign.site">chryscorneldesign.site</a><br>
+    Prepared 2 December 2026 for Peak Medias, United States
+  </footer>
+
+</div>
+<script>
+var verdicts=[
+ {h:"Ad A would not ship.",d:"It shouts, it promises everything, and it gives compliance three reasons to reject it before anyone reads the brand name. The discount is the whole idea, and a discount is not a brand.",s:"Verdict: reject and rebuild"},
+ {h:"Ad B is the one that ships.",d:"One product, one promise, and type with room to breathe. It looks premium at thumb speed, it says nothing a platform can object to, and the brand is the thing you remember.",s:"Verdict: ship it, then test a second headline"},
+ {h:"Ad C is busy, not persuasive.",d:"Five claims fight each other, three fonts argue, and the logo hides in the corner. Nothing is wrong with any single line, and the whole thing still fails. I would cut four claims and let one do the work.",s:"Verdict: cut, then rebuild around one claim"}
+];
+var verdict=document.getElementById('verdict');
+function showAd(i){
+  document.querySelectorAll('#ads button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  verdict.innerHTML='<h3>'+verdicts[i].h+'</h3><p>'+verdicts[i].d+'</p><p class="score">'+verdicts[i].s+'</p>';
+}
+document.querySelectorAll('#ads button').forEach(function(b){b.addEventListener('click',function(){showAd(+b.dataset.a)})});
+showAd(0);
+
+var tabs=[
+ {t:"09:00",h:"The brief lands",d:"I read the brief, the brand rules and the compliance limits before I open Photoshop. In regulated work, the limits come first, not last."},
+ {t:"11:00",h:"The eye decides",d:"Two or three directions, sketched fast. I pick the one with the clearest hierarchy and kill the rest, so the afternoon is spent finishing, not choosing."},
+ {t:"14:00",h:"The ad takes shape",d:"Photoshop, by hand. Type, spacing and layout get the care, and AI tools do the heavy lifting on variations and cut-outs where they save time without touching the taste."},
+ {t:"16:00",h:"The compliance pass",d:"I read it like a reviewer would. Claims checked, promises softened, brand name visible, nothing that invites a rejection. Then it goes to you."},
+ {t:"18:00",h:"Live, and learning",d:"Sized for feed, story and square, files named and filed. Tomorrow starts with what the numbers said, not with a guess."}
+];
+var tabBody=document.getElementById('tabBody');
+function showTab(i){
+  document.querySelectorAll('#tabs button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  tabBody.innerHTML='<p class="time">'+tabs[i].t+'</p><h3>'+tabs[i].h+'</h3><p>'+tabs[i].d+'</p>';
+}
+document.querySelectorAll('#tabs button').forEach(function(b){b.addEventListener('click',function(){showTab(+b.dataset.t)})});
+showTab(0);
+
+var range=document.getElementById('baRange'), after=document.getElementById('afterSide');
+range.addEventListener('input',function(){after.style.clipPath='inset(0 0 0 '+range.value+'%)'});
+
+var delivs=[
+ {k:"Paid social · Meta and Instagram",t:"Calm, in a bottle.",x:"One product, one honest line, and a layout that holds up at thumb speed. Built in Photoshop, sized for feed, story and square.",c:"Shop the drop"},
+ {k:"Email · welcome and drops",t:"Worth opening.",x:"A subject line that earns the open, then one clear story and one clear button. No clutter, no shouting, and the brand does the talking.",c:"Read the story"},
+ {k:"Landing page · one product, one job",t:"From tap to checkout.",x:"The ad makes the promise and the page keeps it: the same product, the same words, and a checkout that is never more than one scroll away.",c:"See the product"}
+];
+function showDeliv(i){
+  document.querySelectorAll('#delivs button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  document.getElementById('mockKicker').textContent=delivs[i].k;
+  document.getElementById('mockTitle').textContent=delivs[i].t;
+  document.getElementById('mockText').textContent=delivs[i].x;
+  document.getElementById('mockCta').textContent=delivs[i].c;
+}
+document.querySelectorAll('#delivs button').forEach(function(b){b.addEventListener('click',function(){showDeliv(+b.dataset.d)})});
+
+document.querySelectorAll('.step').forEach(function(s){s.addEventListener('click',function(){
+  document.querySelectorAll('.step').forEach(function(x){x.classList.remove('open')});
+  s.classList.add('open');
+})});
+</script>
+</body>
+</html>
