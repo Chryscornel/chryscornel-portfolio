@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your prices should feel as beautiful as your photographs, Cornelius Chiemika for Ring The Bell Weddings</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--navy:#1f3355;--cobalt:#2f5d8a;--cream:#faf6ef;--gold:#c9a227;--ink:#241a2e;--muted:#6b5d52;--card:#ffffff;--line:#e8ddd0;--beige:#e8dcc8}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+  a{color:var(--cobalt)}
+  header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .brand img{height:40px;width:auto;display:block}
+  .brand span{font-family:Georgia,serif;font-weight:700;font-size:17px;color:var(--navy);letter-spacing:.02em}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;color:var(--ink);text-decoration:none;padding:7px 10px;border-radius:999px}
+  nav a.active{background:var(--navy);color:#fff}
+  .approve-pill{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;background:var(--navy);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{background:linear-gradient(180deg,#16263f,#1f3355 70%,#16263f);color:#f5efe6;padding:52px 20px 0;text-align:center}
+  .eyebrow{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+  .hero h1{font-size:44px;line-height:1.1;margin:16px auto 14px;max-width:760px}
+  .hero h1 em{color:#d9c48a;font-style:normal}
+  .hero .lede{font-size:18px;color:#e8ddd2;max-width:680px;margin:0 auto}
+  .hero .lede strong{color:#fff}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+  .facts span{font-family:system-ui,sans-serif;font-size:13px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px}
+  .gold-btn{display:inline-block;font-family:system-ui,sans-serif;font-weight:700;background:var(--gold);color:#241a16;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+  .hero-img{max-width:980px;margin:0 auto}
+  .hero-img img{width:100%;height:auto;display:block;border-radius:14px 14px 0 0}
+  .hero-img figcaption{font-family:system-ui,sans-serif;font-size:12px;color:#d9c8b8;padding:14px 0 22px}
+  .wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+  .letter{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+  .letter p{font-size:17px}
+  .letter .sign{font-style:italic;margin-top:10px}
+  section{margin-top:52px}
+  .num{font-size:52px;line-height:1;color:#e8d9a8;font-weight:700}
+  .sec-label{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+  h2{font-size:28px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  button{font-family:system-ui,sans-serif;cursor:pointer}
+  .tabs{display:flex;gap:8px;margin-bottom:14px;overflow-x:auto}
+  .tabs button{flex:0 0 auto;background:#f6efe3;color:var(--ink);border:1px solid #d9c8a8;border-radius:10px;padding:10px 12px;font-size:14px}
+  .tabs button.active{background:var(--cobalt);border-color:var(--gold);color:#fff}
+  .tab-body h3{font-size:19px;margin-bottom:6px}
+  .tab-body p{font-size:15px}
+  .tab-body .spec{font-family:system-ui,sans-serif;font-size:13px;color:var(--cobalt);letter-spacing:.1em;text-transform:uppercase;margin-top:8px}
+  .swatches{display:flex;gap:10px;margin-bottom:14px}
+  .swatches button{flex:1;border-radius:12px;padding:14px 6px;font-size:14px;border:2px solid transparent;color:#1d120b;font-weight:700}
+  .swatches button.active{border-color:var(--ink)}
+  .sw-beige{background:linear-gradient(135deg,#e8dcc8,#2f5d8a);color:#fff}
+  .sw-ivory{background:linear-gradient(135deg,#fdf8ee,#c9a227)}
+  .sw-charcoal{background:linear-gradient(135deg,#3a3a3a,#e8a7b8);color:#fff}
+  .mock{border-radius:14px;padding:26px 22px;text-align:center;transition:background .3s;min-height:220px;display:flex;flex-direction:column;justify-content:center}
+  .mock.beige{background:linear-gradient(160deg,#f4ecdd,#e8dcc8);border:3px solid #2f5d8a}
+  .mock.ivory{background:linear-gradient(160deg,#fdf8ee,#f3e7c8);border:3px solid #c9a227}
+  .mock.charcoal{background:linear-gradient(160deg,#2b2b2b,#3a3a3a);border:3px solid #e8a7b8}
+  .mock .glyph{font-size:40px;line-height:1}
+  .mock.beige .glyph,.mock.beige h3,.mock.beige p{color:#1f3355}
+  .mock.ivory .glyph,.mock.ivory h3,.mock.ivory p{color:#3a2f1d}
+  .mock.charcoal .glyph,.mock.charcoal h3,.mock.charcoal p{color:#f5efe6}
+  .mock h3{font-size:24px;margin:10px 0 4px;letter-spacing:.06em}
+  .mock p{font-size:15px}
+  .mock .cta{font-family:system-ui,sans-serif;font-size:14px;font-weight:700;margin-top:10px}
+  .mock.beige .cta{color:#2f5d8a}
+  .mock.ivory .cta{color:#8a6d1f}
+  .mock.charcoal .cta{color:#e8a7b8}
+  .ba{position:relative;border-radius:14px;overflow:hidden;border:1px solid #d9c8a8;height:260px;background:#efe9dd;color:#3a2f1d}
+  .ba .side{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:22px}
+  .ba .before{background:#efe9dd}
+  .ba .after{background:linear-gradient(135deg,#1f3355,#2f5d8a 60%,#c9a227);clip-path:inset(0 0 0 50%)}
+  .ba h3{font-size:22px;margin-bottom:8px;color:#1f3355}
+  .ba .after h3{color:#fff}
+  .ba p{font-size:15px;color:#5c4f42;max-width:300px}
+  .ba .after p{color:#e8ddd2}
+  .ba .tag{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .ba input{position:absolute;left:0;right:0;bottom:14px;width:92%;margin:0 4%;accent-color:var(--cobalt)}
+  .hint{text-align:center;font-family:system-ui,sans-serif;font-size:12px;color:var(--muted);margin-top:10px}
+  .steps{display:flex;flex-direction:column}
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+  .step:last-child{border-bottom:0}
+  .step .dot{flex:0 0 34px;height:34px;border-radius:50%;background:var(--cobalt);color:#fff;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
+  .step h3{font-size:17px}
+  .step p{font-size:14px;color:var(--muted);display:none}
+  .step.open p{display:block}
+  .check{list-style:none}
+  .check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .check li:last-child{border-bottom:0}
+  .check input{margin-top:4px;accent-color:var(--cobalt);width:18px;height:18px}
+  .counter{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;color:var(--cobalt)}
+  .acc{border-top:1px solid var(--line)}
+  .acc-item{border-bottom:1px solid var(--line)}
+  .acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;font-family:Georgia,serif;color:var(--ink);display:flex;justify-content:space-between;gap:12px}
+  .acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+  .acc-item.open .ans{display:block}
+  .stand{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:20px}
+  .stand li{font-size:15px;margin:8px 0 8px 18px}
+  .role{background:linear-gradient(135deg,#1f3355,#16263f);border:1px solid var(--gold);border-radius:14px;padding:22px;color:#f5efe6}
+  .role .big{font-size:26px;font-weight:700}
+  .role p{font-size:15px;color:#f0e6da}
+  .role ul{list-style:none;margin-top:10px}
+  .role li{font-size:15px;padding:5px 0}
+  .approval{background:var(--navy);color:#f5efe6;border-radius:16px;padding:24px;margin-top:52px}
+  .approval h2{color:#fff}
+  .approval p{font-size:15px;color:#e8ddd2}
+  .choice-group{margin:16px 0}
+  .choice-group p{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .choice-group button{background:rgba(255,255,255,.12);color:#f5efe6;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+  .choice-group button.active{background:var(--gold);color:#241a16;border-color:var(--gold)}
+  .reply-box{background:#fff;color:var(--ink);border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+  .approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+  .approval .actions button,.approval .actions a{font-family:system-ui,sans-serif;font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+  .copy-btn{background:var(--gold);color:#241a16;border:0}
+  .wa-btn{background:transparent;color:#f5efe6;border:1px solid #f5efe6}
+  .closing{margin-top:52px;text-align:center}
+  .closing h2{font-size:30px}
+  .closing p{color:var(--muted)}
+  footer{margin-top:40px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+  footer .foot-logo img{height:64px;width:auto}
+  @media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}.brand span{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top"><img src="https://images-cdn.easyweddings.com.au/s3/prod-ew-image-global-v2/Live/ImageUploader/BeigeandCobaltModernRetroLogo-3b351ca7-4464-415a-8e08-4aea97e092a6.png?quality=65&amp;format=webp&amp;mode=crop&amp;autorotate=true&amp;width=200&amp;height=200" alt="Ring The Bell Weddings logo"><span>Ring The Bell Weddings</span></a>
+  <nav id="mainNav">
+    <a href="#guide">The guide</a>
+    <a href="#look">The look</a>
+    <a href="#before">Before and after</a>
+    <a href="#work">How we work</a>
+    <a href="#need">What I need</a>
+  </nav>
+  <a class="approve-pill" href="#approve">Approve</a>
+</header>
+
+<div class="hero" id="top">
+  <p class="eyebrow">A plan for Ring The Bell Weddings</p>
+  <h1>Your prices should feel as beautiful as <em>your photographs.</em></h1>
+  <p class="lede">Couples fall in love with your candid, unposed photographs first. The pricing guide is the next thing they hold, so it should feel just as considered as the gallery. This page is the plan for a guide that <strong>sells the experience before it states the price.</strong></p>
+  <div class="facts"><span>Print ready and digital</span><span>Your words and photos, elevated</span><span>First spread free</span></div>
+  <a class="gold-btn" href="#guide">Read the plan</a>
+  <figure class="hero-img">
+    <img src="https://images-cdn.easyweddings.com.au/s3/prod-ew-image-global-v2/Live/ImageUploader/-supplierhero-photo-6100cf80-fb03-434c-9e90-a4dda1602edf.jpg?quality=80&amp;format=jpg&amp;mode=crop&amp;autorotate=true&amp;width=1920&amp;height=600" alt="A wedding photograph by Ring The Bell Weddings">
+    <figcaption>Your own photograph, from your Easy Weddings listing. The guide is built around images like this one, not stock.</figcaption>
+  </figure>
+</div>
+
+<div class="wrap">
+  <div class="letter">
+    <p><strong>Dear Shaun,</strong></p>
+    <p>I read your brief for a premium pricing guide, and I built this page around the one thing that matters most: a guide that feels elegant, modern, and luxurious, the way your brand already does. This is how I would design it.</p>
+    <p class="sign">Cornelius</p>
+  </div>
+
+  <section id="guide">
+    <p class="num">01</p>
+    <p class="sec-label">The guide, page by page</p>
+    <h2>Five spreads, one story, prices that read clearly</h2>
+    <p class="sub">Tap a spread. Each one has a job, and none of them shouts the price before the couple is ready for it.</p>
+    <div class="card">
+      <div class="tabs" id="tabs">
+        <button class="active" data-t="0">Cover</button>
+        <button data-t="1">Your story</button>
+        <button data-t="2">Collections</button>
+        <button data-t="3">The journey</button>
+        <button data-t="4">Investment</button>
+      </div>
+      <div class="tab-body" id="tabBody"></div>
+    </div>
+  </section>
+
+  <section id="look">
+    <p class="num">02</p>
+    <p class="sec-label">The look</p>
+    <h2>Your logo sets the palette</h2>
+    <p class="sub">Tap a palette. The same cover, three different energies. Beige and Cobalt is your own brand, taken from your logo.</p>
+    <div class="card">
+      <div class="swatches" id="swatches">
+        <button class="sw-beige active" data-s="beige">Beige and Cobalt</button>
+        <button class="sw-ivory" data-s="ivory">Ivory and Gold</button>
+        <button class="sw-charcoal" data-s="charcoal">Charcoal and Blush</button>
+      </div>
+      <div class="mock beige" id="mock">
+        <div class="glyph">&#10022;</div>
+        <h3>RING THE BELL WEDDINGS</h3>
+        <p>Pricing Guide, Melbourne</p>
+        <div class="cta">A cover a couple keeps on the coffee table</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="before">
+    <p class="num">03</p>
+    <p class="sec-label">Plain price list to designed guide</p>
+    <h2>The difference is not decoration</h2>
+    <p class="sub">Drag the slider. On the left, prices in a plain document. On the right, the same prices in your brand.</p>
+    <div class="ba" id="ba">
+      <div class="side before">
+        <p class="tag">Before, a plain list</p>
+        <h3>Package A, Package B, Package C</h3>
+        <p>Readable, but it could belong to any photographer, any year.</p>
+      </div>
+      <div class="side after" id="afterSide">
+        <p class="tag">After, the guide</p>
+        <h3>Your collections, your photographs</h3>
+        <p>One type family, your colours, one clear next step. Couples recognise it as yours before they read a word.</p>
+      </div>
+      <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Compare before and after">
+    </div>
+    <p class="hint">The same craft behind my editorial and print work: the Medical Treatment Guide, the Patent Profiler, and the DB Flyers.</p>
+  </section>
+
+  <section id="work">
+    <p class="num">04</p>
+    <p class="sec-label">How we would work</p>
+    <h2>From your words to a guide couples keep</h2>
+    <p class="sub">Tap a step to open it.</p>
+    <div class="card steps" id="steps">
+      <div class="step open"><div class="dot">1</div><div><h3>First spread free</h3><p>I design the cover and the story spread from your words and photos and send them before you commit. You judge the style on your own brand, not on a promise.</p></div></div>
+      <div class="step"><div class="dot">2</div><div><h3>Type and layout, agreed</h3><p>We settle the typefaces, the colours from your logo, and the grid, so every page follows one system and the prices always sit in the same place.</p></div></div>
+      <div class="step"><div class="dot">3</div><div><h3>Full guide built</h3><p>All five spreads designed, prices set in clean tables, your five step journey laid out as a timeline, print and digital versions prepared.</p></div></div>
+      <div class="step"><div class="dot">4</div><div><h3>One review round</h3><p>You check the guide, we fix what jars, and the final files ship as a print ready PDF and a digital PDF for email and your website.</p></div></div>
+    </div>
+  </section>
+
+  <section id="need">
+    <p class="num">05</p>
+    <p class="sec-label">What I need from you</p>
+    <h2>Five things, then we start</h2>
+    <p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+    <div class="card">
+      <ul class="check" id="checklist">
+        <li><input type="checkbox"><span>Approve the concept on this page</span></li>
+        <li><input type="checkbox"><span>Send your logo files and brand colours</span></li>
+        <li><input type="checkbox"><span>Send the photos you want in the guide</span></li>
+        <li><input type="checkbox"><span>Confirm the collections and prices to include</span></li>
+        <li><input type="checkbox"><span>Confirm print size and paper, or leave it to me</span></li>
+      </ul>
+      <div class="acc">
+        <div class="acc-item"><button type="button">How long does the guide take? <span>+</span></button><p class="ans">The first spread is ready within 3 days of the brief. The full guide follows within 7 days of your approval, with one review round included.</p></div>
+        <div class="acc-item"><button type="button">What files do I receive? <span>+</span></button><p class="ans">A print ready PDF, a digital PDF for email and your website, and the source files, so you can update prices yourself later.</p></div>
+        <div class="acc-item"><button type="button">What if the style is wrong for my brand? <span>+</span></button><p class="ans">That is why the first spread is free. If the style is wrong for your brand, you find out before you pay for it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">06</p>
+    <p class="sec-label">Where I stand</p>
+    <h2>Honest, before we start</h2>
+    <div class="stand">
+      <ul>
+        <li>I have not designed for a wedding photographer before. What I have done is editorial and print design, the Medical Treatment Guide, the Patent Profiler, and the DB Flyers, and the brief here is a layout and typography job first, which is my ground.</li>
+        <li>I work remotely from Lagos, Nigeria, and I work in your hours for reviews. The guide is built from your copy and your photographs, as your brief asks.</li>
+        <li>I will not dress a guess up as experience. That is why the first spread is free: if the style is wrong for your brand, you find out before you pay for it.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="role">
+      <p class="sec-label" style="color:#c9a227">The role, as posted</p>
+      <p class="big">US$250 to $500, Freelance, Remote</p>
+      <p>Pricing guide and brochure for a wedding photography studio. Elegant, modern, and luxurious, print and digital.</p>
+      <ul>
+        <li>&#10003; My rate: inside your posted range, agreed on the full guide</li>
+        <li>&#10003; First spread free, delivered within 3 days of the brief</li>
+        <li>&#10003; Full guide within 7 days of approval, print ready PDF plus digital version</li>
+        <li>&#10003; One review round included</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="approval" id="approve">
+    <p class="sec-label">Ready when you are</p>
+    <h2>Approve the plan, and I will start</h2>
+    <p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+    <div class="choice-group" data-key="concept">
+      <p>The concept</p>
+      <button class="active" data-v="Approved">Approved</button>
+      <button data-v="A few changes, please">A few changes, please</button>
+    </div>
+    <div class="choice-group" data-key="start">
+      <p>When we start</p>
+      <button class="active" data-v="with the first spread">With the first spread</button>
+      <button data-v="with the full guide">With the full guide</button>
+    </div>
+    <div class="choice-group" data-key="call">
+      <p>A short call</p>
+      <button class="active" data-v="this week">This week</button>
+      <button data-v="next week">Next week</button>
+    </div>
+    <div class="reply-box" id="replyBox"></div>
+    <div class="actions">
+      <button class="copy-btn" id="copyBtn" type="button">Copy my reply</button>
+      <a class="wa-btn" href="https://www.behance.net/joblist/freelance/578535/Pricing-Guide-Brochure-for-Wedding-Photography-Studio">Reply on Behance</a>
+    </div>
+  </div>
+
+  <div class="closing">
+    <p class="sec-label">One last line</p>
+    <h2>A guide couples keep is a guide that books weddings.</h2>
+    <p>Reply on Behance and I will send the first spread, free, so you can see it on your own words and photos.</p>
+  </div>
+
+  <footer>
+    <p>Nothing gets made until you approve. Thank you, Shaun.</p>
+    <p class="foot-logo"><img src="https://images-cdn.easyweddings.com.au/s3/prod-ew-image-global-v2/Live/ImageUploader/BeigeandCobaltModernRetroLogo-3b351ca7-4464-415a-8e08-4aea97e092a6.png?quality=65&amp;format=webp&amp;mode=crop&amp;autorotate=true&amp;width=200&amp;height=200" alt="Ring The Bell Weddings logo"></p>
+    <p>Prepared for Ring The Bell Weddings by Cornelius Chiemika, CCD Concept<br>
+    <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a> &middot; <a href="https://chryscorneldesign.site">chryscorneldesign.site</a><br>
+    Prepared 3 December 2026. Lagos, Nigeria, working remotely.</p>
+  </footer>
+</div>
+
+<script>
+var tabs=[
+ {h:"Cover",d:"The first impression. The cover carries your logo, one photograph, and the words Pricing Guide. No prices on the cover. The cover earns the open, and the open earns the read.",s:"Format: A4 or US Letter, print and digital versions from the same file."},
+ {h:"Your story",d:"Shaun in his own words: candid, relaxed, and there for the small moments as much as the big ones. A portrait beside the story sets the tone before any price appears, so couples choose the photographer first.",s:"Content: your story, your promise, and one photograph that feels like your work."},
+ {h:"Collections",d:"Each collection on its own spread, with what is included, the hours, the gallery timing, and the film add on. Prices sit in a clean table, never buried in paragraphs, so a couple can compare in seconds.",s:"Content: collections, inclusions, and the 500 dollar full day film and polaroid add on."},
+ {h:"The journey",d:"Your five step client journey as a timeline: Enquire, Lets Chat, Book Your Date, Wedding Day, Delivery. Couples see how easy it is to work with you before they see the numbers, and the numbers feel smaller after that.",s:"Format: a five step timeline across one spread, with room for your own words."},
+ {h:"Investment",d:"The price pages, kept calm. Clean tables, generous white space, and one simple next step at the end. Nothing hidden, nothing shouted, and the enquiry step is the only call to action on the page.",s:"Content: price tables, the film add on, and a single next step."}
+];
+var tabBody=document.getElementById('tabBody');
+function showTab(i){
+  document.querySelectorAll('#tabs button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  tabBody.innerHTML='<h3>'+tabs[i].h+'</h3><p>'+tabs[i].d+'</p><p class="spec">'+tabs[i].s+'</p>';
+}
+document.querySelectorAll('#tabs button').forEach(function(b){b.addEventListener('click',function(){showTab(+b.dataset.t)})});
+showTab(0);
+var mock=document.getElementById('mock');
+document.querySelectorAll('#swatches button').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('#swatches button').forEach(function(x){x.classList.remove('active')});
+  b.classList.add('active');
+  mock.className='mock '+b.dataset.s;
+})});
+var range=document.getElementById('baRange'), after=document.getElementById('afterSide');
+if(range){range.addEventListener('input',function(){after.style.clipPath='inset(0 0 0 '+range.value+'%)'})}
+document.querySelectorAll('.step').forEach(function(s){s.addEventListener('click',function(){
+  document.querySelectorAll('.step').forEach(function(x){x.classList.remove('open')});
+  s.classList.add('open');
+})});
+document.querySelectorAll('.acc-item button').forEach(function(b){b.addEventListener('click',function(){b.parentElement.classList.toggle('open')})});
+var boxes=document.querySelectorAll('#checklist input'), counter=document.getElementById('counter');
+function updateCounter(){var n=0;boxes.forEach(function(c){if(c.checked)n++});counter.textContent=n+' of 5 ready'}
+boxes.forEach(function(c){c.addEventListener('change',updateCounter)});
+var choices={concept:'Approved',start:'with the first spread',call:'this week'};
+function renderReply(){
+  var c=choices.concept==='Approved' ? 'Approved! Please start ' + choices.start + '.' : 'I would like a few changes first. Please let me know the next step.';
+  document.getElementById('replyBox').textContent='Hi Cornelius, '+c+' A short call '+choices.call+' works to walk through the plan. Shaun';
+}
+document.querySelectorAll('.choice-group button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var g=b.parentElement; g.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active'); choices[g.dataset.key]=b.dataset.v; renderReply();
+  });
+});
+renderReply();
+document.getElementById('copyBtn').addEventListener('click',function(){
+  var t=document.getElementById('replyBox').textContent;
+  if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){document.getElementById('copyBtn').textContent='Copied'});}
+});
+var navLinks=document.querySelectorAll('#mainNav a'), sections=['guide','look','before','work','need'];
+window.addEventListener('scroll',function(){
+  var pos=window.scrollY+140, current=sections[0];
+  sections.forEach(function(id){var el=document.getElementById(id); if(el && el.offsetTop<=pos) current=id;});
+  navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+current)});
+},{passive:true});
+</script>
+</body>
+</html>
