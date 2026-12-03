@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twenty-five years of finding leaders. Sixty seconds to feel it. Cornelius Chiemika for Calibre One</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--navy:#0b1f33;--accent:#00AEEF;--gold:#c9a227;--cream:#f2f6f9;--ink:#14202e;--muted:#5a6b7d;--card:#ffffff;--line:#d8e2ea}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+  a{color:#0077a8}
+  header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+  .brand{font-family:Georgia,serif;font-weight:700;font-size:19px;color:var(--navy);text-decoration:none;letter-spacing:.02em}
+  .brand span{color:var(--accent)}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;color:var(--ink);text-decoration:none;padding:7px 10px;border-radius:999px}
+  nav a.active{background:var(--navy);color:#fff}
+  .approve-pill{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;background:var(--navy);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{background:linear-gradient(180deg,#0b1f33,#12395c 70%,#0b1f33);color:#eaf4fb;padding:52px 20px 0;text-align:center}
+  .eyebrow{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#7fd8f7}
+  .hero h1{font-size:44px;line-height:1.1;margin:16px auto 14px;max-width:760px}
+  .hero h1 em{color:var(--accent);font-style:normal}
+  .hero .lede{font-size:18px;color:#d6e8f3;max-width:680px;margin:0 auto}
+  .hero .lede strong{color:#fff}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+  .facts span{font-family:system-ui,sans-serif;font-size:13px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px}
+  .gold-btn{display:inline-block;font-family:system-ui,sans-serif;font-weight:700;background:var(--accent);color:#0b1f33;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+  .hero-img{max-width:980px;margin:0 auto}
+  .hero-img img{width:100%;height:auto;display:block;border-radius:16px 16px 0 0;object-fit:cover;max-height:420px}
+  .hero-img figcaption{font-family:system-ui,sans-serif;font-size:12px;color:#9fc6da;padding:10px 0 22px}
+  .wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+  .letter{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+  .letter p{font-size:17px}
+  .letter .sign{font-style:italic;margin-top:10px}
+  section{margin-top:52px}
+  .num{font-size:52px;line-height:1;color:#9fc6da;font-weight:700}
+  .sec-label{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.2em;color:#0077a8;text-transform:uppercase}
+  h2{font-size:28px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  button{font-family:system-ui,sans-serif;cursor:pointer}
+  .frames{display:flex;gap:8px;margin-bottom:14px;overflow-x:auto}
+  .frames button{flex:0 0 auto;background:#eef4f8;color:var(--ink);border:1px solid #c3d3de;border-radius:10px;padding:10px 12px;font-size:14px}
+  .frames button.active{background:var(--accent);border-color:var(--accent);color:#0b1f33;font-weight:700}
+  .frame-body h3{font-size:19px;margin-bottom:6px}
+  .frame-body p{font-size:15px}
+  .frame-body .time{font-family:system-ui,sans-serif;font-size:13px;color:#0077a8;letter-spacing:.1em;text-transform:uppercase}
+  .acts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
+  .acts button{background:#eef4f8;color:var(--ink);border:1px solid #c3d3de;border-radius:12px;padding:14px 10px;font-size:15px;text-align:left}
+  .acts button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#0077a8;margin-bottom:4px}
+  .acts button.active{background:var(--navy);border-color:var(--navy);color:#fff}
+  .acts button.active b{color:#7fd8f7}
+  .act-body{background:#0b1f33;border-radius:12px;padding:16px;font-family:system-ui,sans-serif;color:#eaf4fb}
+  .act-body h3{font-family:Georgia,serif;font-size:19px;margin-bottom:6px;color:#fff}
+  .act-body p{font-size:15px;color:#d6e8f3}
+  .swatches{display:flex;gap:10px;margin-bottom:14px}
+  .swatches button{flex:1;border-radius:12px;padding:14px 6px;font-size:14px;border:2px solid transparent;color:#fff;font-weight:700}
+  .swatches button.active{border-color:#14202e}
+  .sw-navy{background:linear-gradient(135deg,#0b1f33,#00AEEF)}
+  .sw-gold{background:linear-gradient(135deg,#0b1f33,#c9a227)}
+  .sw-slate{background:linear-gradient(135deg,#3a4753,#8b9aa8)}
+  .mock{border-radius:14px;padding:28px 22px;text-align:center;transition:background .3s}
+  .mock.navy{background:linear-gradient(135deg,#0b1f33,#12395c);border:3px solid #00AEEF;color:#eaf4fb}
+  .mock.gold{background:linear-gradient(135deg,#0b1f33,#2a2113);border:3px solid #c9a227;color:#fdf6dd}
+  .mock.slate{background:linear-gradient(135deg,#2c3844,#5a6b7d);border:3px solid #d8e2ea;color:#f2f6f9}
+  .mock .eyebrow2{font-family:system-ui,sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#7fd8f7}
+  .mock.gold .eyebrow2{color:#c9a227}
+  .mock.slate .eyebrow2{color:#d8e2ea}
+  .mock h3{font-size:30px;margin:10px 0 4px;letter-spacing:.04em}
+  .mock p{font-size:15px;color:#d6e8f3}
+  .mock.gold p{color:#e8dcc0}
+  .mock .tagline{font-family:system-ui,sans-serif;font-size:13px;margin-top:12px;letter-spacing:.08em;text-transform:uppercase}
+  .ba{position:relative;border-radius:14px;overflow:hidden;border:1px solid #c3d3de;height:250px;background:#14202e;color:#eaf4fb}
+  .ba .side{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:22px}
+  .ba .before{background:#5a6b7d}
+  .ba .after{background:linear-gradient(135deg,#00AEEF,#0b1f33 60%,#0b1f33);clip-path:inset(0 0 0 50%)}
+  .ba h3{font-size:22px;margin-bottom:8px;color:#fff}
+  .ba p{font-size:15px;color:#eaf4fb;max-width:300px}
+  .ba .tag{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#7fd8f7;margin-bottom:8px}
+  .ba input{position:absolute;left:0;right:0;bottom:14px;width:92%;margin:0 4%;accent-color:var(--accent)}
+  .hint{text-align:center;font-family:system-ui,sans-serif;font-size:12px;color:var(--muted);margin-top:10px}
+  .steps{display:flex;flex-direction:column}
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+  .step:last-child{border-bottom:0}
+  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:var(--accent);color:#0b1f33;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
+  .step h3{font-size:17px}
+  .step p{font-size:14px;color:var(--muted);display:none}
+  .step.open p{display:block}
+  .check{list-style:none}
+  .check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .check li:last-child{border-bottom:0}
+  .check input{margin-top:4px;accent-color:var(--accent);width:18px;height:18px}
+  .counter{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;color:#0077a8}
+  .acc{border-top:1px solid var(--line)}
+  .acc-item{border-bottom:1px solid var(--line)}
+  .acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;font-family:Georgia,serif;color:var(--ink);display:flex;justify-content:space-between;gap:12px}
+  .acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+  .acc-item.open .ans{display:block}
+  .stand{background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:14px;padding:20px}
+  .stand li{font-size:15px;margin:8px 0 8px 18px}
+  .role{background:linear-gradient(135deg,#00AEEF,#0b1f33);border:1px solid var(--accent);border-radius:14px;padding:22px;color:#eaf4fb}
+  .role .big{font-size:26px;font-weight:700}
+  .role p{font-size:15px;color:#eaf4fb}
+  .role ul{list-style:none;margin-top:10px}
+  .role li{font-size:15px;padding:5px 0}
+  .approval{background:var(--navy);color:#eaf4fb;border-radius:16px;padding:24px;margin-top:52px}
+  .approval h2{color:#fff}
+  .approval p{font-size:15px;color:#d6e8f3}
+  .choice-group{margin:16px 0}
+  .choice-group p{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#7fd8f7;margin-bottom:8px}
+  .choice-group button{background:rgba(255,255,255,.12);color:#eaf4fb;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+  .choice-group button.active{background:var(--accent);color:#0b1f33;border-color:var(--accent)}
+  .reply-box{background:#fff;color:var(--ink);border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+  .approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+  .approval .actions button,.approval .actions a{font-family:system-ui,sans-serif;font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+  .copy-btn{background:var(--accent);color:#0b1f33;border:0}
+  .wa-btn{background:transparent;color:#eaf4fb;border:1px solid #eaf4fb}
+  .closing{margin-top:52px;text-align:center}
+  .closing h2{font-size:30px}
+  .closing p{color:var(--muted)}
+  footer{margin-top:40px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+  footer .foot-logo{font-family:Georgia,serif;font-size:20px;font-weight:700;color:var(--navy)}
+  footer .foot-logo span{color:var(--accent)}
+  @media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}.acts{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top">Calibre<span>One</span></a>
+  <nav id="mainNav">
+    <a href="#opening">The opening shot</a>
+    <a href="#arc">The story arc</a>
+    <a href="#look">The look</a>
+    <a href="#work">How we work</a>
+    <a href="#need">What I need</a>
+  </nav>
+  <a class="approve-pill" href="#approve">Approve</a>
+</header>
+
+<div class="hero" id="top">
+  <p class="eyebrow">A plan for Calibre One, London, founded 1999</p>
+  <h1>Twenty-five years of finding leaders. <em>Sixty seconds to feel it.</em></h1>
+  <p class="lede">Calibre One has spent more than 25 years building senior leadership teams for technology companies, quietly and in private. This reveal has to feel as premium as the firm itself, <strong>confident, restrained, and cinematic</strong>, not loud and not generic.</p>
+  <div class="facts"><span>One cinematic brand reveal video</span><span>45 seconds, for brand launch</span><span>Remote, Freelance</span></div>
+  <a class="gold-btn" href="#opening">Read the plan</a>
+  <figure class="hero-img">
+    <img src="https://calibreone.com/wp-content/uploads/2024/01/Calibre-One-Home-Hero.jpg" alt="Calibre One, executive search, from calibreone.com" onerror="this.style.display='none'">
+    <figcaption>Calibre One, executive search, from calibreone.com</figcaption>
+  </figure>
+</div>
+
+<div class="wrap">
+  <div class="letter">
+    <p><strong>Dear James,</strong></p>
+    <p>I read the brief for the cinematic brand reveal video, and I looked at how Calibre One presents itself, a global executive search firm founded in 1999, with offices across North America, Europe and Asia Pacific. This page is my plan for a 45 second reveal that earns the launch it is made for, built around your story, not around stock footage.</p>
+    <p class="sign">Cornelius</p>
+  </div>
+
+  <section id="opening">
+    <p class="num">01</p>
+    <p class="sec-label">The opening shot</p>
+    <h2>Five beats, 45 seconds, one reveal</h2>
+    <p class="sub">Tap a timestamp to walk the reveal beat by beat.</p>
+    <div class="card">
+      <div class="frames" id="framesBtns">
+        <button class="active" data-f="0">0:00</button>
+        <button data-f="1">0:10</button>
+        <button data-f="2">0:20</button>
+        <button data-f="3">0:32</button>
+        <button data-f="4">0:40</button>
+      </div>
+      <div class="frame-body" id="frameBody"></div>
+    </div>
+  </section>
+
+  <section id="arc">
+    <p class="num">02</p>
+    <p class="sec-label">The story arc</p>
+    <h2>The search, the shortlist, the appointment</h2>
+    <p class="sub">Tap an act. The reveal follows the work you already do.</p>
+    <div class="card">
+      <div class="acts" id="actsBtns">
+        <button class="active" data-a="0"><b>Act 01</b>The search</button>
+        <button data-a="1"><b>Act 02</b>The shortlist</button>
+        <button data-a="2"><b>Act 03</b>The appointment</button>
+      </div>
+      <div class="act-body" id="actBody"></div>
+    </div>
+  </section>
+
+  <section id="look">
+    <p class="num">03</p>
+    <p class="sec-label">The look</p>
+    <h2>Premium, dark, and unmistakably Calibre One</h2>
+    <p class="sub">Tap a grade. The same title card, three different moods.</p>
+    <div class="card">
+      <div class="swatches" id="swatchesBtns">
+        <button class="sw-navy active" data-s="navy">Boardroom Navy</button>
+        <button class="sw-gold" data-s="gold">Heritage Gold</button>
+        <button class="sw-slate" data-s="slate">Slate and Steel</button>
+      </div>
+      <div class="mock navy" id="mock">
+        <p class="eyebrow2">Calibre One, since 1999</p>
+        <h3>CALIBRE ONE</h3>
+        <p>Executive search for technology leaders.</p>
+        <p class="tagline">Leaders are found in private</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">04</p>
+    <p class="sec-label">Before and after</p>
+    <h2>A slideshow shows photos. A reveal tells a story.</h2>
+    <p class="sub">Drag the slider. On the left, photos in order. On the right, a cinematic reveal.</p>
+    <div class="ba" id="ba">
+      <div class="side before">
+        <p class="tag">Before, a plain slideshow</p>
+        <h3>Photos, in order</h3>
+        <p>Clear, but flat. It could belong to any firm, in any year.</p>
+      </div>
+      <div class="side after" id="afterSide">
+        <p class="tag">After, the cinematic reveal</p>
+        <h3>Calibre One, revealed</h3>
+        <p>Light, pace, music and type working together, so the name lands like an arrival.</p>
+      </div>
+      <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Compare before and after">
+    </div>
+    <p class="hint">Nearest proof: the Avilo explainer video, and the Habitat Noosa cinematic walkthrough. See the AI video portfolio and the walkthrough folder below.</p>
+  </section>
+
+  <section id="work">
+    <p class="num">05</p>
+    <p class="sec-label">How we would work</p>
+    <h2>From brief to a launch ready file</h2>
+    <p class="sub">Tap a step to open it.</p>
+    <div class="card steps" id="steps">
+      <div class="step open"><div class="dot">1</div><div><h3>First 10 seconds free</h3><p>I build the opening 10 seconds of the reveal from your photos and brand notes and send it before you commit. You judge the tone on your own brand, not on a promise.</p></div></div>
+      <div class="step"><div class="dot">2</div><div><h3>The story, agreed</h3><p>We agree the three acts, the script beats and the grade, so the full 45 seconds has one clear arc and one clear voice.</p></div></div>
+      <div class="step"><div class="dot">3</div><div><h3>The reveal, built</h3><p>The full video, cut to music, with titles, pacing and a final export ready for brand launch use.</p></div></div>
+      <div class="step"><div class="dot">4</div><div><h3>One review round</h3><p>You watch the reveal, we fix what jars, and the final file ships with the launch export you asked for.</p></div></div>
+    </div>
+  </section>
+
+  <section id="need">
+    <p class="num">06</p>
+    <p class="sec-label">What I need from you</p>
+    <h2>Five things, then we start</h2>
+    <p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+    <div class="card">
+      <ul class="check" id="checklist">
+        <li><input type="checkbox"><span>Approve the concept on this page</span></li>
+        <li><input type="checkbox"><span>Send your best brand photos, logo files and brand notes</span></li>
+        <li><input type="checkbox"><span>Confirm the grade: Boardroom Navy, Heritage Gold, or Slate and Steel</span></li>
+        <li><input type="checkbox"><span>Share any existing brand film or music you want matched, or leave the choice to me</span></li>
+        <li><input type="checkbox"><span>Confirm where the reveal will launch, and the final file format you need</span></li>
+      </ul>
+      <div class="acc">
+        <div class="acc-item"><button type="button">Have you made a brand reveal video before? <span>+</span></button><p class="ans">I have not made a brand reveal video for an executive search firm before. My nearest work is AI video, the Avilo explainer and the Habitat Noosa cinematic walkthrough, plus product ads in my AI video portfolio. That is why the first 10 seconds are free, so you can judge the reveal on your own brand before paying for the rest.</p></div>
+        <div class="acc-item"><button type="button">Do you need to visit London? <span>+</span></button><p class="ans">No. This is a remote freelance role, and the reveal is built from your photos, logo and brand notes. I work remotely from Lagos, Nigeria, and I work in your hours for reviews.</p></div>
+        <div class="acc-item"><button type="button">What if the tone is wrong? <span>+</span></button><p class="ans">That is what the free first 10 seconds are for. If the tone is wrong, you find out before you pay for the rest, and we either fix the grade and pacing or we stop there.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">07</p>
+    <p class="sec-label">Where I stand</p>
+    <h2>Honest, before we start</h2>
+    <div class="stand">
+      <ul>
+        <li>I have not made a brand reveal video for an executive search firm before. My nearest proof is AI video work, the Avilo explainer and the Habitat Noosa cinematic walkthrough, plus product ads in my AI video portfolio.</li>
+        <li>I will not dress a guess up as experience. That is why the first 10 seconds are free, so you can judge it on your own brand before paying for the rest.</li>
+        <li>I work remotely from Lagos, Nigeria, and I work in your hours for reviews. The reveal is built from your photos and brand notes, not from a visit to London.</li>
+      </ul>
+      <p style="margin-top:12px;font-size:15px">Samples: <a href="https://drive.google.com/drive/folders/1dI5aowQJORX8cc942wi5uLdNzGQ-0Bnr">AI Video Portfolio</a> (Avilo explainer and product ads) and <a href="https://drive.google.com/drive/folders/1JWxD8OtoaYBQlHJK2pWcYf_KLkNtiMZ8">Walkthrough Videos</a> (Habitat Noosa).</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="role">
+      <p class="sec-label" style="color:#7fd8f7">The role, as posted</p>
+      <p class="big">US$1,000 to $2,500, Freelance, Remote</p>
+      <p>One cinematic brand reveal video, final exported file for brand launch use. 42 applicants. Ends in 14 days.</p>
+      <ul>
+        <li>✓ My fee: US$1,500 for the reveal, inside your posted range</li>
+        <li>✓ First 10 seconds free, judge it before paying for the rest</li>
+        <li>✓ Delivery in 5 days, with one review round included</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="approval" id="approve">
+    <p class="sec-label">Ready when you are</p>
+    <h2>Approve the plan, and I will send the first 10 seconds</h2>
+    <p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+    <div class="choice-group" data-key="concept">
+      <p>The concept</p>
+      <button class="active" data-v="Approved">Approved</button>
+      <button data-v="A few changes, please">A few changes, please</button>
+    </div>
+    <div class="choice-group" data-key="grade">
+      <p>The grade</p>
+      <button class="active" data-v="Boardroom Navy">Boardroom Navy</button>
+      <button data-v="Heritage Gold">Heritage Gold</button>
+      <button data-v="Slate and Steel">Slate and Steel</button>
+    </div>
+    <div class="choice-group" data-key="call">
+      <p>A short call</p>
+      <button class="active" data-v="this week">This week</button>
+      <button data-v="next week">Next week</button>
+    </div>
+    <div class="reply-box" id="replyBox"></div>
+    <div class="actions">
+      <button class="copy-btn" id="copyBtn" type="button">Copy my reply</button>
+      <a class="wa-btn" href="https://www.behance.net/joblist/freelance/578825/cinematic-brand-reveal-video-production">Reply on Behance</a>
+    </div>
+  </div>
+
+  <div class="closing">
+    <p class="sec-label">One last line</p>
+    <h2>Leaders are found in private. Let the world meet Calibre One in the open.</h2>
+    <p>Reply on Behance and I will send the first 10 seconds, free, so you can see it on your own brand.</p>
+  </div>
+
+  <footer>
+    <p>Nothing gets made until you approve. Thank you, James.</p>
+    <p class="foot-logo">Calibre<span>One</span></p>
+    <p>Prepared for Calibre One, London by Cornelius Chiemika, CCD Concept<br>
+    <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a> · <a href="https://chryscorneldesign.site">chryscorneldesign.site</a><br>
+    Prepared 4 December 2026. Lagos, Nigeria, working remotely.</p>
+  </footer>
+</div>
+
+<script>
+var frames=[
+ {t:"0:00",h:"Darkness, then light",d:"A dark screen, a single line of light, then the Calibre One name begins to form. No noise yet, only the promise of a firm that works in private."},
+ {t:"0:10",h:"The search begins",d:"Cities, offices and quiet rooms pass in slow motion. The search is global, across North America, Europe and Asia Pacific, but the pace stays calm."},
+ {t:"0:20",h:"The shortlist",d:"Faces and names narrow to a few. The edit tightens, the music lifts, and the choice starts to feel inevitable."},
+ {t:"0:32",h:"The appointment",d:"A handshake, a boardroom, a leader taking their seat. Twenty-five years of judgment, in one held moment."},
+ {t:"0:40",h:"The reveal, Calibre One",d:"The name lands in full, clean and still. Five seconds of quiet confidence, then the launch mark. The firm is introduced, not announced."}
+];
+var frameBody=document.getElementById('frameBody');
+function showFrame(i){
+  document.querySelectorAll('#framesBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  frameBody.innerHTML='<p class="time">'+frames[i].t+'</p><h3>'+frames[i].h+'</h3><p>'+frames[i].d+'</p>';
+}
+document.querySelectorAll('#framesBtns button').forEach(function(b){b.addEventListener('click',function(){showFrame(+b.dataset.f)})});
+showFrame(0);
+var acts=[
+ {h:"Act 01, The search",d:"The brief goes out around the world. The film shows range without noise, cities, offices and quiet conversations, because the search is the firm's craft."},
+ {h:"Act 02, The shortlist",d:"Many names become a few. The edit tightens and the pace rises, but the tone stays premium. This is judgment, not a race."},
+ {h:"Act 03, The appointment",d:"One leader, one seat, one decision. The film slows down again, so the appointment feels like an arrival, and the Calibre One name closes the story."}
+];
+var actBody=document.getElementById('actBody');
+function showAct(i){
+  document.querySelectorAll('#actsBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  actBody.innerHTML='<h3>'+acts[i].h+'</h3><p>'+acts[i].d+'</p>';
+}
+document.querySelectorAll('#actsBtns button').forEach(function(b){b.addEventListener('click',function(){showAct(+b.dataset.a)})});
+showAct(0);
+var mock=document.getElementById('mock');
+document.querySelectorAll('#swatchesBtns button').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('#swatchesBtns button').forEach(function(x){x.classList.remove('active')});
+  b.classList.add('active');
+  mock.className='mock '+b.dataset.s;
+})});
+var range=document.getElementById('baRange'), after=document.getElementById('afterSide');
+if(range){range.addEventListener('input',function(){after.style.clipPath='inset(0 0 0 '+range.value+'%)'})}
+document.querySelectorAll('.step').forEach(function(s){s.addEventListener('click',function(){
+  document.querySelectorAll('.step').forEach(function(x){x.classList.remove('open')});
+  s.classList.add('open');
+})});
+document.querySelectorAll('.acc-item button').forEach(function(b){b.addEventListener('click',function(){b.parentElement.classList.toggle('open')})});
+var boxes=document.querySelectorAll('#checklist input'), counter=document.getElementById('counter');
+function updateCounter(){var n=0;boxes.forEach(function(c){if(c.checked)n++});counter.textContent=n+' of 5 ready'}
+boxes.forEach(function(c){c.addEventListener('change',updateCounter)});
+var choices={concept:'Approved',grade:'Boardroom Navy',call:'this week'};
+function renderReply(){
+  var c=choices.concept==='Approved' ? 'Approved! Please send the first 10 seconds.' : 'I would like a few changes first. Please let me know the next step.';
+  document.getElementById('replyBox').textContent='Hi Cornelius, '+c+' Grade: '+choices.grade+'. A short call '+choices.call+' works to walk through the plan. James';
+}
+document.querySelectorAll('.choice-group button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var g=b.parentElement; g.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active'); choices[g.dataset.key]=b.dataset.v; renderReply();
+  });
+});
+renderReply();
+document.getElementById('copyBtn').addEventListener('click',function(){
+  var t=document.getElementById('replyBox').textContent;
+  if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){document.getElementById('copyBtn').textContent='Copied'});}
+});
+var navLinks=document.querySelectorAll('#mainNav a'), sections=['opening','arc','look','work','need'];
+window.addEventListener('scroll',function(){
+  var pos=window.scrollY+140, current=sections[0];
+  sections.forEach(function(id){var el=document.getElementById(id); if(el && el.offsetTop<=pos) current=id;});
+  navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+current)});
+},{passive:true});
+</script>
+</body>
+</html>
