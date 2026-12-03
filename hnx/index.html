@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HNX Brand Identity — Proposal by Cornelius Chiemika, CCD Concept</title>
+<style>
+  :root{
+    --green:#1e3d2f; --green-deep:#12291f; --sage:#8fae9b; --cream:#f7f3ea;
+    --ink:#1c2b23; --gold:#c9a227; --white:#ffffff; --muted:#5c6f64;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--cream);line-height:1.6}
+  body,p,li,.sans{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+  h1,h2,h3,.serif{font-family:Georgia,'Times New Roman',serif}
+  header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid #e5ddd0;display:flex;align-items:center;justify-content:space-between;padding:12px 20px}
+  .logo{font-family:Georgia,serif;font-weight:700;font-size:26px;letter-spacing:4px;color:var(--green)}
+  .logo span{color:var(--gold)}
+  nav{display:flex;gap:18px;align-items:center}
+  nav a{color:var(--ink);text-decoration:none;font-size:14px}
+  nav a.active{color:var(--green);font-weight:700;border-bottom:2px solid var(--gold)}
+  .approve{background:var(--green);color:#fff;padding:8px 16px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:600}
+  .hero{background:linear-gradient(160deg,var(--green-deep),var(--green) 60%,#2a5a42);color:#fff;padding:72px 20px 64px;text-align:center}
+  .eyebrow{letter-spacing:3px;text-transform:uppercase;font-size:12px;color:var(--sage)}
+  .hero h1{font-size:clamp(30px,6vw,54px);line-height:1.15;margin:16px auto 14px;max-width:760px}
+  .hero p.lede{max-width:640px;margin:0 auto;font-size:18px;color:#dfe9e2}
+  .facts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
+  .fact{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:12px 18px;font-size:14px}
+  .fact b{display:block;font-size:20px;color:#fff}
+  .scrollbtn{display:inline-block;margin-top:30px;color:#fff;border:1px solid #fff;border-radius:999px;padding:10px 22px;text-decoration:none;font-size:14px}
+  section{max-width:860px;margin:0 auto;padding:56px 20px}
+  .num{font-family:Georgia,serif;font-size:56px;color:var(--sage);line-height:1}
+  section h2{font-size:clamp(26px,4vw,36px);margin:8px 0 12px;color:var(--green)}
+  section p{margin-bottom:14px;color:#33473b}
+  .card{background:#fff;border:1px solid #e5ddd0;border-radius:16px;padding:24px;margin-top:20px}
+  .concepts{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+  .concepts button{border:2px solid var(--green);background:#fff;color:var(--green);border-radius:999px;padding:10px 18px;font-size:15px;cursor:pointer}
+  .concepts button.on{background:var(--green);color:#fff}
+  .concept-stage{background:var(--green-deep);color:#fff;border-radius:12px;padding:36px 24px;text-align:center;min-height:170px}
+  .concept-stage .mark{font-family:Georgia,serif;font-size:44px;letter-spacing:3px}
+  .concept-stage p{color:#cfe0d4;margin-top:10px;font-size:15px}
+  .swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;margin-top:16px}
+  .swatch{border-radius:12px;padding:18px 14px;color:#fff;cursor:pointer;text-align:left;border:none;font-size:14px}
+  .swatch small{display:block;opacity:.85}
+  .swatch.light{color:var(--ink)}
+  .copied{font-size:12px;color:var(--gold);font-weight:700}
+  .type-demo{margin-top:16px}
+  .type-demo .t1{font-family:Georgia,serif;font-size:30px;color:var(--green)}
+  .type-demo .t2{font-size:20px;font-weight:700}
+  .type-demo .t3{font-size:15px;color:var(--muted)}
+  details{border:1px solid #e5ddd0;border-radius:12px;background:#fff;padding:16px 20px;margin-top:12px}
+  details summary{cursor:pointer;font-weight:700;color:var(--green);font-size:17px}
+  details p{margin-top:10px}
+  .check{list-style:none;margin-top:8px}
+  .check li{padding:10px 0;border-bottom:1px solid #efe9dc;display:flex;gap:10px;align-items:flex-start}
+  .check input{width:20px;height:20px;margin-top:2px;accent-color:var(--green)}
+  .counter{font-weight:700;color:var(--green)}
+  .stand{background:#fff8e6;border:1px solid #ecd9a0;border-radius:16px;padding:24px;margin-top:20px}
+  .stand h3{color:#7a5c00;margin-bottom:8px}
+  .closing{background:var(--green-deep);color:#fff;text-align:center;padding:64px 20px}
+  .closing h2{font-size:clamp(26px,4vw,38px);max-width:640px;margin:0 auto 12px}
+  .closing p{color:#cfe0d4;max-width:560px;margin:0 auto}
+  .reply{background:#12291f;color:#fff;padding:56px 20px}
+  .reply .inner{max-width:860px;margin:0 auto}
+  .reply h2{color:#fff}
+  .reply textarea{width:100%;min-height:150px;border-radius:12px;padding:16px;font-size:15px;margin-top:14px;font-family:inherit}
+  .reply .row{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+  .reply button{background:var(--gold);color:#12291f;border:none;border-radius:999px;padding:12px 22px;font-size:15px;font-weight:700;cursor:pointer}
+  .reply button.ghost{background:transparent;color:#fff;border:1px solid #fff}
+  footer{background:#fff;border-top:1px solid #e5ddd0;padding:32px 20px;text-align:center;color:var(--muted);font-size:14px}
+  footer .logo{font-size:22px}
+  footer a{color:var(--green)}
+  @media(max-width:640px){nav a{display:none}nav a.approve{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">HNX<span>.</span></div>
+  <nav>
+    <a href="#identity">Identity</a>
+    <a href="#colour">Colour &amp; Type</a>
+    <a href="#packaging">Packaging</a>
+    <a href="#everywhere">Everywhere</a>
+    <a href="#files">Files</a>
+    <a class="approve" href="#reply">Approve</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="eyebrow sans">Brand identity proposal for HNX</div>
+  <h1>Trust you can see before a single label is read.</h1>
+  <p class="lede sans">A complete, premium identity for HNX, built outward from the supplement bottle itself, so quality, trust and wellness are obvious on the shelf, on the feed and on the website.</p>
+  <div class="facts sans">
+    <div class="fact"><b>Complete identity</b>logo, palette, type, guidelines</div>
+    <div class="fact"><b>Packaging included</b>bottle and container labels</div>
+    <div class="fact"><b>First direction free</b>see the quality before you commit</div>
+  </div>
+  <a class="scrollbtn sans" href="#identity">See the plan ↓</a>
+</div>
+
+<section id="identity">
+  <div class="num">01</div>
+  <h2>The bottle first</h2>
+  <p>Your customer meets HNX on a bottle, not in a brand book. So the logo system starts there: a mark that stays legible at 20 millimetres on a label and still feels premium on a website header. Tap a direction to preview it.</p>
+  <div class="card">
+    <div class="concepts sans">
+      <button class="on" onclick="showConcept(0,this)">Monogram mark</button>
+      <button onclick="showConcept(1,this)">Wordmark</button>
+      <button onclick="showConcept(2,this)">Emblem</button>
+    </div>
+    <div class="concept-stage" id="conceptStage">
+      <div class="mark">H✦</div>
+      <p>A clean H monogram with a single leaf cut, made for bottle caps, seals and favicons.</p>
+    </div>
+    <p style="margin-top:16px">Deliverables: primary logo, secondary logo variations, brand marks, icons and a monogram, all drawn as vectors so they scale from a cap seal to a billboard.</p>
+  </div>
+</section>
+
+<section id="colour">
+  <div class="num">02</div>
+  <h2>Colour and type that say wellness</h2>
+  <p>Deep green for trust and nature, warm cream for calm, and a restrained gold for the premium note. Tap any swatch to copy its hex code.</p>
+  <div class="card">
+    <div class="swatches sans">
+      <button class="swatch" style="background:#1e3d2f" onclick="copyHex(this,'#1E3D2F')">Forest Green<small>#1E3D2F · primary</small><span class="copied"></span></button>
+      <button class="swatch" style="background:#8fae9b" onclick="copyHex(this,'#8FAE9B')">Sage<small>#8FAE9B · supporting</small><span class="copied"></span></button>
+      <button class="swatch light" style="background:#f7f3ea" onclick="copyHex(this,'#F7F3EA')">Warm Cream<small>#F7F3EA · background</small><span class="copied"></span></button>
+      <button class="swatch" style="background:#c9a227" onclick="copyHex(this,'#C9A227')">Soft Gold<small>#C9A227 · accent</small><span class="copied"></span></button>
+    </div>
+    <div class="type-demo">
+      <div class="t1">A serif for headlines, clean sans for everything else.</div>
+      <div class="t2">Headlines carry the premium feel. Body copy stays plain and readable.</div>
+      <div class="t3">Typography hierarchy: headline, subhead, body and caption sizes fixed in the guidelines, with HEX, RGB and CMYK codes for every colour.</div>
+    </div>
+  </div>
+</section>
+
+<section id="packaging">
+  <div class="num">03</div>
+  <h2>Packaging that sells the promise</h2>
+  <p>Supplement labels have to do two jobs at once: look premium and stay honest. Every label follows one system, so a new product slots in without a redesign.</p>
+  <details open>
+    <summary>Supplement bottle labels</summary>
+    <p>Front label with the mark, product name and one clear benefit. Back label with ingredients, dosage and trust marks, laid out so nothing important hides in small print.</p>
+  </details>
+  <details>
+    <summary>Containers and product system</summary>
+    <p>One grid, one colour logic and one type scale across bottles, tubs and boxes, so the range reads as a family on a shelf or a shop page.</p>
+  </details>
+  <details>
+    <summary>Print-ready thinking</summary>
+    <p>Labels designed with real print margins, bleed and foil or emboss options in mind, checked against the printer's spec before files are handed over.</p>
+  </details>
+</section>
+
+<section id="everywhere">
+  <div class="num">04</div>
+  <h2>Everywhere the brand lives</h2>
+  <p>Identity only works if it survives contact with real life. Tick each touchpoint to see the full coverage.</p>
+  <div class="card">
+    <p><span class="counter" id="counter">0 of 6</span> touchpoints covered</p>
+    <ul class="check sans">
+      <li><input type="checkbox" onchange="countChecks()"> <span>Social media branding templates and assets</span></li>
+      <li><input type="checkbox" onchange="countChecks()"> <span>Website branding elements</span></li>
+      <li><input type="checkbox" onchange="countChecks()"> <span>Marketing and promotional design assets</span></li>
+      <li><input type="checkbox" onchange="countChecks()"> <span>Custom graphic elements, patterns and iconography</span></li>
+      <li><input type="checkbox" onchange="countChecks()"> <span>Brand imagery and visual direction</span></li>
+      <li><input type="checkbox" onchange="countChecks()"> <span>Brand guidelines PDF</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="files">
+  <div class="num">05</div>
+  <h2>Files and handover</h2>
+  <p>You get everything you need to use the brand without coming back to me for every export.</p>
+  <div class="card">
+    <ul class="check sans">
+      <li>✓ Editable source files (AI, PSD or equivalent)</li>
+      <li>✓ High resolution logos (SVG, PNG, PDF)</li>
+      <li>✓ Brand guidelines PDF</li>
+      <li>✓ Files organised for print and digital use</li>
+    </ul>
+  </div>
+  <div class="stand">
+    <h3>Where I stand, honestly</h3>
+    <p>I have built premium wellness branding before, including Origin Biotics, with its identity, colour system and social templates. What I have not done yet is ship a supplement label to print, so your first label proof is part of the free first direction: you see it on a real bottle mockup before you commit to the full system.</p>
+    <p>One more honest note: HNX's website at hnxhealth.com would not load when I checked it, so I could not use your existing logo or colours. The palette on this page is a proposed direction for a premium wellness brand, not your current branding. Once you share your existing assets, the identity is rebuilt around them.</p>
+  </div>
+</section>
+
+<div class="closing">
+  <h2>A brand people trust before they taste it.</h2>
+  <p class="sans">That is the whole job. Everything on this page exists to make it happen.</p>
+</div>
+
+<div class="reply" id="reply">
+  <div class="inner">
+    <h2>Reply to Cornelius</h2>
+    <p class="sans" style="color:#cfe0d4">Edit the message below, copy it, and send it to Cornelius on Behance.</p>
+    <textarea id="replyText">Hi Cornelius, thanks for the HNX proposal. I like the direction and would like to start with our best selling product first. Please send over the first logo direction so we can see it on a bottle mockup.</textarea>
+    <div class="row sans">
+      <button onclick="copyReply()">Copy my reply</button>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="logo">HNX<span>.</span></div>
+  <p style="margin-top:10px">Prepared by Cornelius Chiemika, CCD Concept · <a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p>
+  <p>Brand identity proposal for HNX, a nutrition and supplement company.</p>
+</footer>
+
+<script>
+const concepts=[
+ {mark:'H✦',text:'A clean H monogram with a single leaf cut, made for bottle caps, seals and favicons.'},
+ {mark:'HNX',text:'A spaced wordmark in a calm serif, built to sit quietly on premium packaging.'},
+ {mark:'⬢ HNX',text:'An emblem version for seals, stickers and social avatars, where the mark has to work alone.'}
+];
+function showConcept(i,btn){
+  document.querySelectorAll('.concepts button').forEach(b=>b.classList.remove('on'));
+  btn.classList.add('on');
+  document.getElementById('conceptStage').innerHTML='<div class="mark">'+concepts[i].mark+'</div><p>'+concepts[i].text+'</p>';
+}
+function copyHex(el,hex){
+  if(navigator.clipboard){navigator.clipboard.writeText(hex);}
+  el.querySelector('.copied').textContent=' · copied';
+  setTimeout(()=>{el.querySelector('.copied').textContent='';},1500);
+}
+function countChecks(){
+  const boxes=document.querySelectorAll('#everywhere input[type=checkbox]');
+  let n=0; boxes.forEach(b=>{if(b.checked)n++;});
+  document.getElementById('counter').textContent=n+' of '+boxes.length;
+}
+function copyReply(){
+  const t=document.getElementById('replyText');
+  t.select();
+  if(navigator.clipboard){navigator.clipboard.writeText(t.value);}
+  else{document.execCommand('copy');}
+  alert('Reply copied. Paste it into your Behance message to Cornelius.');
+}
+const links=document.querySelectorAll('nav a[href^="#"]');
+window.addEventListener('scroll',()=>{
+  let cur='identity';
+  ['identity','colour','packaging','everywhere','files'].forEach(id=>{
+    const el=document.getElementById(id);
+    if(el && el.getBoundingClientRect().top<160) cur=id;
+  });
+  links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));
+});
+</script>
+</body>
+</html>
