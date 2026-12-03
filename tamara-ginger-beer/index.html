@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A wordmark with a proper bite, Cornelius Chiemika for Tamara Adedeji</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--navy:#2b1d12;--accent:#c96f2e;--gold:#e8b64c;--cream:#fdf6e9;--ink:#2b1d12;--muted:#7a6a55;--card:#ffffff;--line:#eadfc8}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+  a{color:#a34d16}
+  header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+  .brand{font-family:Georgia,serif;font-weight:700;font-size:19px;color:var(--navy);text-decoration:none;letter-spacing:.02em}
+  .brand span{color:var(--accent)}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;color:var(--ink);text-decoration:none;padding:7px 10px;border-radius:999px}
+  nav a.active{background:var(--navy);color:#fff}
+  .approve-pill{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;background:var(--navy);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{background:linear-gradient(180deg,#2b1d12,#4a2c14 70%,#2b1d12);color:#fdf3dc;padding:52px 20px 40px;text-align:center}
+  .eyebrow{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+  .hero h1{font-size:44px;line-height:1.1;margin:16px auto 14px;max-width:760px}
+  .hero h1 em{color:var(--gold);font-style:normal}
+  .hero .lede{font-size:18px;color:#f3e3c2;max-width:680px;margin:0 auto}
+  .hero .lede strong{color:#fff}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+  .facts span{font-family:system-ui,sans-serif;font-size:13px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px}
+  .gold-btn{display:inline-block;font-family:system-ui,sans-serif;font-weight:700;background:var(--gold);color:#2b1d12;text-decoration:none;border-radius:999px;padding:12px 22px}
+  .wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+  .letter{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+  .letter p{font-size:17px}
+  .letter .sign{font-style:italic;margin-top:10px}
+  section{margin-top:52px}
+  .num{font-size:52px;line-height:1;color:#f0d98a;font-weight:700}
+  .sec-label{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.2em;color:#a34d16;text-transform:uppercase}
+  h2{font-size:28px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  button{font-family:system-ui,sans-serif;cursor:pointer}
+  .hint{text-align:center;font-family:system-ui,sans-serif;font-size:12px;color:var(--muted);margin-top:10px}
+  .directions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+  .directions button{background:#f6efe3;color:var(--ink);border:1px solid #d9c8a8;border-radius:12px;padding:14px 10px;font-size:15px;text-align:left}
+  .directions button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#a34d16;margin-bottom:4px}
+  .directions button.active{background:var(--accent);border-color:var(--gold);color:#fff}
+  .directions button.active b{color:#fff}
+  .wordmark-show{background:#2b1d12;border-radius:12px;padding:28px 16px;text-align:center;color:#fdf3dc}
+  .wordmark-show .wm{font-size:34px;line-height:1.15;letter-spacing:.02em}
+  .wordmark-show .wm.script{font-family:Georgia,serif;font-style:italic;font-weight:700}
+  .wordmark-show .wm.bold{font-family:system-ui,sans-serif;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
+  .wordmark-show .tag{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-top:10px}
+  .wordmark-show p{font-size:15px;color:#f3e3c2;margin-top:10px}
+  .swatches{display:flex;gap:10px;margin-bottom:14px}
+  .swatches button{flex:1;border-radius:12px;padding:14px 6px;font-size:14px;border:2px solid transparent;font-weight:700}
+  .swatches button.active{border-color:#2b1d12}
+  .sw-ginger{background:linear-gradient(135deg,#e8b64c,#c96f2e);color:#2b1d12}
+  .sw-cream{background:linear-gradient(135deg,#fdf6e9,#e8d9b8);color:#2b1d12}
+  .sw-leaf{background:linear-gradient(135deg,#7a8a4a,#3d5230);color:#fff}
+  .label-mock{border-radius:14px;padding:26px 20px;text-align:center;transition:background .3s;border:3px solid #2b1d12}
+  .label-mock.ginger{background:linear-gradient(135deg,#e8b64c,#c96f2e);color:#2b1d12}
+  .label-mock.cream{background:#fdf6e9;color:#2b1d12}
+  .label-mock.leaf{background:linear-gradient(135deg,#7a8a4a,#3d5230);color:#fdf6e9}
+  .label-mock .lm-word{font-family:Georgia,serif;font-size:26px;font-weight:700;letter-spacing:.03em}
+  .label-mock .lm-sub{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.24em;text-transform:uppercase;margin-top:6px}
+  .label-mock p{font-size:14px;margin-top:10px;opacity:.9}
+  .label-mock .vals{font-family:system-ui,sans-serif;font-size:12px;margin-top:12px;opacity:.85}
+  .type-pair{border-radius:12px;padding:22px;background:#2b1d12;color:#fdf3dc}
+  .type-pair .tp-display{font-size:30px;line-height:1.2}
+  .type-pair .tp-display.serif{font-family:Georgia,serif;font-weight:700}
+  .type-pair .tp-display.sans{font-family:system-ui,sans-serif;font-weight:800;letter-spacing:.02em}
+  .type-pair .tp-text{font-size:15px;margin-top:10px;color:#f3e3c2}
+  .type-pair .tp-text.serif{font-family:Georgia,serif}
+  .type-pair .tp-text.sans{font-family:system-ui,sans-serif}
+  .type-pair .tp-note{font-family:system-ui,sans-serif;font-size:13px;color:var(--gold);margin-top:12px}
+  .steps{display:flex;flex-direction:column}
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+  .step:last-child{border-bottom:0}
+  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
+  .step h3{font-size:17px}
+  .step p{font-size:14px;color:var(--muted);display:none}
+  .step.open p{display:block}
+  .check{list-style:none}
+  .check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .check li:last-child{border-bottom:0}
+  .check input{margin-top:4px;accent-color:var(--accent);width:18px;height:18px}
+  .counter{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;color:#a34d16}
+  .stand{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:20px}
+  .stand li{font-size:15px;margin:8px 0 8px 18px}
+  .acc{border-top:1px solid var(--line)}
+  .acc-item{border-bottom:1px solid var(--line)}
+  .acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;font-family:Georgia,serif;color:var(--ink);display:flex;justify-content:space-between;gap:12px}
+  .acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+  .acc-item.open .ans{display:block}
+  .role{background:linear-gradient(135deg,#c96f2e,#5c2203);border:1px solid var(--gold);border-radius:14px;padding:22px;color:#fdf3dc}
+  .role .big{font-size:26px;font-weight:700}
+  .role p{font-size:15px;color:#fdf3dc}
+  .role ul{list-style:none;margin-top:10px}
+  .role li{font-size:15px;padding:5px 0}
+  .approval{background:var(--navy);color:#fdf3dc;border-radius:16px;padding:24px;margin-top:52px}
+  .approval h2{color:#fff}
+  .approval p{font-size:15px;color:#f3e3c2}
+  .choice-group{margin:16px 0}
+  .choice-group p{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .choice-group button{background:rgba(255,255,255,.12);color:#fdf3dc;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+  .choice-group button.active{background:var(--gold);color:#2b1d12;border-color:var(--gold)}
+  .reply-box{background:#fff;color:var(--ink);border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+  .approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+  .approval .actions button,.approval .actions a{font-family:system-ui,sans-serif;font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+  .copy-btn{background:var(--gold);color:#2b1d12;border:0}
+  .wa-btn{background:transparent;color:#fdf3dc;border:1px solid #fdf3dc}
+  .closing{margin-top:52px;text-align:center}
+  .closing h2{font-size:30px}
+  .closing p{color:var(--muted)}
+  footer{margin-top:52px;border-top:1px solid var(--line);padding:22px 0;text-align:center;font-size:14px;color:var(--muted)}
+  footer a{color:#a34d16}
+  @media(max-width:560px){.hero h1{font-size:32px}.directions{grid-template-columns:1fr}.swatches{flex-wrap:wrap}.swatches button{flex:1 1 40%}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top">Tamara Adedeji <span>&times; CCD Concept</span></a>
+  <nav>
+    <a href="#wordmark">Wordmark</a>
+    <a href="#palette">Palette</a>
+    <a href="#type">Type</a>
+    <a href="#plan">Plan</a>
+    <a href="#deliverables">Deliverables</a>
+  </nav>
+  <a class="approve-pill" href="#reply">Approve</a>
+</header>
+
+<div class="hero" id="top">
+  <p class="eyebrow">Brand Identity, Phase 1 &middot; Sparkling Ginger Beer</p>
+  <h1>A wordmark with <em>a proper bite.</em></h1>
+  <p class="lede">Your ginger beer is small batch, non alcoholic and made to be felt. The identity should work the same way: <strong>warm, confident and shelf ready</strong>, from the farmers market stall to the bottle cap.</p>
+  <div class="facts">
+    <span>$750 fixed, Phase 1</span>
+    <span>50% to start, 50% on delivery</span>
+    <span>2 to 3 weeks</span>
+  </div>
+  <a class="gold-btn" href="#wordmark">See the plan</a>
+</div>
+
+<div class="wrap">
+  <div class="letter">
+    <p>Hi Tamara, thank you for the clear brief. Positioning and voice are settled, a mood board with palette direction exists, and the job is to make the mark, not to restart the brand. This page shows how I would do that in two to three weeks, what you would receive, and where I am honest about my limits. The brand name itself stays yours to share with shortlisted candidates, so the wordmark directions below are shown as style treatments, not as a finished name.</p>
+    <p class="sign">Cornelius Chiemika, CCD Concept</p>
+  </div>
+
+  <section id="wordmark">
+    <div class="num">01</div>
+    <p class="sec-label">The wordmark</p>
+    <h2>Two directions, drawn for the bottle</h2>
+    <p class="sub">Tap a direction to see how it feels. Both are built to stay legible at label size, on the cap and on a shelf edge, in colour and in single colour.</p>
+    <div class="directions">
+      <button class="active" data-dir="script" onclick="setDir('script',this)"><b>Direction A</b>Warm mid century script, soft and hand drawn</button>
+      <button data-dir="bold" onclick="setDir('bold',this)"><b>Direction B</b>Bold condensed grotesque, loud and shelf ready</button>
+    </div>
+    <div class="wordmark-show">
+      <div class="wm script" id="wmText">Sparkling Ginger Beer</div>
+      <div class="tag" id="wmTag">Warm mid century hospitality</div>
+      <p id="wmNote">A flowing, hand drawn feel that suits the farmers market table and a drink poured for friends. Custom letterforms, not a picked font.</p>
+    </div>
+    <p class="hint">Style treatments only. The real wordmark is drawn around your brand name once it is shared.</p>
+  </section>
+
+  <section id="palette">
+    <div class="num">02</div>
+    <p class="sec-label">Colour</p>
+    <h2>A palette that holds on the label</h2>
+    <p class="sub">Refined from your mood board direction. Tap a palette to see it on a label, with print and screen values.</p>
+    <div class="swatches">
+      <button class="sw-ginger active" onclick="setPal('ginger',this)">Ginger Gold</button>
+      <button class="sw-cream" onclick="setPal('cream',this)">Market Cream</button>
+      <button class="sw-leaf" onclick="setPal('leaf',this)">Leaf Green</button>
+    </div>
+    <div class="label-mock ginger" id="labelMock">
+      <div class="lm-word">Sparkling Ginger Beer</div>
+      <div class="lm-sub">Small batch &middot; Non alcoholic</div>
+      <p>Warm gold and ginger spice. The market stall colour, and the one that reads first on a crowded shelf.</p>
+      <div class="vals" id="palVals">Gold #E8B64C &middot; Ginger #C96F2E &middot; Deep brown #2B1D12 &middot; CMYK and screen values supplied with the final files</div>
+    </div>
+    <p class="hint">Every colour is specified for print (CMYK) and screen, so the label printer and the website agree.</p>
+  </section>
+
+  <section id="type">
+    <div class="num">03</div>
+    <p class="sec-label">Typography</p>
+    <h2>One display voice, one working voice</h2>
+    <p class="sub">Tap to compare the two pairings. Both keep the label readable at small sizes and flag any font licensing costs before you commit.</p>
+    <div class="directions">
+      <button class="active" onclick="setType('serif',this)"><b>Pairing A</b>Warm serif display, clean serif text</button>
+      <button onclick="setType('sans',this)"><b>Pairing B</b>Bold sans display, friendly sans text</button>
+    </div>
+    <div class="type-pair">
+      <div class="tp-display serif" id="tpDisplay">Proper ginger bite.</div>
+      <div class="tp-text serif" id="tpText">Made for drinkers and non drinkers alike, on its own or as a mixer. A serif display carries the mid century warmth, while the text face stays calm and legible on ingredients, the cap and the shelf edge.</div>
+      <div class="tp-note" id="tpNote">Pairing A: warm serif display plus clean serif text. Licensing costs flagged before approval.</div>
+    </div>
+  </section>
+
+  <section id="plan">
+    <div class="num">04</div>
+    <p class="sec-label">The plan</p>
+    <h2>Two to three weeks, four steps</h2>
+    <p class="sub">Tap a step to open it. You choose the direction, I refine it, and the final files only transfer after final payment.</p>
+    <div class="steps">
+      <div class="step open" onclick="this.classList.toggle('open')">
+        <div class="dot">1</div>
+        <div><h3>Week 1: two wordmark directions</h3><p>I work from your brief, mood board and palette direction, and present two wordmark directions for the brand name, each shown on a bottle label, a cap and a shelf edge.</p></div>
+      </div>
+      <div class="step" onclick="this.classList.toggle('open')">
+        <div class="dot">2</div>
+        <div><h3>Week 1 to 2: you choose one</h3><p>You pick one direction. I refine the chosen wordmark, with up to two revision rounds, and lock the colour palette with exact print and screen values.</p></div>
+      </div>
+      <div class="step" onclick="this.classList.toggle('open')">
+        <div class="dot">3</div>
+        <div><h3>Week 2: typography and the brand sheet</h3><p>Display and text type pairing, usage notes, and the one page brand sheet that summarises the whole system: wordmark, palette, typography and how to use them.</p></div>
+      </div>
+      <div class="step" onclick="this.classList.toggle('open')">
+        <div class="dot">4</div>
+        <div><h3>Week 2 to 3: final files</h3><p>Editable source files in Adobe Illustrator and Figma, layered, plus SVG, PNG and PDF exports for print and digital. Full IP transfer on final payment, no spec work.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="deliverables">
+    <div class="num">05</div>
+    <p class="sec-label">Deliverables</p>
+    <h2>Everything in the $750 Phase 1 scope</h2>
+    <p class="sub">Tick each item as we agree it. <span class="counter" id="checkCount">0 of 7 confirmed</span></p>
+    <div class="card">
+      <ul class="check">
+        <li><input type="checkbox" onchange="countChecks()"> Two wordmark directions for the brand name</li>
+        <li><input type="checkbox" onchange="countChecks()"> Refinement of the chosen wordmark, up to 2 revision rounds</li>
+        <li><input type="checkbox" onchange="countChecks()"> Colour palette with exact values for print (CMYK) and screen</li>
+        <li><input type="checkbox" onchange="countChecks()"> Typography pairing, display plus text, with licensing costs flagged</li>
+        <li><input type="checkbox" onchange="countChecks()"> Editable source files, Adobe Illustrator and Figma, layered</li>
+        <li><input type="checkbox" onchange="countChecks()"> Export files, SVG, PNG and PDF, for print and digital</li>
+        <li><input type="checkbox" onchange="countChecks()"> One page brand sheet summarising the system</li>
+      </ul>
+    </div>
+    <div style="margin-top:16px">
+      <div class="acc">
+        <div class="acc-item"><button onclick="this.parentElement.classList.toggle('open')">What do you need from me to start? <span>+</span></button><div class="ans">The brand name, the two page brief and the mood board, plus the 50% start payment. I confirm the earliest start date and the timeline in my application.</div></div>
+        <div class="acc-item"><button onclick="this.parentElement.classList.toggle('open')">What if neither wordmark direction feels right? <span>+</span></button><div class="ans">Tell me plainly which part misses. The two revision rounds are for refining the chosen direction, and I would rather rework the idea than polish a direction you do not believe in.</div></div>
+        <div class="acc-item"><button onclick="this.parentElement.classList.toggle('open')">Do the files transfer before or after payment? <span>+</span></button><div class="ans">After final payment, as your brief states. Source files and full IP transfer on final payment, and only the final files transfer, no spec work.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="stand">
+      <p class="sec-label">Where I stand</p>
+      <h2>Honest notes, before you decide</h2>
+      <ul>
+        <li>I have built full brand identities from scratch, including Koordi, the Amazing Grace Cleaning system and Origin Biotics, but I have not yet branded a drinks or food and beverage brand. The discipline is the same, the shelf is new, and I have said so here rather than in a footnote.</li>
+        <li>Custom lettering is central to this wordmark. My logo and brand work is drawn, not picked from a font list, and the two directions above show how I would approach it for your bottle.</li>
+        <li>If your mood board points somewhere my two directions do not cover, I will say so at the first review rather than stretching a direction that does not fit.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="role">
+      <div class="big">$750 fixed, 50% to start</div>
+      <p>Phase 1 as briefed, two to three weeks, earliest start confirmed on application.</p>
+      <ul>
+        <li>Two wordmark directions, one refined, up to 2 revision rounds</li>
+        <li>Palette, typography, brand sheet and full file set</li>
+        <li>Full IP transfer on final payment</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="approval" id="reply">
+    <h2>Your reply, ready to send</h2>
+    <p>Choose how you would like to answer, then copy the reply or open WhatsApp. The number is filled from my booking page, so change it if you prefer another line.</p>
+    <div class="choice-group">
+      <p>Your answer</p>
+      <button class="active" onclick="setReply('yes',this)">Yes, let us start</button>
+      <button onclick="setReply('call',this)">Let us talk first</button>
+      <button onclick="setReply('brief',this)">Send the brief and mood board</button>
+    </div>
+    <div class="reply-box" id="replyBox">Hi Cornelius, yes, let us start. I will send the brand name, the two page brief and the mood board, and the 50% to begin. Please confirm your earliest start date and the two to three week timeline.</div>
+    <div class="actions">
+      <button class="copy-btn" onclick="copyReply()">Copy my reply</button>
+      <a class="wa-btn" id="waBtn" href="https://wa.me/?text=Hi%20Cornelius%2C%20yes%2C%20let%20us%20start.%20I%20will%20send%20the%20brand%20name%2C%20the%20two%20page%20brief%20and%20the%20mood%20board%2C%20and%20the%2050%25%20to%20begin.%20Please%20confirm%20your%20earliest%20start%20date%20and%20the%20two%20to%20three%20week%20timeline." target="_blank" rel="noopener">Open WhatsApp</a>
+    </div>
+  </div>
+
+  <div class="closing">
+    <h2>The bite is the brand. Let the mark taste like it.</h2>
+    <p>Warm, playful, premium, and ready for the shelf.</p>
+  </div>
+
+  <footer>
+    <p>Prepared by Cornelius Chiemika, CCD Concept, for Tamara Adedeji.</p>
+    <p><a href="https://chryscorneldesign.site" target="_blank" rel="noopener">chryscorneldesign.site</a></p>
+  </footer>
+</div>
+
+<script>
+  const dirs = {
+    script: {tag: 'Warm mid century hospitality', note: 'A flowing, hand drawn feel that suits the farmers market table and a drink poured for friends. Custom letterforms, not a picked font.', cls: 'script'},
+    bold: {tag: 'Playful but premium, shelf ready', note: 'A loud, condensed grotesque that reads from across the aisle and stays clean at cap size. Confident, modern, and built for the shelf edge.', cls: 'bold'}
+  };
+  function setDir(key, btn){
+    document.querySelectorAll('.directions button').forEach(b=>{ if(b.dataset.dir) b.classList.remove('active'); });
+    btn.classList.add('active');
+    const d = dirs[key];
+    const wm = document.getElementById('wmText');
+    wm.className = 'wm ' + d.cls;
+    document.getElementById('wmTag').textContent = d.tag;
+    document.getElementById('wmNote').textContent = d.note;
+  }
+  const pals = {
+    ginger: {vals: 'Gold #E8B64C &middot; Ginger #C96F2E &middot; Deep brown #2B1D12 &middot; CMYK and screen values supplied with the final files', note: 'Warm gold and ginger spice. The market stall colour, and the one that reads first on a crowded shelf.'},
+    cream: {vals: 'Cream #FDF6E9 &middot; Sand #E8D9B8 &middot; Deep brown #2B1D12 &middot; CMYK and screen values supplied with the final files', note: 'Soft market cream with warm sand. Calm on the label, premium on the shelf, and kind to small print.'},
+    leaf: {vals: 'Leaf #7A8A4A &middot; Deep leaf #3D5230 &middot; Cream #FDF6E9 &middot; CMYK and screen values supplied with the final files', note: 'Fresh leaf green for the ginger root story. Natural, grounded, and strong in single colour too.'}
+  };
+  function setPal(key, btn){
+    document.querySelectorAll('.swatches button').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const mock = document.getElementById('labelMock');
+    mock.className = 'label-mock ' + key;
+    document.getElementById('palVals').innerHTML = pals[key].vals;
+    mock.querySelector('p').textContent = pals[key].note;
+  }
+  const types = {
+    serif: {display: 'Proper ginger bite.', dcls: 'serif', text: 'Made for drinkers and non drinkers alike, on its own or as a mixer. A serif display carries the mid century warmth, while the text face stays calm and legible on ingredients, the cap and the shelf edge.', tcls: 'serif', note: 'Pairing A: warm serif display plus clean serif text. Licensing costs flagged before approval.'},
+    sans: {display: 'PROPER GINGER BITE.', dcls: 'sans', text: 'Made for drinkers and non drinkers alike, on its own or as a mixer. A bold sans display shouts from the shelf, while the text face keeps the back of the bottle easy to read.', tcls: 'sans', note: 'Pairing B: bold sans display plus friendly sans text. Licensing costs flagged before approval.'}
+  };
+  function setType(key, btn){
+    const group = btn.parentElement;
+    group.querySelectorAll('button').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const t = types[key];
+    const d = document.getElementById('tpDisplay');
+    d.className = 'tp-display ' + t.dcls;
+    d.textContent = t.display;
+    const tx = document.getElementById('tpText');
+    tx.className = 'tp-text ' + t.tcls;
+    tx.textContent = t.text;
+    document.getElementById('tpNote').textContent = t.note;
+  }
+  function countChecks(){
+    const boxes = document.querySelectorAll('.check input');
+    let n = 0; boxes.forEach(b=>{ if(b.checked) n++; });
+    document.getElementById('checkCount').textContent = n + ' of ' + boxes.length + ' confirmed';
+  }
+  const replies = {
+    yes: 'Hi Cornelius, yes, let us start. I will send the brand name, the two page brief and the mood board, and the 50% to begin. Please confirm your earliest start date and the two to three week timeline.',
+    call: 'Hi Cornelius, I would like a short call first to talk through the two wordmark directions and the palette. Please send a time that works this week.',
+    brief: 'Hi Cornelius, I am sending the two page brief and the mood board now. Please look at them and confirm the $750 fixed fee, the 50% to start, and your earliest start date.'
+  };
+  function setReply(key, btn){
+    document.querySelectorAll('.choice-group button').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('replyBox').textContent = replies[key];
+    document.getElementById('waBtn').href = 'https://wa.me/?text=' + encodeURIComponent(replies[key]);
+  }
+  function copyReply(){
+    const t = document.getElementById('replyBox').textContent;
+    if (navigator.clipboard) { navigator.clipboard.writeText(t); }
+  }
+  document.querySelectorAll('nav a').forEach(a=>{
+    a.addEventListener('click', ()=>{
+      document.querySelectorAll('nav a').forEach(x=>x.classList.remove('active'));
+      a.classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>
