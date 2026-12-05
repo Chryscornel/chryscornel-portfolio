@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Storyboard to Spotlight · Plan for Social Noon</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050505;--ink:#f4f4f2;--mut:#9a9a96;--line:#222;--card:#111;--hot:#ff4d2e;--blue:#2f7bff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:'Inter Tight',sans-serif;line-height:1.55}
+.w{max-width:1000px;margin:0 auto;padding:0 20px}
+header{padding:70px 0 50px;text-align:center}
+.k{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--mut)}
+h1{font-weight:800;font-size:clamp(46px,11vw,120px);line-height:.9;letter-spacing:-.04em;margin:18px 0}
+.lede{max-width:620px;margin:0 auto;color:#cfcfcb;font-size:17px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-weight:700;font-size:clamp(26px,5vw,38px);letter-spacing:-.02em;margin:6px 0 10px}
+.sub{color:var(--mut);max-width:640px;margin-bottom:24px}
+.pill{border:1px solid #444;background:transparent;color:var(--ink);padding:8px 16px;border-radius:40px;font:500 14px 'Inter Tight';cursor:pointer}
+.pill.on{background:var(--ink);color:#000}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+input[type=range]{width:100%;accent-color:#fff}
+.week{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.big{font-size:44px;font-weight:800;letter-spacing:-.03em}
+.box ul{list-style:none;margin-top:8px;color:#cfcfcb;font-size:14px}
+.box li{padding:4px 0;border-bottom:1px solid #1c1c1c}
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+.phone{width:240px;height:420px;margin:0 auto;border-radius:30px;border:6px solid #1d1d1d;background:linear-gradient(160deg,#1a1a1a,#000);position:relative;overflow:hidden}
+.phone .hook{position:absolute;left:16px;right:16px;top:40px;font-weight:800;font-size:24px;line-height:1.05;letter-spacing:-.02em}
+.phone .tag{position:absolute;left:16px;bottom:70px;font-size:12px;color:#ccc}
+.phone .cta{position:absolute;left:16px;right:16px;bottom:20px;background:#fff;color:#000;text-align:center;border-radius:20px;padding:8px;font-weight:700;font-size:13px}
+.phone .bar{position:absolute;left:0;top:0;height:4px;background:var(--hot);transition:width .3s}
+.phone .blob{position:absolute;width:180px;height:180px;border-radius:50%;filter:blur(30px);opacity:.55;right:-40px;top:150px;transition:.4s}
+.steps{display:flex;gap:6px;margin-bottom:14px}
+.steps button{flex:1;height:8px;border:0;border-radius:4px;background:#2a2a2a;cursor:pointer}
+.steps button.on{background:#fff}
+#stxt{min-height:110px}
+#stxt b{display:block;font-size:22px;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.pj{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;color:var(--ink);text-decoration:none;transition:.2s}
+.pj:hover{border-color:#fff}
+.pj small{color:var(--mut);display:block;margin-top:4px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{color:#cfcfcb;margin-top:8px}
+.close{font-weight:800;font-size:clamp(28px,6vw,52px);letter-spacing:-.03em;line-height:1;text-align:center;padding:70px 0 30px}
+footer{padding:0 0 60px;text-align:center;color:var(--mut);font-size:13px}
+footer a{color:var(--ink)}
+@media(max-width:720px){.week,.ab,.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<div class="k">A working plan for Social Noon · Graphic Designer</div>
+<h1>FROM<br>BRIEF TO<br>FEED</h1>
+<p class="lede">"From Storyboard to Spotlight" is the promise on your homepage. This page shows how I'd keep it for your client roster: half design, half video, and three versions where most designers would ship one.</p>
+</div></header>
+
+<section><div class="w">
+<div class="k">01 · The split week</div>
+<h2>Half design, half video</h2>
+<p class="sub">Your post says roughly half the week is design and half is video. Slide to see what a typical week of output could look like at different splits.</p>
+<input type="range" id="split" min="20" max="80" value="50">
+<div class="week">
+<div class="box"><div class="k">Design <span id="dp">50%</span></div><div class="big" id="dn">14</div><ul id="dl"></ul></div>
+<div class="box"><div class="k">Video <span id="vp">50%</span></div><div class="big" id="vn">6</div><ul id="vl"></ul></div>
+</div>
+</div></section>
+
+<section><div class="w">
+<div class="k">02 · Three versions, not one</div>
+<h2>Test the hook</h2>
+<p class="sub">Your strategists bring the brief and the numbers. My job is to give the ads team real options. Switch the hook angle to see how one Reel ad changes in the first three seconds.</p>
+<div class="ab">
+<div>
+<div class="row" id="hooks"><button class="pill on" data-i="0">Problem</button><button class="pill" data-i="1">Proof</button><button class="pill" data-i="2">Curiosity</button></div>
+<p class="sub" id="why" style="margin-top:16px"></p>
+</div>
+<div class="phone"><div class="bar" id="bar"></div><div class="blob" id="blob"></div><div class="hook" id="hook"></div><div class="tag">Sponsored · client brand</div><div class="cta">Learn more</div></div>
+</div>
+</div></section>
+
+<section><div class="w">
+<div class="k">03 · How a brief moves</div>
+<h2>From brief to live in days</h2>
+<div class="steps" id="steps"><button class="on"></button><button></button><button></button><button></button><button></button></div>
+<div class="box" id="stxt"></div>
+<div class="row" style="margin-top:12px"><button class="pill" id="prev">Back</button><button class="pill on" id="next">Next step</button></div>
+</div></section>
+
+<section><div class="w">
+<div class="k">04 · Work to look at</div>
+<h2>Design and video, side by side</h2>
+<p class="sub">You asked for a portfolio that shows both. Pick a side.</p>
+<div class="row" id="tabs" style="margin-bottom:16px"><button class="pill on" data-t="d">Design</button><button class="pill" data-t="v">AI video</button></div>
+<div class="grid" id="pg"></div>
+</div></section>
+
+<section><div class="w">
+<div class="k">05 · Where I stand</div>
+<h2>The honest bits</h2>
+<details open><summary>Experience: 4+ years</summary><p>Inside your 3 to 6 year range, working remotely with clients in Nigeria, the UAE, Australia and beyond across social, branding and AI video.</p></details>
+<details><summary>Language: English, not Hindi</summary><p>Your post lists English and Hindi. I work in English only. If Hindi copy appears on creatives, I'd work from copy your writers supply and double check it with them before export.</p></details>
+<details><summary>After Effects: not my main tool</summary><p>My motion work is built in CapCut and AI video tools (Kling, Veo 3, Higgsfield). For logo stings and kinetic type I'd be honest about the learning curve rather than promise it on day one.</p></details>
+<details><summary>Time zone: Lagos, UTC+1</summary><p>That puts me 4.5 hours behind IST and 6 hours ahead of US Eastern, so I can overlap with both teams on the same day.</p></details>
+</div></section>
+
+<div class="w"><p class="close">You bring the numbers.<br>I'll bring the scroll stop.</p></div>
+<footer><div class="w">Cornelius Chiemika · CCD Concept · <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a></div></footer>
+<script>
+const s=document.getElementById('split');
+const D=['Social posts','Carousels','Story sets','Meta ad statics','Brand assets','Banners'],V=['Reels','Video ads','Shoot footage edits','AI clip edits'];
+function wk(){const d=+s.value,v=100-d;document.getElementById('dp').textContent=d+'%';document.getElementById('vp').textContent=v+'%';
+document.getElementById('dn').textContent=Math.round(d*0.28)+' designs';document.getElementById('vn').textContent=Math.round(v*0.12)+' videos';
+document.getElementById('dl').innerHTML=D.slice(0,Math.max(2,Math.round(d/14))).map(x=>'<li>'+x+'</li>').join('');
+document.getElementById('vl').innerHTML=V.slice(0,Math.max(1,Math.round(v/20))).map(x=>'<li>'+x+'</li>').join('');}
+s.oninput=wk;wk();
+const H=[['Still paying for ads nobody watches?','Opens on the pain your client already feels. Works for cold audiences.','#ff4d2e',33],['From 6 stores to 11. Here’s the playbook.','Leads with a result the client can prove. Best for warm retargeting.','#2f7bff',66],['We tried something weird with this menu…','Holds attention with an open loop. Great for Reels where the first frame decides.','#ffd23f',100]];
+function hk(i){document.getElementById('hook').textContent=H[i][0];document.getElementById('why').textContent=H[i][1];document.getElementById('blob').style.background=H[i][2];document.getElementById('bar').style.width=H[i][3]+'%';}
+document.querySelectorAll('#hooks .pill').forEach(b=>b.onclick=()=>{document.querySelectorAll('#hooks .pill').forEach(x=>x.classList.remove('on'));b.classList.add('on');hk(+b.dataset.i)});hk(0);
+const ST=[['1 · Read the brief','Strategist brief, client brand guide, the numbers from last month. I ask questions in the same thread, not in a meeting.'],['2 · Find the idea','One line that explains why someone would stop scrolling, before any pixels move.'],['3 · Build three versions','Static, carousel and motion, or three hooks for one Reel. Exported in every size the campaign needs.'],['4 · Ship and watch','Files named and organised so anyone on the team can find them. Live on feeds and in Ads Manager.'],['5 · Iterate','Performance feedback becomes the next round of variants, without losing the original idea.']];
+let si=0;const sb=[...document.querySelectorAll('#steps button')];
+function st(){sb.forEach((b,i)=>b.classList.toggle('on',i<=si));document.getElementById('stxt').innerHTML='<b>'+ST[si][0]+'</b>'+ST[si][1];}
+sb.forEach((b,i)=>b.onclick=()=>{si=i;st()});document.getElementById('next').onclick=()=>{si=(si+1)%5;st()};document.getElementById('prev').onclick=()=>{si=(si+4)%5;st()};st();
+const P={d:[['FUTO’s Got Talent 2026','Event campaign, social rollout','https://www.behance.net/gallery/248837617'],['Broadmoor Travel','Client social posts','https://www.behance.net/gallery/247386925'],['Linea Nova','Event brand social + content calendar (UAE)','https://www.behance.net/gallery/247267211'],['Koordi','Event app brand identity','https://www.behance.net/gallery/248611107']],v:[['Avilo','AI explainer, healthcare brand','https://www.behance.net/gallery/259100083'],['Crocs','AI product commercial','https://www.behance.net/gallery/259099665'],['Habitat Noosa','AI property walkthrough','https://www.behance.net/gallery/259098741'],['Bloom','Supplement retail spec ad','https://www.behance.net/gallery/259123381']]};
+function pg(t){document.getElementById('pg').innerHTML=P[t].map(p=>`<a class="pj" href="${p[2]}" target="_blank" rel="noopener"><b>${p[0]}</b><small>${p[1]}</small></a>`).join('');}
+document.querySelectorAll('#tabs .pill').forEach(b=>b.onclick=()=>{document.querySelectorAll('#tabs .pill').forEach(x=>x.classList.remove('on'));b.classList.add('on');pg(b.dataset.t)});pg('d');
+</script>
+</body>
+</html>
