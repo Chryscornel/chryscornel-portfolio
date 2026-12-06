@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A feed people stop for, Cornelius Chiemika for Asya Alkhalil</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--ink:#1c1030;--accent:#ff5a4e;--gold:#ffc53d;--cream:#fdf8f1;--text:#2a2140;--muted:#6f6488;--card:#ffffff;--line:#e9dff0}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream);color:var(--text);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+  a{color:#b23a30}
+  header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+  .brand{font-family:Georgia,serif;font-weight:700;font-size:19px;color:var(--ink);text-decoration:none;letter-spacing:.02em}
+  .brand span{color:var(--accent)}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;color:var(--text);text-decoration:none;padding:7px 10px;border-radius:999px}
+  nav a.active{background:var(--ink);color:#fff}
+  .approve-pill{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;background:var(--ink);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{background:linear-gradient(180deg,#1c1030,#3d1f5c 70%,#1c1030);color:#fdf3ee;padding:52px 20px 0;text-align:center}
+  .eyebrow{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+  .hero h1{font-size:44px;line-height:1.1;margin:16px auto 14px;max-width:760px}
+  .hero h1 em{color:var(--accent);font-style:normal}
+  .hero .lede{font-size:18px;color:#e8dcf5;max-width:680px;margin:0 auto}
+  .hero .lede strong{color:#fff}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+  .facts span{font-family:system-ui,sans-serif;font-size:13px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px}
+  .gold-btn{display:inline-block;font-family:system-ui,sans-serif;font-weight:700;background:var(--gold);color:#1c1030;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+  .hero-feed{max-width:760px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding-bottom:34px}
+  .tile{border-radius:14px;padding:18px 14px;text-align:left;min-height:150px;display:flex;flex-direction:column;justify-content:space-between}
+  .tile .tag{font-family:system-ui,sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+  .tile h3{font-size:19px;line-height:1.25}
+  .tile p{font-family:system-ui,sans-serif;font-size:12px;opacity:.9}
+  .tile.t1{background:linear-gradient(135deg,#ff5a4e,#b23a30);color:#fff}
+  .tile.t2{background:#fff;color:#1c1030}
+  .tile.t3{background:linear-gradient(135deg,#ffc53d,#ff8a3d);color:#1c1030}
+  .hero-note{font-family:system-ui,sans-serif;font-size:12px;color:#cbb8e8;padding:0 0 22px;max-width:640px;margin:0 auto}
+  .wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+  .letter{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+  .letter p{font-size:17px}
+  .letter .sign{font-style:italic;margin-top:10px}
+  section{margin-top:52px}
+  .num{font-size:52px;line-height:1;color:#e3c8f5;font-weight:700}
+  .sec-label{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.2em;color:#b23a30;text-transform:uppercase}
+  h2{font-size:28px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  button{font-family:system-ui,sans-serif;cursor:pointer}
+  .tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+  .tabs button{flex:1;background:#f6efe3;color:var(--text);border:1px solid #d9c8a8;border-radius:10px;padding:11px 12px;font-size:14px;font-weight:700;min-width:90px}
+  .tabs button.active{background:var(--accent);border-color:var(--gold);color:#fff}
+  .plat-body h3{font-size:19px;margin-bottom:6px}
+  .plat-body p{font-size:15px}
+  .plat-body .spec{font-family:system-ui,sans-serif;font-size:13px;color:#b23a30;letter-spacing:.06em;text-transform:uppercase;margin-top:10px}
+  .plat-body ul{margin:8px 0 0 18px;font-size:15px}
+  .swatches{display:flex;gap:10px;margin-bottom:14px}
+  .swatches button{flex:1;border-radius:12px;padding:14px 6px;font-size:14px;border:2px solid transparent;color:#1c1030;font-weight:700}
+  .swatches button.active{border-color:#241a10}
+  .sw-coral{background:linear-gradient(135deg,#ff5a4e,#ffc53d)}
+  .sw-plum{background:linear-gradient(135deg,#7b4bc4,#1c1030);color:#fff}
+  .sw-sage{background:linear-gradient(135deg,#9db89a,#3d6b4f);color:#fff}
+  .mock{border-radius:14px;padding:22px;text-align:center;transition:background .3s}
+  .mock.coral{background:linear-gradient(135deg,#3d1f5c,#1c1030);border:3px solid #ff5a4e;color:#fdf3ee}
+  .mock.plum{background:linear-gradient(135deg,#2a1650,#12081f);border:3px solid #b48ce8;color:#fdf3ee}
+  .mock.sage{background:linear-gradient(135deg,#24382c,#101b14);border:3px solid #9db89a;color:#f2f7f0}
+  .mock .star{font-size:40px;line-height:1}
+  .mock h3{font-size:25px;margin:8px 0 4px;letter-spacing:.03em}
+  .mock p{font-size:15px;opacity:.9}
+  .mock .cta{font-family:system-ui,sans-serif;font-size:13px;font-weight:800;margin-top:12px;letter-spacing:.08em;text-transform:uppercase}
+  .ba{position:relative;border-radius:14px;overflow:hidden;border:1px solid #d9c8a8;height:250px;background:#241708;color:#fdf3dc}
+  .ba .side{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:22px}
+  .ba .before{background:#e8e2d8;color:#5a5245}
+  .ba .after{background:linear-gradient(135deg,#ff5a4e,#7a1e16 60%,#1c1030);clip-path:inset(0 0 0 50%)}
+  .ba h3{font-size:22px;margin-bottom:8px;color:#fff}
+  .ba .before h3{color:#3d3627}
+  .ba p{font-size:15px;color:#f3e3c2;max-width:300px}
+  .ba .before p{color:#6f6656}
+  .ba .tag{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .ba .before .tag{color:#8a7f68}
+  .ba input{position:absolute;left:0;right:0;bottom:14px;width:92%;margin:0 4%;accent-color:var(--gold)}
+  .hint{text-align:center;font-family:system-ui,sans-serif;font-size:12px;color:var(--muted);margin-top:10px}
+  .steps{display:flex;flex-direction:column}
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+  .step:last-child{border-bottom:0}
+  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
+  .step h3{font-size:17px}
+  .step p{font-size:14px;color:var(--muted);display:none}
+  .step.open p{display:block}
+  .check{list-style:none}
+  .check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .check li:last-child{border-bottom:0}
+  .check input{margin-top:4px;accent-color:var(--accent);width:18px;height:18px}
+  .counter{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;color:#b23a30}
+  .acc{border-top:1px solid var(--line)}
+  .acc-item{border-bottom:1px solid var(--line)}
+  .acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;font-family:Georgia,serif;color:var(--text);display:flex;justify-content:space-between;gap:12px}
+  .acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+  .acc-item.open .ans{display:block}
+  .stand{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:20px}
+  .stand li{font-size:15px;margin:8px 0 8px 18px}
+  .role{background:linear-gradient(135deg,#ff5a4e,#5c1a12);border:1px solid var(--gold);border-radius:14px;padding:22px;color:#fdf3ee}
+  .role .big{font-size:26px;font-weight:700}
+  .role p{font-size:15px;color:#fdf3ee}
+  .role ul{list-style:none;margin-top:10px}
+  .role li{font-size:15px;padding:5px 0}
+  .approval{background:var(--ink);color:#fdf3ee;border-radius:16px;padding:24px;margin-top:52px}
+  .approval h2{color:#fff}
+  .approval p{font-size:15px;color:#e8dcf5}
+  .choice-group{margin:16px 0}
+  .choice-group p{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .choice-group button{background:rgba(255,255,255,.12);color:#fdf3ee;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+  .choice-group button.active{background:var(--gold);color:#1c1030;border-color:var(--gold)}
+  .reply-box{background:#fff;color:var(--text);border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+  .approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+  .approval .actions button,.approval .actions a{font-family:system-ui,sans-serif;font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+  .copy-btn{background:var(--gold);color:#1c1030;border:0}
+  .wa-btn{background:transparent;color:#fdf3ee;border:1px solid #fdf3ee}
+  .closing{margin-top:52px;text-align:center}
+  .closing h2{font-size:30px}
+  .closing p{color:var(--muted)}
+  footer{margin-top:40px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+  footer .foot-logo{font-family:Georgia,serif;font-size:20px;font-weight:700;color:var(--ink)}
+  @media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}.hero-feed{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top">Asya <span>Social</span></a>
+  <nav id="mainNav">
+    <a href="#system">The system</a>
+    <a href="#firstset">The first set</a>
+    <a href="#look">The look</a>
+    <a href="#work">How we work</a>
+    <a href="#need">What I need</a>
+  </nav>
+  <a class="approve-pill" href="#approve">Approve</a>
+</header>
+
+<div class="hero" id="top">
+  <p class="eyebrow">A plan for Asya Alkhalil, Social Media Designer brief</p>
+  <h1>A feed people <em>stop for,</em> not scroll past.</h1>
+  <p class="lede">Your brief asks for social designs that work as hard as ads: engaging visuals and advertising creatives for Instagram, X and LinkedIn, in the right sizes, with editable files and room to revise. This page is my plan for the first set, built as one system, so <strong>every post reads as yours at a glance.</strong></p>
+  <div class="facts"><span>Remote, Freelance</span><span>US$500 to US$1,000</span><span>Instagram, X and LinkedIn</span></div>
+  <a class="gold-btn" href="#system">Read the plan</a>
+  <div class="hero-feed">
+    <div class="tile t1"><span class="tag">Promo</span><h3>New drop, one clear offer</h3><p>Instagram feed, 1080 by 1080</p></div>
+    <div class="tile t2"><span class="tag">Announcement</span><h3>Something is coming. Save the date.</h3><p>X post, 1600 by 900</p></div>
+    <div class="tile t3"><span class="tag">Ad creative</span><h3>Stop. Read. Tap.</h3><p>LinkedIn, 1200 by 627</p></div>
+  </div>
+  <p class="hero-note">The three tiles above are sample layouts from this plan, not your existing brand. No logo, brand colours or photos were supplied with the brief, so the palettes on this page are proposed directions for you to choose from.</p>
+</div>
+
+<div class="wrap">
+  <div class="letter">
+    <p><strong>Dear Asya,</strong></p>
+    <p>I read your brief for a social media designer, and I built this page around it: one look across Instagram, X and LinkedIn, editable source files for every design, and a first set you can judge before you commit. My social work includes the Linea Nova social set, the Sentra social series and the FUTO talent show identity, all built the same way, as systems, not one off posts.</p>
+    <p class="sign">Cornelius</p>
+  </div>
+
+  <section id="system">
+    <p class="num">01</p>
+    <p class="sec-label">The feed system</p>
+    <h2>One look, three platforms, no awkward crops</h2>
+    <p class="sub">Tap a platform. Each one gets its own sizes and habits, inside the same system.</p>
+    <div class="card">
+      <div class="tabs" id="platBtns">
+        <button class="active" data-p="0">Instagram</button>
+        <button data-p="1">X</button>
+        <button data-p="2">LinkedIn</button>
+      </div>
+      <div class="plat-body" id="platBody"></div>
+    </div>
+  </section>
+
+  <section id="firstset">
+    <p class="num">02</p>
+    <p class="sec-label">The first set</p>
+    <h2>Twelve designs that cover the week</h2>
+    <p class="sub">Tap a design type to see how it earns its place in the set.</p>
+    <div class="card">
+      <div class="tabs" id="typeBtns">
+        <button class="active" data-t="0">Promo</button>
+        <button data-t="1">Announcement</button>
+        <button data-t="2">Story</button>
+        <button data-t="3">Ad creative</button>
+      </div>
+      <div class="plat-body" id="typeBody"></div>
+    </div>
+  </section>
+
+  <section id="look">
+    <p class="num">03</p>
+    <p class="sec-label">The look</p>
+    <h2>Three palettes, proposed, yours to choose</h2>
+    <p class="sub">No brand colours were supplied with the brief, so these are proposed directions, not your existing brand. Tap one to preview it.</p>
+    <div class="card">
+      <div class="swatches" id="swatchesBtns">
+        <button class="sw-coral active" data-s="coral">Coral Pop</button>
+        <button class="sw-plum" data-s="plum">Deep Plum</button>
+        <button class="sw-sage" data-s="sage">Soft Sage</button>
+      </div>
+      <div class="mock coral" id="mock">
+        <div class="star">&#10022;</div>
+        <h3>YOUR NEXT POST STOPS THE SCROLL</h3>
+        <p>One system, three platforms, every size covered.</p>
+        <div class="cta">Tap to see more</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">04</p>
+    <p class="sec-label">Plain post to designed post</p>
+    <h2>The difference is not a filter</h2>
+    <p class="sub">Drag the slider. On the left, words on a plain background. On the right, a post built to be noticed.</p>
+    <div class="ba" id="ba">
+      <div class="side before">
+        <p class="tag">Before, plain post</p>
+        <h3>New offer out now</h3>
+        <p>Readable, but it could belong to anyone, on any day.</p>
+      </div>
+      <div class="side after" id="afterSide">
+        <p class="tag">After, the system</p>
+        <h3>New offer, built to stop the scroll</h3>
+        <p>One headline, one offer, one tap, in your colours, at the right size for the platform.</p>
+      </div>
+      <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Compare before and after">
+    </div>
+    <p class="hint">The same craft I bring to social and brand identities: the Linea Nova social set, the Sentra social series, and the FUTO talent show identity.</p>
+  </section>
+
+  <section id="work">
+    <p class="num">05</p>
+    <p class="sec-label">How we would work</p>
+    <h2>From brief to scheduled posts</h2>
+    <p class="sub">Tap a step to open it.</p>
+    <div class="card steps" id="steps">
+      <div class="step open"><div class="dot">1</div><div><h3>First three designs free</h3><p>I build three designs from your brief and send them before you commit. You judge the style on your own channels, not on a promise.</p></div></div>
+      <div class="step"><div class="dot">2</div><div><h3>The system, agreed</h3><p>One palette, one type family, one set of rules for headlines, offers and calls to action, so every platform still reads as one brand.</p></div></div>
+      <div class="step"><div class="dot">3</div><div><h3>The full first set</h3><p>Twelve designs across Instagram, X and LinkedIn, delivered as editable AI and PSD files plus PNG, JPG and PDF exports in every platform size.</p></div></div>
+      <div class="step"><div class="dot">4</div><div><h3>One review round</h3><p>You post the first three, we fix what jars, and the rest of the set ships with a short guide so nothing gets lost between platforms.</p></div></div>
+    </div>
+  </section>
+
+  <section id="need">
+    <p class="num">06</p>
+    <p class="sec-label">What I need from you</p>
+    <h2>Five things, then we start</h2>
+    <p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+    <div class="card">
+      <ul class="check" id="checklist">
+        <li><input type="checkbox"><span>Approve the concept on this page</span></li>
+        <li><input type="checkbox"><span>Send your logo, brand colours and any photos to use</span></li>
+        <li><input type="checkbox"><span>Share the copy for the first three designs, in English and Arabic if both are needed</span></li>
+        <li><input type="checkbox"><span>Confirm the palette: Coral Pop, Deep Plum, or Soft Sage</span></li>
+        <li><input type="checkbox"><span>Confirm the handles and the sizes you post most</span></li>
+      </ul>
+      <div class="acc">
+        <div class="acc-item"><button type="button">Have you designed for Arabic language posts before? <span>+</span></button><p class="ans">I have not designed Arabic language posts before. I do not speak Arabic, so Arabic copy must come from you, and I will set it exactly as supplied, with the layout adjusted for right to left reading.</p></div>
+        <div class="acc-item"><button type="button">Do the editable files come with the designs? <span>+</span></button><p class="ans">Yes. Every design ships as an editable AI and PSD file plus PNG, JPG and PDF exports, in the sizes each platform needs, so your team can reuse and adapt them.</p></div>
+        <div class="acc-item"><button type="button">What if the style is wrong for my audience? <span>+</span></button><p class="ans">That is why the first three designs are free: if the style is wrong for your audience, you find out before you pay for the set.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">07</p>
+    <p class="sec-label">Where I stand</p>
+    <h2>Honest, before we start</h2>
+    <div class="stand">
+      <ul>
+        <li>I have not designed for you before, and no logo, brand colours or photos were supplied with the brief. The palettes on this page are proposed directions for you to choose from, not your existing brand.</li>
+        <li>I do not speak Arabic. Your brief is written in English and Arabic, and I will set any Arabic copy exactly as you supply it, with the layout adjusted for right to left reading.</li>
+        <li>My social proof is real client and brand work: the Linea Nova social set, the Sentra social series and the FUTO talent show identity. I will not dress a guess up as experience, which is why the first three designs are free.</li>
+        <li>I work remotely from Lagos, Nigeria, and I work in your hours for reviews.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="role">
+      <p class="sec-label" style="color:#ffc53d">The role, as posted</p>
+      <p class="big">US$500 to US$1,000, Freelance, Remote</p>
+      <p>Social media designs and advertising creatives for Instagram, X and LinkedIn, with editable source files and exports in every platform size.</p>
+      <ul>
+        <li>✓ My fee: $750 for the first set of 12 designs, inside your posted range</li>
+        <li>✓ First three designs free, delivered within 3 days of the brief</li>
+        <li>✓ Full set in about a week, with one review round included</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="approval" id="approve">
+    <p class="sec-label">Ready when you are</p>
+    <h2>Approve the plan, and I will send the first three designs</h2>
+    <p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+    <div class="choice-group" data-key="concept">
+      <p>The concept</p>
+      <button class="active" data-v="Approved">Approved</button>
+      <button data-v="A few changes, please">A few changes, please</button>
+    </div>
+    <div class="choice-group" data-key="palette">
+      <p>The palette</p>
+      <button class="active" data-v="Coral Pop">Coral Pop</button>
+      <button data-v="Deep Plum">Deep Plum</button>
+      <button data-v="Soft Sage">Soft Sage</button>
+    </div>
+    <div class="choice-group" data-key="call">
+      <p>A short call</p>
+      <button class="active" data-v="this week">This week</button>
+      <button data-v="next week">Next week</button>
+    </div>
+    <div class="reply-box" id="replyBox"></div>
+    <div class="actions">
+      <button class="copy-btn" id="copyBtn" type="button">Copy my reply</button>
+      <a class="wa-btn" href="https://www.behance.net/joblist/freelance/581105/Social-Media-Designer">Reply on Behance</a>
+    </div>
+  </div>
+
+  <div class="closing">
+    <p class="sec-label">One last line</p>
+    <h2>Your next post should stop the scroll. Let this plan be the one that does.</h2>
+    <p>Reply on Behance and I will send the first three designs, free, so you can see them on your own channels.</p>
+  </div>
+
+  <footer>
+    <p>Nothing gets made until you approve. Thank you, Asya.</p>
+    <p class="foot-logo">Asya Alkhalil, Social Media Designer brief</p>
+    <p>Prepared for Asya Alkhalil by Cornelius Chiemika, CCD Concept<br>
+    <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a> · <a href="https://chryscorneldesign.site">chryscorneldesign.site</a><br>
+    Prepared 6 December 2026. Lagos, Nigeria, working remotely.</p>
+  </footer>
+</div>
+
+<script>
+var plats=[
+ {h:"Instagram, the shop window",d:"Feed posts, stories and reels covers that hold one look from the grid to the story tray. The grid is the first impression, so the first nine tiles are planned as a set, not posted one by one.",spec:"Feed 1080 by 1080, portrait 1080 by 1350, story 1080 by 1920",items:["Feed, portrait and story sizes for every design","Cover tiles for reels and highlights","Captions spaced so the headline survives the crop"]},
+ {h:"X, the fast lane",d:"Short, sharp posts that read in a second. One headline, one image, one link, with the same colours and type as the feed so followers recognise you mid scroll.",spec:"Post 1600 by 900, profile and header to match",items:["Single image and carousel versions","Headline first, detail in the thread","Same system as Instagram, sized for the timeline"]},
+ {h:"LinkedIn, the boardroom",d:"Cleaner, calmer, more room for the idea. Document posts and single images that carry the same brand but speak to a professional audience, with the offer stated plainly.",spec:"Post 1200 by 627, document 1080 by 1350",items:["Single image and document post versions","Longer copy, same visual system","Ad creative sized for sponsored posts"]}
+];
+var platBody=document.getElementById('platBody');
+function showPlat(i){
+  document.querySelectorAll('#platBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  var p=plats[i], html='<h3>'+p.h+'</h3><p>'+p.d+'</p><p class="spec">'+p.spec+'</p><ul>';
+  p.items.forEach(function(it){html+='<li>'+it+'</li>'});
+  html+='</ul>';
+  platBody.innerHTML=html;
+}
+document.querySelectorAll('#platBtns button').forEach(function(b){b.addEventListener('click',function(){showPlat(+b.dataset.p)})});
+showPlat(0);
+var types=[
+ {h:"Promo, one offer, one tap",d:"A promo post has one job: the offer, the price or the date, and the tap. No clutter, no second message competing with the first.",items:["Headline, offer and call to action in one frame","Price and date set large enough to read on a phone","A matching story version for the same day"]},
+ {h:"Announcement, the news, made unmissable",d:"Launches, dates and news get the loudest tile in the set, built to be shared and saved, with the detail in the caption, not crammed into the image.",items:["One date, one line, one colour block","Save and share friendly layout","Feed and story versions together"]},
+ {h:"Story, the daily hello",d:"Stories keep the brand in the tray every day: polls, questions and behind the scenes frames that use the same system in a lighter, faster form.",items:["Poll, question and countdown frames","Behind the scenes templates","Same palette, quicker turnaround"]},
+ {h:"Ad creative, built to convert",d:"Ad creatives are tested like ads: a clear hook in the first line, social proof where it fits, and a single call to action, with two variants so you can see which one pulls.",items:["Two variants per ad, so you can compare","Hook first, offer second, tap last","Sized for feed, story and sponsored slots"]}
+];
+var typeBody=document.getElementById('typeBody');
+function showType(i){
+  document.querySelectorAll('#typeBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  var t=types[i], html='<h3>'+t.h+'</h3><p>'+t.d+'</p><ul>';
+  t.items.forEach(function(it){html+='<li>'+it+'</li>'});
+  html+='</ul>';
+  typeBody.innerHTML=html;
+}
+document.querySelectorAll('#typeBtns button').forEach(function(b){b.addEventListener('click',function(){showType(+b.dataset.t)})});
+showType(0);
+var mock=document.getElementById('mock');
+document.querySelectorAll('#swatchesBtns button').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('#swatchesBtns button').forEach(function(x){x.classList.remove('active')});
+  b.classList.add('active');
+  mock.className='mock '+b.dataset.s;
+})});
+var range=document.getElementById('baRange'), after=document.getElementById('afterSide');
+if(range){range.addEventListener('input',function(){after.style.clipPath='inset(0 0 0 '+range.value+'%)'})}
+document.querySelectorAll('.step').forEach(function(s){s.addEventListener('click',function(){
+  document.querySelectorAll('.step').forEach(function(x){x.classList.remove('open')});
+  s.classList.add('open');
+})});
+document.querySelectorAll('.acc-item button').forEach(function(b){b.addEventListener('click',function(){b.parentElement.classList.toggle('open')})});
+var boxes=document.querySelectorAll('#checklist input'), counter=document.getElementById('counter');
+function updateCounter(){var n=0;boxes.forEach(function(c){if(c.checked)n++});counter.textContent=n+' of 5 ready'}
+boxes.forEach(function(c){c.addEventListener('change',updateCounter)});
+var choices={concept:'Approved',palette:'Coral Pop',call:'this week'};
+function renderReply(){
+  var c=choices.concept==='Approved' ? 'Approved! Please send the first three designs.' : 'I would like a few changes first. Please let me know the next step.';
+  document.getElementById('replyBox').textContent='Hi Cornelius, '+c+' Palette: '+choices.palette+'. A short call '+choices.call+' works to walk through the plan. Asya';
+}
+document.querySelectorAll('.choice-group button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var g=b.parentElement; g.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active'); choices[g.dataset.key]=b.dataset.v; renderReply();
+  });
+});
+renderReply();
+document.getElementById('copyBtn').addEventListener('click',function(){
+  var t=document.getElementById('replyBox').textContent;
+  if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){document.getElementById('copyBtn').textContent='Copied'});}
+});
+var navLinks=document.querySelectorAll('#mainNav a'), sections=['system','firstset','look','work','need'];
+window.addEventListener('scroll',function(){
+  var pos=window.scrollY+140, current=sections[0];
+  sections.forEach(function(id){var el=document.getElementById(id); if(el && el.offsetTop<=pos) current=id;});
+  navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+current)});
+},{passive:true});
+</script>
+</body>
+</html>
