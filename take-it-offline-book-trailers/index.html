@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>Take It Offline: Book Trailer Strategy · Chryscornel Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- design-decisions
+ROLE: A private strategy page sent with an Upwork proposal to the author of an illustrated corporate satire book, who wants 30 to 45 second AI promo videos.
+STANCE: Satire sells when the joke lands in the first three seconds and the book is the punchline. Production quality is the part the client cannot see until it goes wrong, so the page shows the checks.
+CLAIMS AND INTERACTIONS:
+1. One workplace phrase becomes one video: a phrase picker showing the hook and the turn.
+2. Thirty to forty five seconds has a shape: a scrubber through five beats.
+3. Two formats from one cut: a 9:16 and 16:9 frame switch with caption safe zones.
+4. Quality is checked, not hoped for: four pre delivery checks that must all be ticked.
+STING: Send me one phrase and one script, and the first video follows.
+BRAND: The book has no public brand assets I could find, so this page uses the designer's own brand. Navy = structure. Amber = the joke, the hook, the one thing that matters.
+TYPE: Montserrat.
+-->
+<style>
+:root{--navy:#000131;--amber:#ffb703;--amber-text:#8a5d00;--paper:#fff;--tint:#f5f4ef;--line:#e4e2da;--ink:#0c0c1f;--soft:#555570;--r:14px;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Montserrat,system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.12;font-weight:800}
+section{padding:72px 16px}
+.wrap{max-width:780px;margin:0 auto}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber-text);margin-bottom:12px}
+h2{font-size:clamp(26px,5vw,38px);margin-bottom:14px}
+.lede{color:var(--soft);font-size:16.5px;max-width:640px;margin-bottom:28px}
+.rule{width:44px;height:4px;background:var(--amber);border-radius:2px;margin-bottom:20px}
+.alt{background:var(--tint)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+.hero{background:var(--navy);color:#fff;padding:96px 16px 76px;position:relative}
+.hero::before,.close::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--amber)}
+.hero .tag{display:inline-block;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#d6d6ea;margin-bottom:26px}
+.hero h1{font-size:clamp(32px,6.6vw,58px);max-width:700px;margin-bottom:20px}
+.hero h1 em,.close h2 em{font-style:normal;color:var(--navy);background:var(--amber);padding:0 .16em;border-radius:6px}
+.hero p{color:#c9c9e3;font-size:17px;max-width:580px;margin-bottom:30px}
+.hero .by{border-top:1px solid rgba(255,255,255,.18);padding-top:16px;font-size:14px;color:#aeaed0;display:flex;flex-wrap:wrap;gap:8px 24px}
+.hero .by b{color:#fff}.hero a{color:var(--amber)}
+
+/* PHRASES */
+.phr{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.phr button{font:inherit;font-weight:600;font-size:14px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:10px 16px;cursor:pointer;transition:all .25s var(--ease)}
+.phr button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.say{display:grid;gap:10px}
+@media(min-width:640px){.say{grid-template-columns:1fr 1fr}}
+.say .box{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--paper)}
+.say .box small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--amber-text);margin-bottom:6px}
+.say .box.hot{background:var(--navy);border-color:var(--navy);color:#fff}
+.say .box.hot small{color:var(--amber)}
+.say .box.wide{grid-column:1/-1}
+.say .q{font-size:19px;font-weight:700;line-height:1.3}
+
+/* TIMELINE */
+.beats{display:flex;height:46px;border-radius:10px;overflow:hidden;border:1px solid var(--line);margin-bottom:0}
+.beats div{display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-right:1px solid var(--paper);transition:background .25s;white-space:nowrap;overflow:hidden}
+.beats div.on{background:var(--navy);color:#fff}
+.beats div:not(.on){background:var(--paper)}
+.scr{position:relative;margin:8px 0 18px}
+#sec{position:absolute;inset:0;width:100%;height:46px;background:transparent;-webkit-appearance:none;appearance:none;cursor:pointer}
+#sec::-webkit-slider-thumb{-webkit-appearance:none;width:6px;height:54px;border-radius:3px;border:0;background:var(--amber);box-shadow:0 0 0 2px var(--navy)}
+#sec::-moz-range-thumb{width:6px;height:54px;border-radius:3px;border:0;background:var(--amber)}
+.bcard{display:grid;gap:12px}
+.bcard .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:baseline}
+.bcard h3{font-size:19px}
+.sc{color:var(--amber-text);font-weight:800;font-size:14px}
+.trk{display:grid;gap:8px}
+@media(min-width:640px){.trk{grid-template-columns:repeat(3,1fr)}}
+.trk div{border:1px solid var(--line);border-radius:10px;padding:12px;font-size:14px;color:var(--soft)}
+.trk b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber-text);margin-bottom:4px}
+
+/* FORMATS */
+.ft{display:flex;gap:8px;margin-bottom:18px}
+.ft button{font:inherit;font-weight:700;font-size:14px;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:12px 18px;cursor:pointer;display:flex;align-items:center;gap:10px;transition:all .25s var(--ease)}
+.ft button i{display:block;border:2px solid currentColor;border-radius:3px}
+.ft button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.stage{display:grid;place-items:center;background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:22px;min-height:360px}
+.frame{background:var(--navy);border-radius:12px;position:relative;overflow:hidden;transition:width .45s var(--ease),height .45s var(--ease);container-type:inline-size}
+.frame .sf{position:absolute;inset:7% 6%;border:1.5px dashed rgba(255,183,3,.7);border-radius:6px}
+.frame .cap{position:absolute;left:50%;transform:translateX(-50%);bottom:15%;background:var(--amber);color:var(--navy);font-weight:800;border-radius:6px;padding:.5em .9em;font-size:5.4cqw;white-space:nowrap}
+.frame .ttl{position:absolute;left:10%;top:14%;color:#fff;font-weight:800;font-size:7cqw;line-height:1.1;width:80%}
+.frame .lbl{position:absolute;right:8px;top:8px;font-size:10px;font-weight:700;letter-spacing:.1em;color:rgba(255,255,255,.7)}
+.fnote{margin-top:14px;font-weight:600}
+
+/* CHECKS */
+.ck{display:grid;gap:8px;margin-bottom:16px}
+.ck label{display:flex;gap:12px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px;cursor:pointer;transition:all .3s var(--ease)}
+.ck input{appearance:none;-webkit-appearance:none;flex:none;width:22px;height:22px;border-radius:6px;border:2px solid var(--navy);margin-top:2px;display:grid;place-items:center;cursor:pointer}
+.ck input:checked{background:var(--navy)}
+.ck input:checked::after{content:"";width:6px;height:11px;border:solid var(--amber);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.ck label:has(input:checked){border-color:var(--navy);background:var(--tint)}
+.ck b{display:block;font-size:15px}.ck span{color:var(--soft);font-size:14px}
+.ready{border-radius:12px;padding:16px 18px;font-weight:700;background:var(--tint);border:1px solid var(--line);transition:all .4s var(--ease)}
+.ready.go{background:var(--amber);border-color:var(--amber);color:var(--navy)}
+.alt .ready{background:var(--paper)}
+.alt .ready.go{background:var(--amber)}
+
+.close{background:var(--navy);color:#fff;padding:88px 16px;position:relative}
+.close h2{color:#fff;font-size:clamp(30px,6vw,46px);max-width:660px}
+.close p{color:#c9c9e3;max-width:560px;margin-bottom:28px}
+.sign{border-top:1px solid rgba(255,255,255,.18);padding-top:20px;font-size:14px;color:#aeaed0}
+.sign b{display:block;color:var(--amber);letter-spacing:.06em;font-size:15px;margin-bottom:2px}
+.sign a{color:#fff;margin-right:14px}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="tag">Strategy for the Take It Offline promo videos</div>
+    <h1>Thirty seconds to make corporate America <em>laugh at itself.</em></h1>
+    <p>How I would turn 125 workplace phrases and 250 plus comics into short AI videos that stop the scroll, land the joke, and send people to the book.</p>
+    <div class="by">
+      <span>By <b>Cornelius Chiemika</b>, Chryscornel Design</span>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">The idea</div>
+    <h2>One phrase. One joke. One video.</h2>
+    <div class="rule"></div>
+    <p class="lede">Your book already has 125 ready made premises. Each workplace phrase is a hook people recognise instantly. Pick a sample phrase to see how one becomes a video.</p>
+    <div class="phr" id="phr"></div>
+    <div class="say" id="say" aria-live="polite"></div>
+    <p class="note">These phrases are my samples to show the method. Your videos start from your own phrases, comics and script.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">The shape</div>
+    <h2>Thirty to forty five seconds has a shape</h2>
+    <div class="rule"></div>
+    <p class="lede">Satire lives on timing. Drag through a video to see what the viewer sees, hears and reads at each moment.</p>
+    <div class="scr">
+      <div class="beats" id="beats"></div>
+      <input type="range" id="sec" min="0" max="45" value="0" aria-label="Seconds into the video">
+    </div>
+    <div class="card bcard" id="bcard" aria-live="polite"></div>
+    <p class="note">Beat lengths flex with your script. A 30 second video compresses the middle, a 45 second one gives the joke more room.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">The formats</div>
+    <h2>Two shapes from one cut</h2>
+    <div class="rule"></div>
+    <p class="lede">Every video is delivered vertical 9:16 for social and horizontal 16:9 for ads and your site. I frame each one on purpose, so nothing important gets cropped.</p>
+    <div class="ft" id="ft">
+      <button aria-pressed="true" data-f="v"><i style="width:12px;height:20px"></i>Vertical 9:16</button>
+      <button aria-pressed="false" data-f="h"><i style="width:22px;height:13px"></i>Horizontal 16:9</button>
+    </div>
+    <div class="stage"><div class="frame" id="frame"><div class="sf"></div><div class="ttl">Let's take this offline.</div><div class="cap">Captions stay inside the dashes</div><div class="lbl" id="lbl">9:16</div></div></div>
+    <div class="fnote" id="fnote"></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">The checks</div>
+    <h2>Four checks before any video leaves my desk</h2>
+    <div class="rule"></div>
+    <p class="lede">AI video goes wrong in predictable ways. Each of these is checked frame by frame before delivery. Tick them to see the standard.</p>
+    <div class="ck" id="ck">
+      <label><input type="checkbox"><div><b>Character consistency</b><span>The same face, outfit and style from the first scene to the last.</span></div></label>
+      <label><input type="checkbox"><div><b>Anatomical accuracy</b><span>Hands, faces and movement checked. Anything uncanny is regenerated, not hidden.</span></div></label>
+      <label><input type="checkbox"><div><b>Spelling</b><span>Every caption, title and on screen word proofread against your supplied text.</span></div></label>
+      <label><input type="checkbox"><div><b>Product accuracy</b><span>Your book cover, comics and branding shown exactly as supplied, never reinvented.</span></div></label>
+    </div>
+    <div class="ready" id="ready">0 of 4 checked</div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">The work</div>
+    <h2>What lands in your hands</h2>
+    <div class="rule"></div>
+    <div class="trk" style="margin-bottom:12px">
+      <div><b>Every video</b>30 to 45 seconds, delivered in 9:16 and 16:9, with captions burned in.</div>
+      <div><b>Production</b>AI generation, voiceover, sound design, editing and final export, all handled by me.</div>
+      <div><b>Rights</b>Commercial usage rights for organic content and paid advertising.</div>
+    </div>
+    <p class="note">You supply the script and direction. I bring ideas for the opening hook and the closing call to action, and you decide what ships.</p>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--amber)">Next step</div>
+    <h2>Send me one phrase and one script. <em>Video one</em> follows.</h2>
+    <p>You will see the timing, the look and the checks on your own material before anything else is decided.</p>
+    <div class="sign">
+      <b>CORNELIUS CHIEMIKA</b>
+      Brand and Content Designer, Chryscornel Design<br>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a><a href="https://www.behance.net/cornelichiemik" target="_blank" rel="noopener noreferrer">Behance portfolio</a>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var P=[
+    {p:"Let's take this offline",m:"I have no answer and I would like you to stop asking in front of people.",h:"A manager freezes mid meeting while the whole table slowly turns to look at him.",t:"The phrase is said twice. The second time, the room is empty and he is still talking."},
+    {p:"Let's circle back",m:"Never. This conversation is over.",h:"A paper plane leaves a desk, loops the office, and returns exactly where it began.",t:"The plane lands in the bin. The caption says: circled back."},
+    {p:"Per my last email",m:"I told you already, and I kept the receipt.",h:"A polite smile, a very long scroll, and one highlighted sentence.",t:"The inbox keeps scrolling past the screen. The smile does not change."},
+    {p:"We're like a family here",m:"Please work evenings and do not ask about pay.",h:"A tidy family dinner table, with a laptop at every seat.",t:"Someone asks for the salt. A calendar invite arrives instead."}
+  ];
+  var phr=document.getElementById('phr'),say=document.getElementById('say');
+  function showP(i){
+    var d=P[i];
+    Array.prototype.forEach.call(phr.children,function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false')});
+    say.innerHTML='<div class="box wide"><small>Corporate says</small><div class="q">"'+d.p+'"</div></div>'+
+      '<div class="box"><small>What it really means</small>'+d.m+'</div>'+
+      '<div class="box hot"><small>Opening hook, seconds 0 to 3</small>'+d.h+'</div>'+
+      '<div class="box wide"><small>The turn</small>'+d.t+'</div>';
+  }
+  P.forEach(function(d,i){var b=document.createElement('button');b.textContent='"'+d.p+'"';b.addEventListener('click',function(){showP(i)});phr.appendChild(b)});
+  showP(0);
+
+  var B=[
+    {n:"Hook",a:0,z:3,w:3,t:"Stop the scroll",see:"The first frame is the joke already in motion, never a logo.",hear:"A sharp sound cue, then the phrase.",read:"The workplace phrase in bold captions."},
+    {n:"Setup",a:3,z:15,w:12,t:"Build the situation",see:"The office scene, with a consistent character and clear action.",hear:"Voiceover sets the scene in a dry, deadpan tone.",read:"Short caption lines, one idea at a time."},
+    {n:"Turn",a:15,z:30,w:15,t:"The twist",see:"The reality behind the phrase appears, and the comic timing pays off.",hear:"A beat of silence, then the line that lands.",read:"The translation of the phrase, in your book's style."},
+    {n:"Punchline",a:30,z:38,w:8,t:"The laugh",see:"The final gag, held long enough to enjoy.",hear:"Music or sound effect hits on the cut.",read:"One line, large, easy to share."},
+    {n:"Call to action",a:38,z:45,w:7,t:"Send them to the book",see:"The cover and one clear action.",hear:"A closing line with a light touch.",read:"Title, and where to get it."}
+  ];
+  var be=document.getElementById('beats'),sec=document.getElementById('sec'),bc=document.getElementById('bcard');
+  B.forEach(function(b){var d=document.createElement('div');d.style.flex=b.w;d.textContent=b.n;be.appendChild(d)});
+  function upd(){
+    var s=+sec.value,i=0;
+    for(var k=0;k<B.length;k++){if(s>=B[k].a)i=k}
+    var b=B[i];
+    Array.prototype.forEach.call(be.children,function(d,k){d.classList.toggle('on',k===i)});
+    bc.innerHTML='<div class="top"><h3>'+b.t+'</h3><span class="sc">Second '+s+' of 45</span></div>'+
+      '<div class="trk"><div><b>On screen</b>'+b.see+'</div><div><b>Audio</b>'+b.hear+'</div><div><b>Text</b>'+b.read+'</div></div>';
+  }
+  sec.addEventListener('input',upd);upd();
+
+  var fr=document.getElementById('frame'),lb=document.getElementById('lbl'),fn=document.getElementById('fnote'),ft=document.getElementById('ft');
+  function setF(f){
+    if(f==='v'){fr.style.width='200px';fr.style.height='356px';lb.textContent='9:16';fn.textContent='Vertical: built for Reels, TikTok and Shorts. Captions sit above the platform buttons.'}
+    else{fr.style.width='min(100%,520px)';fr.style.height='min(56.25vw,292px)';lb.textContent='16:9';fn.textContent='Horizontal: built for paid ads and your site. Same story, re-framed rather than cropped.'}
+    Array.prototype.forEach.call(ft.children,function(b){b.setAttribute('aria-pressed',b.dataset.f===f?'true':'false')});
+  }
+  Array.prototype.forEach.call(ft.children,function(b){b.addEventListener('click',function(){setF(b.dataset.f)})});
+  setF('v');
+
+  var bx=document.querySelectorAll('#ck input'),rd=document.getElementById('ready');
+  function chk(){
+    var n=0;bx.forEach(function(b){if(b.checked)n++});
+    rd.textContent=n===4?'All four checks passed. Ready to publish.':n+' of 4 checked';
+    rd.classList.toggle('go',n===4);
+  }
+  bx.forEach(function(b){b.addEventListener('change',chk)});chk();
+})();
+</script>
+</body>
+</html>
