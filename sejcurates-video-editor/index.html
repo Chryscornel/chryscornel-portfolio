@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business, made clear in seconds. Cornelius Chiemika for Sejcurates</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#12211f;--teal:#0f4c4a;--teal2:#14655f;--amber:#e8a33d;--cream:#f7f2e8;--muted:#b8c6c2;--card:#1d322f;--card2:#274540;--line:#33524d}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--cream);font-family:system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.65}
+a{color:var(--amber)}
+header{position:sticky;top:0;z-index:50;background:#fff;color:var(--ink);border-bottom:1px solid #e5ddd0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+.brand{font-weight:800;font-size:17px;color:var(--ink);text-decoration:none;letter-spacing:.06em;text-transform:uppercase}
+.brand span{color:var(--teal)}
+nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+nav a{font-size:13px;color:var(--ink);text-decoration:none;padding:7px 10px;border-radius:999px}
+nav a.active{background:var(--amber);color:#12211f}
+.approve-pill{font-size:13px;font-weight:700;background:var(--amber);color:#12211f;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+.hero{background:linear-gradient(180deg,#12211f,#0f4c4a 70%,#12211f);padding:52px 20px 0;text-align:center}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--amber);font-weight:700}
+.hero h1{font-size:44px;line-height:1.08;margin:16px auto 14px;max-width:780px;font-weight:800;font-family:Georgia,serif}
+.hero h1 em{color:var(--amber);font-style:normal}
+.hero .lede{font-size:18px;color:#eef3f1;max-width:680px;margin:0 auto}
+.facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+.facts span{font-size:13px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:8px 14px}
+.amber-btn{display:inline-block;font-weight:700;background:var(--amber);color:#12211f;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+.hero-img{max-width:980px;margin:0 auto}
+.hero-img .wordmark-hero{background:linear-gradient(135deg,#0f4c4a,#274540 55%,#e8a33d);border:1px solid var(--line);border-bottom:0;border-radius:16px 16px 0 0;padding:52px 20px 44px}
+.hero-img .wordmark-hero .wm{font-size:56px;line-height:1;font-weight:800;font-family:Georgia,serif}
+.hero-img .wordmark-hero .wm span{color:var(--amber)}
+.hero-img .wordmark-hero p{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#eef3f1;margin-top:16px}
+.hero-img figcaption{font-size:12px;color:var(--muted);padding:10px 0 22px}
+.wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+.letter{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+.letter p{font-size:17px}
+.note{background:#33290a;border:1px solid #5a431a;border-left:4px solid var(--amber);border-radius:12px;padding:16px 18px;font-size:15px;color:#f7f2e8;margin-top:16px}
+section{margin-top:52px}
+.num{font-size:52px;line-height:1;color:var(--amber);font-weight:800;font-family:Georgia,serif}
+.sec-label{font-size:12px;letter-spacing:.2em;color:var(--amber);text-transform:uppercase;font-weight:700}
+h2{font-size:28px;line-height:1.25;margin:6px 0 10px;font-weight:800;font-family:Georgia,serif}
+.sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+button{font-family:system-ui,sans-serif;cursor:pointer}
+.brief-tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.brief-tabs button{background:var(--card2);color:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px 12px;font-size:15px;text-align:left}
+.brief-tabs button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin-bottom:4px}
+.brief-tabs button.active{background:var(--amber);border-color:var(--amber);color:#12211f}
+.brief-tabs button.active b{color:#12211f}
+.brief-body{background:#12211f;border:1px solid var(--line);border-radius:12px;padding:22px 20px}
+.brief-body h3{font-size:19px;margin-bottom:6px}
+.brief-body p{font-size:15px;color:var(--muted)}
+.script-player{border:1px solid var(--line);border-radius:12px;padding:22px 20px;text-align:center}
+.script-player .shot-num{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--amber);font-weight:700}
+.script-player h3{font-size:22px;margin:10px 0 6px;font-family:Georgia,serif}
+.script-player p{font-size:15px;color:var(--muted)}
+.script-player .controls{margin-top:16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.script-player button{background:var(--amber);color:#12211f;border:0;border-radius:999px;padding:10px 18px;font-weight:700;font-size:14px}
+.script-player button.ghost{background:transparent;color:var(--cream);border:1px solid var(--cream)}
+.acc{border-top:1px solid var(--line)}
+.acc-item{border-bottom:1px solid var(--line)}
+.acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;font-family:system-ui,sans-serif;color:var(--cream);display:flex;justify-content:space-between;gap:12px}
+.acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+.acc-item.open .ans{display:block}
+.check{list-style:none}
+.check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.check li:last-child{border-bottom:0}
+.check input{margin-top:4px;accent-color:var(--amber);width:18px;height:18px}
+.counter{font-size:13px;font-weight:700;color:var(--amber)}
+.stand{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:14px;padding:20px}
+.stand li{font-size:15px;margin:8px 0 8px 18px}
+.role{background:linear-gradient(135deg,#0f4c4a,#12211f);border:1px solid var(--amber);border-radius:14px;padding:22px;color:var(--cream)}
+.role .big{font-size:26px;font-weight:800}
+.role p{font-size:15px}
+.role ul{list-style:none;margin-top:10px}
+.role li{font-size:15px;padding:5px 0}
+.approval{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:52px}
+.approval h2{color:#fff}
+.approval p{font-size:15px;color:#f7f2e8}
+.choice-group{margin:16px 0}
+.choice-group p{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);margin-bottom:8px;font-weight:700}
+.choice-group button{background:rgba(255,255,255,.08);color:var(--cream);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+.choice-group button.active{background:var(--amber);color:#12211f;border-color:var(--amber)}
+.reply-box{background:#fff;color:#12211f;border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+.approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.approval .actions button,.approval .actions a{font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+.copy-btn{background:var(--amber);color:#12211f;border:0}
+.wa-btn{background:transparent;color:var(--cream);border:1px solid var(--cream)}
+.closing{margin-top:52px;text-align:center}
+.closing h2{font-size:30px}
+.closing p{color:var(--muted)}
+footer{margin-top:40px;text-align:center;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+footer .foot-logo{font-size:20px;font-weight:800;color:var(--cream);letter-spacing:.06em;text-transform:uppercase}
+footer .foot-logo span{color:var(--amber)}
+@media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}.brief-tabs{grid-template-columns:1fr}.hero-img .wordmark-hero .wm{font-size:36px}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">Sej<span>curates</span></a>
+<nav id="mainNav"><a href="#brief">The brief</a><a href="#edit">The edit</a><a href="#proof">Proof</a><a href="#delivery">What you get</a><a href="#stand">Where I stand</a></nav>
+<a class="approve-pill" href="#approve">Approve</a>
+</header>
+<div class="hero" id="top">
+<p class="eyebrow">An edit plan for Sejcurates, factory visits, founder conversations and business explainers</p>
+<h1>Business, made clear <em>in seconds.</em></h1>
+<p class="lede">Your factory visit or founder conversation should land in the first few seconds, and stay clear to the end.</p>
+<div class="facts"><span>Under US$100, fee $90</span><span>First short edit free</span><span>Delivery in 5 days</span></div>
+<a class="amber-btn" href="#edit">See the first Reel idea</a>
+<div class="hero-img"><div class="wordmark-hero"><div class="wm">SEJ<span>CURATES</span></div><p>Business, manufacturing and innovation</p></div><figcaption>Proposed wordmark, in a proposed palette. No Sejcurates logo or brand colours could be verified publicly, so this is a starting point, not confirmed branding.</figcaption></div>
+</div>
+<div class="wrap">
+<div class="letter"><p><strong>Dear Sejal,</strong></p><p>I read your brief for a video editor for Sejcurates, a growing digital media platform exploring business, manufacturing, entrepreneurship and innovation, through factory visits, founder conversations and business explainers. This page is my plan to cut the short work first, and to be honest about what I will not offer.</p><p class="sign">Cornelius</p></div>
+<div class="note">An honest note on branding: no Sejcurates logo or brand colours could be found publicly. So the industrial teal and warm amber palette on this page is a proposed direction, inspired by factories and makers, not Sejcurates confirmed branding. It is a starting point for you to approve or change.</div>
+
+<section id="brief"><div class="num">01</div><p class="sec-label">The brief, as understood</p><h2>Short first, clear always</h2><p class="sub">Tap a card. The work, in your own words.</p>
+<div class="brief-tabs"><button class="active" data-t="0"><b>Short</b>Reels and Shorts</button><button data-t="1"><b>Explain</b>Factory tours and founders</button></div>
+<div class="brief-body" id="briefBody"><h3>Reels and Shorts</h3><p>Short Instagram Reels and YouTube Shorts that hold attention, with clean pacing, captions and B roll that keeps a viewer watching.</p></div>
+</section>
+
+<section id="edit"><div class="num">02</div><p class="sec-label">The edit</p><h2>One factory visit, cut shot by shot</h2><p class="sub">Tap Next shot to walk through the first Reel idea.</p>
+<div class="script-player">
+<p class="shot-num" id="shotNum">Shot 1 of 4</p>
+<h3 id="shotTitle">The hook, in the factory</h3>
+<p id="shotText">Open on the machine, the sound and the hands at work. One line on screen, what this factory makes, and why it matters.</p>
+<div class="controls"><button class="ghost" id="prevShot">Previous shot</button><button id="nextShot">Next shot</button></div>
+</div>
+<p style="margin-top:16px;color:var(--muted)">Every cut is built the same way, hook, proof, founder in their own words, and a clear close. No clutter, no filler, no effect for its own sake.</p>
+</section>
+
+<section id="proof"><div class="num">03</div><p class="sec-label">Proof</p><h2>Short explainers, made to be understood</h2><p class="sub">Tap a question to open it.</p>
+<div class="acc">
+<div class="acc-item"><button>What have I cut before? <span>+</span></button><div class="ans">Short business explainers, most recently Avilo and Niyo Group, plus Family First Haven and the Motivation Series, and Crocs and UGC ads for ecommerce. Each one makes a complex idea clear in seconds.</div></div>
+<div class="acc-item"><button>How do I handle raw footage? <span>+</span></button><div class="ans">I organise A roll and B roll first, so each factory tour and founder interview is easy to find and reuse, then I cut to the script and the brief, not to a template.</div></div>
+<div class="acc-item"><button>What about pacing and retention? <span>+</span></button><div class="ans">Clean pacing, captions on screen, and B roll that earns its place. If a shot does not help the viewer understand, it does not stay in.</div></div>
+</div>
+<p style="margin-top:16px;color:var(--muted)">My named proof is the Avilo, Niyo Group, Family First Haven, Motivation Series, Crocs and UGC work above. None of these are long video over 30 minutes or podcasts, and I do not present them as if they were.</p>
+</section>
+
+<section id="delivery"><div class="num">04</div><p class="sec-label">What you get, and when</p><h2>Five things, ready in 5 days</h2><p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+<ul class="check">
+<li><input type="checkbox" class="chk"> First short edit, a Reel or Short, cut from your raw footage</li>
+<li><input type="checkbox" class="chk"> Captions on screen, clean pacing, and B roll that keeps viewers watching</li>
+<li><input type="checkbox" class="chk"> A roll and B roll organised, so tours and interviews are easy to reuse</li>
+<li><input type="checkbox" class="chk"> Vertical and wide versions, for Instagram and YouTube</li>
+<li><input type="checkbox" class="chk"> One review round, with the final files delivered in 5 days</li>
+</ul>
+<p style="margin-top:16px">Day 1, you send the raw footage and the brief for the first short. Days 2 and 3, I cut the first short edit. Day 4, you review and we fix what jars. Day 5, the final files ship.</p>
+<p style="margin-top:12px">That is why the first short edit is free. If it is wrong, you find out before you pay for the rest, and we either move to another cut from this page or we stop there.</p>
+</section>
+
+<section id="stand"><div class="num">05</div><p class="sec-label">Where I stand</p><h2>Honest, before we start</h2>
+<div class="stand"><ul>
+<li>I do not edit long video over 30 minutes or podcasts, so I will not offer those here. This package is for short Reels, Shorts and business explainers only.</li>
+<li>No Sejcurates logo or brand colours could be verified publicly, so the industrial teal and warm amber palette on this page is a proposed direction, not your confirmed branding.</li>
+<li>My named proof is Avilo, Niyo Group, Family First Haven, Motivation Series, Crocs and UGC ads. None of these are long video or podcasts, and I do not present them as if they were.</li>
+<li>That is why the first short edit is free, so you can judge the cut on your own footage before paying for the rest.</li>
+</ul></div>
+<div class="role" style="margin-top:20px"><div class="big">US$90, inside your band</div><p>First short edit free, judge it before paying for the rest</p><ul><li>Delivery in 5 days, with one review round included</li><li>Reels and Shorts first, with captions and organised footage</li></ul></div>
+</section>
+
+<div class="approval" id="approve"><h2>Ready when you are</h2><p>Approve the plan, and I will send the first short edit</p><p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+<div class="choice-group"><p>The first cut</p><button data-c="cut" class="active">Factory visit Reel</button><button data-c="cut">Founder interview Short</button></div>
+<div class="choice-group"><p>A short call</p><button data-c="call" class="active">Yes, this week</button><button data-c="call">Send the edit first</button></div>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like the factory visit Reel idea. Please send the first short edit free, and let us meet online this week. Sejal</div>
+<div class="actions"><button class="copy-btn" id="copyBtn">Copy my reply</button><a class="wa-btn" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20factory%20visit%20Reel%20idea.%20Please%20send%20the%20first%20short%20edit%20free%2C%20and%20let%20us%20meet%20online%20this%20week.%20Sejal" target="_blank" rel="noopener">Open WhatsApp</a></div>
+</div>
+
+<div class="closing"><h2>Business, made clear in seconds.</h2><p>Reply on Behance and I will send the first short edit, free, so you can see it on your own footage.</p></div>
+<footer><div class="foot-logo">Sej<span>curates</span></div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p></footer>
+</div>
+<script>
+const briefs=[{h:"Reels and Shorts",p:"Short Instagram Reels and YouTube Shorts that hold attention, with clean pacing, captions and B roll that keeps a viewer watching."},{h:"Factory tours and founders",p:"Factory tours, founder interviews and business explainers, cut so a complex business or manufacturing idea is simple to follow."}];
+document.querySelectorAll('.brief-tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.brief-tabs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');const t=briefs[+b.dataset.t];document.getElementById('briefBody').innerHTML='<h3>'+t.h+'</h3><p>'+t.p+'</p>';}));
+const shots=[{n:"Shot 1 of 4",h:"The hook, in the factory",p:"Open on the machine, the sound and the hands at work. One line on screen, what this factory makes, and why it matters."},{n:"Shot 2 of 4",h:"The proof, in the process",p:"Show the process in three clear beats, raw material, making, finished product, with B roll that proves the claim."},{n:"Shot 3 of 4",h:"The founder, in their own words",p:"Cut to the founder, one clear line, what they learned, or what makes this business different."},{n:"Shot 4 of 4",h:"The close, simple and clear",p:"End on the product and the idea, with captions on screen, so a viewer who watched without sound still understands."}];
+let cur=0;
+function showShot(i){cur=(i+shots.length)%shots.length;const s=shots[cur];document.getElementById('shotNum').textContent=s.n;document.getElementById('shotTitle').textContent=s.h;document.getElementById('shotText').textContent=s.p;}
+document.getElementById('nextShot').addEventListener('click',()=>showShot(cur+1));
+document.getElementById('prevShot').addEventListener('click',()=>showShot(cur-1));
+document.querySelectorAll('.acc-item button').forEach(b=>b.addEventListener('click',()=>{b.parentElement.classList.toggle('open');}));
+const chks=document.querySelectorAll('.chk');chks.forEach(c=>c.addEventListener('change',()=>{const n=[...chks].filter(x=>x.checked).length;document.getElementById('counter').textContent=n+' of 5 ready';}));
+document.querySelectorAll('.choice-group button').forEach(b=>b.addEventListener('click',()=>{const g=b.dataset.c;document.querySelectorAll('[data-c="'+g+'"]').forEach(x=>x.classList.remove('active'));b.classList.add('active');}));
+document.getElementById('copyBtn').addEventListener('click',()=>{navigator.clipboard.writeText(document.getElementById('replyBox').textContent);document.getElementById('copyBtn').textContent='Copied';});
+const links=document.querySelectorAll('#mainNav a');window.addEventListener('scroll',()=>{let cur2='';document.querySelectorAll('section').forEach(s=>{if(window.scrollY>=s.offsetTop-120)cur2=s.id;});links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur2));});
+</script>
+</body>
+</html>

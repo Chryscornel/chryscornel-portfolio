@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bold colour, built with respect. Cornelius Chiemika for Tsuhan.TOKYO</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1e1410;--terra:#c1440e;--terra2:#a83608;--teal:#0e5a55;--gold:#e9a319;--cream:#f7efe3;--muted:#c9b8a3;--card:#2a1a14;--card2:#3a241c;--line:#4a2f26}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--cream);font-family:system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.65}
+a{color:var(--gold)}
+header{position:sticky;top:0;z-index:50;background:#fff;color:#1e1410;border-bottom:1px solid #e8dcc8;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+.brand{font-weight:800;font-size:17px;color:#1e1410;text-decoration:none;letter-spacing:.04em;text-transform:uppercase}
+.brand span{color:var(--terra)}
+nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+nav a{font-size:13px;color:#1e1410;text-decoration:none;padding:7px 10px;border-radius:999px}
+nav a.active{background:var(--terra);color:#fff}
+.approve-pill{font-size:13px;font-weight:700;background:var(--terra);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+.hero{background:linear-gradient(180deg,#1e1410,#c1440e 70%,#1e1410);padding:52px 20px 0;text-align:center}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.hero h1{font-size:44px;line-height:1.08;margin:16px auto 14px;max-width:780px;font-weight:800;font-family:Georgia,serif}
+.hero h1 em{color:var(--gold);font-style:normal}
+.hero .lede{font-size:18px;color:#f0e6d2;max-width:680px;margin:0 auto}
+.facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+.facts span{font-size:13px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:8px 14px}
+.amber-btn{display:inline-block;font-weight:700;background:var(--gold);color:#1e1410;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+.hero-img{max-width:980px;margin:0 auto}
+.hero-img img{width:100%;height:320px;object-fit:cover;display:block;border-radius:16px 16px 0 0;border:1px solid var(--line);border-bottom:0}
+.hero-img figcaption{font-size:12px;color:var(--muted);padding:10px 0 22px}
+.wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+.letter{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+.letter p{font-size:17px}
+.note{background:#2a1c08;border:1px solid #5a431a;border-left:4px solid var(--gold);border-radius:12px;padding:16px 18px;font-size:15px;color:#f0e6d2;margin-top:16px}
+section{margin-top:52px}
+.num{font-size:52px;line-height:1;color:var(--gold);font-weight:800;font-family:Georgia,serif}
+.sec-label{font-size:12px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase;font-weight:700}
+h2{font-size:28px;line-height:1.25;margin:6px 0 10px;font-weight:800;font-family:Georgia,serif}
+.sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+button{font-family:system-ui,sans-serif;cursor:pointer}
+.brief-tabs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
+.brief-tabs button{background:var(--card2);color:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px 12px;font-size:15px;text-align:left}
+.brief-tabs button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.brief-tabs button.active{background:var(--gold);border-color:var(--gold);color:#1e1410}
+.brief-tabs button.active b{color:#1e1410}
+.brief-body{background:#1e1410;border:1px solid var(--line);border-radius:12px;padding:22px 20px}
+.brief-body h3{font-size:19px;margin-bottom:6px}
+.brief-body p{font-size:15px;color:var(--muted)}
+.dirs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
+.dirs button{background:var(--card2);color:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px 10px;font-size:15px;text-align:left}
+.dirs button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.dirs button.active{background:var(--terra);border-color:var(--terra);color:#fff}
+.dirs button.active b{color:#fff}
+.dir-body{border:1px solid var(--line);border-radius:12px;padding:20px;text-align:center}
+.pattern{height:150px;border-radius:10px;margin-bottom:16px;border:1px solid var(--line)}
+.pattern.serape{background:repeating-linear-gradient(90deg,#c1440e 0 28px,#e9a319 28px 44px,#0e5a55 44px 72px,#f7efe3 72px 84px,#c1440e 84px 112px)}
+.pattern.marigold{background:repeating-linear-gradient(45deg,#e9a319 0 18px,#c1440e 18px 36px),repeating-linear-gradient(-45deg,#0e5a55 0 18px,transparent 18px 36px)}
+.pattern.teal{background:radial-gradient(circle at 25% 25%,#e9a319 12px,transparent 13px),radial-gradient(circle at 75% 75%,#c1440e 12px,transparent 13px),#0e5a55;background-size:64px 64px}
+.dir-body h3{font-size:19px;margin-top:4px}
+.dir-body p{font-size:15px;color:var(--muted)}
+.dir-body .swatches{display:flex;gap:8px;justify-content:center;margin:16px 0 4px}
+.dir-body .swatches i{display:block;width:44px;height:14px;border-radius:99px}
+.photo-row{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+.photo-row img{width:100%;height:170px;object-fit:cover;border-radius:12px;border:1px solid var(--line)}
+.photo-row figcaption{font-size:12px;color:var(--muted);margin-top:6px}
+.acc{border-top:1px solid var(--line)}
+.acc-item{border-bottom:1px solid var(--line)}
+.acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;font-family:system-ui,sans-serif;color:var(--cream);display:flex;justify-content:space-between;gap:12px}
+.acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+.acc-item.open .ans{display:block}
+.check{list-style:none}
+.check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.check li:last-child{border-bottom:0}
+.check input{margin-top:4px;accent-color:var(--terra);width:18px;height:18px}
+.counter{font-size:13px;font-weight:700;color:var(--gold)}
+.stand{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:20px}
+.stand li{font-size:15px;margin:8px 0 8px 18px}
+.role{background:linear-gradient(135deg,#c1440e,#1e1410);border:1px solid var(--gold);border-radius:14px;padding:22px;color:var(--cream)}
+.role .big{font-size:26px;font-weight:800}
+.role p{font-size:15px}
+.role ul{list-style:none;margin-top:10px}
+.role li{font-size:15px;padding:5px 0}
+.approval{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:52px}
+.approval h2{color:#fff}
+.approval p{font-size:15px;color:#f0e6d2}
+.choice-group{margin:16px 0}
+.choice-group p{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px;font-weight:700}
+.choice-group button{background:rgba(255,255,255,.08);color:var(--cream);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+.choice-group button.active{background:var(--gold);color:#1e1410;border-color:var(--gold)}
+.reply-box{background:#fff;color:#1e1410;border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+.approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.approval .actions button,.approval .actions a{font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+.copy-btn{background:var(--gold);color:#1e1410;border:0}
+.wa-btn{background:transparent;color:var(--cream);border:1px solid var(--cream)}
+.closing{margin-top:52px;text-align:center}
+.closing h2{font-size:30px}
+.closing p{color:var(--muted)}
+footer{margin-top:40px;text-align:center;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+footer .foot-logo{font-size:20px;font-weight:800;color:var(--cream);letter-spacing:.06em;text-transform:uppercase}
+footer .foot-logo span{color:var(--terra)}
+@media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}.dirs,.brief-tabs{grid-template-columns:1fr}.photo-row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">Tsuhan <span>.TOKYO</span></a>
+<nav id="mainNav"><a href="#brief">The brief</a><a href="#concepts">Three concepts</a><a href="#process">The process</a><a href="#delivery">What you get</a><a href="#stand">Where I stand</a></nav>
+<a class="approve-pill" href="#approve">Approve</a>
+</header>
+<div class="hero" id="top">
+<p class="eyebrow">A pattern plan for Curtain Call, Mexican Collection, Perfect Space</p>
+<h1>Bold colour, <em>built with respect.</em></h1>
+<p class="lede">Serape stripes, bright primary colour and geometric rhythm, made into repeat patterns that turn a window into the main character of a room.</p>
+<div class="facts"><span>US$250 to US$500 band, fee $375</span><span>First concept free</span><span>Delivery in 7 days</span></div>
+<a class="amber-btn" href="#concepts">See the three concepts</a>
+<div class="hero-img"><img src="https://perfectspace.itembox.cloud/item/img/cat/cat_mexican_sl_01.jpg" alt="Mexican Collection curtains from Perfect Space"><figcaption>Photo from the Perfect Space Mexican Collection, used to show the world this work would live in. The palette on this page is proposed, not Tsuhan confirmed branding.</figcaption></div>
+</div>
+<div class="wrap">
+<div class="letter"><p><strong>Dear Tsuhan team,</strong></p><p>I read your Curtain Call open call for the Mexican Collection, and I looked at the first launch on Perfect Space. The colour is bold, the geometry is joyful, and the curtains are the main character of the room. This page is my plan, and it starts with an honest note, because the brief asks for something I do not have.</p><p class="sign">Cornelius</p></div>
+<div class="note">An honest note on branding: no Tsuhan logo or brand colours could be verified publicly for this page, so the terracotta, deep teal, warm cream and marigold palette here is a proposed direction, inspired by Mexican colour and the Perfect Space collection, not Tsuhan confirmed branding. It is a starting point for you to approve or change.</div>
+
+<section id="brief"><div class="num">01</div><p class="sec-label">The brief, as understood</p><h2>What you asked for, and what I can honestly offer</h2><p class="sub">Tap a card. The facts that shape the design, in your own words.</p>
+<div class="brief-tabs"><button class="active" data-t="0"><b>You asked</b>An archive, ready now</button><button data-t="1"><b>The collection</b>Bold, global, Mexican</button><button data-t="2"><b>My offer</b>New patterns, from scratch</button></div>
+<div class="brief-body" id="briefBody"><h3>An archive, ready now</h3><p>You asked designers to share their existing print archives for immediate production, with a personal or cultural connection to Mexico, for the Mexican Collection on Perfect Space.</p></div>
+</section>
+
+<section id="concepts"><div class="num">02</div><p class="sec-label">Three concepts</p><h2>One collection, three ways to wear colour</h2><p class="sub">Tap a concept. Each one is drawn as a repeat, ready to be tested at curtain scale.</p>
+<div class="dirs"><button class="active" data-d="0"><b>Concept 1</b>Serape Rhythm</button><button data-d="1"><b>Concept 2</b>Marigold Geometry</button><button data-d="2"><b>Concept 3</b>Teal Folk</button></div>
+<div class="dir-body" id="dirBody"><div class="pattern serape"></div><h3>Serape Rhythm</h3><p>Wide serape stripes in terracotta, marigold and teal, with a warm cream break, so the repeat reads clearly across a full curtain drop.</p><div class="swatches"><i style="background:#c1440e"></i><i style="background:#e9a319"></i><i style="background:#0e5a55"></i><i style="background:#f7efe3"></i></div></div>
+<div class="photo-row"><figure><img src="https://perfectspace.itembox.cloud/item/img/cat/cat_mexican_sl_02.jpg" alt="Mexican Collection curtain detail from Perfect Space"><figcaption>Perfect Space Mexican Collection, detail 1.</figcaption></figure><figure><img src="https://perfectspace.itembox.cloud/item/img/cat/cat_mexican_sl_03.jpg" alt="Mexican Collection curtain detail from Perfect Space"><figcaption>Perfect Space Mexican Collection, detail 2.</figcaption></figure></div>
+</section>
+
+<section id="process"><div class="num">03</div><p class="sec-label">The process</p><h2>How a pattern becomes a curtain</h2><p class="sub">Tap a question to open it.</p>
+<div class="acc">
+<div class="acc-item"><button>Where does the pattern start? <span>+</span></button><div class="ans">With research, not with a claim. Mexican colour, serape weaving, folk motifs and contemporary design, studied first, so the pattern respects the culture it draws from.</div></div>
+<div class="acc-item"><button>How is the repeat tested? <span>+</span></button><div class="ans">Each concept is drawn as a true repeat, then tested at curtain scale, so a stripe or a motif does not break awkwardly at a seam or a fold.</div></div>
+<div class="acc-item"><button>What do you get to judge? <span>+</span></button><div class="ans">A curtain mockup for each concept, with colourways and scale shown, so you can judge the pattern in a room, not just on a flat swatch.</div></div>
+<div class="acc-item"><button>What about the first launch? <span>+</span></button><div class="ans">The first Mexican Collection launch, with Ana Beatriz Requena Ramos, a Mexico City designer, shows the standard you set. My work would sit beside that spirit, not pretend to be it.</div></div>
+</div>
+<p style="margin-top:16px;color:var(--muted)">My named proof is brand and colour work for Koordi, Linea Nova, Amazing Grace Cleaning, Broadmoor Travel, DB Flyers and the FUTO talent show campaign, plus Canva templates. None of these are textile prints, and I do not present them as if they were. That is why the first concept is free, so you can judge the pattern work on its own merit before paying for the rest.</p>
+</section>
+
+<section id="delivery"><div class="num">04</div><p class="sec-label">What you get, and when</p><h2>Five things, ready in 7 days</h2><p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+<ul class="check">
+<li><input type="checkbox" class="chk"> Three original repeat pattern concepts for curtains</li>
+<li><input type="checkbox" class="chk"> A curtain mockup for each concept, with colourways and scale</li>
+<li><input type="checkbox" class="chk"> Production ready repeat files for the chosen concept</li>
+<li><input type="checkbox" class="chk"> A one page pattern sheet, palette and repeat size in one place</li>
+<li><input type="checkbox" class="chk"> One review round, with the final files delivered in 7 days</li>
+</ul>
+<p style="margin-top:16px">Day 1, you confirm the direction and the three concepts from this page. Days 2 to 4, I build the first concept. Days 5 to 6, you review and we fix what jars. Day 7, the chosen concept ships as production ready repeat files.</p>
+<p style="margin-top:12px">That is why the first concept is free. If it is wrong, you find out before you pay for the rest, and we either move to another concept from this page or we stop there.</p>
+</section>
+
+<section id="stand"><div class="num">05</div><p class="sec-label">Where I stand</p><h2>Honest, before we start</h2>
+<div class="stand"><ul>
+<li>I do not have Mexican roots, and I do not have a personal or cultural connection to Mexico to claim. I will not claim one.</li>
+<li>I do not have an existing textile print archive to share for immediate production. My offer is new pattern work, built from scratch, not an archive.</li>
+<li>I have no surface pattern or textile samples shipped to print. This is pattern design, and I work with your production team on repeat size, scale and file specs.</li>
+<li>My named proof is the Koordi, Linea Nova, Amazing Grace Cleaning, Broadmoor Travel, DB Flyers and FUTO talent show brand and colour work, plus Canva templates. None of these are textile prints, and I do not present them as if they were.</li>
+<li>That is why the first concept is free, so you can judge the pattern work on its own merit before paying for the rest.</li>
+</ul></div>
+<div class="role" style="margin-top:20px"><div class="big">US$375, inside your band</div><p>First concept free, judge it before paying for the rest</p><ul><li>Delivery in 7 days, with one review round included</li><li>Three concepts, one chosen pattern, production ready repeat files</li></ul></div>
+</section>
+
+<div class="approval" id="approve"><h2>Ready when you are</h2><p>Approve the plan, and I will send the first concept</p><p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+<div class="choice-group"><p>The concept</p><button data-c="concept" class="active">Serape Rhythm</button><button data-c="concept">Marigold Geometry</button><button data-c="concept">Teal Folk</button></div>
+<div class="choice-group"><p>A short call</p><button data-c="call" class="active">Yes, this week</button><button data-c="call">Send the concept first</button></div>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like the Serape Rhythm concept. Please send the first concept free, and let us meet online this week. Tsuhan team</div>
+<div class="actions"><button class="copy-btn" id="copyBtn">Copy my reply</button><a class="wa-btn" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20Serape%20Rhythm%20concept.%20Please%20send%20the%20first%20concept%20free%2C%20and%20let%20us%20meet%20online%20this%20week.%20Tsuhan%20team" target="_blank" rel="noopener">Open WhatsApp</a></div>
+</div>
+
+<div class="closing"><h2>Bold colour, built with respect.</h2><p>Reply on Behance and I will send the first pattern concept, free, so you can see it at curtain scale.</p></div>
+<footer><div class="foot-logo">Tsuhan <span>.TOKYO</span></div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p></footer>
+</div>
+<script>
+const briefs=[{h:"An archive, ready now",p:"You asked designers to share their existing print archives for immediate production, with a personal or cultural connection to Mexico, for the Mexican Collection on Perfect Space."},{h:"Bold, global, Mexican",p:"Your first Mexican Collection launch on Perfect Space uses serape, bright primary colour and geometric rhythm, with Mexico City designer Ana Beatriz Requena Ramos, to turn a window into the main character of a room."},{h:"New patterns, from scratch",p:"I do not have an archive to share, so my offer is different. I will build three original repeat pattern concepts from scratch, with research and respect, and the first concept is free to judge."}];
+document.querySelectorAll('.brief-tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.brief-tabs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');const t=briefs[+b.dataset.t];document.getElementById('briefBody').innerHTML='<h3>'+t.h+'</h3><p>'+t.p+'</p>';}));
+const dirs=[{cls:'serape',h:"Serape Rhythm",p:"Wide serape stripes in terracotta, marigold and teal, with a warm cream break, so the repeat reads clearly across a full curtain drop."},{cls:'marigold',h:"Marigold Geometry",p:"A bold diamond geometry in marigold and terracotta, with deep teal as the anchor, so the pattern feels bright and contemporary at any scale."},{cls:'teal',h:"Teal Folk",p:"A folk motif repeat on deep teal, with marigold and terracotta dots, so the pattern feels warm, hand drawn and calm in a room."}];
+document.querySelectorAll('.dirs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.dirs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');const d=dirs[+b.dataset.d];document.getElementById('dirBody').innerHTML='<div class="pattern '+d.cls+'"></div><h3>'+d.h+'</h3><p>'+d.p+'</p><div class="swatches"><i style="background:#c1440e"></i><i style="background:#e9a319"></i><i style="background:#0e5a55"></i><i style="background:#f7efe3"></i></div>';}));
+document.querySelectorAll('.acc-item button').forEach(b=>b.addEventListener('click',()=>{b.parentElement.classList.toggle('open');}));
+const chks=document.querySelectorAll('.chk');chks.forEach(c=>c.addEventListener('change',()=>{const n=[...chks].filter(x=>x.checked).length;document.getElementById('counter').textContent=n+' of 5 ready';}));
+document.querySelectorAll('.choice-group button').forEach(b=>b.addEventListener('click',()=>{const g=b.dataset.c;document.querySelectorAll('[data-c="'+g+'"]').forEach(x=>x.classList.remove('active'));b.classList.add('active');}));
+document.getElementById('copyBtn').addEventListener('click',()=>{navigator.clipboard.writeText(document.getElementById('replyBox').textContent);document.getElementById('copyBtn').textContent='Copied';});
+const links=document.querySelectorAll('#mainNav a');window.addEventListener('scroll',()=>{let cur='';document.querySelectorAll('section').forEach(s=>{if(window.scrollY>=s.offsetTop-120)cur=s.id;});links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));});
+</script>
+</body>
+</html>
