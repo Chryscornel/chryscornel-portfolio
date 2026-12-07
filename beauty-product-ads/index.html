@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>Beauty Product Ads Test Project Strategy · Chryscornel Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- design-decisions
+ROLE: A private strategy page sent with an Upwork proposal to a creative agency making 15 to 30 second AI product ads for beauty, fragrance, wellness and lifestyle brands.
+STANCE: The brief asks for a filmmaker who works with AI, not someone who knows the tools. So the page shows thinking first: idea, script, shots. Then proves the product stays accurate.
+CLAIMS AND INTERACTIONS:
+1. One product photo becomes an idea, a script and a shot list: a product picker.
+2. A 15 to 30 second ad has a shape: a scrubber through five shots.
+3. The product is locked, not reinvented: three checks that switch on.
+4. The paid test project is small and fast: a four step path with days.
+STING: Send one product photo and I will bring back the idea, the script and the ad.
+BRAND: The agency is not named in the post, so this page uses the designer's own brand. Navy = structure. Amber = the product, the one thing that must never drift.
+TYPE: Montserrat.
+-->
+<style>
+:root{--navy:#000131;--amber:#ffb703;--amber-text:#8a5d00;--paper:#fff;--tint:#f5f4ef;--line:#e4e2da;--ink:#0c0c1f;--soft:#555570;--r:14px;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Montserrat,system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.12;font-weight:800}
+section{padding:72px 16px}
+.wrap{max-width:780px;margin:0 auto}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber-text);margin-bottom:12px}
+h2{font-size:clamp(26px,5vw,38px);margin-bottom:14px}
+.lede{color:var(--soft);font-size:16.5px;max-width:640px;margin-bottom:28px}
+.rule{width:44px;height:4px;background:var(--amber);border-radius:2px;margin-bottom:20px}
+.alt{background:var(--tint)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+.hero{background:var(--navy);color:#fff;padding:96px 16px 76px;position:relative}
+.hero::before,.close::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--amber)}
+.hero .tag{display:inline-block;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#d6d6ea;margin-bottom:26px}
+.hero h1{font-size:clamp(32px,6.6vw,58px);max-width:700px;margin-bottom:20px}
+.hero h1 em,.close h2 em{font-style:normal;color:var(--navy);background:var(--amber);padding:0 .16em;border-radius:6px}
+.hero p{color:#c9c9e3;font-size:17px;max-width:580px;margin-bottom:30px}
+.hero .by{border-top:1px solid rgba(255,255,255,.18);padding-top:16px;font-size:14px;color:#aeaed0;display:flex;flex-wrap:wrap;gap:8px 24px}
+.hero .by b{color:#fff}.hero a{color:var(--amber)}
+
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.pick button{font:inherit;font-weight:600;font-size:14px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:10px 16px;cursor:pointer;transition:all .25s var(--ease)}
+.pick button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.say{display:grid;gap:10px}
+@media(min-width:640px){.say{grid-template-columns:1fr 1fr}}
+.say .box{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--paper)}
+.say .box small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--amber-text);margin-bottom:6px}
+.say .box.hot{background:var(--navy);border-color:var(--navy);color:#fff}
+.say .box.hot small{color:var(--amber)}
+.say .box.wide{grid-column:1/-1}
+.say .q{font-size:19px;font-weight:700;line-height:1.3}
+
+.beats{display:flex;height:46px;border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.beats div{display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;border-right:1px solid var(--paper);transition:background .25s;white-space:nowrap;overflow:hidden}
+.beats div.on{background:var(--navy);color:#fff}
+.beats div:not(.on){background:var(--paper)}
+.scr{position:relative;margin:8px 0 18px}
+#sec{position:absolute;inset:0;width:100%;height:46px;background:transparent;-webkit-appearance:none;appearance:none;cursor:pointer}
+#sec::-webkit-slider-thumb{-webkit-appearance:none;width:6px;height:54px;border-radius:3px;border:0;background:var(--amber);box-shadow:0 0 0 2px var(--navy)}
+#sec::-moz-range-thumb{width:6px;height:54px;border-radius:3px;border:0;background:var(--amber)}
+.bcard{display:grid;gap:12px}
+.bcard .top{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:baseline}
+.bcard h3{font-size:19px}
+.sc{color:var(--amber-text);font-weight:800;font-size:14px}
+.trk{display:grid;gap:8px}
+@media(min-width:640px){.trk{grid-template-columns:repeat(3,1fr)}}
+.trk div{border:1px solid var(--line);border-radius:10px;padding:12px;font-size:14px;color:var(--soft)}
+.trk b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber-text);margin-bottom:4px}
+
+.lockrow{display:grid;gap:10px;margin-bottom:14px}
+@media(min-width:640px){.lockrow{grid-template-columns:repeat(3,1fr)}}
+.lk{font:inherit;text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px;cursor:pointer;transition:all .3s var(--ease);display:grid;gap:6px}
+.lk b{font-size:16px}
+.lk span{font-size:14px;color:var(--soft)}
+.lk i{font-style:normal;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--amber-text)}
+.lk[aria-pressed="true"]{background:var(--navy);border-color:var(--navy)}
+.lk[aria-pressed="true"] b{color:#fff}.lk[aria-pressed="true"] span{color:#c9c9e3}.lk[aria-pressed="true"] i{color:var(--amber)}
+.ready{border-radius:12px;padding:16px 18px;font-weight:700;background:var(--paper);border:1px solid var(--line);transition:all .4s var(--ease)}
+.ready.go{background:var(--amber);border-color:var(--amber);color:var(--navy)}
+
+.path{display:grid;gap:8px}
+@media(min-width:640px){.path{grid-template-columns:repeat(4,1fr)}}
+.path button{font:inherit;text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px;cursor:pointer;display:grid;gap:4px;transition:all .3s var(--ease)}
+.path button b{font-size:11px;letter-spacing:.12em;color:var(--amber-text)}
+.path button span{font-weight:700;font-size:15px}
+.path button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);transform:translateY(-3px)}
+.path button[aria-pressed="true"] span{color:#fff}.path button[aria-pressed="true"] b{color:var(--amber)}
+.pdet{margin-top:14px;border-left:4px solid var(--amber);padding:12px 16px;background:var(--paper);border-radius:0 10px 10px 0;min-height:76px}
+
+.close{background:var(--navy);color:#fff;padding:88px 16px;position:relative}
+.close h2{color:#fff;font-size:clamp(30px,6vw,46px);max-width:660px}
+.close p{color:#c9c9e3;max-width:560px;margin-bottom:28px}
+.sign{border-top:1px solid rgba(255,255,255,.18);padding-top:20px;font-size:14px;color:#aeaed0}
+.sign b{display:block;color:var(--amber);letter-spacing:.06em;font-size:15px;margin-bottom:2px}
+.sign a{color:#fff;margin-right:14px}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="tag">Strategy for your AI product ad test project</div>
+    <h1>One product photo in. One ad that <em>sells the feeling</em> out.</h1>
+    <p>How I would take a single beauty or lifestyle product photo and come back with an idea, a script and a finished 15 to 30 second ad, with the product exactly as it is.</p>
+    <div class="by">
+      <span>By <b>Cornelius Chiemika</b>, Chryscornel Design</span>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">The thinking</div>
+    <h2>From a photo to an idea, a script and shots</h2>
+    <div class="rule"></div>
+    <p class="lede">You asked for someone who works with AI, not just someone who knows the tools. So the first deliverable is the thinking. Pick a sample product to see how I would respond to one photo.</p>
+    <div class="pick" id="pick"></div>
+    <div class="say" id="say" aria-live="polite"></div>
+    <p class="note">These are sample products and sample ideas to show the method. For your test project, I start from your real product photo.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">The shape</div>
+    <h2>Thirty seconds, five shots</h2>
+    <div class="rule"></div>
+    <p class="lede">A product ad is a feeling with a payoff. Drag through a 30 second cut to see what each moment does. A 15 second version keeps shots one, three and five.</p>
+    <div class="scr">
+      <div class="beats" id="beats"></div>
+      <input type="range" id="sec" min="0" max="30" value="0" aria-label="Seconds into the ad">
+    </div>
+    <div class="card bcard" id="bcard" aria-live="polite"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">The product</div>
+    <h2>Shape, colour and label stay exactly as photographed</h2>
+    <div class="rule"></div>
+    <p class="lede">AI loves to improve things, and for a brand that is a defect. Here is how I keep your product true. Tap each lock to switch it on.</p>
+    <div class="lockrow" id="lockrow">
+      <button class="lk" aria-pressed="false"><i>Lock 1</i><b>Shape</b><span>Your photo is the reference for every generated shot, and I reject any frame where the form drifts.</span></button>
+      <button class="lk" aria-pressed="false"><i>Lock 2</i><b>Colour</b><span>Colours are checked against the photo side by side, then graded to match across all shots.</span></button>
+      <button class="lk" aria-pressed="false"><i>Lock 3</i><b>Label</b><span>AI cannot be trusted with small text, so the real label is composited in the edit, never generated.</span></button>
+    </div>
+    <div class="ready" id="ready">0 of 3 locked</div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">The test project</div>
+    <h2>A small paid test, four steps</h2>
+    <div class="rule"></div>
+    <p class="lede">You start with one paid test project, which is exactly how I would want to start too. Tap a step to see what happens.</p>
+    <div class="path" id="path"></div>
+    <div class="pdet" id="pdet" aria-live="polite"></div>
+    <p class="note">Days are working days, counted from when I receive your product photo.</p>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--amber)">Next step</div>
+    <h2>Send one product photo. I bring back <em>the idea, the script and the ad.</em></h2>
+    <p>You judge the thinking and the finish on your own product, before anything longer is decided.</p>
+    <div class="sign">
+      <b>CORNELIUS CHIEMIKA</b>
+      Brand and Content Designer, Chryscornel Design<br>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a><a href="https://www.behance.net/cornelichiemik" target="_blank" rel="noopener noreferrer">Behance portfolio</a>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var P=[
+    {n:"Fragrance bottle",i:"Make the bottle the quiet centre of a moving night. Light does the talking, the bottle never moves.",s:"A city at dusk. One window light slides across the glass. A hand lifts the bottle, a single spray, the room exhales. Line: Some nights ask for something that stays.",sh:"Macro of the glass, a slow reveal of the label, a mist in backlight, a final still of the bottle with the name."},
+    {n:"Face serum",i:"Show the morning ritual as calm, not clinical. Texture is the star, so the drop comes early.",s:"Soft morning light. A drop falls and spreads. Skin catches the glow. Line: Skin that starts the day ready.",sh:"Close texture drop, the dropper in motion, a face in warm light, the bottle on a clean shelf."},
+    {n:"Lip product",i:"Treat the colour like a reveal, one swipe at a time, with confident movement and a clean finish.",s:"A mirror, a swipe, a turn to camera. The colour is the cut. Line: One shade. Zero effort.",sh:"Macro of the swipe, a mirror reflection, a head turn, the product and shade name on a plain background."},
+    {n:"Wellness candle",i:"Sell the room, not the candle. Warmth, slowness, and a flame that never flickers off model.",s:"Evening, a match, the flame settles. The room softens around it. Line: Slow down, it is already lit.",sh:"Match strike, the wick catching, a wide of the glowing room, the candle and label held in the last frame."}
+  ];
+  var pk=document.getElementById('pick'),say=document.getElementById('say');
+  function showP(i){
+    var d=P[i];
+    Array.prototype.forEach.call(pk.children,function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false')});
+    say.innerHTML='<div class="box wide"><small>Product photo</small><div class="q">'+d.n+'</div></div>'+
+      '<div class="box hot"><small>Creative direction</small>'+d.i+'</div>'+
+      '<div class="box"><small>Script</small>'+d.s+'</div>'+
+      '<div class="box wide"><small>Shot list</small>'+d.sh+'</div>';
+  }
+  P.forEach(function(d,i){var b=document.createElement('button');b.textContent=d.n;b.addEventListener('click',function(){showP(i)});pk.appendChild(b)});
+  showP(0);
+
+  var B=[
+    {n:"Hook",a:0,w:3,t:"Stop on the product",see:"A macro of the product's most beautiful detail, already in motion.",hear:"A single clean sound, then music begins.",read:"No text yet. The image earns the second."},
+    {n:"Feel",a:3,w:7,t:"Set the feeling",see:"The world around the product: light, skin, space.",hear:"Music builds, with soft textural sound design.",read:"One short line of copy."},
+    {n:"Use",a:10,w:8,t:"Show it in use",see:"The product doing what it does, in a human moment.",hear:"Foley close to the action: pour, click, mist.",read:"Nothing that competes with the product."},
+    {n:"Peak",a:18,w:6,t:"The money shot",see:"The most desirable frame in the ad, held a beat longer than expected.",hear:"Music peaks, then drops to space.",read:"A single word or none."},
+    {n:"Close",a:24,w:6,t:"Name and label",see:"The real product and label, composited cleanly in the final frame.",hear:"A short resolving note.",read:"Brand name, line and call to action."}
+  ];
+  var be=document.getElementById('beats'),sec=document.getElementById('sec'),bc=document.getElementById('bcard');
+  B.forEach(function(b){var d=document.createElement('div');d.style.flex=b.w;d.textContent=b.n;be.appendChild(d)});
+  function upd(){
+    var s=+sec.value,i=0;
+    for(var k=0;k<B.length;k++){if(s>=B[k].a)i=k}
+    var b=B[i];
+    Array.prototype.forEach.call(be.children,function(d,k){d.classList.toggle('on',k===i)});
+    bc.innerHTML='<div class="top"><h3>'+b.t+'</h3><span class="sc">Second '+s+' of 30</span></div>'+
+      '<div class="trk"><div><b>On screen</b>'+b.see+'</div><div><b>Audio</b>'+b.hear+'</div><div><b>Text</b>'+b.read+'</div></div>';
+  }
+  sec.addEventListener('input',upd);upd();
+
+  var lk=document.querySelectorAll('.lk'),rd=document.getElementById('ready');
+  function lkU(){
+    var n=0;lk.forEach(function(b){if(b.getAttribute('aria-pressed')==='true')n++});
+    rd.textContent=n===3?'All three locked. The product on screen is the product in your photo.':n+' of 3 locked';
+    rd.classList.toggle('go',n===3);
+  }
+  lk.forEach(function(b){b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');lkU()})});lkU();
+
+  var S=[
+    {n:"01",t:"Brief",d:"Day 0. You send one product photo and any brand notes. I ask only what I need."},
+    {n:"02",t:"Idea and script",d:"Day 1. I send the creative direction, a short script and the shot list for approval. You can steer before any generation happens."},
+    {n:"03",t:"The ad",d:"Days 2 to 3. I generate the shots, edit them with music and sound design, composite the real label, and deliver a 15 to 30 second ad."},
+    {n:"04",t:"Review",d:"Day 4. One round of notes, then a final cut. If it goes well, we talk about the longer working rhythm."}
+  ];
+  var pa=document.getElementById('path'),pd=document.getElementById('pdet');
+  function showS(i){
+    Array.prototype.forEach.call(pa.children,function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false')});
+    pd.innerHTML='<b>'+S[i].t+'.</b> '+S[i].d;
+  }
+  S.forEach(function(s,i){var b=document.createElement('button');b.innerHTML='<b>'+s.n+'</b><span>'+s.t+'</span>';b.addEventListener('click',function(){showS(i)});pa.appendChild(b)});
+  showS(0);
+})();
+</script>
+</body>
+</html>
