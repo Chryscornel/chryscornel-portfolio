@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A logo that works everywhere your business does, Cornelius Chiemika for Richard Bale</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--ink:#1c1713;--charcoal:#2b241e;--copper:#b4763b;--copper-soft:#d9a05f;--cream:#f6f1e7;--sand:#e5d9c3;--muted:#6b6156;--card:#ffffff;--line:#e3d9c8}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+  a{color:var(--copper)}
+  header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+  .brand{font-family:Georgia,serif;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none;letter-spacing:.12em}
+  .brand span{color:var(--copper)}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;color:var(--ink);text-decoration:none;padding:7px 10px;border-radius:999px}
+  nav a.active{background:var(--ink);color:#fff}
+  .approve-pill{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;background:var(--ink);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{background:linear-gradient(180deg,#1c1713,#2b241e 55%,#241d17);color:#f6f1e7;padding:52px 20px 0;text-align:center;overflow:hidden}
+  .eyebrow{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--copper-soft)}
+  .hero h1{font-size:44px;line-height:1.1;margin:16px auto 14px;max-width:760px}
+  .hero h1 em{color:var(--copper-soft);font-style:normal}
+  .hero .lede{font-size:18px;color:#ddd2c2;max-width:680px;margin:0 auto}
+  .hero .lede strong{color:#fff}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+  .facts span{font-family:system-ui,sans-serif;font-size:13px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px}
+  .gold-btn{display:inline-block;font-family:system-ui,sans-serif;font-weight:700;background:var(--copper-soft);color:#1c1713;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+  .hero-img{max-width:980px;margin:0 auto}
+  .hero-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:left}
+  .hero-card{background:linear-gradient(160deg,#3a2f26,#1c1713);border:2px solid var(--copper);border-radius:14px;padding:18px;min-height:170px}
+  .hero-card:nth-child(2){border-color:var(--copper-soft)}
+  .hero-card:nth-child(3){border-color:var(--sand)}
+  .hero-card .tag{font-family:system-ui,sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#d9a05f}
+  .hero-card h3{font-size:19px;color:#fff;line-height:1.25;margin:8px 0 6px}
+  .hero-card p{font-size:13px;color:#d8cfc0}
+  .hero-card .mark{font-size:34px;line-height:1.2;color:var(--copper-soft)}
+  .hero-img figcaption{font-family:system-ui,sans-serif;font-size:12px;color:#b9aa93;padding:14px 0 22px}
+  .wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+  .letter{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+  .letter p{font-size:17px}
+  .letter .sign{font-style:italic;margin-top:10px}
+  section{margin-top:52px}
+  .num{font-size:52px;line-height:1;color:#e0d3bd;font-weight:700}
+  .sec-label{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.2em;color:var(--copper);text-transform:uppercase}
+  h2{font-size:28px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  button{font-family:system-ui,sans-serif;cursor:pointer}
+  .tabs{display:flex;gap:8px;margin-bottom:14px;overflow-x:auto}
+  .tabs button{flex:0 0 auto;background:#f2ede2;color:var(--ink);border:1px solid #d9c8a8;border-radius:10px;padding:10px 12px;font-size:14px}
+  .tabs button.active{background:var(--ink);border-color:var(--ink);color:#fff}
+  .tab-body h3{font-size:19px;margin-bottom:6px}
+  .tab-body p{font-size:15px}
+  .tab-body .spec{font-family:system-ui,sans-serif;font-size:13px;color:var(--copper);letter-spacing:.1em;text-transform:uppercase;margin-top:8px}
+  .tab-body .markline{font-size:40px;line-height:1.1;color:var(--ink);margin-bottom:8px}
+  .scalebox{text-align:center;padding:18px 0 6px}
+  .scalebox .bigmark{font-size:64px;line-height:1;color:var(--ink);letter-spacing:.08em;transition:font-size .15s}
+  .scalebox .bigmark span{color:var(--copper)}
+  .scalebox p{font-size:14px;color:var(--muted);margin-top:10px}
+  input[type=range]{width:100%;accent-color:var(--copper)}
+  .swatches{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+  .swatches button{flex:1;min-width:110px;border-radius:12px;padding:14px 6px;font-size:14px;border:2px solid transparent;font-weight:700}
+  .swatches button.active{border-color:var(--ink)}
+  .sw-charcoal{background:#2b241e;color:#fff}
+  .sw-green{background:#2e4034;color:#fff}
+  .sw-slate{background:#3c4654;color:#fff}
+  .sw-ivory{background:#f6f1e7;color:#1c1713}
+  .mock{border-radius:14px;padding:26px 22px;text-align:center;transition:background .3s}
+  .mock.charcoal{background:linear-gradient(160deg,#3a2f26,#1c1713);border:3px solid #b4763b}
+  .mock.green{background:linear-gradient(160deg,#3c5344,#2e4034);border:3px solid #d9a05f}
+  .mock.slate{background:linear-gradient(160deg,#4d5a6e,#3c4654);border:3px solid #d9a05f}
+  .mock.ivory{background:linear-gradient(160deg,#fffdf6,#f6f1e7);border:3px solid #1c1713}
+  .mock .glyph{font-size:44px;line-height:1}
+  .mock h3{font-size:26px;margin:8px 0 4px;letter-spacing:.12em}
+  .mock p{font-size:15px}
+  .mock.charcoal h3,.mock.charcoal p,.mock.charcoal .glyph{color:#f6f1e7}
+  .mock.green h3,.mock.green p,.mock.green .glyph{color:#f6f1e7}
+  .mock.slate h3,.mock.slate p,.mock.slate .glyph{color:#f6f1e7}
+  .mock.ivory h3,.mock.ivory p,.mock.ivory .glyph{color:#1c1713}
+  .mock .cta{font-family:system-ui,sans-serif;font-size:14px;font-weight:700;color:var(--copper);margin-top:10px}
+  .mock.charcoal .cta,.mock.green .cta,.mock.slate .cta{color:#d9a05f}
+  .ba{position:relative;border-radius:14px;overflow:hidden;border:1px solid #d9c8a8;height:260px;background:#f6f1e7;color:#1c1713}
+  .ba .side{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:22px}
+  .ba .before{background:#f6f1e7}
+  .ba .after{background:linear-gradient(135deg,#2b241e,#b4763b 60%,#1c1713);clip-path:inset(0 0 0 50%)}
+  .ba h3{font-size:22px;margin-bottom:8px}
+  .ba p{font-size:15px;max-width:300px}
+  .ba .before h3{color:#1c1713}
+  .ba .before p{color:#6b6156}
+  .ba .after h3,.ba .after p{color:#f6f1e7}
+  .ba .tag{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--copper);margin-bottom:8px}
+  .ba .after .tag{color:#d9a05f}
+  .ba input{position:absolute;left:0;right:0;bottom:14px;width:92%;margin:0 4%;accent-color:var(--copper)}
+  .hint{text-align:center;font-family:system-ui,sans-serif;font-size:12px;color:var(--muted);margin-top:10px}
+  .steps{display:flex;flex-direction:column}
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+  .step:last-child{border-bottom:0}
+  .step .dot{flex:0 0 34px;height:34px;border-radius:50%;background:var(--copper-soft);color:#1c1713;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
+  .step h3{font-size:17px}
+  .step p{font-size:14px;color:var(--muted);display:none}
+  .step.open p{display:block}
+  .check{list-style:none}
+  .check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .check li:last-child{border-bottom:0}
+  .check input{margin-top:4px;accent-color:var(--copper);width:18px;height:18px}
+  .counter{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;color:var(--copper)}
+  .acc{border-top:1px solid var(--line)}
+  .acc-item{border-bottom:1px solid var(--line)}
+  .acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;font-family:Georgia,serif;color:var(--ink);display:flex;justify-content:space-between;gap:12px}
+  .acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+  .acc-item.open .ans{display:block}
+  .stand{background:#fff;border:1px solid var(--line);border-left:4px solid var(--copper);border-radius:14px;padding:20px}
+  .stand li{font-size:15px;margin:8px 0 8px 18px}
+  .role{background:linear-gradient(135deg,#2b241e,#1c1713);border:1px solid var(--copper-soft);border-radius:14px;padding:22px;color:#f6f1e7}
+  .role .big{font-size:26px;font-weight:700}
+  .role p{font-size:15px;color:#e8e0d2}
+  .role ul{list-style:none;margin-top:10px}
+  .role li{font-size:15px;padding:5px 0}
+  .approval{background:var(--ink);color:#f6f1e7;border-radius:16px;padding:24px;margin-top:52px}
+  .approval h2{color:#fff}
+  .approval p{font-size:15px;color:#ddd2c2}
+  .choice-group{margin:16px 0}
+  .choice-group p{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--copper-soft);margin-bottom:8px}
+  .choice-group button{background:rgba(255,255,255,.12);color:#f6f1e7;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+  .choice-group button.active{background:var(--copper-soft);color:#1c1713;border-color:var(--copper-soft)}
+  .reply-box{background:#fff;color:var(--ink);border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+  .approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+  .approval .actions button,.approval .actions a{font-family:system-ui,sans-serif;font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+  .copy-btn{background:var(--copper-soft);color:#1c1713;border:0}
+  .wa-btn{background:transparent;color:#f6f1e7;border:1px solid #f6f1e7}
+  .closing{margin-top:52px;text-align:center}
+  .closing h2{font-size:30px}
+  .closing p{color:var(--muted)}
+  footer{margin-top:40px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+  footer .foot-logo{font-family:Georgia,serif;font-size:20px;font-weight:700;color:var(--ink);letter-spacing:.12em}
+  footer .foot-logo span{color:var(--copper)}
+  @media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}.hero-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top">R. <span>BALE</span></a>
+  <nav id="mainNav">
+    <a href="#directions">Directions</a>
+    <a href="#scale">Scale</a>
+    <a href="#colour">Colour</a>
+    <a href="#system">The system</a>
+    <a href="#need">What I need</a>
+  </nav>
+  <a class="approve-pill" href="#approve">Approve</a>
+</header>
+
+<div class="hero" id="top">
+  <p class="eyebrow">A plan for Richard Bale</p>
+  <h1>A logo that works everywhere <em>your business does.</em></h1>
+  <p class="lede">Your brief is clear about what the logo must do: modern, simple, attractive and memorable, able to work online and offline. <strong>This plan shows how I would get you there, starting with a first direction you see before you pay for it.</strong></p>
+  <div class="facts"><span>Logo and identity system</span><span>Modern, simple, memorable</span><span>First direction free</span></div>
+  <a class="gold-btn" href="#directions">Read the plan</a>
+  <figure class="hero-img">
+    <div class="hero-grid">
+      <div class="hero-card"><p class="tag">Direction one</p><div class="mark">BALE</div><h3>Typography led</h3><p>The name itself, set with space and weight, so the word becomes the mark.</p></div>
+      <div class="hero-card"><p class="tag">Direction two</p><div class="mark">&#9670;</div><h3>Abstract symbol</h3><p>A single clean shape that can stand alone, on a card, a sign, or a profile picture.</p></div>
+      <div class="hero-card"><p class="tag">Direction three</p><div class="mark">RB</div><h3>Monogram</h3><p>Your initials, drawn as one mark, compact and easy to recognise at any size.</p></div>
+    </div>
+    <figcaption>Three opening directions, drawn from your brief. Your business has no logo yet, so these are the first sketches of what it could become, not finished work.</figcaption>
+  </figure>
+</div>
+
+<div class="wrap">
+  <div class="letter">
+    <p><strong>Dear Richard,</strong></p>
+    <p>I read your brief for your business logo, and I built this page around the four words you used: modern, simple, attractive and memorable. A logo for a business should not try to say everything. It should say one thing clearly, and be easy to remember after a single look.</p>
+    <p class="sign">Cornelius</p>
+  </div>
+
+  <section id="directions">
+    <p class="num">01</p>
+    <p class="sec-label">Three directions, one choice</p>
+    <h2>Where the logo could go</h2>
+    <p class="sub">Tap a direction. Each one is a different answer to the same brief, and each one stays modern, simple and memorable, as you asked.</p>
+    <div class="card">
+      <div class="tabs" id="tabs">
+        <button class="active" data-t="0">Typography led</button>
+        <button data-t="1">Abstract symbol</button>
+        <button data-t="2">Monogram</button>
+      </div>
+      <div class="tab-body" id="tabBody"></div>
+    </div>
+  </section>
+
+  <section id="scale">
+    <p class="num">02</p>
+    <p class="sec-label">Built to survive small sizes</p>
+    <h2>From a shop sign to a profile picture</h2>
+    <p class="sub">Drag the slider. A good logo holds its shape at every size, from a banner down to a tiny social avatar, which is exactly what your brief asks for.</p>
+    <div class="card">
+      <div class="scalebox">
+        <div class="bigmark" id="bigMark">B<span>ALE</span></div>
+        <p id="scaleLabel">Banner size, 64px. Try it smaller.</p>
+      </div>
+      <input type="range" min="18" max="84" value="64" id="scaleRange" aria-label="Change logo size">
+    </div>
+  </section>
+
+  <section id="colour">
+    <p class="num">03</p>
+    <p class="sec-label">Colour, proposed from your brief</p>
+    <h2>Four palettes to start from</h2>
+    <p class="sub">Tap a palette. Your brief names no colours yet, so these are proposed starting points, refined together once I know your business and your audience.</p>
+    <div class="card">
+      <div class="swatches" id="swatches">
+        <button class="sw-charcoal active" data-s="charcoal">Charcoal and Copper</button>
+        <button class="sw-green" data-s="green">Deep Green and Brass</button>
+        <button class="sw-slate" data-s="slate">Slate and Amber</button>
+        <button class="sw-ivory" data-s="ivory">Ivory and Ink</button>
+      </div>
+      <div class="mock charcoal" id="mock">
+        <div class="glyph">&#9670;</div>
+        <h3>BALE</h3>
+        <p>Your business, made memorable</p>
+        <div class="cta">Tap to see the plan &rarr;</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="system">
+    <p class="num">04</p>
+    <p class="sec-label">A name alone, a system together</p>
+    <h2>The logo is only the beginning</h2>
+    <p class="sub">Drag the slider. On the left, a word on a background. On the right, a brand with a system behind it.</p>
+    <div class="ba" id="ba">
+      <div class="side before">
+        <p class="tag">Before, a word on a page</p>
+        <h3>Bale</h3>
+        <p>Readable, but it could belong to any business, any week.</p>
+      </div>
+      <div class="side after" id="afterSide">
+        <p class="tag">After, the identity</p>
+        <h3>Bale, with a system</h3>
+        <p>One type family, one clear palette, one lockup. Your customers recognise it before they read it.</p>
+      </div>
+      <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Compare before and after">
+    </div>
+    <p class="hint">The same craft behind my branding work: the Koordi identity, the Amazing Grace Cleaning brand, and the Origin Biotics brand system.</p>
+  </section>
+
+  <section id="work">
+    <p class="num">05</p>
+    <p class="sec-label">How we would work</p>
+    <h2>From brief to a logo that lasts</h2>
+    <p class="sub">Tap a step to open it.</p>
+    <div class="card steps" id="steps">
+      <div class="step open"><div class="dot">1</div><div><h3>First direction free</h3><p>I design the first logo direction and send it before you commit. You judge the style on your own business, not on a promise.</p></div></div>
+      <div class="step"><div class="dot">2</div><div><h3>Three directions, one choice</h3><p>You see the typographic, the abstract and the monogram routes side by side, and we pick the one that feels like your business.</p></div></div>
+      <div class="step"><div class="dot">3</div><div><h3>Refinement, with room to breathe</h3><p>We refine the chosen direction through two review rounds, keeping the simplicity and memorability your brief asks for.</p></div></div>
+      <div class="step"><div class="dot">4</div><div><h3>The full identity, delivered</h3><p>The final logo ships with colour, type and lockup rules, plus social avatars and a print ready version, so the brand stays consistent everywhere it appears.</p></div></div>
+    </div>
+  </section>
+
+  <section id="need">
+    <p class="num">06</p>
+    <p class="sec-label">What I need from you</p>
+    <h2>Five things, then we start</h2>
+    <p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+    <div class="card">
+      <ul class="check" id="checklist">
+        <li><input type="checkbox"><span>Tell me the business name and what it does</span></li>
+        <li><input type="checkbox"><span>Tell me which direction feels most like your business</span></li>
+        <li><input type="checkbox"><span>Share any reference logos or brands you admire</span></li>
+        <li><input type="checkbox"><span>Confirm where the logo will appear first</span></li>
+        <li><input type="checkbox"><span>Confirm your preferred palette from the four above</span></li>
+      </ul>
+      <div class="acc">
+        <div class="acc-item"><button type="button">What files do I receive at the end? <span>+</span></button><p class="ans">The final logo in high quality formats for online and offline use, plus the colour and type rules, social avatars, and a print ready version, so the brand stays consistent.</p></div>
+        <div class="acc-item"><button type="button">What if the first direction is wrong? <span>+</span></button><p class="ans">That is why the first direction is free. If it is wrong for your business, you find out before you pay for it, and we try another route.</p></div>
+        <div class="acc-item"><button type="button">How long does the logo take? <span>+</span></button><p class="ans">The first direction arrives within 3 days of the brief. The full identity follows after the direction is chosen, with two review rounds built in.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">07</p>
+    <p class="sec-label">Where I stand</p>
+    <h2>Honest, before we start</h2>
+    <div class="stand">
+      <ul>
+        <li>Your brief names no business, industry or colours, so this page is built on the style words in your brief: modern, simple, attractive and memorable. The palettes and directions here are proposed starting points, and the real work starts once you share the business name and what it does.</li>
+        <li>What I have done is brand identity systems, including the Koordi identity, the Amazing Grace Cleaning brand, and the Origin Biotics brand system, and a logo system first is my ground.</li>
+        <li>I work remotely from Lagos, Nigeria, and I work in your hours for reviews. The logo is designed in Adobe tools and delivered with editable source files, as your brief asks.</li>
+        <li>I will not dress a guess up as experience. That is why the first direction is free: if the style is wrong for your business, you find out before you pay for it.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="role">
+      <p class="sec-label" style="color:#d9a05f">The role, as posted</p>
+      <p class="big">US$2,500 to $5,000, Freelance, Remote</p>
+      <p>Professional business logo design for Richard Bale. Creative field: logo design. Listing ends in 14 days.</p>
+      <ul>
+        <li>&#10003; My fee: $3,000, inside your posted range</li>
+        <li>&#10003; First logo direction free, delivered within 3 days of the brief</li>
+        <li>&#10003; Full identity after that, with colour, type and lockup rules included</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="approval" id="approve">
+    <p class="sec-label">Ready when you are</p>
+    <h2>Approve the plan, and I will start</h2>
+    <p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+    <div class="choice-group" data-key="direction">
+      <p>The direction</p>
+      <button class="active" data-v="the typography led direction">Typography led</button>
+      <button data-v="the abstract symbol direction">Abstract symbol</button>
+      <button data-v="the monogram direction">Monogram</button>
+    </div>
+    <div class="choice-group" data-key="start">
+      <p>When we start</p>
+      <button class="active" data-v="with the first direction, free">With the first direction, free</button>
+      <button data-v="with all three directions">With all three directions</button>
+    </div>
+    <div class="choice-group" data-key="call">
+      <p>A short call</p>
+      <button class="active" data-v="this week">This week</button>
+      <button data-v="next week">Next week</button>
+    </div>
+    <div class="reply-box" id="replyBox"></div>
+    <div class="actions">
+      <button class="copy-btn" id="copyBtn" type="button">Copy my reply</button>
+      <a class="wa-btn" href="https://www.behance.net/joblist/freelance/582397/Professional-Business-Logo-Design">Reply on Behance</a>
+    </div>
+  </div>
+
+  <div class="closing">
+    <p class="sec-label">One last line</p>
+    <h2>A logo should be the simplest thing about your business, and the hardest to forget.</h2>
+    <p>Reply on Behance and I will send the first direction, free, so you can see it on your own business before you commit.</p>
+  </div>
+
+  <footer>
+    <p>Nothing gets made until you approve. Thank you, Richard.</p>
+    <p class="foot-logo">R. <span>BALE</span></p>
+    <p>Prepared for Richard Bale by Cornelius Chiemika, CCD Concept<br>
+    <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a> &middot; <a href="https://chryscorneldesign.site">chryscorneldesign.site</a><br>
+    Prepared 7 December 2026. Lagos, Nigeria, working remotely.</p>
+  </footer>
+</div>
+
+<script>
+var tabs=[
+ {h:"Typography led",m:"BALE",d:"The name itself, set with space and weight, so the word becomes the mark. Interesting typography and considered use of space, exactly as your brief asks, with nothing added that the name does not need.",s:"Best for: a business that wants to feel confident and calm."},
+ {h:"Abstract symbol",m:"\u25C6",d:"A single clean shape that can stand alone, on a card, a sign, or a profile picture. It carries the idea without spelling it out, simple and easy to remember, online and offline.",s:"Best for: a mark that must work small, on avatars and stamps."},
+ {h:"Monogram",m:"RB",d:"Your initials, drawn as one mark. Compact, personal, and easy to recognise at any size, from a shop sign down to a social avatar.",s:"Best for: a business that wants its logo to feel personal."}
+];
+var tabBody=document.getElementById('tabBody');
+function showTab(i){
+  document.querySelectorAll('#tabs button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  tabBody.innerHTML='<div class="markline">'+tabs[i].m+'</div><h3>'+tabs[i].h+'</h3><p>'+tabs[i].d+'</p><p class="spec">'+tabs[i].s+'</p>';
+}
+document.querySelectorAll('#tabs button').forEach(function(b){b.addEventListener('click',function(){showTab(+b.dataset.t)})});
+showTab(0);
+var scaleRange=document.getElementById('scaleRange'), bigMark=document.getElementById('bigMark'), scaleLabel=document.getElementById('scaleLabel');
+if(scaleRange){scaleRange.addEventListener('input',function(){
+  var v=+scaleRange.value;
+  bigMark.style.fontSize=v+'px';
+  scaleLabel.textContent = v>=60 ? 'Banner size, '+v+'px. Try it smaller.' : (v>=34 ? 'Card size, '+v+'px. Still clear.' : 'Avatar size, '+v+'px. Still readable.');
+});}
+var mock=document.getElementById('mock');
+document.querySelectorAll('#swatches button').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('#swatches button').forEach(function(x){x.classList.remove('active')});
+  b.classList.add('active');
+  mock.className='mock '+b.dataset.s;
+})});
+var range=document.getElementById('baRange'), after=document.getElementById('afterSide');
+if(range){range.addEventListener('input',function(){after.style.clipPath='inset(0 0 0 '+range.value+'%)'})}
+document.querySelectorAll('.step').forEach(function(s){s.addEventListener('click',function(){
+  document.querySelectorAll('.step').forEach(function(x){x.classList.remove('open')});
+  s.classList.add('open');
+})});
+document.querySelectorAll('.acc-item button').forEach(function(b){b.addEventListener('click',function(){b.parentElement.classList.toggle('open')})});
+var boxes=document.querySelectorAll('#checklist input'), counter=document.getElementById('counter');
+function updateCounter(){var n=0;boxes.forEach(function(c){if(c.checked)n++});counter.textContent=n+' of 5 ready'}
+boxes.forEach(function(c){c.addEventListener('change',updateCounter)});
+var choices={direction:'the typography led direction',start:'with the first direction, free',call:'this week'};
+function renderReply(){
+  document.getElementById('replyBox').textContent='Hi Cornelius, I like '+choices.direction+'. Please start '+choices.start+'. A short call '+choices.call+' works to walk through the plan. Richard';
+}
+document.querySelectorAll('.choice-group button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var g=b.parentElement; g.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active'); choices[g.dataset.key]=b.dataset.v; renderReply();
+  });
+});
+renderReply();
+document.getElementById('copyBtn').addEventListener('click',function(){
+  var t=document.getElementById('replyBox').textContent;
+  if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){document.getElementById('copyBtn').textContent='Copied'});}
+});
+var navLinks=document.querySelectorAll('#mainNav a'), sections=['directions','scale','colour','system','need'];
+window.addEventListener('scroll',function(){
+  var pos=window.scrollY+140, current=sections[0];
+  sections.forEach(function(id){var el=document.getElementById(id); if(el && el.offsetTop<=pos) current=id;});
+  navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+current)});
+},{passive:true});
+</script>
+</body>
+</html>
