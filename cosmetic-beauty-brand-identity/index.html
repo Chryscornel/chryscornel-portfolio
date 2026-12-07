@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A beauty brand that looks as good as it feels. Cornelius Chiemika for Alexis Welch</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--blush:#f7ddd6;--cream:#fdf8f2;--plum:#4a2340;--plum2:#6d2f56;--gold:#b98a2f;--gold2:#d9b45b;--ink:#2b1a26;--muted:#7a5f72;--white:#fff;--line:#ead9d3}
+body{font-family:Georgia,serif;background:var(--cream);color:var(--ink);line-height:1.6}
+a{color:var(--plum)}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+.brand{font-size:19px;font-weight:700;color:var(--plum);text-decoration:none}
+.brand span{color:var(--gold)}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--plum);color:#fff!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{background:linear-gradient(135deg,var(--blush),#fbeee8 55%,#f3e3c8);padding:64px 20px 52px;text-align:center}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--plum2);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:820px;color:var(--plum)}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:#4d3447}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700;color:var(--plum)}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--plum);color:#fff;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:#fff;border:1px solid var(--line);border-radius:16px;text-align:left}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--gold);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;color:var(--plum);margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--plum);background:#fff;color:var(--plum);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--plum);color:#fff}
+.logo-stage{background:var(--cream);border:1px dashed var(--gold);border-radius:16px;padding:26px;text-align:center;min-height:230px}
+.logo-stage svg{max-width:280px;width:100%;height:auto}
+.note{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:12px}
+.swatches{display:flex;gap:10px;flex-wrap:wrap}
+.swatch{flex:1;min-width:120px;border-radius:14px;padding:16px;color:#fff;font-family:Arial,sans-serif}
+.swatch small{display:block;opacity:.85}
+.pack{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-end;justify-content:center;background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px}
+.bottle{width:92px;text-align:center;font-family:Arial,sans-serif;font-size:12px;color:var(--muted)}
+.bottle .body{height:150px;border-radius:18px 18px 8px 8px;background:linear-gradient(180deg,#f7ddd6,#e8b7a8);border:2px solid var(--plum);display:flex;align-items:center;justify-content:center;color:var(--plum);font-weight:700;padding:8px}
+.bottle .cap{height:26px;width:44px;margin:0 auto 6px;background:var(--gold);border-radius:6px}
+.bottle.tall .body{height:180px;background:linear-gradient(180deg,#fdf8f2,#f3e3c8)}
+.bottle.dark .body{background:var(--plum);color:#fff}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;color:var(--plum);font-size:17px}
+.check{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px;font-family:Arial,sans-serif}
+.check input{width:20px;height:20px;accent-color:var(--plum)}
+.counter{font-family:Arial,sans-serif;font-weight:800;color:var(--plum);margin:10px 0}
+.reply{background:var(--plum);color:#fff;border-radius:20px;padding:28px}
+.reply h2{color:#fff}
+.reply-box{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:18px;margin:16px 0;font-size:18px}
+.reply button{background:var(--gold);border-color:var(--gold);color:#2b1a26}
+.reply a.wa{display:inline-block;background:#fff;color:var(--plum);text-decoration:none;padding:11px 16px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700;margin-left:8px}
+footer{background:#2b1a26;color:#f7ddd6;padding:36px 20px;text-align:center}
+footer a{color:var(--gold2)}
+.fee{background:#fff;border:2px solid var(--gold);border-radius:18px;padding:22px;text-align:center}
+.fee strong{font-size:34px;color:var(--plum)}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">Alexis <span>Welch</span></a>
+<nav><a href="#styles">Styles</a><a href="#colour">Colour</a><a href="#pack">Packaging</a><a href="#process">Process</a><a href="#reply">Reply</a><a class="approve" href="#reply">Approve</a></nav>
+</header>
+
+<div class="hero" id="top">
+<div class="eyebrow">A brand identity plan for a cosmetic, beauty and haircare brand, made in Adobe Illustrator</div>
+<h1>A beauty brand that looks as good as it feels.</h1>
+<p class="lead">I will build a clear, calm and distinctive identity, so your products are recognised on a shelf, on a screen and in a customer hand.</p>
+<div class="facts"><span>Under US$100, fee $90</span><span>First direction free</span><span>Phase 1 in 5 days</span></div>
+<a class="scrollbtn" href="#styles">See the three directions</a>
+<div class="letter"><p><strong>Dear Alexis,</strong></p><p>I read your brief for a cohesive brand identity for a cosmetic, beauty and haircare brand. No brand name, style or assets were given in the public posting, so this page is detailed on purpose. It shows three logo directions, colour, type and packaging ideas, so you can feel the brand before you commit to it.</p><p>Cornelius</p></div>
+</div>
+
+<section id="styles">
+<div class="num">01 THREE LOGO DIRECTIONS</div>
+<h2>Choose how the brand should feel.</h2>
+<p class="sub">These three marks are sample concepts made for this plan, not client work and not your final brand yet. Tap a direction to see it.</p>
+<div class="picker">
+<button class="active" onclick="showLogo(0,this)">Direction 1, Soft Bloom</button>
+<button onclick="showLogo(1,this)">Direction 2, Modern Muse</button>
+<button onclick="showLogo(2,this)">Direction 3, Golden Hour</button>
+</div>
+<div class="card"><div class="logo-stage" id="logoStage"></div>
+<p id="logoText"></p>
+<p class="note">Sample concept made for this plan. Your final mark will use your brand name, your story and your products.</p></div>
+</section>
+
+<section id="colour">
+<div class="num">02 COLOUR AND TYPE</div>
+<h2>Soft, warm and easy to trust.</h2>
+<p class="sub">Tap a colour to see where it leads. Blush for care, cream for calm, plum for depth, gold for a premium touch.</p>
+<div class="swatches">
+<div class="swatch" style="background:#f7ddd6;color:#4a2340" onclick="pickColour('Blush, soft and caring. Use it for backgrounds, cards and gentle moments.')"><strong>Blush</strong><small>#F7DDD6</small></div>
+<div class="swatch" style="background:#fdf8f2;color:#4a2340;border:1px solid #ead9d3" onclick="pickColour('Cream, clean and calm. Use it for packaging, web pages and quiet space.')"><strong>Cream</strong><small>#FDF8F2</small></div>
+<div class="swatch" style="background:#4a2340" onclick="pickColour('Deep plum, rich and confident. Use it for the logo, headings and premium lines.')"><strong>Deep Plum</strong><small>#4A2340</small></div>
+<div class="swatch" style="background:#b98a2f" onclick="pickColour('Gold, warm and premium. Use it sparingly, for seals, lines and special editions.')"><strong>Gold</strong><small>#B98A2F</small></div>
+</div>
+<p class="note" id="colourNote">Tap a colour above.</p>
+<div class="card"><h3 style="color:var(--plum)">Type that feels like the brand</h3><p style="font-size:28px">Serif for beauty, clean sans for care.</p><p style="font-family:Arial,sans-serif;color:var(--muted)">Headings in a warm serif, body copy in a clear sans, so labels are easy to read and the brand still feels soft.</p></div>
+</section>
+
+<section id="pack">
+<div class="num">03 PACKAGING, IN PRINCIPLE</div>
+<h2>One look, across every product.</h2>
+<p class="sub">These are simple packaging concepts made for this plan, not finished packs. They show how one identity can hold a serum, a cream and a haircare bottle together.</p>
+<div class="pack">
+<div class="bottle"><div class="cap"></div><div class="body">SERUM<br>Soft Bloom</div><p>Serum</p></div>
+<div class="bottle tall"><div class="cap"></div><div class="body">CREAM<br>Golden Hour</div><p>Cream</p></div>
+<div class="bottle dark"><div class="cap"></div><div class="body">HAIR<br>Modern Muse</div><p>Haircare</p></div>
+</div>
+<div class="card"><strong style="color:var(--plum)">What $90 covers, and what it does not.</strong><p>Phase 1, for $90, covers the logo, typography, colour palette and identity guidelines. Packaging design is not included in Phase 1 for $90. We will agree the packaging scope and price together on a call, after you choose a direction, so you are not locked into full packaging work at the low band price.</p></div>
+</section>
+
+<section id="process">
+<div class="num">04 THE PROCESS, STEP BY STEP</div>
+<h2>From a feeling to a finished system.</h2>
+<details open><summary>1. Direction and story</summary><p>We agree the feeling, the customer and the products, then I build the three directions in this plan into one chosen route.</p></details>
+<details><summary>2. Logo in Adobe Illustrator</summary><p>I draw the mark as clean vector art in Adobe Illustrator, so it stays sharp on a small bottle, a large banner and a social post.</p></details>
+<details><summary>3. Colour, type and rules</summary><p>I set the palette, the type pair and the clear rules for spacing, size and use, so every designer after me keeps the brand consistent.</p></details>
+<details><summary>4. Guidelines and files</summary><p>You receive the identity guidelines, the logo in print and web formats, and the colour and type files, ready to use.</p></details>
+<details><summary>5. Packaging, agreed separately</summary><p>Once the identity is set, we agree the packaging scope and price on a call, product by product, before any packaging work starts.</p></details>
+</section>
+
+<section>
+<div class="num">05 WHAT YOU GET, AND WHEN</div>
+<h2>Phase 1, in 5 days.</h2>
+<p class="sub">Tick each item as we agree it. The counter updates live.</p>
+<div class="counter" id="counter">0 of 5 agreed</div>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Three logo directions, one chosen and refined</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Colour palette and typography, set and named</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Identity guidelines, clear and usable</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Logo files for print, web and social</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Packaging scope and price, agreed on a call</label>
+<div class="card"><strong>Timeline:</strong> Day 1, direction and story. Days 2 to 3, logo and colour. Day 4, guidelines. Day 5, review and files. One review round included.</div>
+<div class="fee"><div>Phase 1 fee</div><strong>$90</strong><p>Inside your under US$100 band. First logo direction free, so you can judge the style before you pay for the rest.</p></div>
+</section>
+
+<section>
+<div class="num">06 WHERE I STAND</div>
+<h2>Honest, and specific.</h2>
+<div class="card"><p>I have not shipped a cosmetic or beauty brand identity yet, and I will not pretend I have. My identity work is Koordi, Amazing Grace Cleaning, Linea Nova and PLORA, all built as complete systems, with colour, type and clear rules. My wellness product work is in my Wellness brand Product Ads folder, with product ads for beauty and wellness brands.</p><p>What I bring to this job is the same method, a clear direction first, vector work in Adobe Illustrator, and a system that holds together across products. The Bloom project on my Behance is a spec ad, a personal concept, not a client project, so I do not use it as client proof.</p><p>The gap is real, and the plan above is how I close it: three directions, a clear Phase 1, and a call to agree scope and price before packaging work starts.</p></div>
+<p style="font-size:22px;color:var(--plum);text-align:center">Beauty should feel calm, clear and yours.</p>
+</section>
+
+<section id="reply">
+<div class="reply">
+<div class="num" style="color:var(--gold2)">APPROVE OR REPLY</div>
+<h2>Shall we start with your best direction?</h2>
+<p>Tap Copy my reply, then send it to me on WhatsApp, or open WhatsApp directly.</p>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like the Soft Bloom direction. Please send the first direction free, and let us meet online this week to agree the scope and price. Alexis</div>
+<button onclick="copyReply()">Copy my reply</button><a class="wa" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20Soft%20Bloom%20direction.%20Please%20send%20the%20first%20direction%20free%2C%20and%20let%20us%20meet%20online%20this%20week%20to%20agree%20the%20scope%20and%20price.%20Alexis" target="_blank" rel="noopener">Open WhatsApp</a>
+</div>
+</section>
+
+<footer><div style="font-size:22px;color:#fff">Alexis Welch</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p><p style="margin-top:12px">Thank you for reading this plan. I would love to build this brand with you.</p></footer>
+
+<script>
+var logos=[
+{svg:'<svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg"><circle cx="140" cy="70" r="48" fill="#f7ddd6"/><circle cx="120" cy="62" r="14" fill="#b98a2f"/><circle cx="160" cy="62" r="14" fill="#b98a2f"/><circle cx="140" cy="82" r="14" fill="#4a2340"/><text x="140" y="140" text-anchor="middle" font-family="Georgia" font-size="22" fill="#4a2340">Soft Bloom</text></svg>',text:'Direction 1, Soft Bloom. Gentle, warm and caring, with a flower mark that feels calm on a shelf.'},
+{svg:'<svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg"><rect x="70" y="25" width="140" height="90" rx="45" fill="#4a2340"/><text x="140" y="82" text-anchor="middle" font-family="Georgia" font-size="34" fill="#fdf8f2">M</text><text x="140" y="140" text-anchor="middle" font-family="Georgia" font-size="22" fill="#4a2340">Modern Muse</text></svg>',text:'Direction 2, Modern Muse. Bold, clean and confident, with a strong monogram for a modern beauty brand.'},
+{svg:'<svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg"><circle cx="140" cy="70" r="50" fill="none" stroke="#b98a2f" stroke-width="4"/><path d="M95 70 L140 35 L185 70 L140 105 Z" fill="#d9b45b"/><text x="140" y="140" text-anchor="middle" font-family="Georgia" font-size="22" fill="#4a2340">Golden Hour</text></svg>',text:'Direction 3, Golden Hour. Warm, premium and light, with a sun mark that suits glow, hair and skin.'}
+];
+function showLogo(i,btn){document.getElementById('logoStage').innerHTML=logos[i].svg;document.getElementById('logoText').textContent=logos[i].text;var b=document.querySelectorAll('.picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+showLogo(0,document.querySelector('.picker button'));
+function pickColour(t){document.getElementById('colourNote').textContent=t}
+function countChecks(){var c=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=c+' of 5 agreed'}
+function copyReply(){var t=document.getElementById('replyBox').innerText;navigator.clipboard.writeText(t).then(function(){alert('Reply copied.')})}
+</script>
+</body>
+</html>
