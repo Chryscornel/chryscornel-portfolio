@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twenty years, one mark. Cornelius Chiemika for the U.S.-Iraqi Alumni Association</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#0f1e33;--navy2:#14273f;--ink:#f4efe4;--muted:#b9c2cf;--gold:#c5a253;--gold2:#e3c37a;--green:#1d9e5f;--red:#d6455a;--card:#16283f;--line:#2a3f5c}
+html{scroll-behavior:smooth}
+body{background:var(--navy);color:var(--ink);font-family:system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.65}
+a{color:var(--gold2)}
+header{position:sticky;top:0;z-index:50;background:#0f1e33f2;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+.brand{font-weight:800;font-size:16px;color:var(--ink);text-decoration:none}
+.brand span{color:var(--gold2)}
+nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+nav a{font-size:13px;color:var(--ink);text-decoration:none;padding:7px 10px;border-radius:999px}
+nav a.active{background:var(--gold);color:#0f1e33}
+.approve-pill{font-size:13px;font-weight:700;background:var(--gold);color:#0f1e33;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+.hero{background:linear-gradient(180deg,#0f1e33,#16283f 70%,#0f1e33);padding:52px 20px 0;text-align:center}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2);font-weight:700}
+.hero h1{font-size:44px;line-height:1.08;margin:16px auto 14px;max-width:780px;font-weight:800;font-family:Georgia,'Times New Roman',serif}
+.hero h1 em{color:var(--gold2);font-style:normal}
+.hero .lede{font-size:18px;color:var(--muted);max-width:680px;margin:0 auto}
+.facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+.facts span{font-size:13px;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:8px 14px}
+.amber-btn{display:inline-block;font-weight:700;background:var(--gold);color:#0f1e33;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+.hero-img{max-width:980px;margin:0 auto}
+.hero-marks{background:var(--card);border:1px solid var(--line);border-bottom:0;border-radius:16px 16px 0 0;padding:32px 16px 20px;display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.hero-marks .mark{text-align:center;flex:1 1 180px}
+.hero-marks .mark svg{width:150px;height:150px}
+.hero-marks .mark h3{font-size:16px;margin-top:8px}
+.hero-marks .mark p{font-size:13px;color:var(--muted)}
+.hero-img figcaption{font-size:12px;color:var(--muted);padding:10px 0 22px}
+.wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+.letter{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+.letter p{font-size:17px}
+.note{background:#2a2410;border:1px solid #6b5a26;border-left:4px solid var(--gold);border-radius:12px;padding:16px 18px;font-size:15px;margin-top:16px}
+section{margin-top:52px}
+.num{font-size:52px;line-height:1;color:var(--gold2);font-weight:800}
+.sec-label{font-size:12px;letter-spacing:.2em;color:var(--gold2);text-transform:uppercase;font-weight:700}
+h2{font-size:28px;line-height:1.25;margin:6px 0 10px;font-weight:800;font-family:Georgia,'Times New Roman',serif}
+.sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+button{font-family:system-ui,sans-serif;cursor:pointer}
+.dir-tabs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
+.dir-tabs button{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:14px 10px;font-size:15px;text-align:left}
+.dir-tabs button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold2);margin-bottom:4px}
+.dir-tabs button.active{background:var(--gold);border-color:var(--gold);color:#0f1e33}
+.dir-tabs button.active b{color:#0f1e33}
+.dir-body{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 20px;text-align:center}
+.dir-body svg{width:170px;height:170px}
+.dir-body h3{font-size:19px;margin-top:8px}
+.dir-body p{font-size:15px;color:var(--muted);text-align:left}
+.dir-body .swatches{display:flex;gap:8px;margin-top:14px;justify-content:center}
+.dir-body .swatches i{display:block;width:44px;height:14px;border-radius:99px}
+.pal{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.pal button{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:14px;text-align:left;font-size:15px}
+.pal button b{display:block;font-size:13px}
+.pal button span{font-size:12px;color:var(--muted)}
+.pal button.active{border-color:var(--gold);background:#1d3350}
+.pal-body{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 20px}
+.pal-body h3{font-size:19px;margin-bottom:6px}
+.pal-body p{font-size:15px;color:var(--muted)}
+.pal-body .big-swatch{height:54px;border-radius:10px;margin-top:14px}
+.mock-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.mock-tabs button{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:14px}
+.mock-tabs button.active{background:var(--gold);color:#0f1e33;border-color:var(--gold)}
+.mock-stage{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px 20px;text-align:center;min-height:260px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.mock-stage .doc{background:#f7f3ea;color:#14273f;border-radius:8px;padding:22px 26px;width:100%;max-width:420px;text-align:left}
+.mock-stage .doc h4{font-family:Georgia,serif;font-size:19px}
+.mock-stage .doc p{font-size:13px;color:#5a6472}
+.mock-stage .avatar{width:110px;height:110px;border-radius:50%;background:var(--navy2);display:flex;align-items:center;justify-content:center;color:var(--gold2);font-family:Georgia,serif;font-weight:800;font-size:15px;text-align:center;line-height:1.3;border:3px solid var(--gold)}
+.mock-stage .banner{background:linear-gradient(135deg,#0f1e33,#1d9e5f);border-radius:10px;padding:26px 20px;width:100%;max-width:520px}
+.mock-stage .banner h4{font-family:Georgia,serif;font-size:22px;color:#fff}
+.mock-stage .banner p{font-size:13px;color:#d8e2ec}
+.mock-stage .mcard{background:#f7f3ea;color:#14273f;border-radius:10px;padding:18px 20px;width:100%;max-width:380px;text-align:left;border-top:6px solid var(--gold)}
+.mock-stage .mcard h4{font-family:Georgia,serif;font-size:17px}
+.mock-stage .mcard p{font-size:13px;color:#5a6472}
+.acc{border-top:1px solid var(--line)}
+.acc-item{border-bottom:1px solid var(--line)}
+.acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;font-family:system-ui,sans-serif;color:var(--ink);display:flex;justify-content:space-between;gap:12px}
+.acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+.acc-item.open .ans{display:block}
+.check{list-style:none}
+.check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.check li:last-child{border-bottom:0}
+.check input{margin-top:4px;accent-color:var(--gold);width:18px;height:18px}
+.counter{font-size:13px;font-weight:700;color:var(--gold2)}
+.stand{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:14px;padding:20px}
+.stand li{font-size:15px;margin:8px 0 8px 18px}
+.role{background:linear-gradient(135deg,#1d9e5f,#0f1e33);border:1px solid var(--green);border-radius:14px;padding:22px;color:#fff}
+.role .big{font-size:26px;font-weight:800}
+.role p{font-size:15px}
+.role ul{list-style:none;margin-top:10px}
+.role li{font-size:15px;padding:5px 0}
+.approval{background:#0a1526;border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:52px;color:var(--ink)}
+.approval h2{color:#fff}
+.approval p{font-size:15px;color:var(--muted)}
+.choice-group{margin:16px 0}
+.choice-group p{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold2);margin-bottom:8px;font-weight:700}
+.choice-group button{background:rgba(255,255,255,.08);color:var(--ink);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+.choice-group button.active{background:var(--gold);color:#0f1e33;border-color:var(--gold)}
+.reply-box{background:#fff;color:#14273f;border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+.approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.approval .actions button,.approval .actions a{font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+.copy-btn{background:var(--gold);color:#0f1e33;border:0}
+.wa-btn{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.closing{margin-top:52px;text-align:center}
+.closing h2{font-size:30px}
+.closing p{color:var(--muted)}
+footer{margin-top:40px;text-align:center;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+footer .foot-logo{font-size:20px;font-weight:800;color:var(--ink)}
+footer .foot-logo span{color:var(--gold2)}
+@media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}.dir-tabs,.pal{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">U.S.-Iraqi <span>Alumni Association</span></a>
+<nav id="mainNav"><a href="#directions">Directions</a><a href="#palette">Colour and type</a><a href="#inuse">In use</a><a href="#guidelines">Guidelines</a><a href="#delivery">What you get</a><a href="#stand">Where I stand</a></nav>
+<a class="approve-pill" href="#approve">Approve</a>
+</header>
+<div class="hero" id="top">
+<p class="eyebrow">A logo and identity plan, for twenty years of connection</p>
+<h1>Twenty years, <em>one mark.</em></h1>
+<p class="lede">A logo for alumni from Iraq and the United States should carry both heritages with pride, and still work everywhere, from a letterhead to a phone screen. Here are three directions, so you can feel which one speaks for your alumni before we refine it.</p>
+<div class="facts"><span>US$250 to $500, fee $375</span><span>First direction free</span><span>Full guidelines in 7 days</span></div>
+<a class="amber-btn" href="#directions">See the three directions</a>
+<div class="hero-img"><div class="hero-marks">
+<div class="mark"><svg viewBox="0 0 200 200" role="img" aria-label="The Bridge mark, two arcs meeting under a gold star"><path d="M20 150 Q60 60 100 100 Q140 60 180 150" stroke="#1d9e5f" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M35 150 Q65 85 100 118 Q135 85 165 150" stroke="#c5a253" stroke-width="10" fill="none" stroke-linecap="round"/><circle cx="100" cy="52" r="12" fill="#c5a253"/><path d="M100 44 l3 5 5 1 -4 4 1 5 -5 -3 -5 3 1 -5 -4 -4 5 -1z" fill="#0f1e33"/></svg><h3>The Bridge</h3><p>Two arcs meet in the middle, Iraq and America, joined under one star.</p></div>
+<div class="mark"><svg viewBox="0 0 200 200" role="img" aria-label="Twenty Laurel mark, a gold laurel circle around the number 20"><circle cx="100" cy="100" r="78" fill="none" stroke="#c5a253" stroke-width="6"/><circle cx="100" cy="100" r="64" fill="none" stroke="#1d9e5f" stroke-width="2" stroke-dasharray="4 6"/><text x="100" y="118" text-anchor="middle" font-family="Georgia, serif" font-size="52" font-weight="700" fill="#f4efe4">20</text><text x="100" y="142" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="3" fill="#c5a253">YEARS</text></svg><h3>Twenty Laurel</h3><p>A laurel circle around the number 20, for the anniversary itself.</p></div>
+<div class="mark"><svg viewBox="0 0 200 200" role="img" aria-label="Monogram mark, interlocked U and I letters with a star"><text x="62" y="128" font-family="Georgia, serif" font-size="88" font-weight="700" fill="#1d9e5f">U</text><text x="102" y="128" font-family="Georgia, serif" font-size="88" font-weight="700" fill="#d6455a">I</text><circle cx="100" cy="52" r="9" fill="#c5a253"/><rect x="30" y="152" width="140" height="3" fill="#c5a253"/></svg><h3>The Monogram</h3><p>U and I, interlocked, green and red, with a gold star above.</p></div>
+</div><figcaption>The three marks above are concept directions drawn for this plan. They are starting points to choose from, not a finished logo yet.</figcaption></div>
+</div>
+<div class="wrap">
+<div class="letter"><p><strong>Dear Mohammed,</strong></p><p>I read your brief for a new logo and visual identity guidelines for the U.S.-Iraqi Alumni Association, celebrating 20 years of connection between alumni from Iraq and the United States. The identity should reflect friendship, heritage, cross-cultural connection and shared values, and it should feel professional and welcoming. This page shows three logo directions, the colour and type system, how the mark works in real use, and exactly what you get and when, so you can judge the work before you pay for it.</p><p>Cornelius</p></div>
+<div class="note">An honest note on branding: no website, logo, brand colours or photos for the association could be found publicly, so the palette and marks on this page are proposed directions, drawn from the two flags and the 20 year milestone. They are not your existing branding, because none was available to build on. If you have an existing mark or colours, send them and I will build the directions around those instead.</div>
+
+<section id="directions"><div class="num">01</div><p class="sec-label">Three logo directions</p><h2>Choose how the association should look</h2><p class="sub">Tap a direction. Each one is drawn in vector, so it stays sharp at any size, from a lapel pin to a stage banner.</p>
+<div class="dir-tabs"><button class="active" data-t="0"><b>Direction 1</b>The Bridge</button><button data-t="1"><b>Direction 2</b>Twenty Laurel</button><button data-t="2"><b>Direction 3</b>The Monogram</button></div>
+<div class="dir-body" id="dirBody"><svg viewBox="0 0 200 200" role="img" aria-label="The Bridge mark"><path d="M20 150 Q60 60 100 100 Q140 60 180 150" stroke="#1d9e5f" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M35 150 Q65 85 100 118 Q135 85 165 150" stroke="#c5a253" stroke-width="10" fill="none" stroke-linecap="round"/><circle cx="100" cy="52" r="12" fill="#c5a253"/><path d="M100 44 l3 5 5 1 -4 4 1 5 -5 -3 -5 3 1 -5 -4 -4 5 -1z" fill="#0f1e33"/></svg><h3>The Bridge</h3><p>Two arcs rise from either side and meet in the middle, one in Iraqi green, one in gold, under a single star. It reads as a bridge, an arch and a handshake at once. It works in one colour, in gold on navy for formal use, and as a small avatar. Best if the story you want to tell is connection itself.</p><div class="swatches"><i style="background:#1d9e5f"></i><i style="background:#c5a253"></i><i style="background:#0f1e33"></i><i style="background:#f7f3ea"></i></div></div>
+</section>
+
+<section id="palette"><div class="num">02</div><p class="sec-label">Colour and type, proposed</p><h2>A system, not just a mark</h2><p class="sub">Tap a colour to see what it does. The palette is drawn from the two flags, with gold for the 20 year milestone. The type pairs a serif wordmark with a clean sans for everyday use.</p>
+<div class="pal">
+<button class="active" data-p="0"><b>Deep Navy</b><span>#0F1E33, primary, formal</span></button>
+<button data-p="1"><b>Iraqi Green</b><span>#1D9E5F, heritage, growth</span></button>
+<button data-p="2"><b>Anniversary Gold</b><span>#C5A253, twenty years</span></button>
+<button data-p="3"><b>Warm White</b><span>#F7F3EA, paper, calm</span></button>
+</div>
+<div class="pal-body" id="palBody"><h3>Deep Navy</h3><p>The primary colour. Navy carries the formal, official side of the association, and it is the background for the logo in its full colour form. Use it for the header, the letterhead and the event stage.</p><div class="big-swatch" style="background:#0f1e33;border:1px solid #2a3f5c"></div></div>
+<p style="margin-top:16px;color:var(--muted)">Type: Georgia, a serif, for the wordmark and headings, because it feels established and warm. System sans, clean and plain, for body text, forms and captions, because it reads well on a phone. The guidelines will name both, with sizes, weights and fallbacks, so any designer can match them.</p>
+</section>
+
+<section id="inuse"><div class="num">03</div><p class="sec-label">The mark in real use</p><h2>One logo, everywhere it has to work</h2><p class="sub">Tap a use to see it. A good identity survives a letterhead, a phone screen, a stage and a pocket card without changing its character.</p>
+<div class="mock-tabs"><button class="active" data-m="0">Letterhead</button><button data-m="1">Social avatar</button><button data-m="2">Event banner</button><button data-m="3">Membership card</button></div>
+<div class="mock-stage" id="mockStage"><div class="doc"><h4>U.S.-Iraqi Alumni Association</h4><p>20 Years of Connection, Friendship and Shared Values<br>Dear Alumni, welcome to our twentieth year.</p></div><p style="font-size:13px;color:var(--muted)">Letterhead: the wordmark in Georgia, navy on warm white, with the gold rule and the mark small at the top.</p></div>
+</section>
+
+<section id="guidelines"><div class="num">04</div><p class="sec-label">What the guidelines cover</p><h2>So anyone can use the identity right</h2><p class="sub">Tap a rule to open it. The guidelines are the deliverable that makes the logo last past this project.</p>
+<div class="acc">
+<div class="acc-item"><button>Colours, with hex, RGB and CMYK values <span>+</span></button><div class="ans">Every colour named, with its hex for screens, RGB for documents and CMYK for print, plus the exact share of each colour on a page, so the identity looks the same in a PDF and on a printed banner.</div></div>
+<div class="acc-item"><button>Typography, wordmark and body fonts <span>+</span></button><div class="ans">The serif wordmark, the clean sans for body text, the sizes and weights for headings, body and captions, and the fallbacks to use when the named fonts are not installed.</div></div>
+<div class="acc-item"><button>Logo variants, full colour, one colour, reversed <span>+</span></button><div class="ans">The full colour mark, a one colour version for single colour print, and a reversed white and gold version for dark backgrounds, each with its own file, so no one has to guess which version to use.</div></div>
+<div class="acc-item"><button>Clear space and minimum size <span>+</span></button><div class="ans">How much empty space to leave around the mark, and how small it can go before it stops reading, for print and for screens, with diagrams, so the logo is never squeezed or stretched.</div></div>
+<div class="acc-item"><button>Usage rules, what not to do <span>+</span></button><div class="ans">Plain rules with examples: do not recolour the mark, do not stretch it, do not place it on a busy photo, do not add effects. The rules protect the identity, and they are short enough that people actually follow them.</div></div>
+<div class="acc-item"><button>File formats, print and digital <span>+</span></button><div class="ans">Vector AI and SVG for the logo, PDF for the guidelines, PNG and JPG for everyday use, plus a CMYK print set and an RGB screen set, with every file named clearly.</div></div>
+</div>
+<p style="margin-top:16px;color:var(--muted)">Tools I use for this work: Adobe Illustrator for all vector marks, with the Pen Tool, Shape Builder and colour swatches. My named proof for identity systems is the Koordi identity and the Amazing Grace Cleaning brand, both built as complete systems, plus Linea Nova and PLORA. None of these are alumni associations, and I do not present them as if they were.</p>
+</section>
+
+<section id="delivery"><div class="num">05</div><p class="sec-label">What you get, and when</p><h2>Logo and guidelines, ready in 7 days</h2><p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+<ul class="check">
+<li><input type="checkbox" class="chk"> First logo direction free, to judge before you pay for the rest</li>
+<li><input type="checkbox" class="chk"> Three directions, then one refined mark with variants</li>
+<li><input type="checkbox" class="chk"> Full visual identity guidelines, colours, type, variants, usage rules</li>
+<li><input type="checkbox" class="chk"> Vector AI and SVG, print PDF, PNG and JPG, CMYK and RGB sets</li>
+<li><input type="checkbox" class="chk"> One review round, with named files and layers</li>
+</ul>
+<p style="margin-top:16px">Day 1, you choose a direction and send any existing mark or colours, if you have them. Days 2 and 3, I build the first direction in full. Days 4 and 5, you review, we fix what jars, then I refine the mark and build the variants. Days 6 and 7, I write the guidelines and deliver every file.</p>
+<p style="margin-top:12px">That is why the first direction is free. If it is wrong, you find out before you pay for the rest, and we either change direction or we stop there.</p>
+</section>
+
+<section id="stand"><div class="num">06</div><p class="sec-label">Where I stand</p><h2>Honest, before we start</h2>
+<div class="stand"><ul>
+<li>No website, logo, brand colours or photos for the association could be found publicly, so the palette and marks on this page are proposed directions, not your existing branding. If you have an existing mark or colours, I will rebuild the directions around those.</li>
+<li>I have no alumni association identity in my portfolio yet. My named proof is identity systems for Koordi, Amazing Grace Cleaning, Linea Nova and PLORA, which are branding systems, not alumni work, and I do not present them as if they were.</li>
+<li>The brief gives no existing brand to match and no preferred style beyond professional and welcoming, so the three directions on this page are deliberately different, so you can choose a character, not just a shape.</li>
+<li>That is why the first direction is free, so you can judge it on your own association before paying for the rest.</li>
+</ul></div>
+<div class="role" style="margin-top:20px"><div class="big">US$375, inside your band</div><p>First logo direction free, judge it before paying for the rest</p><ul><li>Delivery in 7 days for the logo and full guidelines, with one review round included</li><li>Vector AI and SVG, print PDF, PNG and JPG, CMYK and RGB file sets</li></ul></div>
+</section>
+
+<div class="approval" id="approve"><h2>Ready when you are</h2><p>Approve the plan, and I will send the first direction</p><p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+<div class="choice-group"><p>The direction</p><button data-c="dir" class="active">The Bridge</button><button data-c="dir">Twenty Laurel</button><button data-c="dir">The Monogram</button></div>
+<div class="choice-group"><p>A short call</p><button data-c="call" class="active">Yes, this week</button><button data-c="call">Send the direction first</button></div>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like The Bridge direction. Please send the first direction free, and let us meet online this week. Mohammed</div>
+<div class="actions"><button class="copy-btn" id="copyBtn">Copy my reply</button><a class="wa-btn" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20The%20Bridge%20direction.%20Please%20send%20the%20first%20direction%20free%2C%20and%20let%20us%20meet%20online%20this%20week.%20Mohammed" target="_blank" rel="noopener">Open WhatsApp</a></div>
+</div>
+
+<div class="closing"><h2>Twenty years, one mark.</h2><p>Reply on Behance and I will send the first direction, free, so you can see it on your own association.</p></div>
+<footer><div class="foot-logo">U.S.-Iraqi <span>Alumni Association</span></div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p></footer>
+</div>
+<script>
+const dirs=[
+{h:"The Bridge",svg:'<svg viewBox="0 0 200 200" role="img" aria-label="The Bridge mark"><path d="M20 150 Q60 60 100 100 Q140 60 180 150" stroke="#1d9e5f" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M35 150 Q65 85 100 118 Q135 85 165 150" stroke="#c5a253" stroke-width="10" fill="none" stroke-linecap="round"/><circle cx="100" cy="52" r="12" fill="#c5a253"/><path d="M100 44 l3 5 5 1 -4 4 1 5 -5 -3 -5 3 1 -5 -4 -4 5 -1z" fill="#0f1e33"/></svg>',p:"Two arcs rise from either side and meet in the middle, one in Iraqi green, one in gold, under a single star. It reads as a bridge, an arch and a handshake at once. It works in one colour, in gold on navy for formal use, and as a small avatar. Best if the story you want to tell is connection itself.",s:["#1d9e5f","#c5a253","#0f1e33","#f7f3ea"]},
+{h:"Twenty Laurel",svg:'<svg viewBox="0 0 200 200" role="img" aria-label="Twenty Laurel mark"><circle cx="100" cy="100" r="78" fill="none" stroke="#c5a253" stroke-width="6"/><circle cx="100" cy="100" r="64" fill="none" stroke="#1d9e5f" stroke-width="2" stroke-dasharray="4 6"/><text x="100" y="118" text-anchor="middle" font-family="Georgia, serif" font-size="52" font-weight="700" fill="#f4efe4">20</text><text x="100" y="142" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="3" fill="#c5a253">YEARS</text></svg>',p:"A laurel circle around the number 20, for the anniversary itself. It is formal, warm and easy to read at a glance, and it works beautifully on certificates, event banners and the cover of the guidelines. Best if the twentieth year is the story you want the mark to tell.",s:["#c5a253","#1d9e5f","#0f1e33","#f7f3ea"]},
+{h:"The Monogram",svg:'<svg viewBox="0 0 200 200" role="img" aria-label="Monogram mark"><text x="62" y="128" font-family="Georgia, serif" font-size="88" font-weight="700" fill="#1d9e5f">U</text><text x="102" y="128" font-family="Georgia, serif" font-size="88" font-weight="700" fill="#d6455a">I</text><circle cx="100" cy="52" r="9" fill="#c5a253"/><rect x="30" y="152" width="140" height="3" fill="#c5a253"/></svg>',p:"U and I, interlocked in green and red, with a gold star above. It is the most typographic of the three, and the most flexible, because it works as a full wordmark, as a small avatar, and as a single colour stamp. Best if you want a mark that feels modern and can grow with the association.",s:["#1d9e5f","#d6455a","#c5a253","#0f1e33"]}];
+document.querySelectorAll('.dir-tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.dir-tabs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');const t=dirs[+b.dataset.t];document.getElementById('dirBody').innerHTML=t.svg+'<h3>'+t.h+'</h3><p>'+t.p+'</p><div class="swatches">'+t.s.map(c=>'<i style="background:'+c+'"></i>').join('')+'</div>';}));
+const pals=[
+{h:"Deep Navy",p:"The primary colour. Navy carries the formal, official side of the association, and it is the background for the logo in its full colour form. Use it for the header, the letterhead and the event stage.",c:"#0f1e33"},
+{h:"Iraqi Green",p:"The heritage colour, drawn from the Iraqi flag. Green carries growth, renewal and the Iraqi side of the story. Use it as the second colour in the mark, for accents and for the alumni side of the system.",c:"#1d9e5f"},
+{h:"Anniversary Gold",p:"The milestone colour, for the twenty years. Gold carries celebration and warmth, and it is the accent that lifts the navy and green. Use it sparingly, for the star, the rules and the anniversary lockup.",c:"#c5a253"},
+{h:"Warm White",p:"The paper colour. Warm white keeps long documents calm and readable, and it is the background for the guidelines and the letterhead. Use it wherever navy would feel too heavy.",c:"#f7f3ea"}];
+document.querySelectorAll('.pal button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.pal button').forEach(x=>x.classList.remove('active'));b.classList.add('active');const t=pals[+b.dataset.p];document.getElementById('palBody').innerHTML='<h3>'+t.h+'</h3><p>'+t.p+'</p><div class="big-swatch" style="background:'+t.c+';border:1px solid #2a3f5c"></div>';}));
+const mocks=[
+{html:'<div class="doc"><h4>U.S.-Iraqi Alumni Association</h4><p>20 Years of Connection, Friendship and Shared Values<br>Dear Alumni, welcome to our twentieth year.</p></div><p style="font-size:13px;color:var(--muted)">Letterhead: the wordmark in Georgia, navy on warm white, with the gold rule and the mark small at the top.</p>'},
+{html:'<div class="avatar">U.S.-Iraqi<br>Alumni<br>20 Years</div><p style="font-size:13px;color:var(--muted)">Social avatar: the monogram in a gold ring on navy, readable at 48 pixels and clear in a crowded feed.</p>'},
+{html:'<div class="banner"><h4>Twenty Years of Connection</h4><p>U.S.-Iraqi Alumni Association, Anniversary Celebration</p></div><p style="font-size:13px;color:var(--muted)">Event banner: the full colour mark on a navy to green gradient, with the gold anniversary lockup.</p>'},
+{html:'<div class="mcard"><h4>U.S.-Iraqi Alumni Association</h4><p>Member Card, Est. 2006, 20 Years<br>Member name, chapter, membership number</p></div><p style="font-size:13px;color:var(--muted)">Membership card: warm white card, gold top rule, the mark small and the wordmark in Georgia.</p>'}];
+document.querySelectorAll('.mock-tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.mock-tabs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById('mockStage').innerHTML=mocks[+b.dataset.m].html;}));
+document.querySelectorAll('.acc-item button').forEach(b=>b.addEventListener('click',()=>{b.parentElement.classList.toggle('open');}));
+const chks=document.querySelectorAll('.chk');chks.forEach(c=>c.addEventListener('change',()=>{const n=[...chks].filter(x=>x.checked).length;document.getElementById('counter').textContent=n+' of 5 ready';}));
+document.querySelectorAll('.choice-group button').forEach(b=>b.addEventListener('click',()=>{const g=b.dataset.c;document.querySelectorAll('[data-c="'+g+'"]').forEach(x=>x.classList.remove('active'));b.classList.add('active');}));
+document.getElementById('copyBtn').addEventListener('click',()=>{navigator.clipboard.writeText(document.getElementById('replyBox').textContent);document.getElementById('copyBtn').textContent='Copied';});
+const links=document.querySelectorAll('#mainNav a');window.addEventListener('scroll',()=>{let cur='';document.querySelectorAll('section').forEach(s=>{if(window.scrollY>=s.offsetTop-120)cur=s.id;});links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));});
+</script>
+</body>
+</html>
