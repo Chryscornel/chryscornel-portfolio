@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>Supplement Meta Ads Creative Testing Strategy · Chryscornel Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- design-decisions
+ROLE: A private strategy page sent with an Upwork proposal to a health and wellness supplement brand that needs a steady stream of AI video and static ads for Meta.
+STANCE: On Meta, supplement ads win by volume of well made variations and lose by one careless claim. So the page covers both: the testing system and the compliance filter.
+CLAIMS AND INTERACTIONS:
+1. One product, many angles: an angle picker that writes the hook, the format and the support language.
+2. Testing is multiplication: two sliders (hooks and formats) that show how one concept becomes a batch.
+3. Compliance is a rewrite, not a rejection: tap a risky claim and see the supportable version.
+4. A week has a rhythm: a five day path for an ongoing role.
+STING: Send the product and the guidelines, and the first batch of hooks follows within two days.
+BRAND: The client is not named in the post, so this page uses the designer's own brand. Navy = structure. Amber = the hook, the thing that earns the next second.
+TYPE: Montserrat.
+-->
+<style>
+:root{--navy:#000131;--amber:#ffb703;--amber-text:#8a5d00;--paper:#fff;--tint:#f5f4ef;--line:#e4e2da;--ink:#0c0c1f;--soft:#555570;--r:14px;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Montserrat,system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.12;font-weight:800}
+section{padding:72px 16px}
+.wrap{max-width:780px;margin:0 auto}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber-text);margin-bottom:12px}
+h2{font-size:clamp(26px,5vw,38px);margin-bottom:14px}
+.lede{color:var(--soft);font-size:16.5px;max-width:640px;margin-bottom:28px}
+.rule{width:44px;height:4px;background:var(--amber);border-radius:2px;margin-bottom:20px}
+.alt{background:var(--tint)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+.hero{background:var(--navy);color:#fff;padding:96px 16px 76px;position:relative}
+.hero::before,.close::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--amber)}
+.hero .tag{display:inline-block;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#d6d6ea;margin-bottom:26px}
+.hero h1{font-size:clamp(32px,6.6vw,58px);max-width:700px;margin-bottom:20px}
+.hero h1 em,.close h2 em{font-style:normal;color:var(--navy);background:var(--amber);padding:0 .16em;border-radius:6px}
+.hero p{color:#c9c9e3;font-size:17px;max-width:580px;margin-bottom:30px}
+.hero .by{border-top:1px solid rgba(255,255,255,.18);padding-top:16px;font-size:14px;color:#aeaed0;display:flex;flex-wrap:wrap;gap:8px 24px}
+.hero .by b{color:#fff}.hero a{color:var(--amber)}
+
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.pick button{font:inherit;font-weight:600;font-size:14px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:10px 16px;cursor:pointer;transition:all .25s var(--ease)}
+.pick button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.say{display:grid;gap:10px}
+@media(min-width:640px){.say{grid-template-columns:1fr 1fr}}
+.say .box{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--paper)}
+.say .box small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--amber-text);margin-bottom:6px}
+.say .box.hot{background:var(--navy);border-color:var(--navy);color:#fff}
+.say .box.hot small{color:var(--amber)}
+.say .box.wide{grid-column:1/-1}
+.say .q{font-size:19px;font-weight:700;line-height:1.3}
+
+.mx{display:grid;gap:16px}
+.sl label{display:flex;justify-content:space-between;font-weight:700;font-size:15px;margin-bottom:6px}
+.sl label span{color:var(--amber-text)}
+.sl input[type=range]{width:100%;accent-color:var(--navy);height:28px;cursor:pointer}
+.tot{background:var(--navy);color:#fff;border-radius:var(--r);padding:20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.tot .n{font-size:52px;font-weight:800;color:var(--amber);line-height:1;letter-spacing:-.03em}
+.tot p{color:#c9c9e3;font-size:15px;flex:1;min-width:200px}
+.dots{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.dots i{width:12px;height:12px;border-radius:3px;background:var(--amber);animation:pop .3s var(--ease)}
+@keyframes pop{from{transform:scale(.3);opacity:0}to{transform:scale(1);opacity:1}}
+
+.cl{display:grid;gap:8px}
+.cl button{font:inherit;text-align:left;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:14px 16px;cursor:pointer;display:grid;gap:4px;transition:all .3s var(--ease)}
+.cl button small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#a3262a}
+.cl button span{font-size:16px;font-weight:600}
+.cl button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy)}
+.cl button[aria-pressed="true"] small{color:var(--amber)}
+.cl button[aria-pressed="true"] span{color:#fff}
+.ready{margin-top:14px;border-radius:12px;padding:16px 18px;font-weight:700;background:var(--paper);border:1px solid var(--line);transition:all .4s var(--ease)}
+.ready.go{background:var(--amber);border-color:var(--amber);color:var(--navy)}
+
+.path{display:grid;gap:8px}
+@media(min-width:640px){.path{grid-template-columns:repeat(5,1fr)}}
+.path button{font:inherit;text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px;cursor:pointer;display:grid;gap:4px;transition:all .3s var(--ease)}
+.path button b{font-size:11px;letter-spacing:.12em;color:var(--amber-text)}
+.path button span{font-weight:700;font-size:15px}
+.path button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);transform:translateY(-3px)}
+.path button[aria-pressed="true"] span{color:#fff}.path button[aria-pressed="true"] b{color:var(--amber)}
+.pdet{margin-top:14px;border-left:4px solid var(--amber);padding:12px 16px;background:var(--paper);border-radius:0 10px 10px 0;min-height:76px}
+
+.role{display:grid;gap:10px}
+@media(min-width:640px){.role{grid-template-columns:repeat(2,1fr)}}
+.role div{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--paper);font-size:15px;color:var(--soft)}
+.role b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber-text);margin-bottom:4px}
+
+.close{background:var(--navy);color:#fff;padding:88px 16px;position:relative}
+.close h2{color:#fff;font-size:clamp(30px,6vw,46px);max-width:660px}
+.close p{color:#c9c9e3;max-width:560px;margin-bottom:28px}
+.sign{border-top:1px solid rgba(255,255,255,.18);padding-top:20px;font-size:14px;color:#aeaed0}
+.sign b{display:block;color:var(--amber);letter-spacing:.06em;font-size:15px;margin-bottom:2px}
+.sign a{color:#fff;margin-right:14px}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="tag">Strategy for your supplement AI ad creative</div>
+    <h1>Fresh hooks every week. <em>Claims that hold up.</em></h1>
+    <p>How I would turn your supplement into a steady stream of AI video and static ads for Meta, with strong hooks, natural dialogue, consistent packaging and language you can stand behind.</p>
+    <div class="by">
+      <span>By <b>Cornelius Chiemika</b>, Chryscornel Design</span>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">The hooks</div>
+    <h2>One product, four ways in</h2>
+    <div class="rule"></div>
+    <p class="lede">Most ads fail in the first three seconds, so the hook is the product. Pick an angle to see how the same supplement gets a different opening, a different format and the support language that goes with it.</p>
+    <div class="pick" id="pick"></div>
+    <div class="say" id="say" aria-live="polite"></div>
+    <p class="note">These are sample lines for a generic daily supplement, to show the method. Your real hooks come from your product, your guidelines and your swipe files.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">The testing system</div>
+    <h2>Testing is multiplication</h2>
+    <div class="rule"></div>
+    <p class="lede">One idea becomes a whole batch when you vary the hook and the format. Move the sliders to see what one concept turns into.</p>
+    <div class="mx card">
+      <div class="sl"><label for="h">Different hooks <span id="hv">3</span></label><input type="range" id="h" min="1" max="6" value="3"></div>
+      <div class="sl"><label for="f">Formats <span id="fv">2</span></label><input type="range" id="f" min="1" max="4" value="2"></div>
+      <div class="tot"><div class="n" id="tn">6</div><div><p id="tp"></p><div class="dots" id="dots"></div></div></div>
+    </div>
+    <p class="note">Formats: UGC style video, podcast scene, lifestyle scene, animated explainer. Static ads and product B roll come from the same concept.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">The language</div>
+    <h2>Compliance is a rewrite, not a rejection</h2>
+    <div class="rule"></div>
+    <p class="lede">Supplement ads get flagged when they promise outcomes. The fix is almost always better wording, not a weaker ad. Tap each risky claim to see a supportable version.</p>
+    <div class="cl" id="cl"></div>
+    <div class="ready" id="ready">0 of 4 rewritten</div>
+    <p class="note">Final claims always follow your approved copy and the platform's current advertising policy.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">The rhythm</div>
+    <h2>A week that keeps the ads coming</h2>
+    <div class="rule"></div>
+    <p class="lede">An ongoing role needs a rhythm you can rely on. Tap a day to see what happens.</p>
+    <div class="path" id="path"></div>
+    <div class="pdet" id="pdet" aria-live="polite"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">My role</div>
+    <h2>Scripting and production, both mine</h2>
+    <div class="rule"></div>
+    <div class="role">
+      <div><b>Scripting</b>Hooks, natural dialogue and calls to action, written in your guidelines and tested against your swipe files.</div>
+      <div><b>Production</b>AI generation, voice, packaging consistency, realistic movement, edit, music and clean captions.</div>
+      <div><b>Product accuracy</b>Your packaging is the reference for every shot, and the real label is composited in the edit.</div>
+      <div><b>Learning</b>I keep a simple log of which hooks and formats win, so each week starts smarter.</div>
+    </div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--amber)">Next step</div>
+    <h2>Send the product and your guidelines. <em>The first hooks</em> follow within two days.</h2>
+    <p>You see the angles, the language and a first creative on your own product before anything bigger is decided.</p>
+    <div class="sign">
+      <b>CORNELIUS CHIEMIKA</b>
+      Brand and Content Designer, Chryscornel Design<br>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a><a href="https://www.behance.net/cornelichiemik" target="_blank" rel="noopener noreferrer">Behance portfolio</a>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var A=[
+    {n:"Ingredient story",h:"What is actually in your morning capsule, and why that one?",f:"Animated explainer with product B roll",c:"Describe what the ingredient is and how it is traditionally used. Say supports, never fixes."},
+    {n:"Everyday ritual",h:"My 7am routine, and the one thing I never skip.",f:"UGC style video in a kitchen or bathroom",c:"Focus on the routine and the feeling of consistency, not a medical result."},
+    {n:"Myth buster",h:"Three things people get wrong about their daily supplement.",f:"Podcast scene with two voices",c:"Correct the misunderstanding with plain facts, and avoid naming conditions."},
+    {n:"Customer voice",h:"I did not expect to notice this after a month.",f:"UGC testimonial, lifestyle cutaways",c:"Keep to honest, personal experience and never imply a guaranteed outcome."}
+  ];
+  var pk=document.getElementById('pick'),say=document.getElementById('say');
+  function showA(i){
+    var d=A[i];
+    Array.prototype.forEach.call(pk.children,function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false')});
+    say.innerHTML='<div class="box wide"><small>Angle</small><div class="q">'+d.n+'</div></div>'+
+      '<div class="box hot"><small>Opening hook</small>'+d.h+'</div>'+
+      '<div class="box"><small>Format</small>'+d.f+'</div>'+
+      '<div class="box wide"><small>Language note</small>'+d.c+'</div>';
+  }
+  A.forEach(function(d,i){var b=document.createElement('button');b.textContent=d.n;b.addEventListener('click',function(){showA(i)});pk.appendChild(b)});
+  showA(0);
+
+  var h=document.getElementById('h'),f=document.getElementById('f');
+  function mul(){
+    var a=+h.value,b=+f.value,t=a*b;
+    document.getElementById('hv').textContent=a;document.getElementById('fv').textContent=b;
+    document.getElementById('tn').textContent=t;
+    document.getElementById('tp').textContent=a+' hooks across '+b+' format'+(b>1?'s':'')+' is '+t+' distinct ads from one concept, ready to test side by side.';
+    var d=document.getElementById('dots');d.innerHTML='';for(var i=0;i<t;i++){d.appendChild(document.createElement('i'))}
+  }
+  h.addEventListener('input',mul);f.addEventListener('input',mul);mul();
+
+  var C=[
+    ["Fixes your gut in a week","Supports a healthy gut as part of a daily routine"],
+    ["Cures bloating for good","Part of how I look after my digestion every day"],
+    ["Doctors hate this one trick","Here is what is in it, and why it is there"],
+    ["Lose weight without trying","A simple habit that fits into a balanced routine"]
+  ];
+  var cl=document.getElementById('cl'),rd=document.getElementById('ready');
+  function cU(){
+    var n=0;Array.prototype.forEach.call(cl.children,function(b){if(b.getAttribute('aria-pressed')==='true')n++});
+    rd.textContent=n===4?'All four rewritten. Same energy, claims you can defend.':n+' of 4 rewritten';
+    rd.classList.toggle('go',n===4);
+  }
+  C.forEach(function(c){
+    var b=document.createElement('button');b.setAttribute('aria-pressed','false');
+    function draw(){var on=b.getAttribute('aria-pressed')==='true';b.innerHTML='<small>'+(on?'Supportable version':'Risky claim')+'</small><span>'+(on?c[1]:c[0])+'</span>'}
+    b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');draw();cU()});
+    draw();cl.appendChild(b);
+  });
+  cU();
+
+  var S=[
+    {n:"MON",t:"Brief and hooks",d:"I review your guidelines, swipe files and last week's results, then write a fresh set of hooks and scripts for approval."},
+    {n:"TUE",t:"Generate",d:"I generate the shots and voices with your packaging as the reference, and reject anything that drifts."},
+    {n:"WED",t:"Edit",d:"I edit the videos with music, sound and clean captions, and build the static variations from the same concept."},
+    {n:"THU",t:"Review",d:"You review the batch and send one round of notes, and I fix them the same day."},
+    {n:"FRI",t:"Deliver and learn",d:"Final files are delivered in Meta ready sizes, and I log which hooks and formats to push next week."}
+  ];
+  var pa=document.getElementById('path'),pd=document.getElementById('pdet');
+  function showS(i){
+    Array.prototype.forEach.call(pa.children,function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false')});
+    pd.innerHTML='<b>'+S[i].t+'.</b> '+S[i].d;
+  }
+  S.forEach(function(s,i){var b=document.createElement('button');b.innerHTML='<b>'+s.n+'</b><span>'+s.t+'</span>';b.addEventListener('click',function(){showS(i)});pa.appendChild(b)});
+  showS(0);
+})();
+</script>
+</body>
+</html>
