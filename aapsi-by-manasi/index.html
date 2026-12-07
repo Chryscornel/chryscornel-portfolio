@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A logo that feels like you. Cornelius Chiemika for Aapsi By Manasi</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1e1410;--maroon:#7a1e2b;--maroon2:#9c2b3a;--gold:#c9a86a;--cream:#f7efe3;--muted:#c9b8a3;--card:#2a1a14;--card2:#3a241c;--line:#4a2f26}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--cream);font-family:system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.65}
+a{color:var(--gold)}
+header{position:sticky;top:0;z-index:50;background:#1e1410f2;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+.brand{font-weight:800;font-size:17px;color:var(--cream);text-decoration:none;letter-spacing:.06em;text-transform:uppercase}
+.brand span{color:var(--gold)}
+nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+nav a{font-size:13px;color:var(--cream);text-decoration:none;padding:7px 10px;border-radius:999px}
+nav a.active{background:var(--gold);color:#1e1410}
+.approve-pill{font-size:13px;font-weight:700;background:var(--gold);color:#1e1410;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+.hero{background:linear-gradient(180deg,#1e1410,#7a1e2b 70%,#1e1410);padding:52px 20px 0;text-align:center}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.hero h1{font-size:44px;line-height:1.08;margin:16px auto 14px;max-width:780px;font-weight:800}
+.hero h1 em{color:var(--gold);font-style:normal}
+.hero .lede{font-size:18px;color:#f0e6d2;max-width:680px;margin:0 auto}
+.facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+.facts span{font-size:13px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:8px 14px}
+.amber-btn{display:inline-block;font-weight:700;background:var(--gold);color:#1e1410;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+.hero-img{max-width:980px;margin:0 auto}
+.hero-img .wordmark-hero{background:linear-gradient(135deg,#7a1e2b,#3a241c 55%,#c9a86a);border:1px solid var(--line);border-bottom:0;border-radius:16px 16px 0 0;padding:52px 20px 44px}
+.hero-img .wordmark-hero .wm{font-size:60px;line-height:1;font-weight:800}
+.hero-img .wordmark-hero .wm span{color:var(--gold)}
+.hero-img .wordmark-hero p{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#f0e6d2;margin-top:16px}
+.hero-img figcaption{font-size:12px;color:var(--muted);padding:10px 0 22px}
+.wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+.letter{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+.letter p{font-size:17px}
+.note{background:#2a1c08;border:1px solid #5a431a;border-left:4px solid var(--gold);border-radius:12px;padding:16px 18px;font-size:15px;color:#f0e6d2;margin-top:16px}
+section{margin-top:52px}
+.num{font-size:52px;line-height:1;color:var(--gold);font-weight:800}
+.sec-label{font-size:12px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase;font-weight:700}
+h2{font-size:28px;line-height:1.25;margin:6px 0 10px;font-weight:800}
+.sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+button{font-family:system-ui,sans-serif;cursor:pointer}
+.brief-tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.brief-tabs button{background:var(--card2);color:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px 12px;font-size:15px;text-align:left}
+.brief-tabs button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.brief-tabs button.active{background:var(--gold);border-color:var(--gold);color:#1e1410}
+.brief-tabs button.active b{color:#1e1410}
+.brief-body{background:#1e1410;border:1px solid var(--line);border-radius:12px;padding:22px 20px}
+.brief-body h3{font-size:19px;margin-bottom:6px}
+.brief-body p{font-size:15px;color:var(--muted)}
+.dirs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
+.dirs button{background:var(--card2);color:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px 10px;font-size:15px;text-align:left}
+.dirs button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.dirs button.active{background:var(--gold);border-color:var(--gold);color:#1e1410}
+.dirs button.active b{color:#1e1410}
+.dir-body{border:1px solid var(--line);border-radius:12px;padding:28px 20px;text-align:center}
+.dir-body .wm{font-size:44px;line-height:1.1;font-weight:800}
+.dir-body .wm.serif{font-family:Georgia,serif;font-weight:700}
+.dir-body .wm.mono{font-family:'Courier New',ui-monospace,monospace;letter-spacing:.04em}
+.dir-body h3{font-size:19px;margin-top:14px}
+.dir-body p{font-size:15px;color:var(--muted)}
+.dir-body .swatches{display:flex;gap:8px;justify-content:center;margin:16px 0 4px}
+.dir-body .swatches i{display:block;width:44px;height:14px;border-radius:99px}
+.acc{border-top:1px solid var(--line)}
+.acc-item{border-bottom:1px solid var(--line)}
+.acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;font-family:system-ui,sans-serif;color:var(--cream);display:flex;justify-content:space-between;gap:12px}
+.acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+.acc-item.open .ans{display:block}
+.check{list-style:none}
+.check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.check li:last-child{border-bottom:0}
+.check input{margin-top:4px;accent-color:var(--gold);width:18px;height:18px}
+.counter{font-size:13px;font-weight:700;color:var(--gold)}
+.stand{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:20px}
+.stand li{font-size:15px;margin:8px 0 8px 18px}
+.role{background:linear-gradient(135deg,#7a1e2b,#1e1410);border:1px solid var(--gold);border-radius:14px;padding:22px;color:var(--cream)}
+.role .big{font-size:26px;font-weight:800}
+.role p{font-size:15px}
+.role ul{list-style:none;margin-top:10px}
+.role li{font-size:15px;padding:5px 0}
+.approval{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:52px}
+.approval h2{color:#fff}
+.approval p{font-size:15px;color:#f0e6d2}
+.choice-group{margin:16px 0}
+.choice-group p{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px;font-weight:700}
+.choice-group button{background:rgba(255,255,255,.08);color:var(--cream);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+.choice-group button.active{background:var(--gold);color:#1e1410;border-color:var(--gold)}
+.reply-box{background:#fff;color:#1e1410;border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+.approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.approval .actions button,.approval .actions a{font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+.copy-btn{background:var(--gold);color:#1e1410;border:0}
+.wa-btn{background:transparent;color:var(--cream);border:1px solid var(--cream)}
+.closing{margin-top:52px;text-align:center}
+.closing h2{font-size:30px}
+.closing p{color:var(--muted)}
+footer{margin-top:40px;text-align:center;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+footer .foot-logo{font-size:20px;font-weight:800;color:var(--cream);letter-spacing:.06em;text-transform:uppercase}
+footer .foot-logo span{color:var(--gold)}
+@media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}.dirs,.brief-tabs{grid-template-columns:1fr}.hero-img .wordmark-hero .wm{font-size:38px}.dir-body .wm{font-size:32px}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">Aapsi <span>By Manasi</span></a>
+<nav id="mainNav"><a href="#brief">The brief</a><a href="#directions">Three directions</a><a href="#logo">The logo</a><a href="#delivery">What you get</a><a href="#stand">Where I stand</a></nav>
+<a class="approve-pill" href="#approve">Approve</a>
+</header>
+<div class="hero" id="top">
+<p class="eyebrow">A logo plan for Aapsi By Manasi, sarees and suits handcrafted in house</p>
+<h1>A logo that feels <em>like you.</em></h1>
+<p class="lede">Just like you, for you. That is your tagline, and it should be true of the logo too.</p>
+<div class="facts"><span>US$500 to US$1,000 band, fee $90</span><span>First direction free</span><span>Delivery in 4 days</span></div>
+<a class="amber-btn" href="#directions">See the three directions</a>
+<div class="hero-img"><div class="wordmark-hero"><div class="wm">AAPSI <span>BY MANASI</span></div><p>Just like you, for you</p></div><figcaption>Proposed wordmark, in a proposed palette. No Aapsi logo or brand colours could be verified publicly, so this is a starting point, not your confirmed branding.</figcaption></div>
+</div>
+<div class="wrap">
+<div class="letter"><p><strong>Dear Manasi,</strong></p><p>I read your brief for a new logo for Aapsi, as you move from bespoke orders and fabrics to sarees and suits handcrafted in house. You already have a logo, and five years of trust behind it. This page is my plan to make the next logo thoughtful, suitable, and yours alone.</p><p class="sign">Cornelius</p></div>
+<div class="note">An honest note on branding: no Aapsi website, logo or brand colours could be found publicly. So the deep maroon, warm cream and gold palette on this page is a proposed direction, inspired by handcrafted Indian clothing, not Aapsi confirmed branding. It is a starting point for you to approve or change.</div>
+
+<section id="brief"><div class="num">01</div><p class="sec-label">The brief, as understood</p><h2>Five years in, ready for a new chapter</h2><p class="sub">Tap a card. The facts that shape the design, in your own story.</p>
+<div class="brief-tabs"><button class="active" data-t="0"><b>Then</b>Bespoke orders and fabrics</button><button data-t="1"><b>Now</b>Sarees and suits, handcrafted in house</button></div>
+<div class="brief-body" id="briefBody"><h3>Bespoke orders and fabrics</h3><p>Aapsi was founded by Manasi, five years ago, built on bespoke orders and fabrics, made for the person in front of you.</p></div>
+</section>
+
+<section id="directions"><div class="num">02</div><p class="sec-label">Three directions</p><h2>One name, three ways to wear it</h2><p class="sub">Tap a direction. Each one is built to read clearly on a label, a tag and a profile picture.</p>
+<div class="dirs"><button class="active" data-d="0"><b>Direction 1</b>Refined wordmark</button><button data-d="1"><b>Direction 2</b>Woven mark</button><button data-d="2"><b>Direction 3</b>Monogram</button></div>
+<div class="dir-body" id="dirBody"><div class="wm serif">Aapsi</div><h3>Refined wordmark</h3><p>A calm, elegant wordmark, with Aapsi large and By Manasi underneath, in the same system as your tagline.</p><div class="swatches"><i style="background:#7a1e2b"></i><i style="background:#f7efe3"></i><i style="background:#c9a86a"></i><i style="background:#1e1410"></i></div></div>
+</section>
+
+<section id="logo"><div class="num">03</div><p class="sec-label">The logo</p><h2>Built from the cloth, not from a stock icon</h2><p class="sub">Tap a question to open it.</p>
+<div class="acc">
+<div class="acc-item"><button>Where does the mark come from? <span>+</span></button><div class="ans">From a woven thread and a fold of cloth, simple, warm shapes that are yours alone. No generic needle, no stock flower, nothing that could belong to any clothing brand.</div></div>
+<div class="acc-item"><button>Will it work on a saree and on a suit? <span>+</span></button><div class="ans">Yes. The same mark is drawn to work on a saree label, a suit tag, packaging, social profiles and a sticker. One mark, one palette, one voice.</div></div>
+<div class="acc-item"><button>What about the tagline? <span>+</span></button><div class="ans">Just like you, for you, sits with the logo, not apart from it, so a customer reads the name first and the promise second.</div></div>
+</div>
+<p style="margin-top:16px;color:var(--muted)">My named proof is branding case studies for Koordi, Linea Nova, Amazing Grace Cleaning, Broadmoor Travel, DB Flyers and the FUTO talent show campaign. None of these are saree or suit labels, and I do not present them as if they were. That is why the first logo direction is free, so you can judge the style on your own name before paying for the rest.</p>
+</section>
+
+<section id="delivery"><div class="num">04</div><p class="sec-label">What you get, and when</p><h2>Five things, ready in 4 days</h2><p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+<ul class="check">
+<li><input type="checkbox" class="chk"> New logo, with the name and tagline you confirm</li>
+<li><input type="checkbox" class="chk"> Three directions to choose from, then one refined mark</li>
+<li><input type="checkbox" class="chk"> Logo files for label, tag, packaging and social use</li>
+<li><input type="checkbox" class="chk"> A one page brand sheet, palette and type in one place</li>
+<li><input type="checkbox" class="chk"> One review round, with the final files delivered in 4 days</li>
+</ul>
+<p style="margin-top:16px">Day 1, you confirm the name and tagline wording and choose a direction from this page. Days 2 and 3, I build the first logo direction. Day 4, you review and we fix what jars, then the final files ship.</p>
+<p style="margin-top:12px">That is why the first logo direction is free. If it is wrong, you find out before you pay for the rest, and we either move to another direction from this page or we stop there.</p>
+</section>
+
+<section id="stand"><div class="num">05</div><p class="sec-label">Where I stand</p><h2>Honest, before we start</h2>
+<div class="stand"><ul>
+<li>I have no prior saree or suit label work shipped to print. This is design, and I work with your printer on the sizes and specs they need.</li>
+<li>No Aapsi logo or brand colours could be verified publicly, so the deep maroon, warm cream and gold palette on this page is a proposed direction, not your confirmed branding.</li>
+<li>My named proof is the Koordi, Linea Nova, Amazing Grace Cleaning, Broadmoor Travel, DB Flyers and FUTO talent show branding work. None of these are saree or suit labels, and I do not present them as if they were.</li>
+<li>That is why the first logo direction is free, so you can judge the style on your own name before paying for the rest.</li>
+</ul></div>
+<div class="role" style="margin-top:20px"><div class="big">US$90, inside your band</div><p>First logo direction free, judge it before paying for the rest</p><ul><li>Delivery in 4 days, with one review round included</li><li>Logo, label, tag and social versions, in the same palette</li></ul></div>
+</section>
+
+<div class="approval" id="approve"><h2>Ready when you are</h2><p>Approve the plan, and I will send the first direction</p><p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+<div class="choice-group"><p>The direction</p><button data-c="direction" class="active">Refined wordmark</button><button data-c="direction">Woven mark</button><button data-c="direction">Monogram</button></div>
+<div class="choice-group"><p>A short call</p><button data-c="call" class="active">Yes, this week</button><button data-c="call">Send the direction first</button></div>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like the refined wordmark direction. Please send the first logo direction free, and let us meet online this week. Manasi</div>
+<div class="actions"><button class="copy-btn" id="copyBtn">Copy my reply</button><a class="wa-btn" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20refined%20wordmark%20direction.%20Please%20send%20the%20first%20logo%20direction%20free%2C%20and%20let%20us%20meet%20online%20this%20week.%20Manasi" target="_blank" rel="noopener">Open WhatsApp</a></div>
+</div>
+
+<div class="closing"><h2>Just like you, for you.</h2><p>Reply on Behance and I will send the first logo direction, free, so you can see it on your own name.</p></div>
+<footer><div class="foot-logo">Aapsi <span>By Manasi</span></div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p></footer>
+</div>
+<script>
+const briefs=[{h:"Bespoke orders and fabrics",p:"Aapsi was founded by Manasi, five years ago, built on bespoke orders and fabrics, made for the person in front of you."},{h:"Sarees and suits, handcrafted in house",p:"Now Aapsi is moving to sarees and suits handcrafted in house. The logo needs to carry that craft, and the tagline, Just like you, for you, into the next five years."}];
+document.querySelectorAll('.brief-tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.brief-tabs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');const t=briefs[+b.dataset.t];document.getElementById('briefBody').innerHTML='<h3>'+t.h+'</h3><p>'+t.p+'</p>';}));
+const dirs=[{w:'Aapsi',c:'serif',h:"Refined wordmark",p:"A calm, elegant wordmark, with Aapsi large and By Manasi underneath, in the same system as your tagline."},{w:'A',c:'',h:"Woven mark",p:"A woven A mark, made from thread shapes, that stands alone on a label, a tag or a profile picture."},{w:'AM',c:'mono',h:"Monogram",p:"A simple AM monogram, neat and modern, that works small on a tag and large on packaging."}];
+document.querySelectorAll('.dirs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.dirs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');const d=dirs[+b.dataset.d];document.getElementById('dirBody').innerHTML='<div class="wm '+d.c+'">'+d.w+'</div><h3>'+d.h+'</h3><p>'+d.p+'</p><div class="swatches"><i style="background:#7a1e2b"></i><i style="background:#f7efe3"></i><i style="background:#c9a86a"></i><i style="background:#1e1410"></i></div>';}));
+document.querySelectorAll('.acc-item button').forEach(b=>b.addEventListener('click',()=>{b.parentElement.classList.toggle('open');}));
+const chks=document.querySelectorAll('.chk');chks.forEach(c=>c.addEventListener('change',()=>{const n=[...chks].filter(x=>x.checked).length;document.getElementById('counter').textContent=n+' of 5 ready';}));
+document.querySelectorAll('.choice-group button').forEach(b=>b.addEventListener('click',()=>{const g=b.dataset.c;document.querySelectorAll('[data-c="'+g+'"]').forEach(x=>x.classList.remove('active'));b.classList.add('active');}));
+document.getElementById('copyBtn').addEventListener('click',()=>{navigator.clipboard.writeText(document.getElementById('replyBox').textContent);document.getElementById('copyBtn').textContent='Copied';});
+const links=document.querySelectorAll('#mainNav a');window.addEventListener('scroll',()=>{let cur='';document.querySelectorAll('section').forEach(s=>{if(window.scrollY>=s.offsetTop-120)cur=s.id;});links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));});
+</script>
+</body>
+</html>
