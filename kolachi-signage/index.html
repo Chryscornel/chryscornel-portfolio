@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A sign worth stopping for. Cornelius Chiemika for Kolachi</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--ink:#0d1f17;--green:#0b3d2e;--green2:#0f5240;--red:#c1272d;--amber:#e8a13a;--cream:#f6efe3;--muted:#b9c4b8;--card:#12291f;--card2:#173325;--line:#2a4a3a}
+  html{scroll-behavior:smooth}
+  body{background:var(--ink);color:var(--cream);font-family:system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.65}
+  a{color:var(--amber)}
+  header{position:sticky;top:0;z-index:50;background:#0d1f17f2;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+  .brand{font-weight:800;font-size:17px;color:var(--cream);text-decoration:none;letter-spacing:.06em;text-transform:uppercase}
+  .brand span{color:var(--amber)}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{font-size:13px;color:var(--cream);text-decoration:none;padding:7px 10px;border-radius:999px}
+  nav a.active{background:var(--amber);color:#0d1f17}
+  .approve-pill{font-size:13px;font-weight:700;background:var(--amber);color:#0d1f17;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{background:linear-gradient(180deg,#0d1f17,#0f5240 70%,#0d1f17);padding:52px 20px 0;text-align:center}
+  .eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--amber);font-weight:700}
+  .hero h1{font-size:44px;line-height:1.08;margin:16px auto 14px;max-width:780px;font-weight:800;letter-spacing:-.01em}
+  .hero h1 em{color:var(--amber);font-style:normal}
+  .hero .lede{font-size:18px;color:#e8e2d2;max-width:680px;margin:0 auto}
+  .hero .lede strong{color:#fff}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+  .facts span{font-size:13px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:8px 14px}
+  .amber-btn{display:inline-block;font-weight:700;background:var(--amber);color:#0d1f17;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+  .hero-img{max-width:980px;margin:0 auto}
+  .hero-img .wordmark-hero{background:linear-gradient(135deg,#0b3d2e,#123d2c 55%,#7a1a1e);border:1px solid var(--line);border-bottom:0;border-radius:16px 16px 0 0;padding:52px 20px 44px}
+  .hero-img .wordmark-hero .wm{font-size:60px;line-height:1;font-weight:800;letter-spacing:.02em;color:var(--cream)}
+  .hero-img .wordmark-hero .wm span{color:var(--amber)}
+  .hero-img .wordmark-hero p{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#d8cdb4;margin-top:16px}
+  .hero-img figcaption{font-size:12px;color:var(--muted);padding:10px 0 22px}
+  .wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+  .letter{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+  .letter p{font-size:17px}
+  .letter .sign{font-style:italic;margin-top:10px}
+  .note{background:#2a1c08;border:1px solid #5a431a;border-left:4px solid var(--amber);border-radius:12px;padding:16px 18px;font-size:15px;color:#e8e2d2;margin-top:16px}
+  section{margin-top:52px}
+  .num{font-size:52px;line-height:1;color:var(--amber);font-weight:800}
+  .sec-label{font-size:12px;letter-spacing:.2em;color:var(--amber);text-transform:uppercase;font-weight:700}
+  h2{font-size:28px;line-height:1.25;margin:6px 0 10px;font-weight:800}
+  .sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  button{font-family:system-ui,sans-serif;cursor:pointer}
+  .brief-tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+  .brief-tabs button{background:var(--card2);color:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px 12px;font-size:15px;text-align:left}
+  .brief-tabs button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin-bottom:4px}
+  .brief-tabs button.active{background:var(--amber);border-color:var(--amber);color:#0d1f17}
+  .brief-tabs button.active b{color:#0d1f17}
+  .brief-body{background:#0d1f17;border:1px solid var(--line);border-radius:12px;padding:22px 20px}
+  .brief-body h3{font-size:19px;margin-bottom:6px}
+  .brief-body p{font-size:15px;color:var(--muted)}
+  .dirs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
+  .dirs button{background:var(--card2);color:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px 10px;font-size:15px;text-align:left}
+  .dirs button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);margin-bottom:4px}
+  .dirs button.active{background:var(--amber);border-color:var(--amber);color:#0d1f17}
+  .dirs button.active b{color:#0d1f17}
+  .dir-body{border:1px solid var(--line);border-radius:12px;padding:28px 20px;text-align:center}
+  .dir-body .wm{font-size:44px;line-height:1.1;font-weight:800}
+  .dir-body .wm.serif{font-family:Georgia,serif;font-weight:700}
+  .dir-body .wm.mono{font-family:'Courier New',ui-monospace,monospace;letter-spacing:.04em}
+  .dir-body h3{font-size:19px;margin-top:14px}
+  .dir-body p{font-size:15px;color:var(--muted)}
+  .dir-body .swatches{display:flex;gap:8px;justify-content:center;margin:16px 0 4px}
+  .dir-body .swatches i{display:block;width:44px;height:14px;border-radius:99px}
+  .acc{border-top:1px solid var(--line)}
+  .acc-item{border-bottom:1px solid var(--line)}
+  .acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;font-family:system-ui,sans-serif;color:var(--cream);display:flex;justify-content:space-between;gap:12px}
+  .acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+  .acc-item.open .ans{display:block}
+  .check{list-style:none}
+  .check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .check li:last-child{border-bottom:0}
+  .check input{margin-top:4px;accent-color:var(--amber);width:18px;height:18px}
+  .counter{font-size:13px;font-weight:700;color:var(--amber)}
+  .stand{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:14px;padding:20px}
+  .stand li{font-size:15px;margin:8px 0 8px 18px}
+  .role{background:linear-gradient(135deg,#0b3d2e,#0d1f17);border:1px solid var(--amber);border-radius:14px;padding:22px;color:var(--cream)}
+  .role .big{font-size:26px;font-weight:800}
+  .role p{font-size:15px}
+  .role ul{list-style:none;margin-top:10px}
+  .role li{font-size:15px;padding:5px 0}
+  .approval{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:52px}
+  .approval h2{color:#fff}
+  .approval p{font-size:15px;color:#e8e2d2}
+  .choice-group{margin:16px 0}
+  .choice-group p{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);margin-bottom:8px;font-weight:700}
+  .choice-group button{background:rgba(255,255,255,.08);color:var(--cream);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+  .choice-group button.active{background:var(--amber);color:#0d1f17;border-color:var(--amber)}
+  .reply-box{background:#fff;color:#0d1f17;border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+  .approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+  .approval .actions button,.approval .actions a{font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+  .copy-btn{background:var(--amber);color:#0d1f17;border:0}
+  .wa-btn{background:transparent;color:var(--cream);border:1px solid var(--cream)}
+  .closing{margin-top:52px;text-align:center}
+  .closing h2{font-size:30px}
+  .closing p{color:var(--muted)}
+  footer{margin-top:40px;text-align:center;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+  footer .foot-logo{font-size:20px;font-weight:800;color:var(--cream);letter-spacing:.06em;text-transform:uppercase}
+  footer .foot-logo span{color:var(--amber)}
+  @media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}.dirs,.brief-tabs{grid-template-columns:1fr}.hero-img .wordmark-hero .wm{font-size:38px}.dir-body .wm{font-size:32px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top">Kolachi <span>Signage</span></a>
+  <nav id="mainNav">
+    <a href="#brief">The brief</a>
+    <a href="#directions">Three directions</a>
+    <a href="#logo">The logo</a>
+    <a href="#delivery">What you get</a>
+    <a href="#stand">Where I stand</a>
+  </nav>
+  <a class="approve-pill" href="#approve">Approve</a>
+</header>
+
+<div class="hero" id="top">
+  <p class="eyebrow">A signage and logo plan for Kolachi, East Village, New York</p>
+  <h1>A sign worth stopping for. <em>A logo worth remembering.</em></h1>
+  <p class="lede">Kolachi serves paratha rolls that people cross the city for. This page turns that food into <strong>one clear sign and one strong logo</strong>, so the next person walking down 1st Ave stops, looks up, and comes in.</p>
+  <div class="facts"><span>Budget US$500 to US$1,000</span><span>Remote, Freelance</span><span>Delivery in 5 days</span></div>
+  <a class="amber-btn" href="#brief">Read the plan</a>
+  <div class="hero-img">
+    <div class="wordmark-hero">
+      <div class="wm">KOLA<span>CHI</span></div>
+      <p>Paratha Rolls, East Village</p>
+    </div>
+    <figcaption>Proposed wordmark in the proposed palette, a starting point, not Kolachi confirmed branding</figcaption>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="letter">
+    <p><strong>Dear Saif,</strong></p>
+    <p>I read your brief for new signage and a new logo for Kolachi, posted on Behance. You want your restaurant name and tagline used in the design, and you want a sign that works on the street as well as a logo that works everywhere else. That is exactly what this page is for.</p>
+    <p class="sign">Cornelius</p>
+  </div>
+  <div class="note">An honest note on branding: your posting does not show Kolachi name and tagline artwork, and no Kolachi logo or brand colours could be verified publicly. So the deep green, chilli red, warm amber and cream palette on this page is a proposed direction, inspired by Pakistani street food, not Kolachi confirmed branding. It is a starting point for you to approve or change. The first step is to confirm your name and tagline wording, and we build from what you already have.</div>
+
+  <section id="brief">
+    <p class="num">01</p>
+    <p class="sec-label">The brief, as understood</p>
+    <h2>What Kolachi is, and what the sign must do</h2>
+    <p class="sub">Tap a card. The facts that shape the design, in your own story.</p>
+    <div class="card">
+      <div class="brief-tabs" id="briefBtns">
+        <button class="active" data-b="0"><b>Fact 01</b>The place</button>
+        <button data-b="1"><b>Fact 02</b>The food</button>
+        <button data-b="2"><b>Fact 03</b>The people</button>
+        <button data-b="3"><b>Fact 04</b>The ask</button>
+      </div>
+      <div class="brief-body" id="briefBody"></div>
+    </div>
+  </section>
+
+  <section id="directions">
+    <p class="num">02</p>
+    <p class="sec-label">Three signage directions</p>
+    <h2>One name, three ways to own the street</h2>
+    <p class="sub">Tap a direction. Each one is built to read clearly from across the street, day and night.</p>
+    <div class="card">
+      <div class="dirs" id="dirsBtns">
+        <button class="active" data-d="0"><b>Direction 01</b>Street Green</button>
+        <button data-d="1"><b>Direction 02</b>Chilli Red</button>
+        <button data-d="2"><b>Direction 03</b>Amber Glow</button>
+      </div>
+      <div class="dir-body" id="dirBody"></div>
+    </div>
+  </section>
+
+  <section id="logo">
+    <p class="num">03</p>
+    <p class="sec-label">The logo approach</p>
+    <h2>Built from the roll, not from a stock icon</h2>
+    <p class="sub">Tap a question to open it. The logo starts with what makes Kolachi different.</p>
+    <div class="card">
+      <div class="acc" id="logoAcc">
+        <div class="acc-item open"><button type="button">Where does the logo idea come from? <span>+</span></button><p class="ans">From the paratha roll itself. A rolled paratha is a simple, warm shape, and it is yours alone. The logo builds on that shape, with the Kolachi name set in type that reads clearly at sign size and at menu size. No generic fork, no stock flame, nothing that could belong to any restaurant.</p></div>
+        <div class="acc-item"><button type="button">How does the name and tagline fit? <span>+</span></button><p class="ans">Your restaurant name and tagline lead the design. The sign carries the name large and the tagline underneath, in the same system, so a passer by reads the name first and the promise second. Once you confirm the exact tagline wording, it goes straight into the layout.</p></div>
+        <div class="acc-item"><button type="button">Will it work beyond the sign? <span>+</span></button><p class="ans">Yes. The same mark is drawn to work on the shopfront, on menus, on packaging, on social profiles and on a sticker. One mark, one palette, one voice, so a customer who saw the sign recognises the bag on the way home.</p></div>
+        <div class="acc-item"><button type="button">What proof do I have for branding like this? <span>+</span></button><p class="ans">My named proof is branding case studies for Koordi, Linea Nova, Amazing Grace Cleaning, Broadmoor Travel, DB Flyers and the FUTO talent show campaign. None of these are restaurant signage, and I do not present them as if they were. That is why the first logo direction is free, so you can judge the style on your own name before paying for the rest.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="delivery">
+    <p class="num">04</p>
+    <p class="sec-label">What you get, and when</p>
+    <h2>Five things, ready in 5 days</h2>
+    <p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+    <div class="card">
+      <ul class="check" id="checklist">
+        <li><input type="checkbox"><span>New logo, with the name and tagline you confirm</span></li>
+        <li><input type="checkbox"><span>New shopfront signage design, built to read from across the street</span></li>
+        <li><input type="checkbox"><span>Signage artwork in the sizes and formats your fabricator needs</span></li>
+        <li><input type="checkbox"><span>Menu and social versions of the logo, in the same palette</span></li>
+        <li><input type="checkbox"><span>One review round, with the final files delivered in 5 days</span></li>
+      </ul>
+      <div class="acc">
+        <div class="acc-item"><button type="button">How does the 5 days run? <span>+</span></button><p class="ans">Day 1, you confirm the name and tagline wording and choose a direction from this page. Days 2 and 3, I build the first logo direction and the signage layout. Day 4, you review and we fix what jars. Day 5, the final files ship.</p></div>
+        <div class="acc-item"><button type="button">What if I do not like the first logo direction? <span>+</span></button><p class="ans">That is why the first logo direction is free. If it is wrong, you find out before you pay for the rest, and we either move to another direction from this page or we stop there.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stand">
+    <p class="num">05</p>
+    <p class="sec-label">Where I stand</p>
+    <h2>Honest, before we start</h2>
+    <div class="stand">
+      <ul>
+        <li>I have no prior restaurant signage fabrication credit. This is design only. I work with your fabricator on the sizes, materials and specs they need, and I do not pretend to make the sign myself.</li>
+        <li>No Kolachi logo or brand colours could be verified publicly, so the deep green, chilli red, warm amber and cream palette on this page is a proposed direction, not your confirmed branding.</li>
+        <li>My named proof is the Koordi, Linea Nova, Amazing Grace Cleaning, Broadmoor Travel, DB Flyers and FUTO talent show branding work. None of these are restaurant signage, and I do not present them as if they were.</li>
+        <li>That is why the first logo direction is free, so you can judge the style on your own name before paying for the rest.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="role">
+      <p class="sec-label" style="color:#e8a13a">The role, as posted</p>
+      <p class="big">US$500 to US$1,000, Freelance, Remote</p>
+      <p>Restaurant signage redesign and new logo for Kolachi, East Village, New York. 1 applicant. Ends in 14 days.</p>
+      <ul>
+        <li>✓ My fee: US$750 for the set, inside your posted range</li>
+        <li>✓ First logo direction free, judge it before paying for the rest</li>
+        <li>✓ Delivery in 5 days after you confirm the name and tagline, with one review round included</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="approval" id="approve">
+    <p class="sec-label">Ready when you are</p>
+    <h2>Approve the plan, and I will send the first direction</h2>
+    <p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+    <div class="choice-group" data-key="concept">
+      <p>The concept</p>
+      <button class="active" data-v="Approved">Approved</button>
+      <button data-v="A few changes, please">A few changes, please</button>
+    </div>
+    <div class="choice-group" data-key="direction">
+      <p>The direction</p>
+      <button class="active" data-v="Street Green">Street Green</button>
+      <button data-v="Chilli Red">Chilli Red</button>
+      <button data-v="Amber Glow">Amber Glow</button>
+    </div>
+    <div class="choice-group" data-key="call">
+      <p>A short call</p>
+      <button class="active" data-v="this week">This week</button>
+      <button data-v="next week">Next week</button>
+    </div>
+    <div class="reply-box" id="replyBox"></div>
+    <div class="actions">
+      <button class="copy-btn" id="copyBtn" type="button">Copy my reply</button>
+      <a class="wa-btn" id="waBtn" href="https://wa.me/?text=" target="_blank" rel="noopener">Open WhatsApp</a>
+    </div>
+  </div>
+
+  <div class="closing">
+    <p class="sec-label">One last line</p>
+    <h2>The roll brings them in once. The sign brings them back every time.</h2>
+    <p>Reply on Behance or WhatsApp and I will send the first logo direction, free, so you can see it on your own name.</p>
+  </div>
+
+  <footer>
+    <p>Nothing gets made until you approve. Thank you, Saif.</p>
+    <p class="foot-logo">Kola<span>chi</span></p>
+    <p>Prepared for Saif Qazi and Kolachi by Cornelius Chiemika, CCD Concept<br>
+    <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a> · <a href="https://chryscorneldesign.site">chryscorneldesign.site</a><br>
+    Prepared 7 December 2026. Lagos, Nigeria, working remotely.</p>
+  </footer>
+</div>
+
+<script>
+var briefs=[
+ {h:"The place",d:"Kolachi sits at 130 1st Ave in the East Village, New York. It opened in November 2023, a small spot with a clear idea, and it has grown on word of mouth ever since. The sign has to work on a busy street, where a passer by gives it one glance."},
+ {h:"The food",d:"Chicken and beef paratha rolls are the heart of the menu, with Diesel fries and maple syrup as the dish people talk about. The food is warm, bold and handheld. The sign should feel the same way, warm and bold, never cold or corporate."},
+ {h:"The people",d:"Saif Qazi, an architect with 15 plus years of experience, launched this food and drink venture with his wife Kiran Lutfeali. An architect cares about space, light and detail. The signage should show that care, with clean type and a layout that holds up at full size."},
+ {h:"The ask",d:"A new sign and a new logo, using your restaurant name and tagline. The sign must read from across the street, the logo must work on menus, packaging and social profiles, and both must feel like the same place. That is the brief this page answers."}
+];
+var briefBody=document.getElementById('briefBody');
+function showBrief(i){
+  document.querySelectorAll('#briefBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  briefBody.innerHTML='<h3>'+briefs[i].h+'</h3><p>'+briefs[i].d+'</p>';
+}
+document.querySelectorAll('#briefBtns button').forEach(function(b){b.addEventListener('click',function(){showBrief(+b.dataset.b)})});
+showBrief(0);
+var dirs=[
+ {bg:"linear-gradient(135deg,#0b3d2e,#0f5240)",fg:"#f6efe3",acc:"#e8a13a",cls:"serif",html:'KOLACHI',h:"Street Green",d:"Deep green ground, cream type, amber for the tagline. Calm, confident and street food proud. Best for a shopfront that wants to feel established and welcoming, day and night."},
+ {bg:"linear-gradient(135deg,#7a1a1e,#c1272d)",fg:"#f6efe3",acc:"#e8a13a",cls:"",html:'KOLACHI',h:"Chilli Red",d:"Chilli red ground, cream type, amber as the spark. Loud, hungry and impossible to walk past. Best for a sign that has to win attention on a busy East Village street."},
+ {bg:"linear-gradient(135deg,#2a1c08,#8a5a12)",fg:"#f6efe3",acc:"#e8a13a",cls:"mono",html:'KOLACHI',h:"Amber Glow",d:"Warm amber glow on a dark ground, heavy type, cream for the tagline. Best for evening trade, when the sign glows and the roll steam rises."}
+];
+var dirBody=document.getElementById('dirBody');
+function showDir(i){
+  document.querySelectorAll('#dirsBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  dirBody.style.background=dirs[i].bg;
+  dirBody.innerHTML='<div class="wm '+dirs[i].cls+'" style="color:'+dirs[i].fg+'">'+dirs[i].html+'</div><div class="swatches"><i style="background:#0b3d2e"></i><i style="background:#c1272d"></i><i style="background:#e8a13a"></i><i style="background:#f6efe3"></i></div><h3 style="color:'+dirs[i].fg+'">'+dirs[i].h+'</h3><p style="color:#e8e2d2">'+dirs[i].d+'</p>';
+}
+document.querySelectorAll('#dirsBtns button').forEach(function(b){b.addEventListener('click',function(){showDir(+b.dataset.d)})});
+showDir(0);
+document.querySelectorAll('.acc-item button').forEach(function(b){b.addEventListener('click',function(){b.parentElement.classList.toggle('open')})});
+var boxes=document.querySelectorAll('#checklist input'), counter=document.getElementById('counter');
+function updateCounter(){var n=0;boxes.forEach(function(c){if(c.checked)n++});counter.textContent=n+' of 5 ready'}
+boxes.forEach(function(c){c.addEventListener('change',updateCounter)});
+var choices={concept:'Approved',direction:'Street Green',call:'this week'};
+function renderReply(){
+  var c=choices.concept==='Approved' ? 'Approved! Please send the first logo direction.' : 'I would like a few changes first. Please let me know the next step.';
+  var t='Hi Cornelius, '+c+' Direction: '+choices.direction+'. A short call '+choices.call+' works to confirm the name and tagline. Saif';
+  document.getElementById('replyBox').textContent=t;
+  document.getElementById('waBtn').href='https://wa.me/?text='+encodeURIComponent(t);
+}
+document.querySelectorAll('.choice-group button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var g=b.parentElement; g.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active'); choices[g.dataset.key]=b.dataset.v; renderReply();
+  });
+});
+renderReply();
+document.getElementById('copyBtn').addEventListener('click',function(){
+  var t=document.getElementById('replyBox').textContent;
+  if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){document.getElementById('copyBtn').textContent='Copied'});}
+});
+var navLinks=document.querySelectorAll('#mainNav a'), sections=['brief','directions','logo','delivery','stand'];
+window.addEventListener('scroll',function(){
+  var pos=window.scrollY+140, current=sections[0];
+  sections.forEach(function(id){var el=document.getElementById(id); if(el && el.offsetTop<=pos) current=id;});
+  navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+current)});
+},{passive:true});
+</script>
+</body>
+</html>
