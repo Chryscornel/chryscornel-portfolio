@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A card people keep. Cornelius Chiemika for Ledger</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#000000;--paper:#f5f5f5;--midnight:#001b3c;--orange:#ff5300;--muted:#b9bcc2;--card:#111214;--card2:#1b1d20;--line:#2a2d31}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--paper);font-family:system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.65}
+a{color:var(--orange)}
+header{position:sticky;top:0;z-index:50;background:#000000f2;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+.brand{font-weight:800;font-size:18px;color:var(--paper);text-decoration:none;letter-spacing:.28em;text-transform:uppercase}
+.brand span{color:var(--orange)}
+nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+nav a{font-size:13px;color:var(--paper);text-decoration:none;padding:7px 10px;border-radius:999px}
+nav a.active{background:var(--orange);color:#000}
+.approve-pill{font-size:13px;font-weight:700;background:var(--orange);color:#000;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+.hero{background:linear-gradient(180deg,#000,#001b3c 70%,#000);padding:52px 20px 0;text-align:center}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--orange);font-weight:700}
+.hero h1{font-size:44px;line-height:1.08;margin:16px auto 14px;max-width:780px;font-weight:800}
+.hero h1 em{color:var(--orange);font-style:normal}
+.hero .lede{font-size:18px;color:#e8e9eb;max-width:680px;margin:0 auto}
+.facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+.facts span{font-size:13px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:8px 14px}
+.amber-btn{display:inline-block;font-weight:700;background:var(--orange);color:#000;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+.hero-img{max-width:980px;margin:0 auto}
+.card-stage{background:linear-gradient(135deg,#001b3c,#000 55%,#111214);border:1px solid var(--line);border-bottom:0;border-radius:16px 16px 0 0;padding:44px 20px 36px}
+.mock-card{position:relative;max-width:420px;margin:0 auto;background:#0a0a0a;border:1px solid #333;border-radius:6px;padding:46px 30px 40px;overflow:hidden;cursor:pointer}
+.mock-card .glow{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 40%,rgba(255,83,0,.28),transparent 65%);opacity:.55;transition:opacity .4s}
+.mock-card.lit .glow{opacity:1}
+.mock-card .veil{position:absolute;top:0;bottom:0;left:0;width:46%;background:rgba(245,245,245,.16);border-right:1px solid rgba(245,245,245,.35);backdrop-filter:blur(1px)}
+.mock-card .greet{position:relative;font-family:Georgia,serif;font-size:30px;line-height:1.25;font-weight:700}
+.mock-card .greet span{color:var(--orange)}
+.mock-card .sub2{position:relative;font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin-top:14px}
+.mock-card .hint{position:relative;font-size:12px;color:var(--muted);margin-top:22px}
+.hero-img figcaption{font-size:12px;color:var(--muted);padding:10px 0 22px}
+.wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+.letter{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+.letter p{font-size:17px}
+.note{background:#1a1206;border:1px solid #5a3a1a;border-left:4px solid var(--orange);border-radius:12px;padding:16px 18px;font-size:15px;color:#f0e6d2;margin-top:16px}
+section{margin-top:52px}
+.num{font-size:52px;line-height:1;color:var(--orange);font-weight:800}
+.sec-label{font-size:12px;letter-spacing:.2em;color:var(--orange);text-transform:uppercase;font-weight:700}
+h2{font-size:28px;line-height:1.25;margin:6px 0 10px;font-weight:800}
+.sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+button{font-family:system-ui,sans-serif;cursor:pointer}
+.brief-tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.brief-tabs button{background:var(--card2);color:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 12px;font-size:15px;text-align:left}
+.brief-tabs button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:4px}
+.brief-tabs button.active{background:var(--orange);border-color:var(--orange);color:#000}
+.brief-tabs button.active b{color:#000}
+.brief-body{background:#000;border:1px solid var(--line);border-radius:12px;padding:22px 20px}
+.brief-body h3{font-size:19px;margin-bottom:6px}
+.brief-body p{font-size:15px;color:var(--muted)}
+.dirs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.dirs button{background:var(--card2);color:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 10px;font-size:15px;text-align:left}
+.dirs button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--orange);margin-bottom:4px}
+.dirs button.active{background:var(--orange);border-color:var(--orange);color:#000}
+.dirs button.active b{color:#000}
+.dir-body{border:1px solid var(--line);border-radius:12px;padding:28px 20px;text-align:center}
+.dir-body .mini{max-width:340px;margin:0 auto 16px;border-radius:6px;padding:34px 22px;position:relative;overflow:hidden}
+.dir-body .mini.a{background:#0a0a0a;border:1px solid #333}
+.dir-body .mini.a .veil{position:absolute;top:0;bottom:0;left:0;width:46%;background:rgba(245,245,245,.16);border-right:1px solid rgba(245,245,245,.35)}
+.dir-body .mini.b{background:linear-gradient(135deg,rgba(245,245,245,.85),rgba(245,245,245,.55));border:1px solid #666;color:#000}
+.dir-body .mini .g{position:relative;font-family:Georgia,serif;font-size:24px;font-weight:700;line-height:1.3}
+.dir-body .mini.b .g{color:#000}
+.dir-body h3{font-size:19px;margin-top:4px}
+.dir-body p{font-size:15px;color:var(--muted)}
+.dir-body .swatches{display:flex;gap:8px;justify-content:center;margin:16px 0 4px}
+.dir-body .swatches i{display:block;width:44px;height:14px;border-radius:99px}
+.acc{border-top:1px solid var(--line)}
+.acc-item{border-bottom:1px solid var(--line)}
+.acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;font-family:system-ui,sans-serif;color:var(--paper);display:flex;justify-content:space-between;gap:12px}
+.acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+.acc-item.open .ans{display:block}
+.check{list-style:none}
+.check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.check li:last-child{border-bottom:0}
+.check input{margin-top:4px;accent-color:var(--orange);width:18px;height:18px}
+.counter{font-size:13px;font-weight:700;color:var(--orange)}
+.stand{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:14px;padding:20px}
+.stand li{font-size:15px;margin:8px 0 8px 18px}
+.role{background:linear-gradient(135deg,#001b3c,#000);border:1px solid var(--orange);border-radius:14px;padding:22px;color:var(--paper)}
+.role .big{font-size:26px;font-weight:800}
+.role p{font-size:15px}
+.role ul{list-style:none;margin-top:10px}
+.role li{font-size:15px;padding:5px 0}
+.approval{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:52px}
+.approval h2{color:#fff}
+.approval p{font-size:15px;color:#e8e9eb}
+.choice-group{margin:16px 0}
+.choice-group p{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--orange);margin-bottom:8px;font-weight:700}
+.choice-group button{background:rgba(255,255,255,.08);color:var(--paper);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+.choice-group button.active{background:var(--orange);color:#000;border-color:var(--orange)}
+.reply-box{background:#fff;color:#000;border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+.approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.approval .actions button,.approval .actions a{font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+.copy-btn{background:var(--orange);color:#000;border:0}
+.wa-btn{background:transparent;color:var(--paper);border:1px solid var(--paper)}
+.closing{margin-top:52px;text-align:center}
+.closing h2{font-size:30px}
+.closing p{color:var(--muted)}
+footer{margin-top:40px;text-align:center;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+footer .foot-logo{font-size:20px;font-weight:800;color:var(--paper);letter-spacing:.28em;text-transform:uppercase}
+footer .foot-logo span{color:var(--orange)}
+@media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}.dirs,.brief-tabs{grid-template-columns:1fr}.mock-card .greet{font-size:24px}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">Ledger<span>.</span></a>
+<nav id="mainNav"><a href="#brief">The brief</a><a href="#concepts">Two concepts</a><a href="#paper">Paper and print</a><a href="#delivery">What you get</a><a href="#stand">Where I stand</a></nav>
+<a class="approve-pill" href="#approve">Approve</a>
+</header>
+<div class="hero" id="top">
+<p class="eyebrow">A New Year&rsquo;s card plan for Ledger, on specialty paper, rush, 10 days</p>
+<h1>A card people <em>keep.</em></h1>
+<p class="lede">You send a card every year, and people keep them. This year the card should feel like something worth holding, light through translucent paper, ink on deep black, your words exactly as written.</p>
+<div class="facts"><span>Budget $1,200 to $1,500 flat, plus printing, fee $1,350</span><span>First concept free</span><span>Concepts Dec 10, files Dec 12, cards in hand Dec 18</span></div>
+<a class="amber-btn" href="#concepts">See the two concepts</a>
+<div class="hero-img"><div class="card-stage"><div class="mock-card" id="heroCard"><div class="glow"></div><div class="veil"></div><div class="greet">Happy<br>New Year<span>.</span></div><div class="sub2">Ledger</div><div class="hint">Tap the card to hold it to the light</div></div></div><figcaption>Concept mockup, not a finished card. A translucent vellum sleeve over a deep black card, your greeting showing through when held to light.</figcaption></div>
+</div>
+<div class="wrap">
+<div class="letter"><p><strong>Dear Ledger,</strong></p><p>I read your brief for this year&rsquo;s card. The writing is done, people keep the cards you send, and you are leaning toward translucent paper, with room to be surprised, as long as it can be printed in time. This page is my plan to turn your words into a card people want to hold, on time for Dec 18.</p><p class="sign">Cornelius</p></div>
+<div class="note">An honest note on branding: the LEDGER wordmark here is set in type, not the official logo file, and the palette is Ledger&rsquo;s public black, white and orange. Your card will carry your real wordmark and your exact wording, nothing invented.</div>
+
+<section id="brief"><div class="num">01</div><p class="sec-label">The brief, as understood</p><h2>Not a standard folded card</h2><p class="sub">Tap a card. The facts that shape the design, in your own words.</p>
+<div class="brief-tabs"><button class="active" data-t="0"><b>The card</b>Translucent, original, printable</button><button data-t="1"><b>The rush</b>Ten days, Dec 8 to Dec 18</button></div>
+<div class="brief-body" id="briefBody"><h3>Translucent, original, printable</h3><p>No standard folded card. You are leaning toward translucent paper, but open to surprise, as long as it can be printed in time. Original work only, no templates, no AI generated designs.</p></div>
+</section>
+
+<section id="concepts"><div class="num">02</div><p class="sec-label">Two concepts</p><h2>One greeting, two ways to hold light</h2><p class="sub">Tap a concept. Each one is drawn to be printed, proofed and in hand by Dec 18.</p>
+<div class="dirs"><button class="active" data-d="0"><b>Concept A</b>Vellum sleeve over black</button><button data-d="1"><b>Concept B</b>Translucent card, black ink</button></div>
+<div class="dir-body" id="dirBody"><div class="mini a"><div class="veil"></div><div class="g">Happy<br>New Year.</div></div><h3>Vellum sleeve over black</h3><p>A translucent vellum sleeve wraps a deep black card. Your greeting prints on the black card and glows through the sleeve when the card is held to light. The sleeve carries one line only, your name, so the card opens like a small reveal.</p><div class="swatches"><i style="background:#000000;border:1px solid #555"></i><i style="background:#f5f5f5"></i><i style="background:#ff5300"></i><i style="background:#001b3c"></i></div></div>
+</section>
+
+<section id="paper"><div class="num">03</div><p class="sec-label">Paper and print</p><h2>Chosen with the printer, not guessed</h2><p class="sub">Tap a question to open it.</p>
+<div class="acc">
+<div class="acc-item"><button>Which paper? <span>+</span></button><div class="ans">Vellum for the sleeve, translucent and soft, so the greeting shows through. Cotton for a classic feel, if the sleeve needs a stiffer hand. Translucent stock for Concept B, where the card itself lets the light through. The choice depends on what your printer holds on Dec 8, and I confirm availability before we commit.</div></div>
+<div class="acc-item"><button>How does proofing work? <span>+</span></button><div class="ans">Print ready files go out Dec 12. The printer proofs, I check the proof against your words line by line, and we approve only when the proof is right. I stay with the printer through proofing until the cards are in hand Dec 18.</div></div>
+<div class="acc-item"><button>What about the envelope and postage? <span>+</span></button><div class="ans">Envelope spec and a postage check are included, so the card you send arrives looking like the card you approved. Sizes and weights are confirmed with the printer before the files go out.</div></div>
+</div>
+<p style="margin-top:16px;color:var(--muted)">My named proof is print design: DB Flyers for D&rsquo;B Exchange, the FUTO&rsquo;s Got Talent event print run, and a large format banner, all built print ready and delivered with a printer. None of these are New Year&rsquo;s cards on specialty paper, and I do not present them as if they were. That is why the first concept is free, so you can judge the work on your own words before paying for the rest.</p>
+</section>
+
+<section id="delivery"><div class="num">04</div><p class="sec-label">What you get, and when</p><h2>Five things, ready in 10 days</h2><p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+<ul class="check">
+<li><input type="checkbox" class="chk"> Two concepts to choose from, then one refined card</li>
+<li><input type="checkbox" class="chk"> Print ready files, one line changed per person as your list needs</li>
+<li><input type="checkbox" class="chk"> Proofing with your printer, checked line by line</li>
+<li><input type="checkbox" class="chk"> Envelope spec and postage check included</li>
+<li><input type="checkbox" class="chk"> One review round, files Dec 12, cards in hand Dec 18</li>
+</ul>
+<p style="margin-top:16px">Dec 8, we start and the paper is confirmed with your printer. Dec 10, two concepts. Dec 11, your pick is refined. Dec 12, print ready files. Dec 13 to 18, proofing and print, cards in hand Dec 18.</p>
+<p style="margin-top:12px">That is why the first concept is free. If it is wrong, you find out before you pay for the rest, and we either move to the other concept on this page or we stop there.</p>
+</section>
+
+<section id="stand"><div class="num">05</div><p class="sec-label">Where I stand</p><h2>Honest, before we start</h2>
+<div class="stand"><ul>
+<li>I have no prior New Year&rsquo;s card or specialty paper stationery shipped to print. This is print design, and I work with your printer on proofing and specs.</li>
+<li>The card will be designed by hand in Illustrator, original work only, no templates and no AI generated art, exactly as your brief asks.</li>
+<li>The LEDGER wordmark on this page is set in type, not your official logo file. Your card will carry your real wordmark and your exact words.</li>
+<li>The Dec 18 date depends on the printer&rsquo;s proofing turnaround once files go out Dec 12. I will chase the printer daily and flag any slip the moment I see it.</li>
+</ul></div>
+<div class="role" style="margin-top:20px"><div class="big">$1,350 flat, inside your $1,200 to $1,500 band</div><p>First concept free, judge it before paying for the rest</p><ul><li>Printing paid to your printer, as your brief states</li><li>Files Dec 12, cards in hand Dec 18, one review round included</li></ul></div>
+</section>
+
+<div class="approval" id="approve"><h2>Ready when you are</h2><p>Approve the plan, and I will send the first concept</p><p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+<div class="choice-group"><p>The concept</p><button data-c="concept" class="active">Vellum sleeve over black</button><button data-c="concept">Translucent card, black ink</button></div>
+<div class="choice-group"><p>A short call</p><button data-c="call" class="active">Yes, this week</button><button data-c="call">Send the concept first</button></div>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like the vellum sleeve over black. Please send the first concept free, and let us meet online this week. Ledger</div>
+<div class="actions"><button class="copy-btn" id="copyBtn">Copy my reply</button><a class="wa-btn" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20vellum%20sleeve%20over%20black.%20Please%20send%20the%20first%20concept%20free%2C%20and%20let%20us%20meet%20online%20this%20week.%20Ledger" target="_blank" rel="noopener">Open WhatsApp</a></div>
+</div>
+
+<div class="closing"><h2>A card people keep.</h2><p>Reply on Behance and I will send the first concept, free, so you can see your words on paper before paying for the rest.</p></div>
+<footer><div class="foot-logo">Ledger<span>.</span></div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p></footer>
+</div>
+<script>
+document.getElementById('heroCard').addEventListener('click',function(){this.classList.toggle('lit');});
+const briefs=[{h:"Translucent, original, printable",p:"No standard folded card. You are leaning toward translucent paper, but open to surprise, as long as it can be printed in time. Original work only, no templates, no AI generated designs."},{h:"Ten days, Dec 8 to Dec 18",p:"Start Dec 8, concepts Dec 10, files Dec 12, cards in hand Dec 18. Ten days means the format is chosen on day one and the printer is booked the same day, so nothing waits on a decision."}];
+document.querySelectorAll('.brief-tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.brief-tabs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');const t=briefs[+b.dataset.t];document.getElementById('briefBody').innerHTML='<h3>'+t.h+'</h3><p>'+t.p+'</p>';}));
+const dirs=[{m:'<div class="mini a"><div class="veil"></div><div class="g">Happy<br>New Year.</div></div>',h:"Vellum sleeve over black",p:"A translucent vellum sleeve wraps a deep black card. Your greeting prints on the black card and glows through the sleeve when the card is held to light. The sleeve carries one line only, your name, so the card opens like a small reveal."},{m:'<div class="mini b"><div class="g">Happy<br>New Year.</div></div>',h:"Translucent card, black ink",p:"The card itself is translucent stock, printed in black ink, so light passes through the whole card and the type reads like etched glass. One fold, no sleeve, fewer parts, faster to print and post."}];
+document.querySelectorAll('.dirs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.dirs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');const d=dirs[+b.dataset.d];document.getElementById('dirBody').innerHTML=d.m+'<h3>'+d.h+'</h3><p>'+d.p+'</p><div class="swatches"><i style="background:#000000;border:1px solid #555"></i><i style="background:#f5f5f5"></i><i style="background:#ff5300"></i><i style="background:#001b3c"></i></div>';}));
+document.querySelectorAll('.acc-item button').forEach(b=>b.addEventListener('click',()=>{b.parentElement.classList.toggle('open');}));
+const chks=document.querySelectorAll('.chk');chks.forEach(c=>c.addEventListener('change',()=>{const n=[...chks].filter(x=>x.checked).length;document.getElementById('counter').textContent=n+' of 5 ready';}));
+document.querySelectorAll('.choice-group button').forEach(b=>b.addEventListener('click',()=>{const g=b.dataset.c;document.querySelectorAll('[data-c="'+g+'"]').forEach(x=>x.classList.remove('active'));b.classList.add('active');}));
+document.getElementById('copyBtn').addEventListener('click',()=>{navigator.clipboard.writeText(document.getElementById('replyBox').textContent);document.getElementById('copyBtn').textContent='Copied';});
+const links=document.querySelectorAll('#mainNav a');window.addEventListener('scroll',()=>{let cur='';document.querySelectorAll('section').forEach(s=>{if(window.scrollY>=s.offsetTop-120)cur=s.id;});links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));});
+</script>
+</body>
+</html>
