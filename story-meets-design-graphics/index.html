@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Six graphics. One story, told at a glance. Cornelius Chiemika for Story Meets Design</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#10231c;--green:#14532d;--green2:#2f9e63;--sand:#e8dcc8;--gold:#d9a441;--cream:#f6f1e7;--muted:#b9c9bf;--card:#162e23;--card2:#1f4030;--line:#2e5240}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--cream);font-family:system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.65}
+a{color:var(--gold)}
+header{position:sticky;top:0;z-index:50;background:#10231cf2;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+.brand{font-weight:800;font-size:17px;color:var(--cream);text-decoration:none;letter-spacing:.06em;text-transform:uppercase}
+.brand span{color:var(--gold)}
+nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+nav a{font-size:13px;color:var(--cream);text-decoration:none;padding:7px 10px;border-radius:999px}
+nav a.active{background:var(--green2);color:#10231c}
+.approve-pill{font-size:13px;font-weight:700;background:var(--gold);color:#10231c;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+.hero{background:linear-gradient(180deg,#10231c,#14532d 70%,#10231c);padding:52px 20px 0;text-align:center}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.hero h1{font-size:44px;line-height:1.08;margin:16px auto 14px;max-width:780px;font-weight:800}
+.hero h1 em{color:var(--gold);font-style:normal}
+.hero .lede{font-size:18px;color:#eef4ef;max-width:680px;margin:0 auto}
+.facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+.facts span{font-size:13px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:8px 14px}
+.amber-btn{display:inline-block;font-weight:700;background:var(--gold);color:#10231c;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+.hero-img{max-width:980px;margin:0 auto}
+.hero-img .wordmark-hero{background:linear-gradient(135deg,#14532d,#162e23 55%,#2f9e63);border:1px solid var(--line);border-bottom:0;border-radius:16px 16px 0 0;padding:52px 20px 44px}
+.hero-img .wordmark-hero .wm{font-size:44px;line-height:1.1;font-weight:800}
+.hero-img .wordmark-hero .wm span{color:var(--gold)}
+.hero-img .wordmark-hero p{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#eef4ef;margin-top:16px}
+.hero-img figcaption{font-size:12px;color:var(--muted);padding:10px 0 22px}
+.wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+.letter{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+.letter p{font-size:17px}
+.note{background:#241a05;border:1px solid #5a431a;border-left:4px solid var(--gold);border-radius:12px;padding:16px 18px;font-size:15px;color:#f6f1e7;margin-top:16px}
+section{margin-top:52px}
+.num{font-size:52px;line-height:1;color:var(--gold);font-weight:800}
+.sec-label{font-size:12px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase;font-weight:700}
+h2{font-size:28px;line-height:1.25;margin:6px 0 10px;font-weight:800}
+.sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+button{font-family:system-ui,sans-serif;cursor:pointer}
+.brief-tabs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
+.brief-tabs button{background:var(--card2);color:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px 12px;font-size:15px;text-align:left}
+.brief-tabs button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.brief-tabs button.active{background:var(--gold);border-color:var(--gold);color:#10231c}
+.brief-tabs button.active b{color:#10231c}
+.brief-body{background:#10231c;border:1px solid var(--line);border-radius:12px;padding:22px 20px}
+.brief-body h3{font-size:19px;margin-bottom:6px}
+.brief-body p{font-size:15px;color:var(--muted)}
+.dirs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
+.dirs button{background:var(--card2);color:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px 10px;font-size:15px;text-align:left}
+.dirs button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.dirs button.active{background:var(--gold);border-color:var(--gold);color:#10231c}
+.dirs button.active b{color:#10231c}
+.dir-body{border:1px solid var(--line);border-radius:12px;padding:28px 20px;text-align:center}
+.dir-body svg{max-width:340px;width:100%;height:auto;display:block;margin:0 auto}
+.dir-body h3{font-size:19px;margin-top:14px}
+.dir-body p{font-size:15px;color:var(--muted)}
+.dir-body .swatches{display:flex;gap:8px;justify-content:center;margin:16px 0 4px}
+.dir-body .swatches i{display:block;width:44px;height:14px;border-radius:99px}
+.acc{border-top:1px solid var(--line)}
+.acc-item{border-bottom:1px solid var(--line)}
+.acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;font-family:system-ui,sans-serif;color:var(--cream);display:flex;justify-content:space-between;gap:12px}
+.acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+.acc-item.open .ans{display:block}
+.check{list-style:none}
+.check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.check li:last-child{border-bottom:0}
+.check input{margin-top:4px;accent-color:var(--gold);width:18px;height:18px}
+.counter{font-size:13px;font-weight:700;color:var(--gold)}
+.stand{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:20px}
+.stand li{font-size:15px;margin:8px 0 8px 18px}
+.role{background:linear-gradient(135deg,#14532d,#10231c);border:1px solid var(--gold);border-radius:14px;padding:22px;color:var(--cream)}
+.role .big{font-size:26px;font-weight:800}
+.role p{font-size:15px}
+.role ul{list-style:none;margin-top:10px}
+.role li{font-size:15px;padding:5px 0}
+.approval{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:52px}
+.approval h2{color:#fff}
+.approval p{font-size:15px;color:#eef4ef}
+.choice-group{margin:16px 0}
+.choice-group p{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px;font-weight:700}
+.choice-group button{background:rgba(255,255,255,.08);color:var(--cream);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+.choice-group button.active{background:var(--gold);color:#10231c;border-color:var(--gold)}
+.reply-box{background:#fff;color:#10231c;border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+.approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.approval .actions button,.approval .actions a{font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+.copy-btn{background:var(--gold);color:#10231c;border:0}
+.wa-btn{background:transparent;color:var(--cream);border:1px solid var(--cream)}
+.closing{margin-top:52px;text-align:center}
+.closing h2{font-size:30px}
+.closing p{color:var(--muted)}
+footer{margin-top:40px;text-align:center;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+footer .foot-logo{font-size:20px;font-weight:800;color:var(--cream);letter-spacing:.06em;text-transform:uppercase}
+footer .foot-logo span{color:var(--gold)}
+@media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}.dirs,.brief-tabs{grid-template-columns:1fr}.hero-img .wordmark-hero .wm{font-size:28px}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">Story Meets <span>Design</span></a>
+<nav id="mainNav"><a href="#brief">The brief</a><a href="#directions">Three directions</a><a href="#files">File specs</a><a href="#delivery">What you get</a><a href="#stand">Where I stand</a></nav>
+<a class="approve-pill" href="#approve">Approve</a>
+</header>
+<div class="hero" id="top">
+<p class="eyebrow">Website graphics for a property management company</p>
+<h1>Six graphics. <em>One story, told at a glance.</em></h1>
+<p class="lede">Modern, clean and inviting, so a visitor understands who you are and what you do before reading a word.</p>
+<div class="facts"><span>US$500 to $1,000, fee $750</span><span>First graphic free</span><span>Delivery in 5 days</span></div>
+<a class="amber-btn" href="#directions">See the three directions</a>
+<div class="hero-img"><div class="wordmark-hero"><div class="wm">HOMES, BUSINESSES<br><span>AND THE PEOPLE IN THEM.</span></div><p>A proposed graphic style, in a proposed palette</p></div><figcaption>This is a starting point, not your confirmed branding. No Story Meets Design website, logo or brand colours could be verified publicly, so the deep green, warm sand and gold palette on this page is my proposal, built for a property company that wants to feel modern and welcoming.</figcaption></div>
+</div>
+<div class="wrap">
+<div class="letter"><p><strong>Dear Andrea,</strong></p><p>Your six categories tell the story plainly, homes, businesses, leasing, tenants, your team and your community, and each one deserves a graphic that says it in a glance. This page is my plan to draw 4 to 6 original website graphics in Illustrator, modern, clean and inviting, so potential clients understand who you are and what sets you apart before they read a word.</p><p class="sign">Cornelius</p></div>
+<div class="note">An honest note on branding: no Story Meets Design website, logo or brand colours could be found publicly, and the property management company itself is not named on the posting. So the deep green, warm sand and gold palette on this page is a proposed direction, inspired by homes and welcome, not your confirmed branding. It is a starting point for you to approve or change.</div>
+
+<section id="brief"><div class="num">01</div><p class="sec-label">The brief, as understood</p><h2>Six categories, one visual voice</h2><p class="sub">Tap a card. The facts that shape the graphics.</p>
+<div class="brief-tabs"><button class="active" data-t="0"><b>The six</b>Residential, commercial, leasing, tenants, team, community</button><button data-t="1"><b>The files</b>SVG and PNG, plus Illustrator source</button><button data-t="2"><b>The feeling</b>Modern, clean, inviting</button></div>
+<div class="brief-body" id="briefBody"><h3>Residential, commercial, leasing, tenants, team, community</h3><p>Six graphics, one for each service, drawn in the same style so the site feels like one company, not six clip art finds.</p></div>
+</section>
+
+<section id="directions"><div class="num">02</div><p class="sec-label">Three graphic directions</p><h2>One story, three ways to draw it</h2><p class="sub">Tap a direction. Each one is drawn to read clearly at web size, on any screen.</p>
+<div class="dirs"><button class="active" data-d="0"><b>Direction 1</b>Rooftops and keys</button><button data-d="1"><b>Direction 2</b>People and place</button><button data-d="2"><b>Direction 3</b>Clean icons, one system</button></div>
+<div class="dir-body" id="dirBody">
+<svg viewBox="0 0 340 150" role="img" aria-label="Rooftops and keys illustration"><rect x="20" y="70" width="90" height="60" rx="6" fill="#2f9e63"/><polygon points="15,72 65,35 115,72" fill="#e8dcc8"/><rect x="55" y="95" width="20" height="35" rx="3" fill="#10231c"/><rect x="140" y="55" width="90" height="75" rx="6" fill="#d9a441"/><polygon points="135,57 185,20 235,57" fill="#f6f1e7"/><rect x="172" y="85" width="26" height="45" rx="3" fill="#10231c"/><circle cx="275" cy="60" r="22" fill="none" stroke="#e8dcc8" stroke-width="6"/><rect x="292" y="72" width="34" height="10" rx="5" fill="#e8dcc8" transform="rotate(35 292 72)"/></svg>
+<h3>Rooftops and keys</h3><p>Warm illustrated rooftops with a key, the home and the handover in one image. Friendly, clear, and unmistakably property.</p>
+<div class="swatches"><i style="background:#14532d"></i><i style="background:#2f9e63"></i><i style="background:#d9a441"></i><i style="background:#e8dcc8"></i></div>
+</div>
+</section>
+
+<section id="files"><div class="num">03</div><p class="sec-label">File specs</p><h2>Built for the web, not just the screen</h2><p class="sub">Tap a question to open it.</p>
+<div class="acc">
+<div class="acc-item"><button>What files will I get? <span>+</span></button><div class="ans">Each graphic as a web ready SVG and PNG, plus the Adobe Illustrator source files, so your web team can resize or recolour anything later without starting over.</div></div>
+<div class="acc-item"><button>Will the six graphics match each other? <span>+</span></button><div class="ans">Yes. All six are drawn in one style, one palette and one line weight, so the site feels like one company across residential, commercial, leasing, tenant services, the team page and community.</div></div>
+<div class="acc-item"><button>What about my brand colours? <span>+</span></button><div class="ans">The palette on this page is a proposal. Once you confirm your brand colours, I set all six graphics to those colours, with a light and a dark version of each.</div></div>
+</div>
+<p style="margin-top:16px;color:var(--muted)">My named proof is brand illustration and identity work for Koordi and Linea Nova, plus property work in walkthrough videos for serviced apartments and holiday rentals across the UK and Australia. None of these are a published website illustration set, and I do not present them as if they were. That is why the first graphic is free, so you can judge the style on your own services before paying for the rest.</p>
+</section>
+
+<section id="delivery"><div class="num">04</div><p class="sec-label">What you get, and when</p><h2>Five things, ready in 5 days</h2><p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+<ul class="check">
+<li><input type="checkbox" class="chk"> 4 to 6 original website graphics, one for each of your six categories</li>
+<li><input type="checkbox" class="chk"> Three directions to choose from, then one refined set</li>
+<li><input type="checkbox" class="chk"> Web ready SVG and PNG versions of every graphic</li>
+<li><input type="checkbox" class="chk"> Adobe Illustrator source files, light and dark versions included</li>
+<li><input type="checkbox" class="chk"> One review round, with the final files delivered in 5 days</li>
+</ul>
+<p style="margin-top:16px">Day 1, you confirm the categories and choose a direction from this page. Days 2 to 4, I draw the first graphic, then the full set. Day 5, you review and we fix what jars, then the final files ship.</p>
+<p style="margin-top:12px">That is why the first graphic is free. If it is wrong, you find out before you pay for the rest, and we either move to another direction from this page or we stop there.</p>
+</section>
+
+<section id="stand"><div class="num">05</div><p class="sec-label">Where I stand</p><h2>Honest, before we start</h2>
+<div class="stand"><ul>
+<li>I have no published website illustration set yet. My closest work is brand illustration for Koordi and Linea Nova, and character concepts drawn for a children's book, which are concepts, not client work.</li>
+<li>No Story Meets Design logo or brand colours could be verified publicly, so the deep green, warm sand and gold palette on this page is a proposed direction, not your confirmed branding.</li>
+<li>My property experience is in walkthrough videos for serviced apartments and holiday rentals, so I know how property companies talk about homes, but these graphics are illustration, not video.</li>
+<li>That is why the first graphic is free, so you can judge the style on your own services before paying for the rest.</li>
+</ul></div>
+<div class="role" style="margin-top:20px"><div class="big">US$750 flat, inside your band</div><p>First graphic free, judge it before paying for the rest</p><ul><li>Delivery in 5 days, with one review round included</li><li>SVG and PNG, plus Illustrator source files, in the same palette</li></ul></div>
+</section>
+
+<div class="approval" id="approve"><h2>Ready when you are</h2><p>Approve the plan, and I will send the first graphic</p><p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+<div class="choice-group"><p>The direction</p><button data-c="direction" class="active">Rooftops and keys</button><button data-c="direction">People and place</button><button data-c="direction">Clean icons, one system</button></div>
+<div class="choice-group"><p>A short call</p><button data-c="call" class="active">Yes, this week</button><button data-c="call">Send the graphic first</button></div>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like the rooftops and keys direction. Please send the first graphic free, and let us meet online this week. Andrea</div>
+<div class="actions"><button class="copy-btn" id="copyBtn">Copy my reply</button><a class="wa-btn" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20rooftops%20and%20keys%20direction.%20Please%20send%20the%20first%20graphic%20free%2C%20and%20let%20us%20meet%20online%20this%20week.%20Andrea" target="_blank" rel="noopener">Open WhatsApp</a></div>
+</div>
+
+<div class="closing"><h2>Your services, seen in a glance.</h2><p>Reply on Behance and I will send the first graphic, free, so you can see it on your own services.</p></div>
+<footer><div class="foot-logo">Story Meets <span>Design</span></div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p></footer>
+</div>
+<script>
+const briefs=[{h:"Residential, commercial, leasing, tenants, team, community",p:"Six graphics, one for each service, drawn in the same style so the site feels like one company, not six clip art finds."},{h:"SVG and PNG, plus Illustrator source",p:"Web ready SVG and PNG versions of every graphic, plus the Adobe Illustrator source files, so your web team can resize or recolour anything later."},{h:"Modern, clean, inviting",p:"The graphics should feel modern, clean and inviting, helping potential clients quickly understand who you are and what you do."}];
+document.querySelectorAll('.brief-tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.brief-tabs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');const t=briefs[+b.dataset.t];document.getElementById('briefBody').innerHTML='<h3>'+t.h+'</h3><p>'+t.p+'</p>';}));
+const dirs=[
+{svg:'<svg viewBox="0 0 340 150" role="img" aria-label="Rooftops and keys illustration"><rect x="20" y="70" width="90" height="60" rx="6" fill="#2f9e63"/><polygon points="15,72 65,35 115,72" fill="#e8dcc8"/><rect x="55" y="95" width="20" height="35" rx="3" fill="#10231c"/><rect x="140" y="55" width="90" height="75" rx="6" fill="#d9a441"/><polygon points="135,57 185,20 235,57" fill="#f6f1e7"/><rect x="172" y="85" width="26" height="45" rx="3" fill="#10231c"/><circle cx="275" cy="60" r="22" fill="none" stroke="#e8dcc8" stroke-width="6"/><rect x="292" y="72" width="34" height="10" rx="5" fill="#e8dcc8" transform="rotate(35 292 72)"/></svg>',h:"Rooftops and keys",p:"Warm illustrated rooftops with a key, the home and the handover in one image. Friendly, clear, and unmistakably property."},
+{svg:'<svg viewBox="0 0 340 150" role="img" aria-label="People and place illustration"><circle cx="80" cy="55" r="24" fill="#d9a441"/><rect x="52" y="82" width="56" height="48" rx="20" fill="#2f9e63"/><circle cx="170" cy="45" r="28" fill="#e8dcc8"/><rect x="138" y="76" width="64" height="54" rx="22" fill="#14532d"/><circle cx="255" cy="60" r="22" fill="#2f9e63"/><rect x="230" y="85" width="50" height="45" rx="18" fill="#d9a441"/><rect x="20" y="130" width="300" height="6" rx="3" fill="#e8dcc8"/></svg>',h:"People and place",p:"Simple warm figures, owners, tenants and your team, standing on one ground line. The people are the point, the property is the setting."},
+{svg:'<svg viewBox="0 0 340 150" role="img" aria-label="Clean icons illustration"><rect x="25" y="35" width="80" height="80" rx="14" fill="#14532d"/><polygon points="45,85 65,60 85,85" fill="#e8dcc8"/><rect x="130" y="35" width="80" height="80" rx="14" fill="#2f9e63"/><circle cx="170" cy="72" r="16" fill="none" stroke="#f6f1e7" stroke-width="6"/><rect x="235" y="35" width="80" height="80" rx="14" fill="#d9a441"/><rect x="258" y="58" width="34" height="34" rx="6" fill="none" stroke="#10231c" stroke-width="6"/></svg>',h:"Clean icons, one system",p:"One icon per category, drawn in a single system, same line weight, same palette, same corner radius. Neat, modern, and easy to scan."}
+];
+document.querySelectorAll('.dirs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.dirs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');const d=dirs[+b.dataset.d];document.getElementById('dirBody').innerHTML=d.svg+'<h3>'+d.h+'</h3><p>'+d.p+'</p><div class="swatches"><i style="background:#14532d"></i><i style="background:#2f9e63"></i><i style="background:#d9a441"></i><i style="background:#e8dcc8"></i></div>';}));
+document.querySelectorAll('.acc-item button').forEach(b=>b.addEventListener('click',()=>{b.parentElement.classList.toggle('open');}));
+const chks=document.querySelectorAll('.chk');chks.forEach(c=>c.addEventListener('change',()=>{const n=[...chks].filter(x=>x.checked).length;document.getElementById('counter').textContent=n+' of 5 ready';}));
+document.querySelectorAll('.choice-group button').forEach(b=>b.addEventListener('click',()=>{const g=b.dataset.c;document.querySelectorAll('[data-c="'+g+'"]').forEach(x=>x.classList.remove('active'));b.classList.add('active');}));
+document.getElementById('copyBtn').addEventListener('click',()=>{navigator.clipboard.writeText(document.getElementById('replyBox').textContent);document.getElementById('copyBtn').textContent='Copied';});
+const links=document.querySelectorAll('#mainNav a');window.addEventListener('scroll',()=>{let cur='';document.querySelectorAll('section').forEach(s=>{if(window.scrollY>=s.offsetTop-120)cur=s.id;});links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));});
+</script>
+</body>
+</html>
