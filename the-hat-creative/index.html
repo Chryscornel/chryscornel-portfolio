@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An identity as editorial as the work it frames. Cornelius Chiemika for The Hat Creative</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--ink:#121110;--panel:#1c1a18;--panel2:#262220;--paper:#f7f2e9;--muted:#b8b0a1;--line:#3a352f;--card:#1c1a18;--gold:#d9a441}
+  html{scroll-behavior:smooth}
+  body{background:var(--ink);color:var(--paper);font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.65}
+  a{color:var(--gold)}
+  .serif{font-family:Georgia,'Times New Roman',serif}
+  header{position:sticky;top:0;z-index:50;background:#0b0a09;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .brand img{height:38px;width:38px;object-fit:cover;background:#fff;border-radius:6px}
+  .brand .bt{font-family:Georgia,'Times New Roman',serif;font-size:19px;letter-spacing:.14em;color:var(--paper);text-transform:uppercase}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{font-size:13px;color:var(--paper);text-decoration:none;padding:7px 10px;border-radius:999px}
+  nav a.active{background:var(--paper);color:var(--ink)}
+  .approve-pill{font-size:13px;font-weight:700;background:var(--paper);color:#121110;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{background:linear-gradient(180deg,#0b0a09,#262220 70%,#0b0a09);color:var(--paper);padding:52px 20px 0;text-align:center}
+  .eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+  .hero h1{font-family:Georgia,'Times New Roman',serif;font-size:46px;line-height:1.08;margin:16px auto 14px;max-width:780px;font-weight:700;letter-spacing:-.01em}
+  .hero h1 em{color:var(--gold);font-style:italic}
+  .hero .lede{font-size:18px;color:#e8e0d2;max-width:680px;margin:0 auto}
+  .hero .lede strong{color:#fff}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+  .facts span{font-size:13px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 14px}
+  .gold-btn{display:inline-block;font-weight:700;background:var(--paper);color:#121110;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+  .hero-img{max-width:980px;margin:0 auto}
+  .hero-mark{background:#fff;color:#121110;border-radius:16px 16px 0 0;padding:44px 20px 36px}
+  .hero-mark img{width:120px;height:120px;object-fit:cover}
+  .hero-mark .wm{font-family:Georgia,'Times New Roman',serif;font-size:30px;margin-top:14px;letter-spacing:.06em}
+  .hero-mark p{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#6b6455;margin-top:10px}
+  .hero-img figcaption{font-size:12px;color:var(--gold);padding:10px 0 22px}
+  .wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+  .letter{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+  .letter p{font-size:17px}
+  .letter .sign{font-style:italic;margin-top:10px;color:var(--muted)}
+  .note{background:#262220;border:1px solid #4a4238;border-left:4px solid var(--gold);border-radius:12px;padding:16px 18px;font-size:15px;color:var(--muted);margin-top:16px}
+  section{margin-top:52px}
+  .num{font-size:52px;line-height:1;color:var(--gold);font-weight:800;font-family:Georgia,'Times New Roman',serif}
+  .sec-label{font-size:12px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+  h2{font-family:Georgia,'Times New Roman',serif;font-size:28px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  button{font-family:system-ui,sans-serif;cursor:pointer}
+  .dirs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
+  .dirs button{background:var(--panel2);color:var(--paper);border:1px solid #4a4238;border-radius:12px;padding:14px 10px;font-size:15px;text-align:left}
+  .dirs button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+  .dirs button.active{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+  .dirs button.active b{color:#8a6a1f}
+  .dir-body{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:28px 20px;text-align:center}
+  .dir-body .frame{width:100%;max-width:420px;min-height:190px;margin:0 auto 16px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 18px}
+  .dir-body .frame .ft{font-family:Georgia,'Times New Roman',serif;font-size:34px;font-weight:700;line-height:1.15}
+  .dir-body .frame .fs{font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin-top:10px;opacity:.85}
+  .dir-body h3{font-family:Georgia,'Times New Roman',serif;font-size:19px;margin-top:4px}
+  .dir-body p{font-size:15px;color:var(--muted)}
+  .marks{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
+  .marks button{background:var(--panel2);color:var(--paper);border:1px solid #4a4238;border-radius:12px;padding:16px 8px;font-size:15px}
+  .marks button .mh{font-family:Georgia,'Times New Roman',serif;font-size:30px;line-height:1;display:block;margin-bottom:8px;color:var(--gold)}
+  .marks button.active{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+  .marks button.active .mh{color:#8a6a1f}
+  .mark-body{background:#0b0a09;border:1px solid var(--line);border-radius:12px;padding:28px 20px;text-align:center;color:var(--paper)}
+  .mark-body .cover{width:100%;max-width:420px;min-height:200px;margin:0 auto 14px;border-radius:12px;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-end;padding:20px;text-align:left}
+  .mark-body .cover .ct{font-family:Georgia,'Times New Roman',serif;font-size:26px;font-weight:700;line-height:1.2}
+  .mark-body .cover .cs{font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin-top:10px;opacity:.85}
+  .mark-body h3{font-family:Georgia,'Times New Roman',serif;font-size:19px;margin-top:12px;color:#fff}
+  .mark-body p{font-size:15px;color:var(--muted)}
+  .mockups{display:flex;gap:8px;margin-bottom:14px;overflow-x:auto}
+  .mockups button{flex:0 0 auto;background:var(--panel2);color:var(--paper);border:1px solid #4a4238;border-radius:10px;padding:10px 14px;font-size:14px}
+  .mockups button.active{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+  .mock-stage{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:28px 20px;text-align:center;min-height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .mock-stage .app{width:100%;max-width:420px;border-radius:12px;padding:26px 22px;text-align:left}
+  .mock-stage .app .at{font-family:Georgia,'Times New Roman',serif;font-size:26px;font-weight:700;line-height:1.2}
+  .mock-stage .app .as{font-size:13px;margin-top:10px;opacity:.9}
+  .mock-stage p{font-size:14px;color:var(--muted);margin-top:12px}
+  .steps{display:flex;flex-direction:column}
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+  .step:last-child{border-bottom:0}
+  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:var(--paper);color:#121110;display:flex;align-items:center;justify-content:center;font-weight:700}
+  .step h3{font-family:Georgia,'Times New Roman',serif;font-size:17px}
+  .step p{font-size:14px;color:var(--muted);display:none}
+  .step.open p{display:block}
+  .check{list-style:none}
+  .check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .check li:last-child{border-bottom:0}
+  .check input{margin-top:4px;accent-color:var(--gold);width:18px;height:18px}
+  .counter{font-size:13px;font-weight:700;color:var(--gold)}
+  .acc{border-top:1px solid var(--line)}
+  .acc-item{border-bottom:1px solid var(--line)}
+  .acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;color:var(--paper);display:flex;justify-content:space-between;gap:12px}
+  .acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+  .acc-item.open .ans{display:block}
+  .stand{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:20px}
+  .stand li{font-size:15px;margin:8px 0 8px 18px}
+  .role{background:linear-gradient(135deg,#2e2620,#121110);border:1px solid var(--gold);border-radius:14px;padding:22px;color:var(--paper)}
+  .role .big{font-family:Georgia,'Times New Roman',serif;font-size:26px;font-weight:700}
+  .role p{font-size:15px;color:var(--paper)}
+  .role ul{list-style:none;margin-top:10px}
+  .role li{font-size:15px;padding:5px 0}
+  .approval{background:#0b0a09;border:1px solid var(--line);color:var(--paper);border-radius:16px;padding:24px;margin-top:52px}
+  .approval h2{color:#fff}
+  .approval p{font-size:15px;color:var(--muted)}
+  .choice-group{margin:16px 0}
+  .choice-group p{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .choice-group button{background:rgba(255,255,255,.08);color:var(--paper);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+  .choice-group button.active{background:var(--paper);color:#121110;border-color:var(--paper)}
+  .reply-box{background:#fff;color:#17100a;border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+  .approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+  .approval .actions button,.approval .actions a{font-family:system-ui,sans-serif;font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+  .copy-btn{background:var(--paper);color:#121110;border:0}
+  .wa-btn{background:transparent;color:var(--paper);border:1px solid var(--paper)}
+  .closing{margin-top:52px;text-align:center}
+  .closing h2{font-size:30px}
+  .closing p{color:var(--muted)}
+  footer{margin-top:40px;text-align:center;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+  footer img{width:64px;height:64px;object-fit:cover;background:#fff;border-radius:8px;margin-bottom:8px}
+  footer .foot-logo{font-family:Georgia,'Times New Roman',serif;font-size:20px;font-weight:700;letter-spacing:.18em;color:var(--paper)}
+  @media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}.dirs,.marks{grid-template-columns:1fr}.dir-body .frame .ft{font-size:26px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top"><img src="https://mir-s3-cdn-cf.behance.net/6364e130d77e7b7636b27089352c059d/0cfdd02c-1a48-48af-a478-0f4a6126d077_acc_180x180.png" alt="The Hat Creative logo"><span class="bt">The Hat Creative</span></a>
+  <nav id="mainNav">
+    <a href="#directions">Three directions</a>
+    <a href="#logosystem">Logo system</a>
+    <a href="#uses">Where it lives</a>
+    <a href="#work">How we work</a>
+    <a href="#need">What I need</a>
+  </nav>
+  <a class="approve-pill" href="#approve">Approve</a>
+</header>
+
+<div class="hero" id="top">
+  <p class="eyebrow">A plan for your brand identity, for Melis Bayat and The Hat Creative</p>
+  <h1>An identity as <em>editorial</em> as the work it frames.</h1>
+  <p class="lede">You build identities, campaigns and experiences for food, hospitality, lifestyle and culture brands. Your own identity has to do the same job, <strong>expressive type, thoughtful layouts, and one small unexpected detail</strong> that makes people look twice.</p>
+  <div class="facts"><span>Brand identity and logo system</span><span>Istanbul, Remote, Freelance</span><span>US$500 to $1,000</span></div>
+  <a class="gold-btn" href="#directions">Read the plan</a>
+  <div class="hero-img">
+    <div class="hero-mark">
+      <img src="https://mir-s3-cdn-cf.behance.net/6364e130d77e7b7636b27089352c059d/0cfdd02c-1a48-48af-a478-0f4a6126d077_acc_180x180.png" alt="The Hat Creative wordmark">
+      <div class="wm">THE HAT CREATIVE</div>
+      <p>Your existing wordmark, the starting point for everything below</p>
+    </div>
+    <figcaption>Black and ivory, set in an editorial serif, drawn from your own wordmark. Your colour explorations and moodboard will refine it once you share them.</figcaption>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="letter">
+    <p><strong>Dear Melis,</strong></p>
+    <p>I read the brief for an identity for The Hat Creative, an independent studio founded by three women in Istanbul, working with food, hospitality, lifestyle and culture brands. You want it editorial, contemporary and a little playful, recognisable across very different kinds of work, and related to The Hat Editorial without copying it. This page is my plan for that identity, built from your wordmark and your brief, because your colour explorations and moodboard are still to come.</p>
+    <p class="sign">Cornelius</p>
+  </div>
+  <div class="note">An honest note on branding: your wordmark is the only brand asset in the posting, so the black and ivory editorial direction on this page is built from it and from your brief. I found no website, brand colours or photos of the studio to draw from, so nothing here pretends to be your existing branding. The palette, the type and the three directions are proposals, and your wordmark, colour explorations and Behance moodboard will shape the finished identity once you share them.</div>
+
+  <section id="directions">
+    <p class="num">01</p>
+    <p class="sec-label">Three identity directions</p>
+    <h2>One studio, three ways to wear the hat</h2>
+    <p class="sub">Tap a direction. The same name, three different personalities.</p>
+    <div class="card">
+      <div class="dirs" id="dirsBtns">
+        <button class="active" data-d="0"><b>Direction 01</b>Editorial Serif</button>
+        <button data-d="1"><b>Direction 02</b>Playful Mark</button>
+        <button data-d="2"><b>Direction 03</b>Two Voices</button>
+      </div>
+      <div class="dir-body" id="dirBody"></div>
+    </div>
+  </section>
+
+  <section id="logosystem">
+    <p class="num">02</p>
+    <p class="sec-label">Logo system</p>
+    <h2>One wordmark, every size it has to survive</h2>
+    <p class="sub">Tap a layout. Each one comes from your existing wordmark.</p>
+    <div class="card">
+      <div class="marks" id="marksBtns">
+        <button class="active" data-m="0"><span class="mh serif">HAT</span>Primary wordmark</button>
+        <button data-m="1"><span class="mh serif">H / C</span>Alternate layout</button>
+        <button data-m="2"><span class="mh serif">Ĥ</span>Compact mark</button>
+      </div>
+      <div class="mark-body" id="markBody"></div>
+    </div>
+  </section>
+
+  <section id="uses">
+    <p class="num">03</p>
+    <p class="sec-label">Where it lives</p>
+    <h2>The three applications from your brief</h2>
+    <p class="sub">Tap an application. Each one has to work in Turkish and in English.</p>
+    <div class="card">
+      <div class="mockups" id="mockBtns">
+        <button class="active" data-k="0">Instagram announcement</button>
+        <button data-k="1">Proposal cover</button>
+        <button data-k="2">Event poster</button>
+      </div>
+      <div class="mock-stage" id="mockStage"></div>
+    </div>
+  </section>
+
+  <section id="work">
+    <p class="num">04</p>
+    <p class="sec-label">How we would work</p>
+    <h2>From your wordmark to a finished system</h2>
+    <p class="sub">Tap a step to open it.</p>
+    <div class="card steps" id="steps">
+      <div class="step open"><div class="dot">1</div><div><h3>First direction free</h3><p>I develop one full direction, concept, wordmark refinements and one application, and send it before you commit. You judge it against your real work, not on a promise.</p></div></div>
+      <div class="step"><div class="dot">2</div><div><h3>Your starting points, folded in</h3><p>You share the wordmark, colour explorations and Behance moodboard. We choose one direction and agree the palette, type and the small unexpected detail that carries the playfulness.</p></div></div>
+      <div class="step"><div class="dot">3</div><div><h3>The system, built</h3><p>Logo system in primary, alternate and compact forms, the identity system in colour, typography and layout, with a type hierarchy tested in Turkish and English, and the three example applications.</p></div></div>
+      <div class="step"><div class="dot">4</div><div><h3>The guide, delivered</h3><p>A concise brand guide with vector and web ready logo exports, colour values, font specifications and source files for the agreed applications, plus one review round.</p></div></div>
+    </div>
+  </section>
+
+  <section id="need">
+    <p class="num">05</p>
+    <p class="sec-label">What I need from you</p>
+    <h2>Five things, then we start</h2>
+    <p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+    <div class="card">
+      <ul class="check" id="checklist">
+        <li><input type="checkbox"><span>Approve a direction on this page</span></li>
+        <li><input type="checkbox"><span>Share your existing wordmark, colour explorations and Behance moodboard</span></li>
+        <li><input type="checkbox"><span>Tell me how The Hat Editorial should relate to The Hat Creative</span></li>
+        <li><input type="checkbox"><span>Share one or two favourite projects, so the applications use your real work</span></li>
+        <li><input type="checkbox"><span>Confirm the timeline, so the first direction lands when you need it</span></li>
+      </ul>
+      <div class="acc">
+        <div class="acc-item"><button type="button">Have you built a brand identity like this before? <span>+</span></button><p class="ans">Yes. My named proof here is the identity work for Koordi, Linea Nova and Amazing Grace Cleaning, all built as complete systems with logo, type, colour and applications. None of these is your studio, and I do not present them as if they were.</p></div>
+        <div class="acc-item"><button type="button">How will the type work in Turkish and English? <span>+</span></button><p class="ans">I test the chosen typefaces with real Turkish copy, including ğ, ş, İ, ı, ç, ö and ü, so the hierarchy holds in both languages before the guide is written. If a face fails in Turkish, it does not make the system.</p></div>
+        <div class="acc-item"><button type="button">What if I do not like the first direction? <span>+</span></button><p class="ans">That is why the first direction is free. If it is wrong, you find out before you pay for the rest, and we either move to another direction from this page or we stop there.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">06</p>
+    <p class="sec-label">Where I stand</p>
+    <h2>Honest, before we start</h2>
+    <div class="stand">
+      <ul>
+        <li>I have not designed an identity for a creative studio before, and I have not worked with your wordmark, colours or moodboard yet, because they were not in the posting. The directions on this page are proposals built from your brief and your wordmark.</li>
+        <li>My named proof is the identity work for Koordi, Linea Nova and Amazing Grace Cleaning. None of these is your studio, and I do not present them as if they were.</li>
+        <li>I do not speak Turkish, so the Turkish type testing uses real Turkish copy from your team, and your call on whether the hierarchy reads right in both languages.</li>
+        <li>That is why the first direction is free, so you can judge the work against your real projects before paying for the rest.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="role">
+      <p class="sec-label" style="color:#d9a441">The role, as posted</p>
+      <p class="big">US$500 to $1,000, Freelance, Remote</p>
+      <p>Brand identity design for The Hat Creative, posted by Melis Bayat. 4 applicants. Ends in 14 days.</p>
+      <ul>
+        <li>✓ My fee: US$750 for the full identity, inside your budget</li>
+        <li>✓ First direction free, judge it before paying for the rest</li>
+        <li>✓ Delivery in 7 days, with one review round included</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="approval" id="approve">
+    <p class="sec-label">Ready when you are</p>
+    <h2>Approve the plan, and I will send the first direction</h2>
+    <p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+    <div class="choice-group" data-key="concept">
+      <p>The concept</p>
+      <button class="active" data-v="Approved">Approved</button>
+      <button data-v="A few changes, please">A few changes, please</button>
+    </div>
+    <div class="choice-group" data-key="direction">
+      <p>The direction</p>
+      <button class="active" data-v="Editorial Serif">Editorial Serif</button>
+      <button data-v="Playful Mark">Playful Mark</button>
+      <button data-v="Two Voices">Two Voices</button>
+    </div>
+    <div class="choice-group" data-key="call">
+      <p>A short call</p>
+      <button class="active" data-v="this week">This week</button>
+      <button data-v="next week">Next week</button>
+    </div>
+    <div class="reply-box" id="replyBox"></div>
+    <div class="actions">
+      <button class="copy-btn" id="copyBtn" type="button">Copy my reply</button>
+      <a class="wa-btn" href="https://www.behance.net/joblist?sort=recent&amp;freelanceJobId=584157">Reply on Behance</a>
+    </div>
+  </div>
+
+  <div class="closing">
+    <p class="sec-label">One last line</p>
+    <h2>Three women, one hat, an identity that fits like it was made for you.</h2>
+    <p>Reply on Behance and I will send the first direction, free, so you can see it against your real work.</p>
+  </div>
+
+  <footer>
+    <img src="https://mir-s3-cdn-cf.behance.net/6364e130d77e7b7636b27089352c059d/0cfdd02c-1a48-48af-a478-0f4a6126d077_acc_180x180.png" alt="The Hat Creative logo">
+    <p>Nothing gets made until you approve. Thank you, Melis.</p>
+    <p class="foot-logo">THE HAT CREATIVE</p>
+    <p>Prepared for Melis Bayat, The Hat Creative, by Cornelius Chiemika, CCD Concept<br>
+    <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a> · <a href="https://chryscorneldesign.site">chryscorneldesign.site</a><br>
+    Prepared 8 December 2026. Lagos, Nigeria, working remotely.</p>
+  </footer>
+</div>
+
+<script>
+var dirs=[
+ {bg:'#f7f2e9',fg:'#121110',ft:'THE HAT CREATIVE',fs:'Editorial serif',h:"Editorial Serif",d:"Your wordmark, set large in a classic serif with generous space and one sweeping underline borrowed from the H of your mark. Best when the work should speak first and the identity stays quiet and confident."},
+ {bg:'#121110',fg:'#f7f2e9',ft:'HAT — with a wink',fs:'Playful mark',h:"Playful Mark",d:"The wordmark stays, but a small unexpected detail does the talking: a tilted hat mark, a swapped letter, a detail that only regulars notice. Best when you want the playfulness in the brief to be visible at a glance."},
+ {bg:'#262220',fg:'#f7f2e9',ft:'THE HAT / CREATIVE — EDITORIAL',fs:'Two voices',h:"Two Voices",d:"One system, two registers. The Hat Creative takes the bold serif and the full wordmark; The Hat Editorial takes the same type in a lighter, quieter setting. Related at a glance, distinct up close. Best for keeping the studio and the publication clearly apart."}
+];
+var dirBody=document.getElementById('dirBody');
+function showDir(i){
+  document.querySelectorAll('#dirsBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  var d=dirs[i];
+  dirBody.innerHTML='<div class="frame" style="background:'+d.bg+';color:'+d.fg+'"><div class="ft">'+d.ft+'</div><div class="fs">'+d.fs+'</div></div><h3>'+d.h+'</h3><p>'+d.d+'</p>';
+}
+document.querySelectorAll('#dirsBtns button').forEach(function(b){b.addEventListener('click',function(){showDir(+b.dataset.d)})});
+showDir(0);
+var marks=[
+ {bg:'#f7f2e9',fg:'#121110',ct:'THE HAT CREATIVE',cs:'Primary wordmark, full name',h:"Primary wordmark",d:"The full name, set in your serif, for covers, proposals and anywhere the studio introduces itself. This is the version people remember."},
+ {bg:'#121110',fg:'#f7f2e9',ct:'THE HAT<br>CREATIVE',cs:'Alternate layout, stacked',h:"Alternate layout",d:"The name stacked over two lines for square formats, social avatars and narrow spaces, with the same type and the same sweep under the H."},
+ {bg:'#f7f2e9',fg:'#121110',ct:'Ĥ',cs:'Compact mark, small formats',h:"Compact mark",d:"A single H with the sweep, for profile pictures, favicons and the smallest formats, where the full name would disappear. It only ever appears beside the full name elsewhere."}
+];
+var markBody=document.getElementById('markBody');
+function showMark(i){
+  document.querySelectorAll('#marksBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  var m=marks[i];
+  markBody.innerHTML='<div class="cover" style="background:'+m.bg+';color:'+m.fg+';justify-content:center;align-items:center;text-align:center"><div class="ct">'+m.ct+'</div><div class="cs">'+m.cs+'</div></div><h3>'+m.h+'</h3><p>'+m.d+'</p>';
+}
+document.querySelectorAll('#marksBtns button').forEach(function(b){b.addEventListener('click',function(){showMark(+b.dataset.m)})});
+showMark(0);
+var mocks=[
+ {html:'<div class="app" style="background:#f7f2e9;color:#121110"><div class="at">A new identity, from the studio that makes identities.</div><div class="as">THE HAT CREATIVE — PROJECT ANNOUNCEMENT · ISTANBUL</div></div><p>Instagram project announcement, the identity introducing a new project in the feed.</p>'},
+ {html:'<div class="app" style="background:#121110;color:#f7f2e9;border:1px solid #3a352f"><div class="at">A proposal, set like a magazine cover.</div><div class="as">THE HAT CREATIVE — CLIENT PROPOSAL · CASE STUDY COVER</div></div><p>Client proposal and case study cover, the same system at a larger, quieter scale.</p>'},
+ {html:'<div class="app" style="background:#262220;color:#f7f2e9"><div class="at">You are invited. The Hat Editorial, live in Istanbul.</div><div class="as">THE HAT CREATIVE — EVENT INVITATION · POSTER</div></div><p>Event invitation and poster, where the playful detail gets to show off a little.</p>'}
+];
+var mockStage=document.getElementById('mockStage');
+function showMock(i){
+  document.querySelectorAll('#mockBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  mockStage.innerHTML=mocks[i].html;
+}
+document.querySelectorAll('#mockBtns button').forEach(function(b){b.addEventListener('click',function(){showMock(+b.dataset.k)})});
+showMock(0);
+document.querySelectorAll('.step').forEach(function(s){s.addEventListener('click',function(){
+  document.querySelectorAll('.step').forEach(function(x){x.classList.remove('open')});
+  s.classList.add('open');
+})});
+document.querySelectorAll('.acc-item button').forEach(function(b){b.addEventListener('click',function(){b.parentElement.classList.toggle('open')})});
+var boxes=document.querySelectorAll('#checklist input'), counter=document.getElementById('counter');
+function updateCounter(){var n=0;boxes.forEach(function(c){if(c.checked)n++});counter.textContent=n+' of 5 ready'}
+boxes.forEach(function(c){c.addEventListener('change',updateCounter)});
+var choices={concept:'Approved',direction:'Editorial Serif',call:'this week'};
+function renderReply(){
+  var c=choices.concept==='Approved' ? 'Approved! Please send the first direction.' : 'I would like a few changes first. Please let me know the next step.';
+  document.getElementById('replyBox').textContent='Hi Cornelius, '+c+' Direction: '+choices.direction+'. A short call '+choices.call+' works to walk through the plan. Melis';
+}
+document.querySelectorAll('.choice-group button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var g=b.parentElement; g.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active'); choices[g.dataset.key]=b.dataset.v; renderReply();
+  });
+});
+renderReply();
+document.getElementById('copyBtn').addEventListener('click',function(){
+  var t=document.getElementById('replyBox').textContent;
+  if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){document.getElementById('copyBtn').textContent='Copied'});}
+});
+var navLinks=document.querySelectorAll('#mainNav a'), sections=['directions','logosystem','uses','work','need'];
+window.addEventListener('scroll',function(){
+  var pos=window.scrollY+140, current=sections[0];
+  sections.forEach(function(id){var el=document.getElementById(id); if(el && el.offsetTop<=pos) current=id;});
+  navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+current)});
+},{passive:true});
+</script>
+</body>
+</html>
