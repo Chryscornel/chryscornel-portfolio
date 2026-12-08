@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A logo first, then the illustration system. Cornelius Chiemika for Malik Taylor</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#1a1712;--green:#1e3d2f;--green2:#2c5a42;--gold:#d9a441;--cream:#f7efe3;--muted:#c9b8a3;--card:#2a241d;--card2:#3a2f22;--line:#4a3d2c}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--cream);font-family:system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.65}
+a{color:var(--gold)}
+header{position:sticky;top:0;z-index:50;background:#1a1712f2;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+.brand{font-weight:800;font-size:17px;color:var(--cream);text-decoration:none;letter-spacing:.06em;text-transform:uppercase}
+.brand span{color:var(--gold)}
+nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+nav a{font-size:13px;color:var(--cream);text-decoration:none;padding:7px 10px;border-radius:999px}
+nav a.active{background:var(--gold);color:#1a1712}
+.approve-pill{font-size:13px;font-weight:700;background:var(--gold);color:#1a1712;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+.hero{background:linear-gradient(180deg,#1a1712,#1e3d2f 70%,#1a1712);padding:52px 20px 0;text-align:center}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.hero h1{font-size:44px;line-height:1.08;margin:16px auto 14px;max-width:780px;font-weight:800}
+.hero h1 em{color:var(--gold);font-style:normal}
+.hero .lede{font-size:18px;color:#f0e6d2;max-width:680px;margin:0 auto}
+.facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+.facts span{font-size:13px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:8px 14px}
+.amber-btn{display:inline-block;font-weight:700;background:var(--gold);color:#1a1712;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+.hero-img{max-width:980px;margin:0 auto}
+.hero-img .wordmark-hero{background:linear-gradient(135deg,#1e3d2f,#3a2f22 55%,#d9a441);border:1px solid var(--line);border-bottom:0;border-radius:16px 16px 0 0;padding:52px 20px 44px}
+.hero-img .wordmark-hero .wm{font-size:56px;line-height:1;font-weight:800}
+.hero-img .wordmark-hero .wm span{color:var(--gold)}
+.hero-img .wordmark-hero p{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#f0e6d2;margin-top:16px}
+.hero-img figcaption{font-size:12px;color:var(--muted);padding:10px 0 22px}
+.wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+.letter{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+.letter p{font-size:17px}
+.note{background:#2a1c08;border:1px solid #5a431a;border-left:4px solid var(--gold);border-radius:12px;padding:16px 18px;font-size:15px;color:#f0e6d2;margin-top:16px}
+section{margin-top:52px}
+.num{font-size:52px;line-height:1;color:var(--gold);font-weight:800}
+.sec-label{font-size:12px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase;font-weight:700}
+h2{font-size:28px;line-height:1.25;margin:6px 0 10px;font-weight:800}
+.sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+button{font-family:system-ui,sans-serif;cursor:pointer}
+.brief-tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.brief-tabs button{background:var(--card2);color:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px 12px;font-size:15px;text-align:left}
+.brief-tabs button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.brief-tabs button.active{background:var(--gold);border-color:var(--gold);color:#1a1712}
+.brief-tabs button.active b{color:#1a1712}
+.brief-body{background:#1a1712;border:1px solid var(--line);border-radius:12px;padding:22px 20px}
+.brief-body h3{font-size:19px;margin-bottom:6px}
+.brief-body p{font-size:15px;color:var(--muted)}
+.dirs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
+.dirs button{background:var(--card2);color:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px 10px;font-size:15px;text-align:left}
+.dirs button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.dirs button.active{background:var(--gold);border-color:var(--gold);color:#1a1712}
+.dirs button.active b{color:#1a1712}
+.dir-body{border:1px solid var(--line);border-radius:12px;padding:28px 20px;text-align:center}
+.dir-body .wm{font-size:40px;line-height:1.1;font-weight:800}
+.dir-body .wm.serif{font-family:Georgia,serif;font-weight:700}
+.dir-body .wm.mono{font-family:'Courier New',ui-monospace,monospace;letter-spacing:.04em}
+.dir-body h3{font-size:19px;margin-top:14px}
+.dir-body p{font-size:15px;color:var(--muted)}
+.dir-body .swatches{display:flex;gap:8px;justify-content:center;margin:16px 0 4px}
+.dir-body .swatches i{display:block;width:44px;height:14px;border-radius:99px}
+.acc{border-top:1px solid var(--line)}
+.acc-item{border-bottom:1px solid var(--line)}
+.acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;font-family:system-ui,sans-serif;color:var(--cream);display:flex;justify-content:space-between;gap:12px}
+.acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+.acc-item.open .ans{display:block}
+.check{list-style:none}
+.check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.check li:last-child{border-bottom:0}
+.check input{margin-top:4px;accent-color:var(--gold);width:18px;height:18px}
+.counter{font-size:13px;font-weight:700;color:var(--gold)}
+.stand{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:20px}
+.stand li{font-size:15px;margin:8px 0 8px 18px}
+.role{background:linear-gradient(135deg,#1e3d2f,#1a1712);border:1px solid var(--gold);border-radius:14px;padding:22px;color:var(--cream)}
+.role .big{font-size:26px;font-weight:800}
+.role p{font-size:15px}
+.role ul{list-style:none;margin-top:10px}
+.role li{font-size:15px;padding:5px 0}
+.approval{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:52px}
+.approval h2{color:#fff}
+.approval p{font-size:15px;color:#f0e6d2}
+.choice-group{margin:16px 0}
+.choice-group p{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px;font-weight:700}
+.choice-group button{background:rgba(255,255,255,.08);color:var(--cream);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+.choice-group button.active{background:var(--gold);color:#1a1712;border-color:var(--gold)}
+.reply-box{background:#fff;color:#1a1712;border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+.approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.approval .actions button,.approval .actions a{font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+.copy-btn{background:var(--gold);color:#1a1712;border:0}
+.wa-btn{background:transparent;color:var(--cream);border:1px solid var(--cream)}
+.closing{margin-top:52px;text-align:center}
+.closing h2{font-size:30px}
+.closing p{color:var(--muted)}
+footer{margin-top:40px;text-align:center;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+footer .foot-logo{font-size:20px;font-weight:800;color:var(--cream);letter-spacing:.06em;text-transform:uppercase}
+footer .foot-logo span{color:var(--gold)}
+@media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}.dirs,.brief-tabs{grid-template-columns:1fr}.hero-img .wordmark-hero .wm{font-size:36px}.dir-body .wm{font-size:30px}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">Malik <span>Taylor</span></a>
+<nav id="mainNav"><a href="#brief">The brief</a><a href="#directions">Three directions</a><a href="#scope">Illustration scope</a><a href="#delivery">What you get</a><a href="#stand">Where I stand</a></nav>
+<a class="approve-pill" href="#approve">Approve</a>
+</header>
+<div class="hero" id="top">
+<p class="eyebrow">A logo plan for brand marketing and packaging, Malik Taylor, UK</p>
+<h1>A logo first, <em>then the illustration system.</em></h1>
+<p class="lede">Lead with the logo, settle the style, then agree the illustration scope and price for packaging and guidelines on a call.</p>
+<div class="facts"><span>US$100 to $250, Phase 1 fee $250</span><span>First logo direction free</span><span>Phase 1 in 5 days</span></div>
+<a class="amber-btn" href="#directions">See the three directions</a>
+<div class="hero-img"><div class="wordmark-hero"><div class="wm">MALIK <span>TAYLOR</span></div><p>Logo, packaging, guidelines, mockups</p></div><figcaption>Proposed wordmark, in a proposed palette. No brand name, logo, website or brand colours were given in the posting, so this is a starting point, not your confirmed branding.</figcaption></div>
+</div>
+<div class="wrap">
+<div class="letter"><p><strong>Dear Malik,</strong></p><p>Your brief is illustration led, a distinct illustration style, custom illustrations and brand imagery, across a logo, packaging, brand guidelines and mockups, at 30 hours a week for 1 to 3 months. This page is my plan to lead with the logo, so the style is settled first, and then agree the illustration scope and price for the rest on a call.</p><p class="sign">Cornelius</p></div>
+<div class="note">An honest note on branding: no brand name, logo, website or brand colours were given in the posting, and no company information could be verified publicly. So the deep forest green, warm ochre and cream palette on this page is a proposed direction, not your confirmed branding. It is a starting point for you to approve or change.</div>
+
+<section id="brief"><div class="num">01</div><p class="sec-label">The brief, as understood</p><h2>One style, carried across everything</h2><p class="sub">Tap a card. The facts that shape the design.</p>
+<div class="brief-tabs"><button class="active" data-t="0"><b>The ask</b>Illustration led brand</button><button data-t="1"><b>The scope</b>Logo, packaging, guidelines, mockups</button></div>
+<div class="brief-body" id="briefBody"><h3>Illustration led brand</h3><p>A distinct illustration style, custom illustrations and brand imagery. The illustration is the voice of the brand, not decoration on top of it.</p></div>
+</section>
+
+<section id="directions"><div class="num">02</div><p class="sec-label">Three directions</p><h2>One name, three ways to draw it</h2><p class="sub">Tap a direction. Each one is built to read clearly on a pack, a profile and a mockup.</p>
+<div class="dirs"><button class="active" data-d="0"><b>Direction 1</b>Bold wordmark</button><button data-d="1"><b>Direction 2</b>Illustrated mark</button><button data-d="2"><b>Direction 3</b>Monogram</button></div>
+<div class="dir-body" id="dirBody"><div class="wm">MALIK TAYLOR</div><h3>Bold wordmark</h3><p>A bold, clean wordmark that carries the brand on its own, before any illustration is added, so the logo works even where the illustration does not fit.</p><div class="swatches"><i style="background:#1e3d2f"></i><i style="background:#f7efe3"></i><i style="background:#d9a441"></i><i style="background:#1a1712"></i></div></div>
+</section>
+
+<section id="scope"><div class="num">03</div><p class="sec-label">Illustration scope</p><h2>What Phase 1 covers, and what we agree next</h2><p class="sub">Tap a question to open it.</p>
+<div class="acc">
+<div class="acc-item"><button>What does the $250 cover? <span>+</span></button><div class="ans">Phase 1 only, the logo. Three logo directions, one refined mark, and the logo files for print, web and social use, delivered in 5 days, with one review round included.</div></div>
+<div class="acc-item"><button>What about packaging and guidelines? <span>+</span></button><div class="ans">The illustration scope and price for packaging, brand guidelines and mockups are to be agreed on a call, not included in the $250. They depend on how many illustrations, how many packs, and how the style is drawn.</div></div>
+<div class="acc-item"><button>Why lead with the logo? <span>+</span></button><div class="ans">Because the logo settles the style first. Once you have chosen a direction, the illustration, the packaging and the guidelines all follow the same voice, instead of being agreed one piece at a time.</div></div>
+</div>
+<p style="margin-top:16px;color:var(--muted)">My named proof is branding case studies for Koordi, Linea Nova, Amazing Grace Cleaning and PLORA, all complete identity systems. None of these are illustration led packaging jobs, and I do not present them as if they were. That is why the first logo direction is free, so you can judge the style on your own name before paying for the rest.</p>
+</section>
+
+<section id="delivery"><div class="num">04</div><p class="sec-label">What you get, and when</p><h2>Phase 1, ready in 5 days</h2><p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+<ul class="check">
+<li><input type="checkbox" class="chk"> Three logo directions to choose from, then one refined mark</li>
+<li><input type="checkbox" class="chk"> Logo files for print, web and social use</li>
+<li><input type="checkbox" class="chk"> A one page brand sheet, palette and type in one place</li>
+<li><input type="checkbox" class="chk"> One review round, with the final files delivered in 5 days</li>
+<li><input type="checkbox" class="chk"> A call to agree illustration scope and price for packaging and guidelines</li>
+</ul>
+<p style="margin-top:16px">Day 1, you confirm the brand name and choose a direction from this page. Days 2 to 4, I build the first logo direction. Day 5, you review and we fix what jars, then the final files ship, and we agree the next phase on a call.</p>
+<p style="margin-top:12px">That is why the first logo direction is free. If it is wrong, you find out before you pay for the rest, and we either move to another direction from this page or we stop there.</p>
+</section>
+
+<section id="stand"><div class="num">05</div><p class="sec-label">Where I stand</p><h2>Honest, before we start</h2>
+<div class="stand"><ul>
+<li>I have no illustration led packaging sample to show, and no matching illustration portfolio. This is logo and brand identity work first, with the illustration scope to be agreed honestly on a call.</li>
+<li>No brand name, logo or brand colours were given in the posting, so the deep forest green, warm ochre and cream palette on this page is a proposed direction, not your confirmed branding.</li>
+<li>The US$100 to $250 band is very low for a logo plus packaging plus brand guidelines plus mockups at 30 hours a week for 1 to 3 months, so the $250 covers Phase 1, the logo only. Packaging, guidelines and mockups are priced separately, once the scope is agreed.</li>
+<li>My named proof is the Koordi, Linea Nova, Amazing Grace Cleaning and PLORA identity systems. None of these are illustration led packaging jobs, and I do not present them as if they were.</li>
+<li>That is why the first logo direction is free, so you can judge the style on your own name before paying for the rest.</li>
+</ul></div>
+<div class="role" style="margin-top:20px"><div class="big">US$250, Phase 1 logo only</div><p>First logo direction free, judge it before paying for the rest</p><ul><li>Delivery in 5 days, with one review round included</li><li>Packaging, guidelines and mockups, scope and price agreed on a call</li></ul></div>
+</section>
+
+<div class="approval" id="approve"><h2>Ready when you are</h2><p>Approve the plan, and I will send the first direction</p><p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+<div class="choice-group"><p>The direction</p><button data-c="direction" class="active">Bold wordmark</button><button data-c="direction">Illustrated mark</button><button data-c="direction">Monogram</button></div>
+<div class="choice-group"><p>A short call</p><button data-c="call" class="active">Yes, this week</button><button data-c="call">Send the direction first</button></div>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like the bold wordmark direction. Please send the first logo direction free, and let us meet online this week to choose the route and agree the illustration scope. Malik</div>
+<div class="actions"><button class="copy-btn" id="copyBtn">Copy my reply</button><a class="wa-btn" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20bold%20wordmark%20direction.%20Please%20send%20the%20first%20logo%20direction%20free%2C%20and%20let%20us%20meet%20online%20this%20week%20to%20choose%20the%20route%20and%20agree%20the%20illustration%20scope.%20Malik" target="_blank" rel="noopener">Open WhatsApp</a></div>
+</div>
+
+<div class="closing"><h2>Settle the style first, then build the system.</h2><p>Reply on Behance and I will send the first logo direction, free, so you can see it on your own name.</p></div>
+<footer><div class="foot-logo">Malik <span>Taylor</span></div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p></footer>
+</div>
+<script>
+const briefs=[{h:"Illustration led brand",p:"A distinct illustration style, custom illustrations and brand imagery. The illustration is the voice of the brand, not decoration on top of it."},{h:"Logo, packaging, guidelines, mockups",p:"The full scope is a logo, packaging, brand guidelines and mockups, at 30 hours a week for 1 to 3 months. Phase 1 is the logo only, so the style is settled before the rest is priced."}];
+document.querySelectorAll('.brief-tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.brief-tabs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');const t=briefs[+b.dataset.t];document.getElementById('briefBody').innerHTML='<h3>'+t.h+'</h3><p>'+t.p+'</p>';}));
+const dirs=[{w:'MALIK TAYLOR',c:'',h:"Bold wordmark",p:"A bold, clean wordmark that carries the brand on its own, before any illustration is added, so the logo works even where the illustration does not fit."},{w:'MT',c:'serif',h:"Illustrated mark",p:"An illustrated MT mark, drawn as a simple shape that can carry the illustration style, and stand alone on a pack, a tag or a profile picture."},{w:'MT',c:'mono',h:"Monogram",p:"A simple MT monogram, neat and modern, that works small on a pack and large on a mockup."}];
+document.querySelectorAll('.dirs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.dirs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');const d=dirs[+b.dataset.d];document.getElementById('dirBody').innerHTML='<div class="wm '+d.c+'">'+d.w+'</div><h3>'+d.h+'</h3><p>'+d.p+'</p><div class="swatches"><i style="background:#1e3d2f"></i><i style="background:#f7efe3"></i><i style="background:#d9a441"></i><i style="background:#1a1712"></i></div>';}));
+document.querySelectorAll('.acc-item button').forEach(b=>b.addEventListener('click',()=>{b.parentElement.classList.toggle('open');}));
+const chks=document.querySelectorAll('.chk');chks.forEach(c=>c.addEventListener('change',()=>{const n=[...chks].filter(x=>x.checked).length;document.getElementById('counter').textContent=n+' of 5 ready';}));
+document.querySelectorAll('.choice-group button').forEach(b=>b.addEventListener('click',()=>{const g=b.dataset.c;document.querySelectorAll('[data-c="'+g+'"]').forEach(x=>x.classList.remove('active'));b.classList.add('active');}));
+document.getElementById('copyBtn').addEventListener('click',()=>{navigator.clipboard.writeText(document.getElementById('replyBox').textContent);document.getElementById('copyBtn').textContent='Copied';});
+const links=document.querySelectorAll('#mainNav a');window.addEventListener('scroll',()=>{let cur='';document.querySelectorAll('section').forEach(s=>{if(window.scrollY>=s.offsetTop-120)cur=s.id;});links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));});
+</script>
+</body>
+</html>
