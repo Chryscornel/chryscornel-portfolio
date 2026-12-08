@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finding your own path, in a wordmark. Cornelius Chiemika for APIRA</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--ink:#2b1b2e;--maroon:#7a2e3a;--marigold:#e8a33d;--rose:#f2d5d7;--ivory:#fbf6ee;--cream:#f6ebdd;--muted:#6f5a5e;--card:#ffffff;--line:#e8dcc8}
+  html{scroll-behavior:smooth}
+  body{background:var(--ivory);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+  a{color:#7a2e3a}
+  header{position:sticky;top:0;z-index:50;background:#fffdf7;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+  .brand{font-family:Georgia,serif;font-weight:700;font-size:19px;color:var(--ink);text-decoration:none;letter-spacing:.28em}
+  .brand span{color:var(--maroon)}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;color:var(--ink);text-decoration:none;padding:7px 10px;border-radius:999px}
+  nav a.active{background:var(--ink);color:#fff}
+  .approve-pill{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;background:var(--maroon);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{background:linear-gradient(180deg,#2b1b2e,#4a2430 70%,#2b1b2e);color:#fbf6ee;padding:52px 20px 0;text-align:center}
+  .eyebrow{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#e8a33d}
+  .hero h1{font-size:44px;line-height:1.1;margin:16px auto 14px;max-width:760px}
+  .hero h1 em{color:#e8a33d;font-style:italic}
+  .hero .lede{font-size:18px;color:#f2d5d7;max-width:680px;margin:0 auto}
+  .hero .lede strong{color:#fff}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+  .facts span{font-family:system-ui,sans-serif;font-size:13px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px}
+  .gold-btn{display:inline-block;font-family:system-ui,sans-serif;font-weight:700;background:var(--maroon);color:#fff;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+  .hero-img{max-width:980px;margin:0 auto}
+  .hero-img .wordmark-hero{background:#fbf6ee;border-radius:16px 16px 0 0;padding:48px 20px 40px;color:var(--ink)}
+  .hero-img .wordmark-hero .wm{font-size:64px;line-height:1;letter-spacing:.18em}
+  .hero-img .wordmark-hero .path-line{width:120px;height:10px;margin:14px auto 0}
+  .hero-img .wordmark-hero p{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:14px}
+  .hero-img figcaption{font-family:system-ui,sans-serif;font-size:12px;color:#d9b48a;padding:10px 0 22px}
+  .wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+  .letter{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+  .letter p{font-size:17px}
+  .letter .sign{font-style:italic;margin-top:10px}
+  .note{background:#fff8e6;border:1px solid #e8dcc8;border-left:4px solid var(--maroon);border-radius:12px;padding:16px 18px;font-size:15px;color:var(--muted);margin-top:16px}
+  section{margin-top:52px}
+  .num{font-size:52px;line-height:1;color:#e8a33d;font-weight:700}
+  .sec-label{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.2em;color:#7a2e3a;text-transform:uppercase}
+  h2{font-size:28px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  button{font-family:system-ui,sans-serif;cursor:pointer}
+  .dirs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
+  .dirs button{background:#fbf6ee;color:var(--ink);border:1px solid #e0cbb0;border-radius:12px;padding:14px 10px;font-size:15px;text-align:left}
+  .dirs button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#7a2e3a;margin-bottom:4px}
+  .dirs button.active{background:var(--ink);border-color:var(--ink);color:#fff}
+  .dirs button.active b{color:#e8a33d}
+  .dir-body{background:#fbf6ee;border:1px solid var(--line);border-radius:12px;padding:24px;text-align:center}
+  .dir-body .wm{font-size:52px;line-height:1.1;color:var(--ink)}
+  .dir-body .wm.serif{font-family:Georgia,serif;letter-spacing:.18em}
+  .dir-body .wm.clean{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-weight:300;letter-spacing:.34em}
+  .dir-body .wm.script{font-family:'Snell Roundhand','Segoe Script','Brush Script MT',cursive;font-style:italic}
+  .dir-body h3{font-size:19px;margin-top:14px}
+  .dir-body p{font-size:15px;color:var(--muted)}
+  .marks{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
+  .marks button{background:#fbf6ee;color:var(--ink);border:1px solid #e0cbb0;border-radius:12px;padding:16px 8px;font-size:15px}
+  .marks button .mh{font-size:36px;line-height:1;display:block;margin-bottom:8px}
+  .marks button.active{background:var(--ink);border-color:var(--ink);color:#fff}
+  .mark-body{background:#2b1b2e;border-radius:12px;padding:28px 20px;text-align:center;color:#fbf6ee}
+  .mark-body .big-mark{font-size:72px;line-height:1;color:#e8a33d}
+  .mark-body h3{font-size:19px;margin-top:12px;color:#fff}
+  .mark-body p{font-size:15px;color:#f2d5d7}
+  .swatches{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+  .swatches button{flex:1;min-width:90px;border-radius:12px;border:2px solid transparent;padding:16px 8px;font-size:14px;color:#fff}
+  .swatches button span{display:block;font-size:12px;opacity:.9;margin-top:4px}
+  .swatches button.active{border-color:var(--ink);box-shadow:0 0 0 2px #fff inset}
+  .sw-body{background:#fbf6ee;border:1px solid var(--line);border-radius:12px;padding:20px;text-align:center}
+  .sw-body h3{font-size:19px}
+  .sw-body p{font-size:15px;color:var(--muted)}
+  .type-toggle{display:flex;gap:8px;margin-top:14px}
+  .type-toggle button{flex:1;background:#fbf6ee;color:var(--ink);border:1px solid #e0cbb0;border-radius:10px;padding:12px;font-size:14px}
+  .type-toggle button.active{background:var(--ink);border-color:var(--ink);color:#fff}
+  .mockups{display:flex;gap:8px;margin-bottom:14px;overflow-x:auto}
+  .mockups button{flex:0 0 auto;background:#fbf6ee;color:var(--ink);border:1px solid #e0cbb0;border-radius:10px;padding:10px 14px;font-size:14px}
+  .mockups button.active{background:var(--ink);border-color:var(--ink);color:#fff}
+  .mock-stage{background:#fbf6ee;border:1px solid var(--line);border-radius:12px;padding:28px 20px;text-align:center;min-height:220px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .mock-stage .insta-mock{background:#fff;border:1px solid #e0cbb0;border-radius:8px;padding:22px 26px;box-shadow:0 6px 18px rgba(43,27,46,.12);width:100%;max-width:340px}
+  .mock-stage .insta-mock .wm{font-size:30px;letter-spacing:.18em;color:var(--ink)}
+  .mock-stage .shop-mock{background:#2b1b2e;color:#fbf6ee;border-radius:8px;padding:22px 26px;width:100%;max-width:340px}
+  .mock-stage .shop-mock .wm{font-size:30px;letter-spacing:.18em;color:#fff}
+  .mock-stage .tag-mock{background:#fff;border:1px dashed #7a2e3a;border-radius:8px;padding:22px 26px;width:100%;max-width:260px}
+  .mock-stage .tag-mock .wm{font-size:26px;letter-spacing:.18em;color:var(--maroon)}
+  .mock-stage p{font-size:14px;color:var(--muted);margin-top:12px}
+  .mock-stage .shop-mock p{color:#e8a33d}
+  .steps{display:flex;flex-direction:column}
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+  .step:last-child{border-bottom:0}
+  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:var(--maroon);color:#fff;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
+  .step h3{font-size:17px}
+  .step p{font-size:14px;color:var(--muted);display:none}
+  .step.open p{display:block}
+  .check{list-style:none}
+  .check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .check li:last-child{border-bottom:0}
+  .check input{margin-top:4px;accent-color:var(--maroon);width:18px;height:18px}
+  .counter{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;color:#7a2e3a}
+  .acc{border-top:1px solid var(--line)}
+  .acc-item{border-bottom:1px solid var(--line)}
+  .acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;font-family:Georgia,serif;color:var(--ink);display:flex;justify-content:space-between;gap:12px}
+  .acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+  .acc-item.open .ans{display:block}
+  .stand{background:#fff;border:1px solid var(--line);border-left:4px solid var(--maroon);border-radius:14px;padding:20px}
+  .stand li{font-size:15px;margin:8px 0 8px 18px}
+  .role{background:linear-gradient(135deg,#7a2e3a,#2b1b2e);border:1px solid var(--maroon);border-radius:14px;padding:22px;color:#fbf6ee}
+  .role .big{font-size:26px;font-weight:700}
+  .role p{font-size:15px;color:#fbf6ee}
+  .role ul{list-style:none;margin-top:10px}
+  .role li{font-size:15px;padding:5px 0}
+  .approval{background:var(--ink);color:#fbf6ee;border-radius:16px;padding:24px;margin-top:52px}
+  .approval h2{color:#fff}
+  .approval p{font-size:15px;color:#f2d5d7}
+  .choice-group{margin:16px 0}
+  .choice-group p{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#e8a33d;margin-bottom:8px}
+  .choice-group button{background:rgba(255,255,255,.12);color:#fbf6ee;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+  .choice-group button.active{background:var(--maroon);color:#fff;border-color:var(--maroon)}
+  .reply-box{background:#fff;color:var(--ink);border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+  .approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+  .approval .actions button,.approval .actions a{font-family:system-ui,sans-serif;font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+  .copy-btn{background:var(--maroon);color:#fff;border:0}
+  .wa-btn{background:transparent;color:#fbf6ee;border:1px solid #fbf6ee}
+  .closing{margin-top:52px;text-align:center}
+  .closing h2{font-size:30px}
+  .closing p{color:var(--muted)}
+  footer{margin-top:40px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+  footer .foot-logo{font-family:Georgia,serif;font-size:20px;font-weight:700;color:var(--ink);letter-spacing:.28em}
+  @media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}.dirs,.marks{grid-template-columns:1fr}.hero-img .wordmark-hero .wm{font-size:44px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top">APIRA<span>.</span></a>
+  <nav id="mainNav">
+    <a href="#directions">Three directions</a>
+    <a href="#mark">The mark</a>
+    <a href="#palette">Palette and type</a>
+    <a href="#lives">Where it lives</a>
+    <a href="#need">What I need</a>
+  </nav>
+  <a class="approve-pill" href="#approve">Approve</a>
+</header>
+
+<div class="hero" id="top">
+  <p class="eyebrow">A plan for APIRA, a Melbourne womenswear label</p>
+  <h1>Made to be worn, <em>not saved.</em></h1>
+  <p class="lede">APIRA blends South Asian textiles with modern, everyday cuts, and the name comes from <strong>apni rah, finding your own path</strong>. This page shows three wordmark directions, a pathway monogram, and how the identity lives on Instagram, on Shopify, and on every label and swing tag.</p>
+  <div class="facts"><span>Wordmark plus monogram</span><span>Palette and font pairing</span><span>One page brand guide</span></div>
+  <a class="gold-btn" href="#directions">Read the plan</a>
+  <div class="hero-img">
+    <div class="wordmark-hero">
+      <div class="wm">APIRA</div>
+      <svg class="path-line" viewBox="0 0 120 10" aria-hidden="true"><path d="M2 8 C 30 2, 55 9, 80 4 S 110 6, 118 3" fill="none" stroke="#7a2e3a" stroke-width="2" stroke-linecap="round"/></svg>
+      <p>A proposal, not the client's existing branding</p>
+    </div>
+    <figcaption>Deep maroon, marigold and warm ivory, proposed as a starting palette for APIRA</figcaption>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="letter">
+    <p><strong>Dear Mehak,</strong></p>
+    <p>I read the brief for the APIRA brand identity, for a Melbourne womenswear label that blends South Asian textiles with modern, everyday cuts. This page is my plan for a clean wordmark, a simple secondary mark, and a one page brand guide, built around the idea in the name itself, finding your own path.</p>
+    <p class="sign">Cornelius</p>
+  </div>
+  <div class="note">An honest note on branding: APIRA is a new label, and no website, logo, brand colours or photos for APIRA could be found, so there is no existing branding to match. The deep maroon, marigold and warm ivory palette on this page is a proposal, a starting point for you to approve or change, not the client's existing branding.</div>
+
+  <section id="directions">
+    <p class="num">01</p>
+    <p class="sec-label">Three wordmark directions</p>
+    <h2>One name, three voices</h2>
+    <p class="sub">Tap a direction. The same name, three different moods.</p>
+    <div class="card">
+      <div class="dirs" id="dirsBtns">
+        <button class="active" data-d="0"><b>Direction 01</b>Editorial Serif</button>
+        <button data-d="1"><b>Direction 02</b>Modern Clean</button>
+        <button data-d="2"><b>Direction 03</b>Artful Script</button>
+      </div>
+      <div class="dir-body" id="dirBody"></div>
+    </div>
+  </section>
+
+  <section id="mark">
+    <p class="num">02</p>
+    <p class="sec-label">The mark</p>
+    <h2>A mark that means the path</h2>
+    <p class="sub">Tap a concept. Each one carries the apni rah idea, finding your own path, without using a traditional motif.</p>
+    <div class="card">
+      <div class="marks" id="marksBtns">
+        <button class="active" data-m="0"><span class="mh" style="font-family:Georgia,serif">A</span>Pathway A</button>
+        <button data-m="1"><span class="mh" style="font-family:system-ui,sans-serif;font-weight:300">AP</span>Interlaced AP</button>
+        <button data-m="2"><span class="mh" style="font-family:'Snell Roundhand','Segoe Script','Brush Script MT',cursive">a</span>Lowercase a</button>
+      </div>
+      <div class="mark-body" id="markBody"></div>
+    </div>
+  </section>
+
+  <section id="palette">
+    <p class="num">03</p>
+    <p class="sec-label">Palette and type</p>
+    <h2>Colour with a reason, type with a voice</h2>
+    <p class="sub">Tap a colour to see its role. Then pick a font pairing.</p>
+    <div class="card">
+      <div class="swatches" id="swBtns">
+        <button class="active" data-s="0" style="background:#7a2e3a">Maroon<span>Deep rose</span></button>
+        <button data-s="1" style="background:#e8a33d">Marigold<span>Warm gold</span></button>
+        <button data-s="2" style="background:#2b1b2e">Plum ink<span>Deep plum</span></button>
+        <button data-s="3" style="background:#f2d5d7;color:#2b1b2e">Soft rose<span>Pale blush</span></button>
+        <button data-s="4" style="background:#fbf6ee;color:#2b1b2e;border:1px solid #e0cbb0">Warm ivory<span>Soft cream</span></button>
+      </div>
+      <div class="sw-body" id="swBody"></div>
+      <div class="type-toggle" id="typeBtns">
+        <button class="active" data-t="0">Editorial serif plus clean sans</button>
+        <button data-t="1">Artful script plus clean sans</button>
+      </div>
+      <div class="sw-body" id="typeBody" style="margin-top:14px"></div>
+    </div>
+  </section>
+
+  <section id="lives">
+    <p class="num">04</p>
+    <p class="sec-label">Where it lives</p>
+    <h2>The identity in the real world</h2>
+    <p class="sub">Tap a mockup. The wordmark has to work everywhere the label appears.</p>
+    <div class="card">
+      <div class="mockups" id="mockBtns">
+        <button class="active" data-k="0">Instagram</button>
+        <button data-k="1">Shopify</button>
+        <button data-k="2">Swing tag</button>
+      </div>
+      <div class="mock-stage" id="mockStage"></div>
+    </div>
+  </section>
+
+  <section id="work">
+    <p class="num">05</p>
+    <p class="sec-label">How we would work</p>
+    <h2>From a name to a finished brand guide</h2>
+    <p class="sub">Tap a step to open it.</p>
+    <div class="card steps" id="steps">
+      <div class="step open"><div class="dot">1</div><div><h3>First direction free</h3><p>I build one full direction, wordmark plus mark, and send it before you commit. You judge the style on your own name, not on a promise.</p></div></div>
+      <div class="step"><div class="dot">2</div><div><h3>The direction, agreed</h3><p>We choose one of the three directions, and agree the palette, maroon, marigold and ivory as proposed, or a change you prefer.</p></div></div>
+      <div class="step"><div class="dot">3</div><div><h3>The set, built</h3><p>The wordmark, the monogram, the palette and the font pairing, finished as clean files for Instagram, Shopify, labels and swing tags, plus the one page brand guide.</p></div></div>
+      <div class="step"><div class="dot">4</div><div><h3>One review round</h3><p>You see the set in use, we fix what jars, and the final files ship in the formats you need, in time for your mid January finish.</p></div></div>
+    </div>
+  </section>
+
+  <section id="need">
+    <p class="num">06</p>
+    <p class="sec-label">What I need from you</p>
+    <h2>Five things, then we start</h2>
+    <p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+    <div class="card">
+      <ul class="check" id="checklist">
+        <li><input type="checkbox"><span>Approve the concept on this page</span></li>
+        <li><input type="checkbox"><span>Choose a direction: Editorial Serif, Modern Clean, or Artful Script</span></li>
+        <li><input type="checkbox"><span>Confirm the palette, or tell me the colours you prefer</span></li>
+        <li><input type="checkbox"><span>Share any fabric photos or textile references you love, so the palette stays true to the cloth</span></li>
+        <li><input type="checkbox"><span>Confirm the file formats you need, for Instagram, Shopify, labels and swing tags</span></li>
+      </ul>
+      <div class="acc">
+        <div class="acc-item"><button type="button">Have you designed identities for fashion labels before? <span>+</span></button><p class="ans">My named proof here is the Koordi brand system, the Linea Nova social and event brand set, and the Amazing Grace Cleaning identity. None of these are APIRA work, and I have not designed a womenswear fashion label identity before, so I say that plainly. The method is the same, a name up, with the story of the label in the mark.</p></div>
+        <div class="acc-item"><button type="button">What files do I receive? <span>+</span></button><p class="ans">The wordmark and the monogram as clean vector and image files, in maroon, marigold, plum ink and ivory, plus the versions for Instagram, Shopify, labels and swing tags shown on this page, and the one page brand guide. We confirm the exact formats you need before delivery.</p></div>
+        <div class="acc-item"><button type="button">What if I do not like the first direction? <span>+</span></button><p class="ans">That is why the first direction is free. If it is wrong, you find out before you pay for the rest, and we either move to another direction from this page or we stop there.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">07</p>
+    <p class="sec-label">Where I stand</p>
+    <h2>Honest, before we start</h2>
+    <div class="stand">
+      <ul>
+        <li>I have not designed for APIRA before, and there is no existing APIRA brand to match. No website, logo, brand colours or photos for APIRA could be found, so the palette on this page is a proposal, not the client's existing branding.</li>
+        <li>My named proof is the Koordi brand system, the Linea Nova social and event brand set, and the Amazing Grace Cleaning identity. None of these are APIRA work, and I do not present them as if they were. I have not designed a womenswear fashion label identity before.</li>
+        <li>That is why the first direction is free, so you can judge the style on your own name before paying for the rest.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="role">
+      <p class="sec-label" style="color:#e8a33d">The role, as posted</p>
+      <p class="big">US$250 to $500, Freelance, Remote</p>
+      <p>Brand identity for a South Asian inspired Australian fashion label, posted by Mehak Kalra. 13 applicants. Ends in 14 days. Target finish mid January.</p>
+      <ul>
+        <li>✓ My fee: US$400 for the wordmark, monogram, palette, font pairing and one page brand guide, inside your posted range</li>
+        <li>✓ First wordmark direction free, judge it before paying for the rest</li>
+        <li>✓ First directions in 5 days, full guide by mid January, with one review round included</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="approval" id="approve">
+    <p class="sec-label">Ready when you are</p>
+    <h2>Approve the plan, and I will send the first direction</h2>
+    <p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+    <div class="choice-group" data-key="concept">
+      <p>The concept</p>
+      <button class="active" data-v="Approved">Approved</button>
+      <button data-v="A few changes, please">A few changes, please</button>
+    </div>
+    <div class="choice-group" data-key="direction">
+      <p>The direction</p>
+      <button class="active" data-v="Editorial Serif">Editorial Serif</button>
+      <button data-v="Modern Clean">Modern Clean</button>
+      <button data-v="Artful Script">Artful Script</button>
+    </div>
+    <div class="choice-group" data-key="call">
+      <p>A short call</p>
+      <button class="active" data-v="this week">This week</button>
+      <button data-v="next week">Next week</button>
+    </div>
+    <div class="reply-box" id="replyBox"></div>
+    <div class="actions">
+      <button class="copy-btn" id="copyBtn" type="button">Copy my reply</button>
+      <a class="wa-btn" href="https://www.behance.net/joblist/freelance/584185/brand-identity-for-a-south-asian-inspired-australian-fashion-label">Reply on Behance</a>
+    </div>
+  </div>
+
+  <div class="closing">
+    <p class="sec-label">One last line</p>
+    <h2>Made to be worn, not saved. And now, made to be remembered.</h2>
+    <p>Reply on Behance and I will send the first direction, free, so you can see it on your own name.</p>
+  </div>
+
+  <footer>
+    <p>Nothing gets made until you approve. Thank you, Mehak.</p>
+    <p class="foot-logo">APIRA</p>
+    <p>Prepared for APIRA, for Mehak Kalra, by Cornelius Chiemika, CCD Concept<br>
+    <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a> · <a href="https://chryscorneldesign.site">chryscorneldesign.site</a><br>
+    Prepared 8 December 2026. Owerri, Nigeria, working remotely.</p>
+  </footer>
+</div>
+
+<script>
+var dirs=[
+ {cls:"serif",h:"Editorial Serif",d:"A letterspaced serif wordmark, calm and confident. Best for a label that wants to feel like a fashion house, with the textiles doing the talking."},
+ {cls:"clean",h:"Modern Clean",d:"A light sans wordmark with wide tracking, modern and easy to read. Best for Shopify, swing tags and small sizes, where clarity wins."},
+ {cls:"script",h:"Artful Script",d:"A flowing script wordmark, feminine and a little bit playful. Best for a label that wants the name itself to feel like a signature."}
+];
+var dirBody=document.getElementById('dirBody');
+function showDir(i){
+  document.querySelectorAll('#dirsBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  dirBody.innerHTML='<div class="wm '+dirs[i].cls+'">APIRA</div><h3>'+dirs[i].h+'</h3><p>'+dirs[i].d+'</p>';
+}
+document.querySelectorAll('#dirsBtns button').forEach(function(b){b.addEventListener('click',function(){showDir(+b.dataset.d)})});
+showDir(0);
+var marks=[
+ {ch:"A",style:"font-family:Georgia,serif",h:"Pathway A",d:"A serif A with a winding path drawn through its crossbar. The path is the idea in the name, apni rah, finding your own path. It works alone on a swing tag or a social avatar."},
+ {ch:"AP",style:"font-family:system-ui,sans-serif;font-weight:300;letter-spacing:.08em",h:"Interlaced AP",d:"The A and the P share one stroke, two letters on one path. Modern and compact, and the strongest choice at very small sizes."},
+ {ch:"a",style:"font-family:'Snell Roundhand','Segoe Script','Brush Script MT',cursive;font-style:italic",h:"Lowercase a",d:"A soft, handwritten lowercase a, playful and personal. Best for labels and tags, where the brand should feel close and warm."}
+];
+var markBody=document.getElementById('markBody');
+function showMark(i){
+  document.querySelectorAll('#marksBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  markBody.innerHTML='<div class="big-mark" style="'+marks[i].style+'">'+marks[i].ch+'</div><h3>'+marks[i].h+'</h3><p>'+marks[i].d+'</p>';
+}
+document.querySelectorAll('#marksBtns button').forEach(function(b){b.addEventListener('click',function(){showMark(+b.dataset.m)})});
+showMark(0);
+var swatches=[
+ {h:"Deep maroon, #7A2E3A",d:"The main colour. It carries the South Asian textile story, rich and warm, and it holds the wordmark on light backgrounds."},
+ {h:"Marigold, #E8A33D",d:"The accent. A warm gold for the pathway line, for highlights, and for the moments that should feel celebratory."},
+ {h:"Plum ink, #2B1B2E",d:"The dark. It grounds the palette, for text, for the Shopify storefront, and for evening pieces."},
+ {h:"Soft rose, #F2D5D7",d:"The gentle one. A pale blush for backgrounds, packaging tissue, and the quieter side of the feed."},
+ {h:"Warm ivory, #FBF6EE",d:"The base. A soft cream that keeps everything feeling light and wearable, never stark white."}
+];
+var swBody=document.getElementById('swBody');
+function showSw(i){
+  document.querySelectorAll('#swBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  swBody.innerHTML='<h3>'+swatches[i].h+'</h3><p>'+swatches[i].d+'</p>';
+}
+document.querySelectorAll('#swBtns button').forEach(function(b){b.addEventListener('click',function(){showSw(+b.dataset.s)})});
+showSw(0);
+var types=[
+ {h:"Editorial serif plus clean sans",d:"The serif speaks for the label, the sans does the work. Headlines in the serif, prices, care labels and captions in the sans."},
+ {h:"Artful script plus clean sans",d:"The script speaks for the label, the sans does the work. The script appears once per piece, as the signature, and the sans carries everything else."}
+];
+var typeBody=document.getElementById('typeBody');
+function showType(i){
+  document.querySelectorAll('#typeBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  typeBody.innerHTML='<h3>'+types[i].h+'</h3><p>'+types[i].d+'</p>';
+}
+document.querySelectorAll('#typeBtns button').forEach(function(b){b.addEventListener('click',function(){showType(+b.dataset.t)})});
+showType(0);
+var mocks=[
+ {html:'<div class="insta-mock"><div class="wm">APIRA</div><p style="font-family:system-ui,sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase">Made to be worn, not saved</p></div><p>Instagram post, ivory ground, maroon wordmark, marigold pathway line.</p>'},
+ {html:'<div class="shop-mock"><div class="wm">APIRA</div><p>Shopify storefront, plum ink ground, ivory wordmark, marigold accent.</p></div><p>Shopify header, calm and readable, with the monogram as the favicon.</p>'},
+ {html:'<div class="tag-mock"><div class="wm">APIRA</div><p style="font-family:system-ui,sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase">Melbourne · apni rah</p></div><p>Swing tag, maroon wordmark on ivory card, with the pathway monogram on the back.</p>'}
+];
+var mockStage=document.getElementById('mockStage');
+function showMock(i){
+  document.querySelectorAll('#mockBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  mockStage.innerHTML=mocks[i].html;
+}
+document.querySelectorAll('#mockBtns button').forEach(function(b){b.addEventListener('click',function(){showMock(+b.dataset.k)})});
+showMock(0);
+document.querySelectorAll('.step').forEach(function(s){s.addEventListener('click',function(){
+  document.querySelectorAll('.step').forEach(function(x){x.classList.remove('open')});
+  s.classList.add('open');
+})});
+document.querySelectorAll('.acc-item button').forEach(function(b){b.addEventListener('click',function(){b.parentElement.classList.toggle('open')})});
+var boxes=document.querySelectorAll('#checklist input'), counter=document.getElementById('counter');
+function updateCounter(){var n=0;boxes.forEach(function(c){if(c.checked)n++});counter.textContent=n+' of 5 ready'}
+boxes.forEach(function(c){c.addEventListener('change',updateCounter)});
+var choices={concept:'Approved',direction:'Editorial Serif',call:'this week'};
+function renderReply(){
+  var c=choices.concept==='Approved' ? 'Approved! Please send the first direction.' : 'I would like a few changes first. Please let me know the next step.';
+  document.getElementById('replyBox').textContent='Hi Cornelius, '+c+' Direction: '+choices.direction+'. A short call '+choices.call+' works to walk through the plan. Mehak';
+}
+document.querySelectorAll('.choice-group button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var g=b.parentElement; g.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active'); choices[g.dataset.key]=b.dataset.v; renderReply();
+  });
+});
+renderReply();
+document.getElementById('copyBtn').addEventListener('click',function(){
+  var t=document.getElementById('replyBox').textContent;
+  if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){document.getElementById('copyBtn').textContent='Copied'});}
+});
+var navLinks=document.querySelectorAll('#mainNav a'), sections=['directions','mark','palette','lives','need'];
+window.addEventListener('scroll',function(){
+  var pos=window.scrollY+140, current=sections[0];
+  sections.forEach(function(id){var el=document.getElementById(id); if(el && el.offsetTop<=pos) current=id;});
+  navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+current)});
+},{passive:true});
+</script>
+</body>
+</html>
