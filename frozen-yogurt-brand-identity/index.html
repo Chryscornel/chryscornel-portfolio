@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your frozen yogurt brand, fresh, playful and made to be photographed, Cornelius Chiemika for Nazia B</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--berry:#2a0e1e;--berry2:#3d1428;--plum:#4a1a30;--rasp:#e83e6b;--rasp2:#ff6b9d;--cream:#fff6ec;--mint:#7fd1b9;--gold:#ffc94d;--ink:#fff6ec;--muted:#e8c9d4;--line:#5c2440}
+  html{scroll-behavior:smooth}
+  body{background:var(--berry);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+  a{color:var(--rasp2)}
+  header{position:sticky;top:0;z-index:50;background:#1f0a16;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+  .brand{font-weight:800;font-size:18px;color:var(--cream);text-decoration:none;letter-spacing:.05em;text-transform:uppercase}
+  .brand span{color:var(--rasp2)}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{font-size:13px;color:var(--cream);text-decoration:none;padding:7px 10px;border-radius:999px}
+  nav a.active{background:var(--rasp);color:#fff}
+  .approve-pill{font-size:13px;font-weight:700;background:var(--rasp);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{position:relative;color:#fff;padding:0;text-align:center;overflow:hidden;background:radial-gradient(ellipse 90% 70% at 50% 0%,#7a2347 0%,#3d1428 55%,#2a0e1e 100%)}
+  .hero .swirl{position:absolute;inset:0;opacity:.5;background:radial-gradient(circle at 22% 30%,rgba(255,107,157,.55) 0 90px,transparent 91px),radial-gradient(circle at 78% 22%,rgba(127,209,185,.45) 0 70px,transparent 71px),radial-gradient(circle at 68% 78%,rgba(255,201,77,.4) 0 80px,transparent 81px),radial-gradient(circle at 30% 82%,rgba(232,62,107,.35) 0 60px,transparent 61px)}
+  .hero .inner{position:relative;padding:64px 20px 44px}
+  .hero .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}
+  .hero h1{font-size:clamp(32px,7.5vw,56px);line-height:1.08;max-width:840px;margin:14px auto 12px;font-weight:800;letter-spacing:-.01em}
+  .hero h1 em{color:var(--rasp2);font-style:normal}
+  .hero p{max-width:640px;margin:0 auto;font-size:17px;color:#f6dfe8}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:26px auto 0;max-width:900px}
+  .fact{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:12px 16px;font-size:13px;color:#fff}
+  .fact b{display:block;font-size:20px;color:var(--gold)}
+  main{max-width:860px;margin:0 auto;padding:8px 20px 40px}
+  section{padding:38px 0 8px;border-bottom:1px solid var(--line)}
+  .num{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--rasp2);font-weight:700}
+  h2{font-size:clamp(24px,5vw,32px);line-height:1.25;margin:8px 0 10px;font-weight:800;letter-spacing:-.01em}
+  section>p{max-width:680px;color:#f0d5de}
+  .card{background:var(--berry2);border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:16px}
+  .card h3{font-size:19px;margin-bottom:6px;color:var(--cream)}
+  .card p{font-size:15px;color:#f0d5de}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+  .tab{border:1px solid var(--line);background:var(--berry2);color:var(--cream);border-radius:999px;padding:10px 18px;font-size:14px;font-weight:700;cursor:pointer}
+  .tab.active{background:var(--rasp);border-color:var(--rasp);color:#fff}
+  .panel{display:none;margin-top:14px}
+  .panel.active{display:block}
+  .swatches{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+  .swatch{width:64px;height:64px;border-radius:14px;border:2px solid rgba(255,255,255,.25);display:flex;align-items:flex-end;justify-content:center;padding-bottom:5px;font-size:10px;font-weight:700;color:rgba(255,255,255,.9);text-shadow:0 1px 2px rgba(0,0,0,.5)}
+  .swatch.dark{color:#2a0e1e;text-shadow:none}
+  .tag{display:inline-block;background:rgba(255,255,255,.1);border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:13px;margin:0 6px 6px 0;color:var(--cream)}
+  .cupstage{display:flex;gap:20px;align-items:flex-end;justify-content:center;flex-wrap:wrap;margin-top:18px}
+  .cup{text-align:center}
+  .cupbody{margin:0 auto;border-radius:6px 6px 22px 22px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;transition:height .3s}
+  .cupbody .swirlmark{font-size:34px}
+  .cupbody .label{position:absolute;bottom:8px;left:0;right:0;font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+  .cup p{font-size:13px;color:var(--muted);margin-top:8px}
+  .cupsize{display:flex;gap:8px;justify-content:center;margin-top:16px;flex-wrap:wrap}
+  .cupsize button{border:1px solid var(--line);background:var(--berry2);color:var(--cream);border-radius:999px;padding:10px 20px;font-size:14px;font-weight:700;cursor:pointer}
+  .cupsize button.active{background:var(--mint);border-color:var(--mint);color:#123b30}
+  .checklist{list-style:none;margin-top:14px}
+  .checklist li{background:var(--berry2);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px;font-size:15px;cursor:pointer;display:flex;gap:10px;align-items:flex-start}
+  .checklist li.done{opacity:.6;text-decoration:line-through}
+  .checklist .box{flex:0 0 22px;height:22px;border:2px solid var(--rasp2);border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font-size:14px;color:#fff;margin-top:2px}
+  .checklist li.done .box{background:var(--rasp);border-color:var(--rasp)}
+  .counter{font-weight:800;color:var(--gold)}
+  .acc{margin-top:14px}
+  .acc-item{border:1px solid var(--line);border-radius:12px;margin-bottom:8px;overflow:hidden;background:var(--berry2)}
+  .acc-head{width:100%;text-align:left;background:none;border:0;color:var(--cream);font-size:16px;font-weight:700;padding:14px 16px;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+  .acc-body{display:none;padding:0 16px 14px;color:#f0d5de;font-size:15px}
+  .acc-item.open .acc-body{display:block}
+  .note{border-left:4px solid var(--gold);background:rgba(255,201,77,.08);border-radius:0 12px 12px 0;padding:16px 18px;margin-top:16px;font-size:15px;color:#f6e3c2}
+  .note b{color:var(--gold)}
+  .reply{background:#1f0a16;border:1px solid var(--rasp);border-radius:16px;padding:20px;margin-top:16px}
+  .reply textarea{width:100%;min-height:120px;background:var(--berry2);color:var(--cream);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:15px;font-family:inherit;resize:vertical}
+  .reply .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+  .btn{border:0;border-radius:999px;padding:12px 22px;font-size:15px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+  .btn-pink{background:var(--rasp);color:#fff}
+  .btn-ghost{background:transparent;color:var(--cream);border:1px solid var(--line)}
+  footer{max-width:860px;margin:0 auto;padding:32px 20px 48px;text-align:center;color:var(--muted);font-size:14px}
+  footer a{color:var(--rasp2)}
+  .closing{font-size:clamp(22px,4.5vw,30px);font-weight:800;line-height:1.3;color:var(--cream);text-align:center;padding:36px 0 8px}
+  .closing em{color:var(--rasp2);font-style:normal}
+  @media (max-width:640px){nav{display:none}.hero .inner{padding:48px 16px 36px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top">Nazia B <span>· Frozen Yogurt</span></a>
+  <nav>
+    <a href="#directions">Directions</a>
+    <a href="#cups">Cups</a>
+    <a href="#launch">Launch list</a>
+    <a href="#timeline">Timeline</a>
+  </nav>
+  <a class="approve-pill" href="#reply">Approve</a>
+</header>
+
+<div class="hero" id="top">
+  <div class="swirl"></div>
+  <div class="inner">
+    <div class="kicker">Brand identity plan · Prepared for Nazia B</div>
+    <h1>A brand people crave <em>before they taste a spoonful.</em></h1>
+    <p>Your frozen yogurt shop launches as one system, not pieces that do not match. Identity first, then cups and bags, then menu and social, then the full guidelines, so every touchpoint tastes like the same shop.</p>
+    <div class="facts">
+      <div class="fact"><b>$1,500</b>Full identity package, inside your $1,000 to $2,500 range</div>
+      <div class="fact"><b>5 days</b>First logo concepts in your hands</div>
+      <div class="fact"><b>14 days</b>Final delivery, with revisions</div>
+      <div class="fact"><b>Free</b>First logo direction, judge the fit on real work</div>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section id="directions">
+    <div class="num">01 · Brand foundation</div>
+    <h2>Three directions, one shop. Pick the feeling.</h2>
+    <p>Your shop has no name or brand yet, so these are proposed directions built from your brief, not your existing branding. Tap each one to see its palette, type and mood. The direction you pick becomes the system everything else is built from.</p>
+    <div class="tabs">
+      <button class="tab active" onclick="showDir(event,'d1')">Berry Pop</button>
+      <button class="tab" onclick="showDir(event,'d2')">Cream Parlour</button>
+      <button class="tab" onclick="showDir(event,'d3')">Mint Fresh</button>
+    </div>
+    <div class="panel active" id="d1">
+      <div class="card">
+        <h3>Berry Pop, bold, playful, made for the camera</h3>
+        <p>Hot raspberry leads, cream softens it, gold adds the premium touch. This is the direction for a shop that lives on Instagram, bright cups, bright posts, a logo that pops at the top of a feed.</p>
+        <div class="swatches">
+          <div class="swatch" style="background:#e83e6b">#E83E6B</div>
+          <div class="swatch dark" style="background:#fff6ec">#FFF6EC</div>
+          <div class="swatch" style="background:#ffc94d;color:#2a0e1e;text-shadow:none">#FFC94D</div>
+          <div class="swatch" style="background:#2a0e1e">#2A0E1E</div>
+        </div>
+        <span class="tag">Rounded bold type</span><span class="tag">Swirl icon</span><span class="tag">Playful, premium</span><span class="tag">Best for social first launches</span>
+      </div>
+    </div>
+    <div class="panel" id="d2">
+      <div class="card">
+        <h3>Cream Parlour, soft, nostalgic, warm</h3>
+        <p>Cream and blush lead, berry is the accent, deep plum grounds it. This is the direction for a shop that feels like a neighbourhood favourite from day one, calm, warm, and easy to trust.</p>
+        <div class="swatches">
+          <div class="swatch dark" style="background:#fff6ec">#FFF6EC</div>
+          <div class="swatch" style="background:#f4a7b9">#F4A7B9</div>
+          <div class="swatch" style="background:#8a4b6b">#8A4B6B</div>
+          <div class="swatch" style="background:#2a0e1e">#2A0E1E</div>
+        </div>
+        <span class="tag">Elegant serif type</span><span class="tag">Spoon and swirl mark</span><span class="tag">Warm, timeless</span><span class="tag">Best for in store warmth</span>
+      </div>
+    </div>
+    <div class="panel" id="d3">
+      <div class="card">
+        <h3>Mint Fresh, clean, modern, light</h3>
+        <p>Mint and white lead, raspberry is the spark, charcoal keeps it sharp. This is the direction for a shop that wants to look fresh and healthy, with packaging that reads clean on a shelf and a feed that breathes.</p>
+        <div class="swatches">
+          <div class="swatch" style="background:#7fd1b9;color:#123b30;text-shadow:none">#7FD1B9</div>
+          <div class="swatch dark" style="background:#ffffff">#FFFFFF</div>
+          <div class="swatch" style="background:#e83e6b">#E83E6B</div>
+          <div class="swatch" style="background:#22333a">#22333A</div>
+        </div>
+        <span class="tag">Clean geometric type</span><span class="tag">Leaf and swirl mark</span><span class="tag">Fresh, modern</span><span class="tag">Best for a healthy angle</span>
+      </div>
+    </div>
+    <div class="card">
+      <h3>What you get in phase 1</h3>
+      <p>Primary logo, secondary logo and an icon that still reads at cup size. Colour palette, typography system and a brand guidelines document that keeps every later piece on brand, even when someone else prints it.</p>
+    </div>
+  </section>
+
+  <section id="cups">
+    <div class="num">02 · Packaging design</div>
+    <h2>One logo, three cups, zero confusion.</h2>
+    <p>The icon is designed to work at the smallest size first, so it stays clear on a small cup and still looks generous on a large one. Tap a size to see how the system adapts.</p>
+    <div class="cupsize">
+      <button onclick="setCup(event,'S')">Small</button>
+      <button class="active" onclick="setCup(event,'M')">Medium</button>
+      <button onclick="setCup(event,'L')">Large</button>
+    </div>
+    <div class="cupstage">
+      <div class="cup">
+        <div class="cupbody" id="cupbody" style="width:130px;height:150px;background:linear-gradient(180deg,#fff6ec,#ffd9e4)">
+          <span class="swirlmark">🍦</span>
+          <span class="label" id="cuplabel" style="color:#e83e6b">Medium · 12 oz</span>
+        </div>
+        <p id="cupnote">Icon plus wordmark. Lid and sleeve carry the same swirl.</p>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Packaging scope</h3>
+      <p>Cup designs for small, medium and large, lid and sleeve designs, and takeaway bags, all from the same system. Print files are checked with your printer before final delivery, so colours land the way they looked on screen.</p>
+    </div>
+  </section>
+
+  <section id="launch">
+    <div class="num">03 · Marketing materials</div>
+    <h2>The launch list, tap to tick it off.</h2>
+    <p>Everything in your brief, in the order it ships. <span class="counter" id="counter">0 of 13 done</span></p>
+    <ul class="checklist" id="checklist">
+      <li onclick="toggleCheck(this)"><span class="box"></span>Primary logo, secondary logo and icon</li>
+      <li onclick="toggleCheck(this)"><span class="box"></span>Colour palette and typography system</li>
+      <li onclick="toggleCheck(this)"><span class="box"></span>Brand guidelines document</li>
+      <li onclick="toggleCheck(this)"><span class="box"></span>Small, medium and large cup designs</li>
+      <li onclick="toggleCheck(this)"><span class="box"></span>Lid and sleeve designs</li>
+      <li onclick="toggleCheck(this)"><span class="box"></span>Takeaway bag design</li>
+      <li onclick="toggleCheck(this)"><span class="box"></span>Social media templates, Instagram, Facebook, TikTok</li>
+      <li onclick="toggleCheck(this)"><span class="box"></span>Menu design</li>
+      <li onclick="toggleCheck(this)"><span class="box"></span>In store signage and posters</li>
+      <li onclick="toggleCheck(this)"><span class="box"></span>Loyalty card design</li>
+      <li onclick="toggleCheck(this)"><span class="box"></span>All source files, Illustrator, Photoshop, InDesign</li>
+      <li onclick="toggleCheck(this)"><span class="box"></span>Final files checked with your printer</li>
+      <li onclick="toggleCheck(this)"><span class="box"></span>Launch support, one round of revisions included</li>
+    </ul>
+  </section>
+
+  <section id="timeline">
+    <div class="num">04 · Launch and support</div>
+    <h2>Fourteen days, four phases, no surprises.</h2>
+    <p>Tap each phase to see what happens and what you approve before we move on.</p>
+    <div class="acc">
+      <div class="acc-item open">
+        <button class="acc-head" onclick="toggleAcc(this)">Days 1 to 2 · Discovery <span>＋</span></button>
+        <div class="acc-body">A short call and a few questions, your shop name, your flavours, your customers, and the feel you want when someone walks in. I confirm the direction before any design starts.</div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head" onclick="toggleAcc(this)">Days 3 to 5 · First concepts <span>＋</span></button>
+        <div class="acc-body">Three logo directions with palettes and type, plus a first look at the cup system. You pick one direction, or mix the best parts of two. The first logo direction is free, so you judge the fit on real work.</div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head" onclick="toggleAcc(this)">Days 6 to 9 · Refinement <span>＋</span></button>
+        <div class="acc-body">The chosen direction is refined, the icon is tested at cup size, and the full logo suite, palette and type system are locked into the guidelines.</div>
+      </div>
+      <div class="acc-item">
+        <button class="acc-head" onclick="toggleAcc(this)">Days 10 to 14 · Packaging, marketing and delivery <span>＋</span></button>
+        <div class="acc-body">Cups, lids, sleeves and bags, social templates, menu, signage and loyalty card, then the full guidelines document and all source files, with one round of revisions included.</div>
+      </div>
+    </div>
+    <div class="note"><b>Where I stand, honestly.</b> I have built brand identity systems for Koordi and Linea Nova and the FUTO talent show identity, and I design packaging as part of the identity system. I have not shipped a frozen yogurt brand before, and food and beverage branding is a space I am building in, not one I can show a past client for yet. That is why the first logo direction is free, you see real work for your shop before you commit to the full fee.</div>
+  </section>
+
+  <section id="reply">
+    <div class="num">05 · Your reply</div>
+    <h2>One tap, and we start.</h2>
+    <p>Copy this reply, or open WhatsApp and send it as it is. It approves the plan and books the discovery call.</p>
+    <div class="reply">
+      <textarea id="replytext" readonly>Hi Cornelius, I like the plan. Let us start with the Berry Pop direction and book the discovery call this week. My shop name is ___ and my flavours are ___. Please send the first logo concepts within 5 days.</textarea>
+      <div class="row">
+        <button class="btn btn-pink" onclick="copyReply()">Copy my reply</button>
+        <a class="btn btn-ghost" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20plan.%20Let%20us%20start%20with%20the%20Berry%20Pop%20direction%20and%20book%20the%20discovery%20call%20this%20week." target="_blank" rel="noopener">Open WhatsApp</a>
+      </div>
+      <p style="font-size:13px;color:var(--muted);margin-top:10px" id="copymsg"></p>
+    </div>
+  </section>
+
+  <div class="closing">Fresh, playful, and impossible to scroll past.<br><em>That is the brand your shop deserves.</em></div>
+</main>
+
+<footer>
+  Prepared by Cornelius Chiemika, CCD Concept<br>
+  <a href="https://chryscorneldesign.site" target="_blank" rel="noopener">chryscorneldesign.site</a> · <a href="https://www.behance.net/cornelichiemik" target="_blank" rel="noopener">Behance</a><br>
+  Palette, name direction and imagery on this page are proposals for a new brand, not the shop's existing branding.
+</footer>
+
+<script>
+function showDir(e,id){
+  document.querySelectorAll('.tab').forEach(function(t){t.classList.remove('active')});
+  e.target.classList.add('active');
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('active')});
+  document.getElementById(id).classList.add('active');
+}
+function setCup(e,size){
+  document.querySelectorAll('.cupsize button').forEach(function(b){b.classList.remove('active')});
+  e.target.classList.add('active');
+  var body=document.getElementById('cupbody'), label=document.getElementById('cuplabel'), note=document.getElementById('cupnote');
+  if(size==='S'){body.style.width='100px';body.style.height='115px';label.textContent='Small · 8 oz';note.textContent='Icon only, clean and clear at the smallest size.';}
+  if(size==='M'){body.style.width='130px';body.style.height='150px';label.textContent='Medium · 12 oz';note.textContent='Icon plus wordmark. Lid and sleeve carry the same swirl.';}
+  if(size==='L'){body.style.width='160px';body.style.height='185px';label.textContent='Large · 16 oz';note.textContent='Full lockup, icon, wordmark and tagline, with room to breathe.';}
+}
+function toggleCheck(el){
+  el.classList.toggle('done');
+  var box=el.querySelector('.box');
+  box.textContent=el.classList.contains('done')?'✓':'';
+  var total=document.querySelectorAll('#checklist li').length;
+  var done=document.querySelectorAll('#checklist li.done').length;
+  document.getElementById('counter').textContent=done+' of '+total+' done';
+}
+function toggleAcc(btn){
+  btn.parentElement.classList.toggle('open');
+}
+function copyReply(){
+  var t=document.getElementById('replytext');
+  t.select();
+  if(navigator.clipboard){navigator.clipboard.writeText(t.value).then(function(){document.getElementById('copymsg').textContent='Copied. Paste it into WhatsApp or Behance.';});}
+  else{document.execCommand('copy');document.getElementById('copymsg').textContent='Copied. Paste it into WhatsApp or Behance.';}
+}
+</script>
+</body>
+</html>
