@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Packaging as considered as the beans. Cornelius Chiemika for Current Commodity Systems</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#171310;--brown:#4a2c17;--brown2:#7a4a21;--gold:#d9a441;--cream:#f7efe3;--muted:#c9b8a3;--card:#2a2019;--card2:#3a2c1e;--line:#4a3a28}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--cream);font-family:system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.65}
+a{color:var(--gold)}
+header{position:sticky;top:0;z-index:50;background:#171310f2;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+.brand{font-weight:800;font-size:17px;color:var(--cream);text-decoration:none;letter-spacing:.06em;text-transform:uppercase}
+.brand span{color:var(--gold)}
+nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+nav a{font-size:13px;color:var(--cream);text-decoration:none;padding:7px 10px;border-radius:999px}
+nav a.active{background:var(--gold);color:#171310}
+.approve-pill{font-size:13px;font-weight:700;background:var(--gold);color:#171310;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+.hero{background:linear-gradient(180deg,#171310,#4a2c17 70%,#171310);padding:52px 20px 0;text-align:center}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.hero h1{font-size:44px;line-height:1.08;margin:16px auto 14px;max-width:780px;font-weight:800}
+.hero h1 em{color:var(--gold);font-style:normal}
+.hero .lede{font-size:18px;color:#f0e6d2;max-width:680px;margin:0 auto}
+.facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+.facts span{font-size:13px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:8px 14px}
+.amber-btn{display:inline-block;font-weight:700;background:var(--gold);color:#171310;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+.hero-img{max-width:980px;margin:0 auto}
+.hero-img .wordmark-hero{background:linear-gradient(135deg,#4a2c17,#3a2c1e 55%,#d9a441);border:1px solid var(--line);border-bottom:0;border-radius:16px 16px 0 0;padding:52px 20px 44px}
+.hero-img .wordmark-hero .wm{font-size:52px;line-height:1.05;font-weight:800}
+.hero-img .wordmark-hero .wm span{color:var(--gold)}
+.hero-img .wordmark-hero p{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#f0e6d2;margin-top:16px}
+.hero-img figcaption{font-size:12px;color:var(--muted);padding:10px 0 22px}
+.wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+.letter{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+.letter p{font-size:17px}
+.note{background:#2a1c08;border:1px solid #5a431a;border-left:4px solid var(--gold);border-radius:12px;padding:16px 18px;font-size:15px;color:#f0e6d2;margin-top:16px}
+section{margin-top:52px}
+.num{font-size:52px;line-height:1;color:var(--gold);font-weight:800}
+.sec-label{font-size:12px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase;font-weight:700}
+h2{font-size:28px;line-height:1.25;margin:6px 0 10px;font-weight:800}
+.sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+button{font-family:system-ui,sans-serif;cursor:pointer}
+.brief-tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.brief-tabs button{background:var(--card2);color:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px 12px;font-size:15px;text-align:left}
+.brief-tabs button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.brief-tabs button.active{background:var(--gold);border-color:var(--gold);color:#171310}
+.brief-tabs button.active b{color:#171310}
+.brief-body{background:#171310;border:1px solid var(--line);border-radius:12px;padding:22px 20px}
+.brief-body h3{font-size:19px;margin-bottom:6px}
+.brief-body p{font-size:15px;color:var(--muted)}
+.dirs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
+.dirs button{background:var(--card2);color:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px 10px;font-size:15px;text-align:left}
+.dirs button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.dirs button.active{background:var(--gold);border-color:var(--gold);color:#171310}
+.dirs button.active b{color:#171310}
+.dir-body{border:1px solid var(--line);border-radius:12px;padding:28px 20px;text-align:center}
+.dir-body .wm{font-size:36px;line-height:1.1;font-weight:800}
+.dir-body .wm.serif{font-family:Georgia,serif;font-weight:700}
+.dir-body .wm.mono{font-family:'Courier New',ui-monospace,monospace;letter-spacing:.04em}
+.dir-body h3{font-size:19px;margin-top:14px}
+.dir-body p{font-size:15px;color:var(--muted)}
+.dir-body .swatches{display:flex;gap:8px;justify-content:center;margin:16px 0 4px}
+.dir-body .swatches i{display:block;width:44px;height:14px;border-radius:99px}
+.acc{border-top:1px solid var(--line)}
+.acc-item{border-bottom:1px solid var(--line)}
+.acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;font-family:system-ui,sans-serif;color:var(--cream);display:flex;justify-content:space-between;gap:12px}
+.acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+.acc-item.open .ans{display:block}
+.check{list-style:none}
+.check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.check li:last-child{border-bottom:0}
+.check input{margin-top:4px;accent-color:var(--gold);width:18px;height:18px}
+.counter{font-size:13px;font-weight:700;color:var(--gold)}
+.stand{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:20px}
+.stand li{font-size:15px;margin:8px 0 8px 18px}
+.role{background:linear-gradient(135deg,#4a2c17,#171310);border:1px solid var(--gold);border-radius:14px;padding:22px;color:var(--cream)}
+.role .big{font-size:26px;font-weight:800}
+.role p{font-size:15px}
+.role ul{list-style:none;margin-top:10px}
+.role li{font-size:15px;padding:5px 0}
+.approval{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:52px}
+.approval h2{color:#fff}
+.approval p{font-size:15px;color:#f0e6d2}
+.choice-group{margin:16px 0}
+.choice-group p{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px;font-weight:700}
+.choice-group button{background:rgba(255,255,255,.08);color:var(--cream);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+.choice-group button.active{background:var(--gold);color:#171310;border-color:var(--gold)}
+.reply-box{background:#fff;color:#171310;border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+.approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+.approval .actions button,.approval .actions a{font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+.copy-btn{background:var(--gold);color:#171310;border:0}
+.wa-btn{background:transparent;color:var(--cream);border:1px solid var(--cream)}
+.closing{margin-top:52px;text-align:center}
+.closing h2{font-size:30px}
+.closing p{color:var(--muted)}
+footer{margin-top:40px;text-align:center;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+footer .foot-logo{font-size:20px;font-weight:800;color:var(--cream);letter-spacing:.06em;text-transform:uppercase}
+footer .foot-logo span{color:var(--gold)}
+@media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}.dirs,.brief-tabs{grid-template-columns:1fr}.hero-img .wordmark-hero .wm{font-size:32px}.dir-body .wm{font-size:28px}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">Current <span>Commodity</span></a>
+<nav id="mainNav"><a href="#brief">The brief</a><a href="#directions">Three directions</a><a href="#system">The system</a><a href="#delivery">What you get</a><a href="#stand">Where I stand</a></nav>
+<a class="approve-pill" href="#approve">Approve</a>
+</header>
+<div class="hero" id="top">
+<p class="eyebrow">A packaging plan for a premium single origin coffee relaunch, Current Commodity Systems</p>
+<h1>Packaging as considered <em>as the beans.</em></h1>
+<p class="lede">A complete system for up to 20 SKUs in 4 formats, with bespoke vector illustrations as the visual voice of the brand, drawn by hand, no AI generated illustration.</p>
+<div class="facts"><span>US$5,000 to $10,000, fee $7,500 flat</span><span>First concept free</span><span>Paid test SKU first</span></div>
+<a class="amber-btn" href="#directions">See the three directions</a>
+<div class="hero-img"><div class="wordmark-hero"><div class="wm">CURRENT<br><span>COMMODITY</span></div><p>Single origin coffee, 20 SKUs, 4 formats</p></div><figcaption>Proposed wordmark, in a proposed palette. No brand name, logo or brand colours were given in the posting, so this is a starting point, not your confirmed branding.</figcaption></div>
+</div>
+<div class="wrap">
+<div class="letter"><p><strong>Dear Current Commodity Systems,</strong></p><p>You are relaunching a premium single origin coffee brand, with a complete packaging system across up to 20 SKUs in 4 formats, bespoke vector illustrations as the brand visual voice, print ready files and printer coordination, launching for Amazon, Erewhon, Whole Foods and Sprouts. This page is my plan to build that system, starting with a paid test SKU, so you can judge the illustration and print quality before the full contract.</p><p class="sign">Cornelius</p></div>
+<div class="note">An honest note on branding: no brand name, logo or brand colours were given in the posting. So the deep roast brown, warm ochre and cream palette on this page is a proposed direction, inspired by single origin coffee, not your confirmed branding. It is a starting point for you to approve or change.</div>
+
+<section id="brief"><div class="num">01</div><p class="sec-label">The brief, as understood</p><h2>One system, 20 SKUs, 4 formats</h2><p class="sub">Tap a card. The facts that shape the design.</p>
+<div class="brief-tabs"><button class="active" data-t="0"><b>The relaunch</b>Premium single origin coffee</button><button data-t="1"><b>The route</b>Paid test SKU, then full contract</button></div>
+<div class="brief-body" id="briefBody"><h3>Premium single origin coffee</h3><p>A complete packaging system for up to 20 SKUs in 4 formats, with bespoke vector illustrations as the visual voice, for Amazon, Erewhon, Whole Foods and Sprouts.</p></div>
+</section>
+
+<section id="directions"><div class="num">02</div><p class="sec-label">Three directions</p><h2>One voice, three ways to draw it</h2><p class="sub">Tap a direction. Each one is drawn to read clearly on a shelf, at a glance.</p>
+<div class="dirs"><button class="active" data-d="0"><b>Direction 1</b>Origin landscape</button><button data-d="1"><b>Direction 2</b>Botanical line</button><button data-d="2"><b>Direction 3</b>Bold roast mark</button></div>
+<div class="dir-body" id="dirBody"><div class="wm">ORIGIN, DRAWN BY HAND</div><h3>Origin landscape</h3><p>Hand drawn vector landscapes from the origin of each coffee, so every SKU tells where it comes from, and the shelf reads as a journey.</p><div class="swatches"><i style="background:#4a2c17"></i><i style="background:#f7efe3"></i><i style="background:#d9a441"></i><i style="background:#171310"></i></div></div>
+</section>
+
+<section id="system"><div class="num">03</div><p class="sec-label">The system</p><h2>Built for the shelf, the printer and the shopper</h2><p class="sub">Tap a question to open it.</p>
+<div class="acc">
+<div class="acc-item"><button>How does the test SKU work? <span>+</span></button><div class="ans">We start with one paid SKU. I draw the illustration direction, set the layout, and deliver print ready files for that SKU. You judge the illustration and the print quality before the full contract starts.</div></div>
+<div class="acc-item"><button>How do 20 SKUs stay one brand? <span>+</span></button><div class="ans">One layout grid, one type system and one illustration voice, with colour and illustration changing by origin and format. A shopper recognises the brand first, then reads which coffee it is.</div></div>
+<div class="acc-item"><button>What about the printer? <span>+</span></button><div class="ans">Files are delivered print ready, and I stay with your printer through proofing, so the colour on the pack matches the colour we agreed, across all 4 formats.</div></div>
+</div>
+<p style="margin-top:16px;color:var(--muted)">My named proof is branding case studies for Koordi, Linea Nova, Amazing Grace Cleaning and PLORA, all complete identity systems. None of these are packaging jobs, and I do not present them as if they were. That is why the paid test SKU comes first, so you can judge the work on one pack before the full contract.</p>
+</section>
+
+<section id="delivery"><div class="num">04</div><p class="sec-label">What you get, and when</p><h2>The full system, in phases</h2><p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+<ul class="check">
+<li><input type="checkbox" class="chk"> Paid test SKU, one pack, print ready, with printer proofing</li>
+<li><input type="checkbox" class="chk"> Three illustration directions, one chosen and refined</li>
+<li><input type="checkbox" class="chk"> Complete packaging system, up to 20 SKUs in 4 formats</li>
+<li><input type="checkbox" class="chk"> Print ready files, with printer coordination throughout</li>
+<li><input type="checkbox" class="chk"> One review round per phase, with phased delivery</li>
+</ul>
+<p style="margin-top:16px">Phase 1, the paid test SKU, illustration direction, layout and print ready files for one pack. Phase 2, the system, grid, type and illustration voice, rolled out across the formats. Phase 3, the remaining SKUs, in batches, with proofing at each step.</p>
+<p style="margin-top:12px">That is why the first concept is free. If it is wrong, you find out before you pay for the rest, and we either move to another direction from this page or we stop there.</p>
+</section>
+
+<section id="stand"><div class="num">05</div><p class="sec-label">Where I stand</p><h2>Honest, before we start</h2>
+<div class="stand"><ul>
+<li>I have no packaging sample shipped yet, and no illustration led packaging portfolio. This is brand identity and vector illustration work applied to packaging, and the paid test SKU is how you judge it honestly, on one pack, before the full contract.</li>
+<li>No brand name, logo or brand colours were given in the posting, so the deep roast brown, warm ochre and cream palette on this page is a proposed direction, not your confirmed branding.</li>
+<li>All illustration is drawn by hand in Adobe Illustrator. No AI generated illustration is used, as your brief requires.</li>
+<li>My named proof is the Koordi, Linea Nova, Amazing Grace Cleaning and PLORA identity systems. None of these are packaging jobs, and I do not present them as if they were.</li>
+<li>That is why the first concept is free, so you can judge the illustration on your own coffee before paying for the rest.</li>
+</ul></div>
+<div class="role" style="margin-top:20px"><div class="big">US$7,500 flat, full packaging system</div><p>First concept free, judge it before paying for the rest</p><ul><li>Paid test SKU first, then full contract</li><li>Phased delivery, with one review round per phase</li></ul></div>
+</section>
+
+<div class="approval" id="approve"><h2>Ready when you are</h2><p>Approve the plan, and I will send the first concept</p><p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+<div class="choice-group"><p>The direction</p><button data-c="direction" class="active">Origin landscape</button><button data-c="direction">Botanical line</button><button data-c="direction">Bold roast mark</button></div>
+<div class="choice-group"><p>A short call</p><button data-c="call" class="active">Yes, this week</button><button data-c="call">Send the concept first</button></div>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like the origin landscape direction. Please send the first concept free, and let us meet online this week to start with the test SKU. Current Commodity Systems</div>
+<div class="actions"><button class="copy-btn" id="copyBtn">Copy my reply</button><a class="wa-btn" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20origin%20landscape%20direction.%20Please%20send%20the%20first%20concept%20free%2C%20and%20let%20us%20meet%20online%20this%20week%20to%20start%20with%20the%20test%20SKU.%20Current%20Commodity%20Systems" target="_blank" rel="noopener">Open WhatsApp</a></div>
+</div>
+
+<div class="closing"><h2>Packaging as considered as the beans.</h2><p>Reply on Behance and I will send the first concept, free, so you can see it on your own coffee.</p></div>
+<footer><div class="foot-logo">Current <span>Commodity</span></div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p></footer>
+</div>
+<script>
+const briefs=[{h:"Premium single origin coffee",p:"A complete packaging system for up to 20 SKUs in 4 formats, with bespoke vector illustrations as the visual voice, for Amazon, Erewhon, Whole Foods and Sprouts."},{h:"Paid test SKU, then full contract",p:"We start with one paid SKU, so you can judge the illustration and print quality before the full contract. The test SKU is the proof, not a promise."}];
+document.querySelectorAll('.brief-tabs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.brief-tabs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');const t=briefs[+b.dataset.t];document.getElementById('briefBody').innerHTML='<h3>'+t.h+'</h3><p>'+t.p+'</p>';}));
+const dirs=[{w:'ORIGIN, DRAWN BY HAND',c:'',h:"Origin landscape",p:"Hand drawn vector landscapes from the origin of each coffee, so every SKU tells where it comes from, and the shelf reads as a journey."},{w:'Grown, Roasted, Drawn',c:'serif',h:"Botanical line",p:"Fine botanical line drawings, coffee plant, leaf and bean, that stay elegant at small sizes and rich at large ones."},{w:'CURRENT COMMODITY',c:'mono',h:"Bold roast mark",p:"A bold roast mark, strong type and a simple bean shape, that reads from across the aisle and holds the shelf together."}];
+document.querySelectorAll('.dirs button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.dirs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');const d=dirs[+b.dataset.d];document.getElementById('dirBody').innerHTML='<div class="wm '+d.c+'">'+d.w+'</div><h3>'+d.h+'</h3><p>'+d.p+'</p><div class="swatches"><i style="background:#4a2c17"></i><i style="background:#f7efe3"></i><i style="background:#d9a441"></i><i style="background:#171310"></i></div>';}));
+document.querySelectorAll('.acc-item button').forEach(b=>b.addEventListener('click',()=>{b.parentElement.classList.toggle('open');}));
+const chks=document.querySelectorAll('.chk');chks.forEach(c=>c.addEventListener('change',()=>{const n=[...chks].filter(x=>x.checked).length;document.getElementById('counter').textContent=n+' of 5 ready';}));
+document.querySelectorAll('.choice-group button').forEach(b=>b.addEventListener('click',()=>{const g=b.dataset.c;document.querySelectorAll('[data-c="'+g+'"]').forEach(x=>x.classList.remove('active'));b.classList.add('active');}));
+document.getElementById('copyBtn').addEventListener('click',()=>{navigator.clipboard.writeText(document.getElementById('replyBox').textContent);document.getElementById('copyBtn').textContent='Copied';});
+const links=document.querySelectorAll('#mainNav a');window.addEventListener('scroll',()=>{let cur='';document.querySelectorAll('section').forEach(s=>{if(window.scrollY>=s.offsetTop-120)cur=s.id;});links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+cur));});
+</script>
+</body>
+</html>
