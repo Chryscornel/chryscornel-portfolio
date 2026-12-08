@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>An ad that stops the scroll. Cornelius Chiemika for Crayon Paws</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0e0e0e;--panel:#171717;--card:#1c1c1c;--ink:#f5f5f0;--muted:#a8a8a0;--volt:#d7ff3e;--orange:#ff5c1f;--line:#2b2b2b;--white:#fff}
+body{font-family:Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--volt)}
+header{position:sticky;top:0;z-index:20;background:rgba(14,14,14,.96);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+.brand{font-size:19px;font-weight:900;letter-spacing:1px;color:var(--ink);text-decoration:none;text-transform:uppercase}
+.brand span{color:var(--volt)}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-size:13px;color:var(--muted);text-decoration:none}
+.approve{background:var(--volt);color:#0e0e0e!important;padding:8px 14px;border-radius:999px;font-weight:900}
+.hero{background:linear-gradient(135deg,#0e0e0e 40%,#1d2b00 75%,#3a4d00);padding:64px 20px 52px;text-align:center}
+.eyebrow{letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--volt);font-weight:700}
+h1{font-size:clamp(40px,8vw,72px);line-height:1.02;margin:16px auto 14px;max-width:860px;font-weight:900;text-transform:uppercase}
+h1 em{font-style:normal;color:var(--volt)}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:#d8d8ce}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.facts span{background:#1c1c1c;border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700;color:var(--ink)}
+.facts span b{color:var(--volt)}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--volt);color:#0e0e0e;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:900}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:16px;text-align:left}
+.letter p{margin-bottom:10px}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{color:var(--volt);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.12;font-weight:900;text-transform:uppercase;margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--volt);background:transparent;color:var(--volt);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--volt);color:#0e0e0e}
+.ad-stage{background:#000;border:1px solid var(--line);border-radius:16px;padding:26px;text-align:center;min-height:300px;display:flex;align-items:center;justify-content:center}
+.ad-stage svg{max-width:340px;width:100%;height:auto}
+.note{font-size:13px;color:var(--muted);margin-top:12px}
+.swatches{display:flex;gap:10px;flex-wrap:wrap}
+.swatch{flex:1;min-width:120px;border-radius:14px;padding:16px;color:#0e0e0e;cursor:pointer}
+.swatch small{display:block;opacity:.85}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;font-size:17px}
+details p{color:var(--muted);margin-top:8px}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px}
+.check input{width:20px;height:20px;accent-color:var(--volt)}
+.counter{font-weight:800;color:var(--volt);margin:10px 0}
+.reply{background:#1d2b00;border:1px solid #3a4d00;color:var(--ink);border-radius:20px;padding:28px}
+.reply h2{color:var(--ink)}
+.reply-box{background:rgba(255,255,255,.08);border:1px solid rgba(215,255,62,.4);border-radius:14px;padding:18px;margin:16px 0;font-size:18px}
+.reply button{background:var(--volt);border-color:var(--volt);color:#0e0e0e}
+.reply a.wa{display:inline-block;background:#fff;color:#0e0e0e;text-decoration:none;padding:11px 16px;border-radius:999px;font-weight:700;margin-left:8px}
+footer{background:#000;color:#a8a8a0;padding:36px 20px;text-align:center}
+footer a{color:var(--volt)}
+.fee{background:var(--card);border:2px solid var(--volt);border-radius:18px;padding:22px;text-align:center}
+.fee strong{font-size:34px;color:var(--volt)}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">Crayon <span>Paws</span></a>
+<nav><a href="#directions">Directions</a><a href="#colour">Colour</a><a href="#sizes">Sizes</a><a href="#process">Process</a><a href="#reply">Reply</a><a class="approve" href="#reply">Approve</a></nav>
+</header>
+
+<div class="hero" id="top">
+<div class="eyebrow">A social media ad plan for a streetwear brand</div>
+<h1>An ad that <em>stops the scroll.</em></h1>
+<p class="lead">One bold idea, built for the feed and the story, so your streetwear is seen, remembered and wanted.</p>
+<div class="facts"><span>Under US$100, fee <b>$90</b></span><span>First direction <b>free</b></span><span>Delivery in <b>3 days</b></span></div>
+<a class="scrollbtn" href="#directions">See the three directions</a>
+<div class="letter"><p><strong>Dear Crayon Paws,</strong></p><p>I read your brief for a social media advertisement for a streetwear brand. No brand name, website, photos or assets were given in the public posting, and your Behance profile is new, so this page is built around your brief. The palette and the three ad directions below are proposed, not your final brand yet, so you can feel the style before you commit to it.</p><p>Cornelius</p></div>
+</div>
+
+<section id="directions">
+<div class="num">01 THREE AD DIRECTIONS</div>
+<h2>Choose how the ad should hit.</h2>
+<p class="sub">These three concepts are sample ads made for this plan, not client work and not your final ad yet. Tap a direction to see it.</p>
+<div class="picker">
+<button class="active" onclick="showAd(0,this)">Direction 1, Bold Block</button>
+<button onclick="showAd(1,this)">Direction 2, Drop Day</button>
+<button onclick="showAd(2,this)">Direction 3, Street Type</button>
+</div>
+<div class="card"><div class="ad-stage" id="adStage"></div>
+<p id="adText"></p>
+<p class="note">Sample concept made for this plan. Your final ad will use your products, your prices and your drop date.</p></div>
+</section>
+
+<section id="colour">
+<div class="num">02 COLOUR AND TYPE</div>
+<h2>Loud, clear and made to be seen.</h2>
+<p class="sub">Tap a colour to see where it leads. Volt for energy, blaze for heat, black for the street, off white for breathing room.</p>
+<div class="swatches">
+<div class="swatch" style="background:#d7ff3e" onclick="pickColour('Volt, loud and electric. Use it for headlines, stickers and the one element that must be seen first.')"><strong>Volt</strong><small>#D7FF3E</small></div>
+<div class="swatch" style="background:#ff5c1f" onclick="pickColour('Blaze orange, hot and urgent. Use it for drop dates, prices and calls to action.')"><strong>Blaze</strong><small>#FF5C1F</small></div>
+<div class="swatch" style="background:#0e0e0e;color:#f5f5f0;border:1px solid #2b2b2b" onclick="pickColour('Black, the streetwear base. Use it for backgrounds, so the product and the type do the talking.')"><strong>Black</strong><small>#0E0E0E</small></div>
+<div class="swatch" style="background:#f5f5f0" onclick="pickColour('Off white, clean and sharp. Use it for breathing room, captions and the second slide of a carousel.')"><strong>Off White</strong><small>#F5F5F0</small></div>
+</div>
+<p class="note" id="colourNote">Tap a colour above.</p>
+<div class="card"><h3 style="color:var(--volt)">Type that reads on a phone</h3><p style="font-size:28px;font-weight:900;text-transform:uppercase">Heavy headlines, clean small print.</p><p style="color:var(--muted)">Headlines in a heavy grotesque, body copy in a clear sans, so the message reads in one second on a small screen, even while scrolling.</p></div>
+</section>
+
+<section id="sizes">
+<div class="num">03 SIZES FOR EVERY PLATFORM</div>
+<h2>One idea, sized for the feed.</h2>
+<p class="sub">The same ad, exported for each platform, so nothing is cropped and nothing is blurred.</p>
+<details open><summary>Instagram feed, 1080 by 1080</summary><p>Square, built for the grid. The headline and the product sit in the safe centre, so the crop never cuts them.</p></details>
+<details><summary>Instagram story and TikTok, 1080 by 1920</summary><p>Full screen vertical. The headline sits high, the product sits centre, and the call to action sits low, clear of the buttons.</p></details>
+<details><summary>Facebook feed, 1080 by 1080</summary><p>Square again, with slightly larger small print, so the ad still reads on older screens and slower connections.</p></details>
+<details><summary>Exports, JPG and PNG</summary><p>You receive JPG files for posting and PNG files for stories and reposts, each named by platform and size, ready to upload.</p></details>
+</section>
+
+<section id="process">
+<div class="num">04 WHAT YOU GET, AND WHEN</div>
+<h2>The ad, in 3 days.</h2>
+<p class="sub">Tick each item as we agree it. The counter updates live.</p>
+<div class="counter" id="counter">0 of 5 agreed</div>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Three ad directions, one chosen and refined</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Main ad creative for feed and story</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Platform ready exports for Instagram, TikTok and Facebook</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> One review round, with files in JPG and PNG</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Delivery in 3 days, from the day we agree the direction</label>
+<div class="card"><strong>Timeline:</strong> Day 1, direction and layout. Day 2, ad build and colour. Day 3, review and exports. One review round included.</div>
+<div class="fee"><div>Fee</div><strong>$90</strong><p>Inside your under US$100 band. First direction free, so you can judge the style before you pay for the rest.</p></div>
+</section>
+
+<section>
+<div class="num">05 WHERE I STAND</div>
+<h2>Honest, and specific.</h2>
+<div class="card"><p>I have not shipped a streetwear brand ad yet, and I will not pretend I have. My social design work is FUTO's Got Talent 2026, the Linea Nova social campaign, Broadmoor Travel and DB Flyers, all built to stand out in a crowded feed.</p><p>What I bring to this job is the same method, one strong idea first, bold type and colour, and files sized for every platform. The gap is real, and the plan above is how I close it: three directions, a clear fee, and a first direction free, so you can judge the work before you pay for the rest.</p></div>
+<p style="font-size:22px;font-weight:900;text-transform:uppercase;text-align:center">Loud, clear and made to be seen.</p>
+</section>
+
+<section id="reply">
+<div class="reply">
+<div class="num" style="color:var(--volt)">APPROVE OR REPLY</div>
+<h2>Shall we start with your best piece?</h2>
+<p>Tap Copy my reply, then send it to me on WhatsApp, or open WhatsApp directly.</p>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like the Bold Block direction. Please send the first direction free, and let us meet online this week. Crayon Paws</div>
+<button onclick="copyReply()">Copy my reply</button><a class="wa" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20Bold%20Block%20direction.%20Please%20send%20the%20first%20direction%20free%2C%20and%20let%20us%20meet%20online%20this%20week.%20Crayon%20Paws" target="_blank" rel="noopener">Open WhatsApp</a>
+</div>
+</section>
+
+<footer><div style="font-size:22px;color:#fff;font-weight:900;text-transform:uppercase">Crayon Paws</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p><p style="margin-top:12px">Thank you for reading this plan. I would love to build this ad with you.</p></footer>
+
+<script>
+var ads=[
+{svg:'<svg viewBox="0 0 340 340" xmlns="http://www.w3.org/2000/svg"><rect width="340" height="340" fill="#0e0e0e"/><rect x="20" y="20" width="300" height="120" fill="#d7ff3e"/><text x="170" y="80" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="44" font-weight="900" fill="#0e0e0e">WEAR IT</text><text x="170" y="125" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="44" font-weight="900" fill="#0e0e0e">LOUD</text><text x="170" y="200" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" fill="#f5f5f0">NEW STREETWEAR DROP</text><text x="170" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#a8a8a0">FEED AND STORY READY</text><rect x="110" y="270" width="120" height="36" rx="18" fill="#ff5c1f"/><text x="170" y="294" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#fff">SHOP NOW</text></svg>',text:'Direction 1, Bold Block. A volt block and a huge headline, built to stop the scroll in the first second.'},
+{svg:'<svg viewBox="0 0 340 340" xmlns="http://www.w3.org/2000/svg"><rect width="340" height="340" fill="#ff5c1f"/><text x="170" y="90" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="52" font-weight="900" fill="#0e0e0e">DROP</text><text x="170" y="145" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="52" font-weight="900" fill="#fff">DAY</text><rect x="40" y="180" width="260" height="60" fill="#0e0e0e"/><text x="170" y="218" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#d7ff3e">YOUR DATE HERE</text><text x="170" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#0e0e0e">LIMITED PIECES. NO RESTOCK.</text></svg>',text:'Direction 2, Drop Day. Blaze orange and a date block, built for urgency, for a drop that must sell out fast.'},
+{svg:'<svg viewBox="0 0 340 340" xmlns="http://www.w3.org/2000/svg"><rect width="340" height="340" fill="#f5f5f0"/><text x="20" y="110" font-family="Arial Black, Arial, sans-serif" font-size="58" font-weight="900" fill="#0e0e0e">STREET</text><text x="20" y="175" font-family="Arial Black, Arial, sans-serif" font-size="58" font-weight="900" fill="#0e0e0e">TYPE</text><rect x="20" y="200" width="150" height="26" fill="#d7ff3e"/><text x="28" y="219" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#0e0e0e">MADE TO BE SEEN</text><text x="20" y="290" font-family="Arial, sans-serif" font-size="17" fill="#555550">YOUR PRODUCT SHOT HERE</text></svg>',text:'Direction 3, Street Type. Clean off white and oversized type, with room for your product shot to do the talking.'}
+];
+function showAd(i,btn){document.getElementById('adStage').innerHTML=ads[i].svg;document.getElementById('adText').textContent=ads[i].text;var b=document.querySelectorAll('.picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+showAd(0,document.querySelector('.picker button'));
+function pickColour(t){document.getElementById('colourNote').textContent=t}
+function countChecks(){var c=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=c+' of 5 agreed'}
+function copyReply(){var t=document.getElementById('replyBox').innerText;navigator.clipboard.writeText(t).then(function(){alert('Reply copied.')})}
+</script>
+</body>
+</html>
