@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reel graphics that stop the scroll in the first second. Cornelius Chiemika for Kiran Jadhav</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--ink:#150826;--panel:#22103a;--panel2:#2c1547;--ivory:#f6eefc;--muted:#c3b1d8;--pink:#e1306c;--pink-dim:#b81f52;--amber:#f5a623;--line:#3d2358;--card:#22103a}
+  html{scroll-behavior:smooth}
+  body{background:var(--ink);color:var(--ivory);font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.65}
+  a{color:var(--pink)}
+  header{position:sticky;top:0;z-index:50;background:#0f0518;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+  .brand{font-weight:800;font-size:19px;color:var(--ivory);text-decoration:none;letter-spacing:.18em;text-transform:uppercase}
+  .brand span{color:var(--pink)}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{font-size:13px;color:var(--ivory);text-decoration:none;padding:7px 10px;border-radius:999px}
+  nav a.active{background:var(--ivory);color:var(--ink)}
+  .approve-pill{font-size:13px;font-weight:700;background:var(--pink);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{background:linear-gradient(180deg,#0f0518,#2c1547 70%,#0f0518);color:var(--ivory);padding:52px 20px 0;text-align:center}
+  .eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--pink)}
+  .hero h1{font-size:44px;line-height:1.1;margin:16px auto 14px;max-width:760px;font-weight:800;letter-spacing:-.01em}
+  .hero h1 em{color:var(--pink);font-style:normal}
+  .hero .lede{font-size:18px;color:#e2d4ef;max-width:680px;margin:0 auto}
+  .hero .lede strong{color:#fff}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+  .facts span{font-size:13px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 14px}
+  .gold-btn{display:inline-block;font-weight:700;background:var(--pink);color:#fff;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+  .hero-img{max-width:980px;margin:0 auto}
+  .hero-img .reel-hero{background:linear-gradient(135deg,#7b2ff7,#e1306c 55%,#f5a623);border-radius:16px 16px 0 0;padding:52px 20px 44px;color:#fff}
+  .hero-img .reel-hero .wm{font-size:52px;line-height:1;font-weight:800;letter-spacing:.04em}
+  .hero-img .reel-hero p{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.85);margin-top:16px}
+  .hero-img figcaption{font-size:12px;color:#e1306c;padding:10px 0 22px}
+  .wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+  .letter{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+  .letter p{font-size:17px}
+  .letter .sign{font-style:italic;margin-top:10px;color:var(--muted)}
+  .note{background:#2c1547;border:1px solid #4a2a6e;border-left:4px solid var(--pink);border-radius:12px;padding:16px 18px;font-size:15px;color:var(--muted);margin-top:16px}
+  section{margin-top:52px}
+  .num{font-size:52px;line-height:1;color:var(--pink);font-weight:800}
+  .sec-label{font-size:12px;letter-spacing:.2em;color:var(--pink);text-transform:uppercase}
+  h2{font-size:28px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  button{font-family:system-ui,sans-serif;cursor:pointer}
+  .dirs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
+  .dirs button{background:var(--panel2);color:var(--ivory);border:1px solid #4a2a6e;border-radius:12px;padding:14px 10px;font-size:15px;text-align:left}
+  .dirs button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--pink);margin-bottom:4px}
+  .dirs button.active{background:var(--ivory);border-color:var(--ivory);color:var(--ink)}
+  .dirs button.active b{color:var(--pink-dim)}
+  .dir-body{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:28px 20px;text-align:center}
+  .dir-body .frame{width:150px;height:260px;margin:0 auto 16px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;color:#fff}
+  .dir-body .frame .ft{font-size:26px;font-weight:800;line-height:1.15}
+  .dir-body .frame .fs{font-size:12px;letter-spacing:.18em;text-transform:uppercase;margin-top:10px;opacity:.9}
+  .dir-body h3{font-size:19px;margin-top:4px}
+  .dir-body p{font-size:15px;color:var(--muted)}
+  .marks{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
+  .marks button{background:var(--panel2);color:var(--ivory);border:1px solid #4a2a6e;border-radius:12px;padding:16px 8px;font-size:15px}
+  .marks button .mh{font-size:30px;line-height:1;display:block;margin-bottom:8px;color:var(--pink)}
+  .marks button.active{background:var(--ivory);border-color:var(--ivory);color:var(--ink)}
+  .marks button.active .mh{color:var(--pink-dim)}
+  .mark-body{background:#0f0518;border:1px solid var(--line);border-radius:12px;padding:28px 20px;text-align:center;color:var(--ivory)}
+  .mark-body .cover{width:150px;height:190px;margin:0 auto 14px;border-radius:12px;display:flex;align-items:flex-end;padding:14px;color:#fff;text-align:left}
+  .mark-body .cover .ct{font-size:20px;font-weight:800;line-height:1.2}
+  .mark-body h3{font-size:19px;margin-top:12px;color:#fff}
+  .mark-body p{font-size:15px;color:var(--muted)}
+  .mockups{display:flex;gap:8px;margin-bottom:14px;overflow-x:auto}
+  .mockups button{flex:0 0 auto;background:var(--panel2);color:var(--ivory);border:1px solid #4a2a6e;border-radius:10px;padding:10px 14px;font-size:14px}
+  .mockups button.active{background:var(--ivory);border-color:var(--ivory);color:var(--ink)}
+  .mock-stage{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:28px 20px;text-align:center;min-height:220px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .mock-stage .grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;width:100%;max-width:340px}
+  .mock-stage .grid3 .cell{aspect-ratio:3/4;border-radius:8px;display:flex;align-items:flex-end;padding:10px;color:#fff;font-size:13px;font-weight:700;text-align:left}
+  .mock-stage .phone{width:170px;height:300px;border-radius:18px;background:#0f0518;border:1px solid #4a2a6e;overflow:hidden;display:flex;flex-direction:column}
+  .mock-stage .phone .pimg{flex:1;background:linear-gradient(160deg,#7b2ff7,#e1306c 60%,#f5a623);display:flex;align-items:center;justify-content:center;padding:14px;color:#fff;font-size:22px;font-weight:800;line-height:1.2;text-align:center}
+  .mock-stage .phone .pbar{padding:10px;font-size:12px;color:var(--muted);text-align:left;border-top:1px solid var(--line)}
+  .mock-stage p{font-size:14px;color:var(--muted);margin-top:12px}
+  .steps{display:flex;flex-direction:column}
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+  .step:last-child{border-bottom:0}
+  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:var(--pink);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+  .step h3{font-size:17px}
+  .step p{font-size:14px;color:var(--muted);display:none}
+  .step.open p{display:block}
+  .check{list-style:none}
+  .check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .check li:last-child{border-bottom:0}
+  .check input{margin-top:4px;accent-color:var(--pink);width:18px;height:18px}
+  .counter{font-size:13px;font-weight:700;color:var(--pink)}
+  .acc{border-top:1px solid var(--line)}
+  .acc-item{border-bottom:1px solid var(--line)}
+  .acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;color:var(--ivory);display:flex;justify-content:space-between;gap:12px}
+  .acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+  .acc-item.open .ans{display:block}
+  .stand{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--pink);border-radius:14px;padding:20px}
+  .stand li{font-size:15px;margin:8px 0 8px 18px}
+  .role{background:linear-gradient(135deg,#3a1650,#150826);border:1px solid var(--pink);border-radius:14px;padding:22px;color:var(--ivory)}
+  .role .big{font-size:26px;font-weight:700}
+  .role p{font-size:15px;color:var(--ivory)}
+  .role ul{list-style:none;margin-top:10px}
+  .role li{font-size:15px;padding:5px 0}
+  .approval{background:#0f0518;border:1px solid var(--line);color:var(--ivory);border-radius:16px;padding:24px;margin-top:52px}
+  .approval h2{color:#fff}
+  .approval p{font-size:15px;color:var(--muted)}
+  .choice-group{margin:16px 0}
+  .choice-group p{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--pink);margin-bottom:8px}
+  .choice-group button{background:rgba(255,255,255,.08);color:var(--ivory);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+  .choice-group button.active{background:var(--pink);color:#fff;border-color:var(--pink)}
+  .reply-box{background:#fff;color:#17100a;border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+  .approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+  .approval .actions button,.approval .actions a{font-family:system-ui,sans-serif;font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+  .copy-btn{background:var(--pink);color:#fff;border:0}
+  .wa-btn{background:transparent;color:var(--ivory);border:1px solid var(--ivory)}
+  .closing{margin-top:52px;text-align:center}
+  .closing h2{font-size:30px}
+  .closing p{color:var(--muted)}
+  footer{margin-top:40px;text-align:center;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+  footer .foot-logo{font-size:20px;font-weight:800;letter-spacing:.18em;color:var(--ivory)}
+  footer .foot-logo span{color:var(--pink)}
+  @media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}.dirs,.marks{grid-template-columns:1fr}.hero-img .reel-hero .wm{font-size:30px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top">Reels<span>.</span></a>
+  <nav id="mainNav">
+    <a href="#directions">Three directions</a>
+    <a href="#covers">Cover frames</a>
+    <a href="#lives">Where it lives</a>
+    <a href="#work">How we work</a>
+    <a href="#need">What I need</a>
+  </nav>
+  <a class="approve-pill" href="#approve">Approve</a>
+</header>
+
+<div class="hero" id="top">
+  <p class="eyebrow">A plan for your Instagram Reels, for Kiran Jadhav</p>
+  <h1>Reel graphics that <em>stop the scroll in the first second.</em></h1>
+  <p class="lede">Your Reels need designed visuals that read clearly on a phone screen, <strong>bold type, one clear idea per frame, and a cover that earns the tap</strong>. This page shows three directions, cover frames, and how the finished graphics live on your grid.</p>
+  <div class="facts"><span>Instagram Reels graphics</span><span>Social Media Design, AI-assisted</span><span>Remote, Freelance</span></div>
+  <a class="gold-btn" href="#directions">Read the plan</a>
+  <div class="hero-img">
+    <div class="reel-hero">
+      <div class="wm">STOP THE SCROLL</div>
+      <p>A proposal, not the client's existing branding</p>
+    </div>
+    <figcaption>Violet, pink and amber, proposed as a starting palette. Your account name and topic go here.</figcaption>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="letter">
+    <p><strong>Dear Kiran,</strong></p>
+    <p>I read the brief for design support for Instagram Reels, with a total budget under 200 dollars. The brief is short, engaging visual content made for the Reels format, and that is the whole job, graphics that hold attention in the first second and still look like one account when they sit together on the grid. This page is my plan for those graphics, built around the Reels format itself, because the posting gives no account, topic, style reference or existing brand to match yet.</p>
+    <p class="sign">Cornelius</p>
+  </div>
+  <div class="note">An honest note on branding: the posting gives no account name, topic, website, logo or brand colours, so there is no existing branding to match. The violet, pink and amber palette on this page is a proposal, a starting point for you to approve or change, not the client's existing branding. I will set the finished graphics to your real account and topic once you share them.</div>
+
+  <section id="directions">
+    <p class="num">01</p>
+    <p class="sec-label">Three Reel directions</p>
+    <h2>One account, three ways to open a Reel</h2>
+    <p class="sub">Tap a direction. The same Reel, three different first frames.</p>
+    <div class="card">
+      <div class="dirs" id="dirsBtns">
+        <button class="active" data-d="0"><b>Direction 01</b>Bold Type First</button>
+        <button data-d="1"><b>Direction 02</b>Story Frame</button>
+        <button data-d="2"><b>Direction 03</b>Clean Grid</button>
+      </div>
+      <div class="dir-body" id="dirBody"></div>
+    </div>
+  </section>
+
+  <section id="covers">
+    <p class="num">02</p>
+    <p class="sec-label">Cover frames</p>
+    <h2>The cover earns the tap</h2>
+    <p class="sub">Tap a cover. Each one has to work small, on the grid, and full screen.</p>
+    <div class="card">
+      <div class="marks" id="marksBtns">
+        <button class="active" data-m="0"><span class="mh">Aa</span>The headline</button>
+        <button data-m="1"><span class="mh">1 2 3</span>The list</button>
+        <button data-m="2"><span class="mh">?</span>The question</button>
+      </div>
+      <div class="mark-body" id="markBody"></div>
+    </div>
+  </section>
+
+  <section id="lives">
+    <p class="num">03</p>
+    <p class="sec-label">Where it lives</p>
+    <h2>The graphics on your grid</h2>
+    <p class="sub">Tap a view. The set has to hold together wherever it appears.</p>
+    <div class="card">
+      <div class="mockups" id="mockBtns">
+        <button class="active" data-k="0">Profile grid</button>
+        <button data-k="1">Full screen Reel</button>
+      </div>
+      <div class="mock-stage" id="mockStage"></div>
+    </div>
+  </section>
+
+  <section id="work">
+    <p class="num">04</p>
+    <p class="sec-label">How we would work</p>
+    <h2>From brief to Reel-ready graphics</h2>
+    <p class="sub">Tap a step to open it.</p>
+    <div class="card steps" id="steps">
+      <div class="step open"><div class="dot">1</div><div><h3>First set free</h3><p>I design one full Reel graphic set, cover plus frames, and send it before you commit. You judge the style on your own account, not on a promise.</p></div></div>
+      <div class="step"><div class="dot">2</div><div><h3>The direction, agreed</h3><p>We choose one of the three directions, and agree the palette, violet, pink and amber as proposed, or a change you prefer.</p></div></div>
+      <div class="step"><div class="dot">3</div><div><h3>The sets, built</h3><p>Three Reel graphic sets, each with a cover frame and matching in-Reel graphics, exported in the 9 by 16 Reels format and ready to post.</p></div></div>
+      <div class="step"><div class="dot">4</div><div><h3>One review round</h3><p>You see the sets on your grid, we fix what jars, and the final files ship in the formats you need.</p></div></div>
+    </div>
+  </section>
+
+  <section id="need">
+    <p class="num">05</p>
+    <p class="sec-label">What I need from you</p>
+    <h2>Five things, then we start</h2>
+    <p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+    <div class="card">
+      <ul class="check" id="checklist">
+        <li><input type="checkbox"><span>Approve the concept on this page</span></li>
+        <li><input type="checkbox"><span>Share your Instagram account, so the graphics carry the real name</span></li>
+        <li><input type="checkbox"><span>Tell me the topic of the Reels, so the words on the frames are yours</span></li>
+        <li><input type="checkbox"><span>Choose a direction: Bold Type First, Story Frame, or Clean Grid</span></li>
+        <li><input type="checkbox"><span>Confirm how many Reel sets you need in this first batch</span></li>
+      </ul>
+      <div class="acc">
+        <div class="acc-item"><button type="button">Have you designed Instagram Reels graphics before? <span>+</span></button><p class="ans">Yes, as part of social design work. My named proof here is the Linea Nova social set, the Sentra campaign, and Reels for Travel88 and Crocs. None of these are for your account, and I do not present them as if they were.</p></div>
+        <div class="acc-item"><button type="button">What files do I receive? <span>+</span></button><p class="ans">Each Reel set arrives as a cover frame plus matching in-Reel graphics, exported in the 9 by 16 Reels format, plus the cover in the grid ratio. We confirm the exact formats you need before delivery.</p></div>
+        <div class="acc-item"><button type="button">What if I do not like the first set? <span>+</span></button><p class="ans">That is why the first set is free. If it is wrong, you find out before you pay for the rest, and we either move to another direction from this page or we stop there.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">06</p>
+    <p class="sec-label">Where I stand</p>
+    <h2>Honest, before we start</h2>
+    <div class="stand">
+      <ul>
+        <li>I have not designed for your account before, because no account, topic or existing brand was in the posting. The palette and the frames on this page are proposals, not your existing branding.</li>
+        <li>My named proof is the Linea Nova social set, the Sentra campaign, and Reels for Travel88 and Crocs. None of these are your Reels, and I do not present them as if they were.</li>
+        <li>That is why the first set is free, so you can judge the style on your own account before paying for the rest.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="role">
+      <p class="sec-label" style="color:#e1306c">The role, as posted</p>
+      <p class="big">US$100 to $250, Freelance, Remote</p>
+      <p>Instagram Reels design, posted by Kiran Jadhav. 5 applicants. Ends in 14 days.</p>
+      <ul>
+        <li>✓ My fee: US$150 for your first three Reel graphic sets, inside your budget</li>
+        <li>✓ First set free, judge it before paying for the rest</li>
+        <li>✓ Delivery in 3 days, with one review round included</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="approval" id="approve">
+    <p class="sec-label">Ready when you are</p>
+    <h2>Approve the plan, and I will send the first set</h2>
+    <p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+    <div class="choice-group" data-key="concept">
+      <p>The concept</p>
+      <button class="active" data-v="Approved">Approved</button>
+      <button data-v="A few changes, please">A few changes, please</button>
+    </div>
+    <div class="choice-group" data-key="direction">
+      <p>The direction</p>
+      <button class="active" data-v="Bold Type First">Bold Type First</button>
+      <button data-v="Story Frame">Story Frame</button>
+      <button data-v="Clean Grid">Clean Grid</button>
+    </div>
+    <div class="choice-group" data-key="call">
+      <p>A short call</p>
+      <button class="active" data-v="this week">This week</button>
+      <button data-v="next week">Next week</button>
+    </div>
+    <div class="reply-box" id="replyBox"></div>
+    <div class="actions">
+      <button class="copy-btn" id="copyBtn" type="button">Copy my reply</button>
+      <a class="wa-btn" href="https://www.behance.net/joblist?sort=recent&amp;freelanceJobId=584135">Reply on Behance</a>
+    </div>
+  </div>
+
+  <div class="closing">
+    <p class="sec-label">One last line</p>
+    <h2>Graphics that stop the scroll in the first second.</h2>
+    <p>Reply on Behance and I will send the first set, free, so you can see it on your own account.</p>
+  </div>
+
+  <footer>
+    <p>Nothing gets made until you approve. Thank you, Kiran.</p>
+    <p class="foot-logo">REELS<span>.</span></p>
+    <p>Prepared for Kiran Jadhav, by Cornelius Chiemika, CCD Concept<br>
+    <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a> · <a href="https://chryscorneldesign.site">chryscorneldesign.site</a><br>
+    Prepared 8 December 2026. Lagos, Nigeria, working remotely.</p>
+  </footer>
+</div>
+
+<script>
+var dirs=[
+ {bg:'linear-gradient(160deg,#7b2ff7,#e1306c 60%,#f5a623)',ft:'STOP THE SCROLL',fs:'Bold type first',h:"Bold Type First",d:"One big line of type fills the frame, so the message lands before the thumb moves on. Best when the Reel has one clear point to make."},
+ {bg:'linear-gradient(160deg,#1b1035,#3a1650 60%,#e1306c)',ft:'THE STORY IN THREE FRAMES',fs:'Story frame',h:"Story Frame",d:"A small sequence, hook, middle, payoff, told across three frames that build on each other. Best when the Reel teaches or explains something."},
+ {bg:'linear-gradient(160deg,#f6eefc,#e8d9f5)',ft:'LESS, BUT CLEARER',fs:'Clean grid',h:"Clean Grid",d:"Quiet backgrounds, one accent colour, and plenty of space, so every Reel on the grid looks like it belongs to the same account. Best for a feed that has to feel calm and consistent.",dark:true}
+];
+var dirBody=document.getElementById('dirBody');
+function showDir(i){
+  document.querySelectorAll('#dirsBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  var d=dirs[i];
+  dirBody.innerHTML='<div class="frame" style="background:'+d.bg+';'+(d.dark?'color:#150826;':'')+'"><div class="ft">'+d.ft+'</div><div class="fs">'+d.fs+'</div></div><h3>'+d.h+'</h3><p>'+d.d+'</p>';
+}
+document.querySelectorAll('#dirsBtns button').forEach(function(b){b.addEventListener('click',function(){showDir(+b.dataset.d)})});
+showDir(0);
+var marks=[
+ {bg:'linear-gradient(160deg,#7b2ff7,#e1306c)',ct:'Three moves that make a Reel land',h:"The headline",d:"One promise, set large, with nothing competing against it. The viewer knows in a glance whether this Reel is for them."},
+ {bg:'linear-gradient(160deg,#e1306c,#f5a623)',ct:'1. Hook  2. Proof  3. Next step',h:"The list",d:"Three numbered beats on the cover, so the Reel reads as a quick, useful sequence before it even starts playing."},
+ {bg:'linear-gradient(160deg,#1b1035,#3a1650)',ct:'What if your Reels stopped the scroll?',h:"The question",d:"A question aimed at the viewer, set over a calm dark frame. Curiosity does the work, and the Reel answers it."}
+];
+var markBody=document.getElementById('markBody');
+function showMark(i){
+  document.querySelectorAll('#marksBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  var m=marks[i];
+  markBody.innerHTML='<div class="cover" style="background:'+m.bg+'"><div class="ct">'+m.ct+'</div></div><h3>'+m.h+'</h3><p>'+m.d+'</p>';
+}
+document.querySelectorAll('#marksBtns button').forEach(function(b){b.addEventListener('click',function(){showMark(+b.dataset.m)})});
+showMark(0);
+var mocks=[
+ {html:'<div class="grid3"><div class="cell" style="background:linear-gradient(160deg,#7b2ff7,#e1306c)">Stop the scroll</div><div class="cell" style="background:linear-gradient(160deg,#e1306c,#f5a623)">Three moves</div><div class="cell" style="background:linear-gradient(160deg,#1b1035,#3a1650)">Ask, then answer</div><div class="cell" style="background:linear-gradient(160deg,#f5a623,#e1306c)">One clear point</div><div class="cell" style="background:linear-gradient(160deg,#3a1650,#7b2ff7)">Hook, proof, next</div><div class="cell" style="background:linear-gradient(160deg,#e1306c,#7b2ff7)">Less, but clearer</div></div><p>Profile grid, six covers in one consistent system.</p>'},
+ {html:'<div class="phone"><div class="pimg">STOP THE SCROLL</div><div class="pbar">Your account · Reel graphics by Cornelius</div></div><p>Full screen Reel, 9 by 16, type that reads at a glance.</p>'}
+];
+var mockStage=document.getElementById('mockStage');
+function showMock(i){
+  document.querySelectorAll('#mockBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  mockStage.innerHTML=mocks[i].html;
+}
+document.querySelectorAll('#mockBtns button').forEach(function(b){b.addEventListener('click',function(){showMock(+b.dataset.k)})});
+showMock(0);
+document.querySelectorAll('.step').forEach(function(s){s.addEventListener('click',function(){
+  document.querySelectorAll('.step').forEach(function(x){x.classList.remove('open')});
+  s.classList.add('open');
+})});
+document.querySelectorAll('.acc-item button').forEach(function(b){b.addEventListener('click',function(){b.parentElement.classList.toggle('open')})});
+var boxes=document.querySelectorAll('#checklist input'), counter=document.getElementById('counter');
+function updateCounter(){var n=0;boxes.forEach(function(c){if(c.checked)n++});counter.textContent=n+' of 5 ready'}
+boxes.forEach(function(c){c.addEventListener('change',updateCounter)});
+var choices={concept:'Approved',direction:'Bold Type First',call:'this week'};
+function renderReply(){
+  var c=choices.concept==='Approved' ? 'Approved! Please send the first set.' : 'I would like a few changes first. Please let me know the next step.';
+  document.getElementById('replyBox').textContent='Hi Cornelius, '+c+' Direction: '+choices.direction+'. A short call '+choices.call+' works to walk through the plan. Kiran';
+}
+document.querySelectorAll('.choice-group button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var g=b.parentElement; g.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active'); choices[g.dataset.key]=b.dataset.v; renderReply();
+  });
+});
+renderReply();
+document.getElementById('copyBtn').addEventListener('click',function(){
+  var t=document.getElementById('replyBox').textContent;
+  if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){document.getElementById('copyBtn').textContent='Copied'});}
+});
+var navLinks=document.querySelectorAll('#mainNav a'), sections=['directions','covers','lives','work','need'];
+window.addEventListener('scroll',function(){
+  var pos=window.scrollY+140, current=sections[0];
+  sections.forEach(function(id){var el=document.getElementById(id); if(el && el.offsetTop<=pos) current=id;});
+  navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+current)});
+},{passive:true});
+</script>
+</body>
+</html>
