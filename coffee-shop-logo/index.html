@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A distinctive mark, as warm as the coffee. Cornelius Chiemika for Trần Nhi</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--ink:#17100a;--panel:#221709;--panel2:#2a1d0f;--ivory:#f3e9d7;--muted:#b3a48d;--caramel:#c98a3d;--caramel-dim:#9a6a2c;--line:#3a2c1c;--card:#221709}
+  html{scroll-behavior:smooth}
+  body{background:var(--ink);color:var(--ivory);font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.65}
+  a{color:var(--caramel)}
+  header{position:sticky;top:0;z-index:50;background:#100a05;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+  .brand{font-weight:800;font-size:19px;color:var(--ivory);text-decoration:none;letter-spacing:.3em;text-transform:uppercase}
+  .brand span{color:var(--caramel)}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{font-size:13px;color:var(--ivory);text-decoration:none;padding:7px 10px;border-radius:999px}
+  nav a.active{background:var(--ivory);color:var(--ink)}
+  .approve-pill{font-size:13px;font-weight:700;background:var(--caramel);color:#17100a;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{background:linear-gradient(180deg,#100a05,#241a0e 70%,#100a05);color:var(--ivory);padding:52px 20px 0;text-align:center}
+  .eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--caramel)}
+  .hero h1{font-size:44px;line-height:1.1;margin:16px auto 14px;max-width:760px;font-weight:800;letter-spacing:-.01em}
+  .hero h1 em{color:var(--caramel);font-style:normal}
+  .hero .lede{font-size:18px;color:#ddd0b8;max-width:680px;margin:0 auto}
+  .hero .lede strong{color:#fff}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+  .facts span{font-size:13px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:8px 14px}
+  .gold-btn{display:inline-block;font-weight:700;background:var(--caramel);color:#17100a;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+  .hero-img{max-width:980px;margin:0 auto}
+  .hero-img .wordmark-hero{background:#f3e9d7;border-radius:16px 16px 0 0;padding:52px 20px 44px;color:var(--ink)}
+  .hero-img .wordmark-hero .wm{font-size:52px;line-height:1;font-weight:800;letter-spacing:.26em;text-indent:.26em}
+  .hero-img .wordmark-hero .wm span{color:var(--caramel-dim)}
+  .hero-img .wordmark-hero p{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#7a6a52;margin-top:16px}
+  .hero-img figcaption{font-size:12px;color:#c98a3d;padding:10px 0 22px}
+  .wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+  .letter{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+  .letter p{font-size:17px}
+  .letter .sign{font-style:italic;margin-top:10px;color:var(--muted)}
+  .note{background:#2a1d0f;border:1px solid #4a3a22;border-left:4px solid var(--caramel);border-radius:12px;padding:16px 18px;font-size:15px;color:var(--muted);margin-top:16px}
+  section{margin-top:52px}
+  .num{font-size:52px;line-height:1;color:var(--caramel);font-weight:800}
+  .sec-label{font-size:12px;letter-spacing:.2em;color:var(--caramel);text-transform:uppercase}
+  h2{font-size:28px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  button{font-family:system-ui,sans-serif;cursor:pointer}
+  .dirs{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
+  .dirs button{background:var(--panel2);color:var(--ivory);border:1px solid #453422;border-radius:12px;padding:14px 10px;font-size:15px;text-align:left}
+  .dirs button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--caramel);margin-bottom:4px}
+  .dirs button.active{background:var(--ivory);border-color:var(--ivory);color:var(--ink)}
+  .dirs button.active b{color:var(--caramel-dim)}
+  .dir-body{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:28px 20px;text-align:center}
+  .dir-body .wm{font-size:40px;line-height:1.1;color:var(--ivory);font-weight:800;letter-spacing:.22em}
+  .dir-body .wm .dot{color:var(--caramel)}
+  .dir-body h3{font-size:19px;margin-top:16px}
+  .dir-body p{font-size:15px;color:var(--muted)}
+  .bean-mark{width:58px;height:80px;border-radius:50%;background:var(--caramel);position:relative;display:inline-block}
+  .bean-mark::after{content:"";position:absolute;left:50%;top:10%;bottom:10%;width:4px;background:#17100a;border-radius:50%;transform:translateX(-50%) rotate(14deg)}
+  .bean-dot{display:inline-block;width:26px;height:36px;border-radius:50%;background:var(--caramel);position:relative;vertical-align:-4px}
+  .bean-dot::after{content:"";position:absolute;left:50%;top:12%;bottom:12%;width:3px;background:#17100a;border-radius:50%;transform:translateX(-50%) rotate(14deg)}
+  .marks{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:14px}
+  .marks button{background:var(--panel2);color:var(--ivory);border:1px solid #453422;border-radius:12px;padding:16px 8px;font-size:15px}
+  .marks button .mh{font-size:36px;line-height:1;display:block;margin-bottom:8px;color:var(--caramel)}
+  .marks button.active{background:var(--ivory);border-color:var(--ivory);color:var(--ink)}
+  .marks button.active .mh{color:var(--caramel-dim)}
+  .mark-body{background:#0e0803;border:1px solid var(--line);border-radius:12px;padding:28px 20px;text-align:center;color:var(--ivory)}
+  .mark-body .big-mark{font-size:72px;line-height:1;color:var(--caramel);font-weight:800}
+  .mark-body h3{font-size:19px;margin-top:12px;color:#fff}
+  .mark-body p{font-size:15px;color:var(--muted)}
+  .mockups{display:flex;gap:8px;margin-bottom:14px;overflow-x:auto}
+  .mockups button{flex:0 0 auto;background:var(--panel2);color:var(--ivory);border:1px solid #453422;border-radius:10px;padding:10px 14px;font-size:14px}
+  .mockups button.active{background:var(--ivory);border-color:var(--ivory);color:var(--ink)}
+  .mock-stage{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:28px 20px;text-align:center;min-height:200px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .mock-stage .card-mock{background:#f3e9d7;color:#17100a;border-radius:8px;padding:22px 30px;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+  .mock-stage .card-mock .wm{font-size:28px;font-weight:800;letter-spacing:.26em;text-indent:.26em}
+  .mock-stage .card-mock .wm span{color:var(--caramel-dim)}
+  .mock-stage .sign-mock{background:#0e0803;color:var(--ivory);border:1px solid #453422;border-radius:8px;padding:22px 30px}
+  .mock-stage .sign-mock .wm{font-size:28px;font-weight:800;letter-spacing:.26em;text-indent:.26em}
+  .mock-stage .sign-mock .wm span{color:var(--caramel)}
+  .mock-stage .avatar-mock{width:96px;height:96px;border-radius:50%;background:#0e0803;color:var(--caramel);border:1px solid #453422;display:flex;align-items:center;justify-content:center;font-size:48px;font-weight:800}
+  .mock-stage p{font-size:14px;color:var(--muted);margin-top:12px}
+  .mock-stage .sign-mock p{color:var(--caramel)}
+  .cup-mock{background:#f3e9d7;color:#17100a;border-radius:10px 10px 26px 26px;padding:26px 34px 22px;box-shadow:0 6px 18px rgba(0,0,0,.4);border-top:6px solid var(--caramel)}
+  .cup-mock .wm{font-size:24px;font-weight:800;letter-spacing:.2em;text-indent:.2em}
+  .cup-mock .wm span{color:var(--caramel-dim)}
+  .steps{display:flex;flex-direction:column}
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+  .step:last-child{border-bottom:0}
+  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:var(--caramel);color:#17100a;display:flex;align-items:center;justify-content:center;font-weight:700}
+  .step h3{font-size:17px}
+  .step p{font-size:14px;color:var(--muted);display:none}
+  .step.open p{display:block}
+  .check{list-style:none}
+  .check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .check li:last-child{border-bottom:0}
+  .check input{margin-top:4px;accent-color:var(--caramel);width:18px;height:18px}
+  .counter{font-size:13px;font-weight:700;color:var(--caramel)}
+  .acc{border-top:1px solid var(--line)}
+  .acc-item{border-bottom:1px solid var(--line)}
+  .acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;color:var(--ivory);display:flex;justify-content:space-between;gap:12px}
+  .acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+  .acc-item.open .ans{display:block}
+  .stand{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--caramel);border-radius:14px;padding:20px}
+  .stand li{font-size:15px;margin:8px 0 8px 18px}
+  .role{background:linear-gradient(135deg,#3a2a12,#17100a);border:1px solid var(--caramel);border-radius:14px;padding:22px;color:var(--ivory)}
+  .role .big{font-size:26px;font-weight:700}
+  .role p{font-size:15px;color:var(--ivory)}
+  .role ul{list-style:none;margin-top:10px}
+  .role li{font-size:15px;padding:5px 0}
+  .approval{background:#0e0803;border:1px solid var(--line);color:var(--ivory);border-radius:16px;padding:24px;margin-top:52px}
+  .approval h2{color:#fff}
+  .approval p{font-size:15px;color:var(--muted)}
+  .choice-group{margin:16px 0}
+  .choice-group p{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--caramel);margin-bottom:8px}
+  .choice-group button{background:rgba(255,255,255,.08);color:var(--ivory);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+  .choice-group button.active{background:var(--caramel);color:#17100a;border-color:var(--caramel)}
+  .reply-box{background:#fff;color:#17100a;border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+  .approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+  .approval .actions button,.approval .actions a{font-family:system-ui,sans-serif;font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+  .copy-btn{background:var(--caramel);color:#17100a;border:0}
+  .wa-btn{background:transparent;color:var(--ivory);border:1px solid var(--ivory)}
+  .closing{margin-top:52px;text-align:center}
+  .closing h2{font-size:30px}
+  .closing p{color:var(--muted)}
+  footer{margin-top:40px;text-align:center;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+  footer .foot-logo{font-size:20px;font-weight:800;letter-spacing:.3em;color:var(--ivory)}
+  footer .foot-logo span{color:var(--caramel)}
+  @media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}.dirs,.marks{grid-template-columns:1fr}.hero-img .wordmark-hero .wm{font-size:30px;letter-spacing:.18em}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top">Coffee<span>.</span></a>
+  <nav id="mainNav">
+    <a href="#directions">Three directions</a>
+    <a href="#mark">The mark</a>
+    <a href="#lives">Where it lives</a>
+    <a href="#work">How we work</a>
+    <a href="#need">What I need</a>
+  </nav>
+  <a class="approve-pill" href="#approve">Approve</a>
+</header>
+
+<div class="hero" id="top">
+  <p class="eyebrow">A plan for your coffee shop, for Trần Nhi</p>
+  <h1>A distinctive mark, <em>as warm as the coffee.</em></h1>
+  <p class="lede">Your coffee shop needs a logo that feels like the place itself, <strong>warm, simple and distinctive</strong>, with nothing extra and nothing missing. This page shows three directions, three marks, and how the chosen one lives in the real world.</p>
+  <div class="facts"><span>Logo for a coffee shop</span><span>Distinctive, warm, simple</span><span>Remote, Freelance</span></div>
+  <a class="gold-btn" href="#directions">Read the plan</a>
+  <div class="hero-img">
+    <div class="wordmark-hero">
+      <div class="wm">COFFEE<span> SHOP</span></div>
+      <p>A proposal, not the client's existing branding</p>
+    </div>
+    <figcaption>Espresso, cream and caramel, proposed as a starting palette. Your shop name goes here.</figcaption>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="letter">
+    <p><strong>Dear Trần Nhi,</strong></p>
+    <p>I read the brief for the logo for your coffee shop. The brief is short, a distinctive logo that supports the brand and works for business use, and that is the whole job, a mark that feels like the place itself. This page is my plan for that mark, built around coffee itself, because the posting gives no shop name, website or existing brand to match yet.</p>
+    <p class="sign">Cornelius</p>
+  </div>
+  <div class="note">An honest note on branding: the posting gives no shop name, city, website, logo or brand colours, so there is no existing branding to match. The espresso, cream and caramel palette on this page is a proposal, a starting point for you to approve or change, not the client's existing branding. The wordmark on this page uses a placeholder name, and I will set the chosen direction in your real shop name once you share it.</div>
+
+  <section id="directions">
+    <p class="num">01</p>
+    <p class="sec-label">Three logo directions</p>
+    <h2>One shop, three ways to say it</h2>
+    <p class="sub">Tap a direction. The same shop, three different moods.</p>
+    <div class="card">
+      <div class="dirs" id="dirsBtns">
+        <button class="active" data-d="0"><b>Direction 01</b>The Coffee Bean</button>
+        <button data-d="1"><b>Direction 02</b>Steam Cup</button>
+        <button data-d="2"><b>Direction 03</b>Wordmark First</button>
+      </div>
+      <div class="dir-body" id="dirBody"></div>
+    </div>
+  </section>
+
+  <section id="mark">
+    <p class="num">02</p>
+    <p class="sec-label">The mark</p>
+    <h2>A mark that stands alone</h2>
+    <p class="sub">Tap a concept. Each mark works on its own, small or large.</p>
+    <div class="card">
+      <div class="marks" id="marksBtns">
+        <button class="active" data-m="0"><span class="mh"><span class="bean-dot" style="width:22px;height:30px"></span></span>The bean</button>
+        <button data-m="1"><span class="mh" style="font-family:system-ui,sans-serif">☕</span>Steam cup</button>
+        <button data-m="2"><span class="mh" style="font-family:system-ui,sans-serif">C</span>Monogram C</button>
+      </div>
+      <div class="mark-body" id="markBody"></div>
+    </div>
+  </section>
+
+  <section id="lives">
+    <p class="num">03</p>
+    <p class="sec-label">Where it lives</p>
+    <h2>The logo in the real world</h2>
+    <p class="sub">Tap a mockup. The logo has to work everywhere the name appears.</p>
+    <div class="card">
+      <div class="mockups" id="mockBtns">
+        <button class="active" data-k="0">Shop sign</button>
+        <button data-k="1">Takeaway cup</button>
+        <button data-k="2">Social avatar</button>
+      </div>
+      <div class="mock-stage" id="mockStage"></div>
+    </div>
+  </section>
+
+  <section id="work">
+    <p class="num">04</p>
+    <p class="sec-label">How we would work</p>
+    <h2>From brief to a finished logo set</h2>
+    <p class="sub">Tap a step to open it.</p>
+    <div class="card steps" id="steps">
+      <div class="step open"><div class="dot">1</div><div><h3>First direction free</h3><p>I build one full direction, wordmark plus mark, and send it before you commit. You judge the style on your own shop name, not on a promise.</p></div></div>
+      <div class="step"><div class="dot">2</div><div><h3>The direction, agreed</h3><p>We choose one of the three directions, and agree the palette, espresso, cream and caramel as proposed, or a change you prefer.</p></div></div>
+      <div class="step"><div class="dot">3</div><div><h3>The set, built</h3><p>The wordmark, the mark, and the versions for sign, cup and social, finished as clean files you can use anywhere.</p></div></div>
+      <div class="step"><div class="dot">4</div><div><h3>One review round</h3><p>You see the set in use, we fix what jars, and the final files ship with the formats you need.</p></div></div>
+    </div>
+  </section>
+
+  <section id="need">
+    <p class="num">05</p>
+    <p class="sec-label">What I need from you</p>
+    <h2>Five things, then we start</h2>
+    <p class="sub"><span class="counter" id="counter">0 of 5 ready</span></p>
+    <div class="card">
+      <ul class="check" id="checklist">
+        <li><input type="checkbox"><span>Approve the concept on this page</span></li>
+        <li><input type="checkbox"><span>Share your shop name, so the wordmark says the real name</span></li>
+        <li><input type="checkbox"><span>Choose a direction: The Coffee Bean, Steam Cup, or Wordmark First</span></li>
+        <li><input type="checkbox"><span>Confirm the palette, or tell me the colours you prefer</span></li>
+        <li><input type="checkbox"><span>Confirm the file formats you need, for print and for social</span></li>
+      </ul>
+      <div class="acc">
+        <div class="acc-item"><button type="button">Have you designed logos for coffee shops before? <span>+</span></button><p class="ans">Not yet for a coffee shop, and I say so plainly on this page. My named proof here is the Koordi brand system, the Linea Nova social set, and logo proposals for Floga and Monad Studio. None of these are coffee shop work, and I do not present them as if they were.</p></div>
+        <div class="acc-item"><button type="button">What files do I receive? <span>+</span></button><p class="ans">The wordmark and the mark as clean vector and image files, in espresso, cream and caramel, plus the versions for sign, cup and social shown on this page. We confirm the exact formats you need before delivery.</p></div>
+        <div class="acc-item"><button type="button">What if I do not like the first direction? <span>+</span></button><p class="ans">That is why the first direction is free. If it is wrong, you find out before you pay for the rest, and we either move to another direction from this page or we stop there.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">06</p>
+    <p class="sec-label">Where I stand</p>
+    <h2>Honest, before we start</h2>
+    <div class="stand">
+      <ul>
+        <li>I have not designed for a coffee shop before, and there is no existing brand to match. No shop name, city, website, logo or brand colours were in the posting, so the palette and the wordmark on this page are proposals, not the client's existing branding.</li>
+        <li>My named proof is the Koordi brand system, the Linea Nova social set, and logo proposals for Floga and Monad Studio. None of these are coffee shop work, and I do not present them as if they were.</li>
+        <li>That is why the first direction is free, so you can judge the style on your own shop name before paying for the rest.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="role">
+      <p class="sec-label" style="color:#c98a3d">The role, as posted</p>
+      <p class="big">US$500 to $1,000, Freelance, Remote</p>
+      <p>Logo for a coffee shop, posted by Trần Nhi. 24 applicants. Ends in 14 days.</p>
+      <ul>
+        <li>✓ My fee: US$750 for wordmark plus mark, inside your posted range</li>
+        <li>✓ First direction free, judge it before paying for the rest</li>
+        <li>✓ Delivery in 5 days, with one review round included</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="approval" id="approve">
+    <p class="sec-label">Ready when you are</p>
+    <h2>Approve the plan, and I will send the first direction</h2>
+    <p>Tap your choices below. Your reply is written for you, ready to copy.</p>
+    <div class="choice-group" data-key="concept">
+      <p>The concept</p>
+      <button class="active" data-v="Approved">Approved</button>
+      <button data-v="A few changes, please">A few changes, please</button>
+    </div>
+    <div class="choice-group" data-key="direction">
+      <p>The direction</p>
+      <button class="active" data-v="The Coffee Bean">The Coffee Bean</button>
+      <button data-v="Steam Cup">Steam Cup</button>
+      <button data-v="Wordmark First">Wordmark First</button>
+    </div>
+    <div class="choice-group" data-key="call">
+      <p>A short call</p>
+      <button class="active" data-v="this week">This week</button>
+      <button data-v="next week">Next week</button>
+    </div>
+    <div class="reply-box" id="replyBox"></div>
+    <div class="actions">
+      <button class="copy-btn" id="copyBtn" type="button">Copy my reply</button>
+      <a class="wa-btn" href="https://www.behance.net/joblist/freelance/584127/Logo-Design-for-a-Coffee-Shop">Reply on Behance</a>
+    </div>
+  </div>
+
+  <div class="closing">
+    <p class="sec-label">One last line</p>
+    <h2>A mark as warm as the coffee behind the counter.</h2>
+    <p>Reply on Behance and I will send the first direction, free, so you can see it on your own shop name.</p>
+  </div>
+
+  <footer>
+    <p>Nothing gets made until you approve. Thank you, Trần Nhi.</p>
+    <p class="foot-logo">COFFEE<span>.</span></p>
+    <p>Prepared for your coffee shop, for Trần Nhi, by Cornelius Chiemika, CCD Concept<br>
+    <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a> · <a href="https://chryscorneldesign.site">chryscorneldesign.site</a><br>
+    Prepared 8 December 2026. Lagos, Nigeria, working remotely.</p>
+  </footer>
+</div>
+
+<script>
+var dirs=[
+ {html:'<div class="wm"><span class="bean-dot"></span> COFFEE SHOP</div>',h:"The Coffee Bean",d:"A single caramel bean set into the name, the whole story of the shop in one small shape. Warm, simple, and easy to remember at a glance."},
+ {html:'<div class="wm">COFFEE<span class="dot"> ☕</span> SHOP</div>',h:"Steam Cup",d:"A cup with rising steam worked into the wordmark, so the name itself feels hot and fresh. Best for a shop that wants to feel friendly and welcoming."},
+ {html:'<div class="wm" style="letter-spacing:.4em;text-indent:.4em">COFFEE SHOP</div>',h:"Wordmark First",d:"The name alone, in wide tracked capitals, with no symbol at all. Pure minimalism, and the strongest choice when the name itself has to do all the work."}
+];
+var dirBody=document.getElementById('dirBody');
+function showDir(i){
+  document.querySelectorAll('#dirsBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  dirBody.innerHTML=dirs[i].html+'<h3>'+dirs[i].h+'</h3><p>'+dirs[i].d+'</p>';
+}
+document.querySelectorAll('#dirsBtns button').forEach(function(b){b.addEventListener('click',function(){showDir(+b.dataset.d)})});
+showDir(0);
+var marks=[
+ {ch:'<span class="bean-mark"></span>',h:"The bean",d:"One bean, drawn clean, with its centre crease. It reads at any size, from a favicon to a shopfront, and it needs no explanation."},
+ {ch:"☕",style:"font-family:system-ui,sans-serif",h:"Steam cup",d:"A cup with steam rising, warm and instantly readable. Distinctive up close, and it still reads as a clean mark at small sizes."},
+ {ch:"C",style:"font-family:system-ui,sans-serif",h:"Monogram C",d:"A single C held in a thin caramel circle. Quiet, balanced, and easy to stamp, print or embroider wherever the shop puts its name."}
+];
+var markBody=document.getElementById('markBody');
+function showMark(i){
+  document.querySelectorAll('#marksBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  markBody.innerHTML='<div class="big-mark" style="'+(marks[i].style||"")+'">'+marks[i].ch+'</div><h3>'+marks[i].h+'</h3><p>'+marks[i].d+'</p>';
+}
+document.querySelectorAll('#marksBtns button').forEach(function(b){b.addEventListener('click',function(){showMark(+b.dataset.m)})});
+showMark(0);
+var mocks=[
+ {html:'<div class="sign-mock"><div class="wm">COFFEE<span> SHOP</span></div><p>Freshly brewed daily</p></div><p>Shop sign, espresso panel, cream wordmark.</p>'},
+ {html:'<div class="cup-mock"><div class="wm">COFFEE<span> SHOP</span></div><p style="font-family:system-ui,sans-serif;font-size:11px;letter-spacing:.22em;text-transform:uppercase">Freshly brewed daily</p></div><p>Takeaway cup, cream cup, caramel band, espresso wordmark.</p>'},
+ {html:'<div class="avatar-mock"><span class="bean-mark" style="width:34px;height:48px"></span></div><p>Social avatar, the bean alone, in caramel on espresso.</p>'}
+];
+var mockStage=document.getElementById('mockStage');
+function showMock(i){
+  document.querySelectorAll('#mockBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  mockStage.innerHTML=mocks[i].html;
+}
+document.querySelectorAll('#mockBtns button').forEach(function(b){b.addEventListener('click',function(){showMock(+b.dataset.k)})});
+showMock(0);
+document.querySelectorAll('.step').forEach(function(s){s.addEventListener('click',function(){
+  document.querySelectorAll('.step').forEach(function(x){x.classList.remove('open')});
+  s.classList.add('open');
+})});
+document.querySelectorAll('.acc-item button').forEach(function(b){b.addEventListener('click',function(){b.parentElement.classList.toggle('open')})});
+var boxes=document.querySelectorAll('#checklist input'), counter=document.getElementById('counter');
+function updateCounter(){var n=0;boxes.forEach(function(c){if(c.checked)n++});counter.textContent=n+' of 5 ready'}
+boxes.forEach(function(c){c.addEventListener('change',updateCounter)});
+var choices={concept:'Approved',direction:'The Coffee Bean',call:'this week'};
+function renderReply(){
+  var c=choices.concept==='Approved' ? 'Approved! Please send the first direction.' : 'I would like a few changes first. Please let me know the next step.';
+  document.getElementById('replyBox').textContent='Hi Cornelius, '+c+' Direction: '+choices.direction+'. A short call '+choices.call+' works to walk through the plan. Trần Nhi';
+}
+document.querySelectorAll('.choice-group button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var g=b.parentElement; g.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active'); choices[g.dataset.key]=b.dataset.v; renderReply();
+  });
+});
+renderReply();
+document.getElementById('copyBtn').addEventListener('click',function(){
+  var t=document.getElementById('replyBox').textContent;
+  if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){document.getElementById('copyBtn').textContent='Copied'});}
+});
+var navLinks=document.querySelectorAll('#mainNav a'), sections=['directions','mark','lives','work','need'];
+window.addEventListener('scroll',function(){
+  var pos=window.scrollY+140, current=sections[0];
+  sections.forEach(function(id){var el=document.getElementById(id); if(el && el.offsetTop<=pos) current=id;});
+  navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+current)});
+},{passive:true});
+</script>
+</body>
+</html>
