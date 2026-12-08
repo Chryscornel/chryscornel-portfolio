@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soare Discs, a brand that flies as far as your discs do, Cornelius Chiemika for Harra Allen</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--forest:#14291c;--forest2:#1d3a28;--volt:#c8f04a;--ember:#e85d1f;--cream:#f7f4ea;--ink:#10160f;--muted:#5c665a;--line:#e3ddc9;--sky:#b9d6cb}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+  a{color:#3d6b1e}
+  header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+  .brand{font-weight:800;font-size:19px;color:var(--forest);text-decoration:none;letter-spacing:.06em;text-transform:uppercase}
+  .brand span{color:var(--ember)}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{font-size:13px;color:var(--ink);text-decoration:none;padding:7px 10px;border-radius:999px}
+  nav a.active{background:var(--forest);color:#fff}
+  .approve-pill{font-size:13px;font-weight:700;background:var(--ember);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{position:relative;color:#fff;padding:0;text-align:center;overflow:hidden}
+  .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,25,15,.72),rgba(10,25,15,.55) 55%,rgba(10,25,15,.88))}
+  .hero .inner{position:relative;padding:64px 20px 44px}
+  .hero .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--volt);font-weight:700}
+  .hero h1{font-size:clamp(32px,7.5vw,56px);line-height:1.08;max-width:840px;margin:14px auto 12px;font-weight:800;letter-spacing:-.01em}
+  .hero h1 em{color:var(--volt);font-style:normal}
+  .hero p{max-width:640px;margin:0 auto;font-size:17px;color:#eef3e4}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:26px auto 0;max-width:900px}
+  .fact{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:12px 16px;font-size:13px;color:#fff}
+  .fact b{display:block;font-size:20px;color:var(--volt)}
+  main{max-width:860px;margin:0 auto;padding:8px 20px 40px}
+  section{padding:38px 0 8px;border-bottom:1px solid var(--line)}
+  .num{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#b23c0e;font-weight:700}
+  h2{font-size:clamp(24px,5vw,32px);line-height:1.25;margin:8px 0 10px;font-weight:800;letter-spacing:-.01em}
+  section>p{max-width:680px;color:#3a4038}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:16px}
+  .card h3{font-size:19px;margin-bottom:6px}
+  .card p{font-size:15px;color:#3a4038}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+  .tab{font-size:13.5px;font-weight:700;border:1px solid var(--forest);background:#fff;color:var(--forest);border-radius:999px;padding:9px 16px;cursor:pointer}
+  .tab.on{background:var(--forest);color:#fff}
+  .tabpanel{margin-top:12px}
+  .tabpanel[hidden]{display:none}
+  .logopreview{background:var(--forest);border-radius:14px;padding:28px 18px;text-align:center;color:#fff;margin-bottom:12px}
+  .logopreview.light{background:#fff;border:1px solid var(--line);color:var(--forest)}
+  .logopreview svg{max-width:100%;height:auto}
+  .swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:16px}
+  .sw{border-radius:14px;padding:14px 12px;min-height:96px;cursor:pointer;border:1px solid rgba(0,0,0,.08);text-align:left;font-family:inherit}
+  .sw b{display:block;font-size:14px}
+  .sw span{font-size:12px;opacity:.85}
+  .sw small{display:block;margin-top:6px;font-size:11px;opacity:.75}
+  .checklist{list-style:none;margin-top:10px}
+  .checklist li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid #f0ead8;font-size:14.5px;cursor:pointer}
+  .checklist li:first-child{border-top:none}
+  .checklist input{accent-color:var(--forest);width:18px;height:18px;margin-top:2px;flex:none}
+  .counter{font-size:13px;font-weight:700;color:var(--forest);background:#eef5df;border:1px solid #d3e2b6;border-radius:999px;padding:6px 12px;display:inline-block;margin-top:12px}
+  .sizetest{background:var(--forest);color:#eef3e4;border-radius:16px;padding:20px;margin-top:16px;text-align:center}
+  .sizetest .stage{background:rgba(255,255,255,.07);border:1px dashed rgba(255,255,255,.3);border-radius:12px;padding:26px 12px;margin:14px 0;min-height:150px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .sizetest input[type=range]{width:100%;accent-color:var(--volt)}
+  .sizetest .size-label{font-size:13px;color:var(--volt);font-weight:700}
+  .steps{display:flex;flex-direction:column;gap:0;margin-top:16px}
+  .step{display:flex;gap:14px;padding:14px 0;border-top:1px solid #f0ead8}
+  .step:first-child{border-top:none}
+  .step .dot{flex:none;width:34px;height:34px;border-radius:50%;background:var(--ember);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+  .step h4{font-size:17px}
+  .step p{font-size:14.5px;color:#3a4038}
+  .photo{border-radius:16px;overflow:hidden;margin-top:16px;border:1px solid var(--line)}
+  .photo img{display:block;width:100%;height:auto}
+  .photo figcaption{font-size:13px;color:var(--muted);padding:10px 14px;background:#fff}
+  .fee{font-size:clamp(22px,5vw,28px);font-weight:800;color:var(--forest)}
+  .fee small{font-size:15px;color:var(--muted);font-weight:400}
+  .honest{background:#fdf3e3;border:1px solid #ecd9a8}
+  .honest h3{color:#6b4e00}
+  .reply{background:#14291c;color:#f7f1dd;border-radius:18px;padding:22px;margin-top:26px}
+  .reply h2{color:#fff}
+  .reply p{color:#d8dcc8;font-size:15px}
+  .reply textarea{width:100%;min-height:120px;margin-top:12px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:#1d3a28;color:#f7f1dd;padding:12px;font-family:system-ui,sans-serif;font-size:14px;line-height:1.55;resize:vertical}
+  .reply .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+  .reply button,.reply a.btn{font-size:14px;font-weight:700;border:none;border-radius:999px;padding:11px 18px;cursor:pointer;text-decoration:none}
+  .reply button{background:var(--volt);color:#14291c}
+  .reply a.btn{background:#fff;color:#14291c}
+  footer{max-width:860px;margin:0 auto;padding:28px 20px 44px;text-align:center;color:var(--muted);font-size:14px}
+  footer .sig{font-size:20px;color:var(--forest);margin-top:6px}
+  .note{font-size:13.5px;color:var(--muted)}
+  @media (max-width:560px){nav{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top">Soare <span>Discs</span></a>
+  <nav>
+    <a href="#logo">Logo</a>
+    <a href="#system">System</a>
+    <a href="#lands">Where it lands</a>
+    <a href="#stand">Where I stand</a>
+    <a href="#reply">Reply</a>
+  </nav>
+  <a class="approve-pill" href="#reply">Approve</a>
+</header>
+
+<div class="hero" id="top">
+  <img class="bg" src="https://soarediscs.com/__l5e/assets-v1/91677edf-3cc2-4061-9dc7-a1e51e2f9d5e/learn-cover.jpg" alt="A disc golf disc flying toward a chain basket in a eucalyptus park, from soarediscs.com">
+  <div class="shade"></div>
+  <div class="inner">
+    <div class="kicker">Prepared for Harra Allen, Soare Discs</div>
+    <h1>A brand that flies <em>as far as your discs do.</em></h1>
+    <p>Clean, modern and energetic, a bit premium, and built to work everywhere your players see you, from the online shop to a cap. This is the plan for your complete logo and branding package.</p>
+    <div class="facts">
+      <div class="fact"><b>4 discs live</b>Volt, Ember, Gum, Wattle</div>
+      <div class="fact"><b>3 starter sets</b>Beginner to Professional</div>
+      <div class="fact"><b>Australia-wide</b>free shipping over $150</div>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section id="logo">
+    <div class="num">01, The logo</div>
+    <h2>Three directions, one clear winner.</h2>
+    <p>Your shop is launching, so there is no old logo to work around. These are three proposed directions drawn from your own brief and your own photography, a disc in flight, an Australian park, and names like Volt and Ember that already sound fast. Tap each one to see it.</p>
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-tab="primary">Primary mark</button>
+      <button class="tab" data-tab="mono">Monogram</button>
+      <button class="tab" data-tab="badge">Badge</button>
+    </div>
+    <div class="card tabpanel" id="tab-primary">
+      <div class="logopreview">
+        <svg width="300" height="120" viewBox="0 0 300 120" role="img" aria-label="Soare Discs primary logo concept, a disc flying over a basket">
+          <path d="M20 78 Q 90 20 150 34 T 280 62" fill="none" stroke="#c8f04a" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="252" cy="52" r="16" fill="#c8f04a"/>
+          <circle cx="252" cy="52" r="9" fill="#14291c"/>
+          <path d="M96 92 h108 M104 92 l-8 22 M196 92 l8 22 M116 92 l-4 22 M184 92 l4 22 M128 92 l-2 22 M172 92 l2 22" stroke="#f7f4ea" stroke-width="3" stroke-linecap="round"/>
+          <text x="150" y="34" text-anchor="middle" font-family="system-ui,sans-serif" font-size="26" font-weight="800" letter-spacing="4" fill="#ffffff">SOARE</text>
+        </svg>
+        <div style="font-size:13px;color:#c8d6bd;margin-top:6px">SOARE DISCS, primary mark, flight arc over the basket</div>
+      </div>
+      <h3>Direction one, the flight arc</h3>
+      <p>A disc on its flight line, arcing over the chains. It reads in a second, which is exactly what a shop header and a social avatar need. The arc becomes your repeatable motif, on pack tape, on a tee, on a cap.</p>
+    </div>
+    <div class="card tabpanel" id="tab-mono" hidden>
+      <div class="logopreview light">
+        <svg width="300" height="120" viewBox="0 0 300 120" role="img" aria-label="Soare Discs monogram concept, an S shaped like a flight path">
+          <path d="M70 96 C 70 60 230 60 230 30" fill="none" stroke="#14291c" stroke-width="10" stroke-linecap="round"/>
+          <circle cx="230" cy="30" r="14" fill="#e85d1f"/>
+          <text x="150" y="108" text-anchor="middle" font-family="system-ui,sans-serif" font-size="22" font-weight="800" letter-spacing="6" fill="#14291c">SOARE</text>
+        </svg>
+        <div style="font-size:13px;color:#5c665a;margin-top:6px">Monogram, an S drawn as a flight path, ending in the disc</div>
+      </div>
+      <h3>Direction two, the monogram</h3>
+      <p>One letter, one line, one disc. This is the version for small places, disc stamps, sleeve prints, favicons, where a full wordmark would disappear. It also works stamped in a single colour on a disc itself.</p>
+    </div>
+    <div class="card tabpanel" id="tab-badge" hidden>
+      <div class="logopreview">
+        <svg width="300" height="150" viewBox="0 0 300 150" role="img" aria-label="Soare Discs badge concept, a circular badge with a disc and basket">
+          <circle cx="150" cy="70" r="58" fill="none" stroke="#c8f04a" stroke-width="3"/>
+          <circle cx="150" cy="70" r="46" fill="none" stroke="#f7f4ea" stroke-width="1.5"/>
+          <circle cx="150" cy="58" r="14" fill="#c8f04a"/>
+          <path d="M118 92 h64 M124 92 l-6 16 M176 92 l6 16 M134 92 l-3 16 M166 92 l3 16" stroke="#f7f4ea" stroke-width="2.5" stroke-linecap="round"/>
+          <text x="150" y="140" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" font-weight="800" letter-spacing="4" fill="#ffffff">SOARE DISCS</text>
+        </svg>
+        <div style="font-size:13px;color:#c8d6bd;margin-top:6px">Badge, for merch, stickers and tournament banners</div>
+      </div>
+      <h3>Direction three, the badge</h3>
+      <p>A round badge built for T-shirts, hats and stickers, the merch your brief names. Badges age well in sport, and this one carries the basket and the disc together, so it works even where nobody has heard of the brand yet.</p>
+    </div>
+    <p class="note" style="margin-top:14px">These are starting directions, not finished files. On approval I develop the chosen one into the full set, primary, stacked, mono, reversed and single colour, each checked at large and small sizes, as your brief requires.</p>
+  </section>
+
+  <section id="system">
+    <div class="num">02, Colour and type</div>
+    <h2>Your range already named the palette.</h2>
+    <p>Volt is electric, Ember is warm, Gum and Wattle are Australian bush. The palette below is proposed from your brief and your own site photography, eucalyptus green for the park, volt lime for speed, ember for warmth, skyline mist for the premium clear plastic. Tap any swatch to copy its hex.</p>
+    <div class="swatches">
+      <button class="sw" type="button" data-hex="#14291C" style="background:#14291c;color:#fff"><b>Eucalyptus</b><span>#14291C</span><small>Primary, headers and the shop</small></button>
+      <button class="sw" type="button" data-hex="#C8F04A" style="background:#c8f04a;color:#14291c"><b>Volt</b><span>#C8F04A</span><small>Accent, calls to action</small></button>
+      <button class="sw" type="button" data-hex="#E85D1F" style="background:#e85d1f;color:#fff"><b>Ember</b><span>#E85D1F</span><small>Warmth, sale and new drops</small></button>
+      <button class="sw" type="button" data-hex="#B9D6CB" style="background:#b9d6cb;color:#14291c"><b>Skyline mist</b><span>#B9D6CB</span><small>Backgrounds, premium clear</small></button>
+      <button class="sw" type="button" data-hex="#F7F4EA" style="background:#f7f4ea;color:#14291c"><b>Fairway cream</b><span>#F7F4EA</span><small>Page background, packaging</small></button>
+    </div>
+    <p class="note" id="copyNote" style="margin-top:10px">Tap a swatch to copy its colour code.</p>
+    <div class="card">
+      <h3>Type, two voices</h3>
+      <p><b>Headlines:</b> a bold, tight, uppercase sans, the voice of a drive. <b>Body:</b> a clean, open sans, the voice of a shop that wants you to find your disc fast. Both are free system fonts, so your shop, your social posts and your packaging all match without licence fees. Exact font names and sizes ship in the brand guidelines.</p>
+    </div>
+    <div class="sizetest">
+      <h3 style="color:#fff">The size test</h3>
+      <p style="color:#d8dcc8;font-size:14.5px">Your brief asks for a mark that works large and small. Drag the slider and watch the wordmark hold up, from a shop banner down to a cap print.</p>
+      <div class="stage"><span id="sizeMark" style="font-weight:800;letter-spacing:.06em;color:#c8f04a;white-space:nowrap">SOARE DISCS</span></div>
+      <input type="range" id="sizeRange" min="14" max="64" value="34" aria-label="Logo size">
+      <div class="size-label" id="sizeLabel">34 px, social avatar size</div>
+    </div>
+  </section>
+
+  <section id="lands">
+    <div class="num">03, Where it lands</div>
+    <h2>One brand, every touchpoint.</h2>
+    <p>Your brief lists four places the brand must work, the shop, social media, product packaging and merch. Here is the full delivery list, with your three starter sets in mind, because a new player meeting the brand on a Beginner Set box should feel the same brand as a pro buying a Volt driver. Tap each item as we agree it.</p>
+    <figure class="photo">
+      <img src="https://soarediscs.com/__l5e/assets-v1/4ff66f43-0aa7-4918-ad6c-fe93e8085d9f/starter.jpg" alt="Soare Discs starter sets, from soarediscs.com">
+      <figcaption>Your starter sets, Beginner, Intermediate and Professional, from soarediscs.com. The brand has to feel as welcoming on the Beginner box as it does sharp on the Professional one.</figcaption>
+    </figure>
+    <div class="card">
+      <ul class="checklist" id="checklist">
+        <li><input type="checkbox"><span><b>Primary logo, plus variations.</b> Stacked, horizontal, mono, reversed and single colour versions.</span></li>
+        <li><input type="checkbox"><span><b>Colour palette and fonts.</b> Named, coded and ready to hand to a printer or a developer.</span></li>
+        <li><input type="checkbox"><span><b>Brand guidelines.</b> A short, usable document, not a doorstop, covering logo use, colour, type and what never to do.</span></li>
+        <li><input type="checkbox"><span><b>Shop and social templates.</b> Headers, product badges and post templates for the four discs and the three sets.</span></li>
+        <li><input type="checkbox"><span><b>Packaging direction.</b> Label and box treatment for the discs, built to survive print at small sizes.</span></li>
+        <li><input type="checkbox"><span><b>Merch direction.</b> T-shirt and hat artwork from the badge, checked for print.</span></li>
+      </ul>
+      <span class="counter" id="counter">0 of 6 items checked</span>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="dot">1</div><div><h4>First direction, free</h4><p>You see the first logo direction before committing, and judge the fit on real work.</p></div></div>
+      <div class="step"><div class="dot">2</div><div><h4>Refine the winner</h4><p>One round of changes on the chosen direction, then the full variation set.</p></div></div>
+      <div class="step"><div class="dot">3</div><div><h4>Ship the system</h4><p>Guidelines, templates and print-ready files, delivered within 5 days of approval.</p></div></div>
+    </div>
+  </section>
+
+  <section id="stand">
+    <div class="num">04, Where I stand, honestly</div>
+    <h2>What I bring, and what I do not claim.</h2>
+    <div class="card">
+      <h3>What fits well</h3>
+      <p>Brand identity and logo systems are core work for me, four years of client work across the UK, Australia and Nigeria. My proof: the Koordi brand identity, the Linea Nova social and brand set, the FUTO&rsquo;s Got Talent identity and the Broadmoor Travel case study, all built as systems that hold across shop, social and print.</p>
+    </div>
+    <div class="card honest">
+      <h3>Two honest gaps</h3>
+      <p>First, I have not designed for a disc golf brand before, so I am learning your sport&rsquo;s visual language from your range and your course photography, not from a past disc golf client. Second, I have not shipped a sports merch range yet, so a first T-shirt or hat run would be a careful trial, checked with you before anything goes to print. Both are flagged here rather than hidden.</p>
+    </div>
+    <div class="card">
+      <h3>Fee and first step</h3>
+      <p class="fee">$200 <small>for the full logo and branding package, inside your $100 to $250 range</small></p>
+      <p style="margin-top:8px">The first logo direction is free, so you judge the quality on real work before we commit. Delivered within 5 days of approval, with one round of changes included.</p>
+    </div>
+    <p class="note" style="margin-top:14px">Two notes on the record. Your Behance posting lists the job as United States, while your shop trades in Australia, with AUD prices and Australia-wide shipping. Remote work is unaffected, and I will confirm your home market on our call. Also, your shop currently shows two photos, used above, and more product shots will be folded into the templates once you share them.</p>
+  </section>
+
+  <div class="reply" id="reply">
+    <div class="num" style="color:var(--volt)">05, Your reply</div>
+    <h2>If this feels right, say yes in one line.</h2>
+    <p>Tap a line below, edit it if you like, then copy it or open WhatsApp. I will reply the same day.</p>
+    <textarea id="replyText">Hi Cornelius, your plan for Soare Discs reads well. Let us start with the first logo direction and see how it feels. I will send anything else you need from our side.</textarea>
+    <div class="btns">
+      <button type="button" id="copyBtn">Copy my reply</button>
+      <a class="btn" id="waBtn" href="https://wa.me/?text=" target="_blank" rel="noopener">Open WhatsApp</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div>Throw further. Putt with confidence.</div>
+  <div class="sig">Prepared by Cornelius Chiemika, CCD Concept</div>
+  <div style="margin-top:6px"><a href="https://chryscorneldesign.site" target="_blank" rel="noopener">chryscorneldesign.site</a> &middot; Owerri, Nigeria &middot; Working remotely, worldwide</div>
+</footer>
+
+<script>
+  var boxes=document.querySelectorAll('#checklist input');
+  var counter=document.getElementById('counter');
+  function updateCount(){var n=0;boxes.forEach(function(b){if(b.checked)n++});counter.textContent=n+' of 6 items checked';}
+  boxes.forEach(function(b){b.addEventListener('change',updateCount)});
+  updateCount();
+  var tabs=document.querySelectorAll('.tab');
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.classList.remove('on')});t.classList.add('on');
+    document.querySelectorAll('.tabpanel').forEach(function(p){p.hidden=true});
+    document.getElementById('tab-'+t.dataset.tab).hidden=false;
+  })});
+  document.querySelectorAll('.sw').forEach(function(sw){
+    sw.addEventListener('click',function(){
+      var hex=sw.dataset.hex;
+      if(navigator.clipboard){navigator.clipboard.writeText(hex);}
+      document.getElementById('copyNote').textContent='Copied '+hex+' to your clipboard.';
+    });
+  });
+  var range=document.getElementById('sizeRange');
+  var mark=document.getElementById('sizeMark');
+  var label=document.getElementById('sizeLabel');
+  function updateSize(){
+    var v=parseInt(range.value,10);
+    mark.style.fontSize=v+'px';
+    var desc=v<=20?'cap print size':v<=30?'social avatar size':v<=46?'product label size':'shop banner size';
+    label.textContent=v+' px, '+desc;
+  }
+  range.addEventListener('input',updateSize);
+  updateSize();
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var ta=document.getElementById('replyText');ta.select();
+    if(navigator.clipboard){navigator.clipboard.writeText(ta.value);}
+    document.getElementById('copyBtn').textContent='Copied';
+    setTimeout(function(){document.getElementById('copyBtn').textContent='Copy my reply';},2000);
+  });
+  document.getElementById('waBtn').addEventListener('click',function(e){
+    var txt=document.getElementById('replyText').value;
+    this.href='https://wa.me/?text='+encodeURIComponent(txt);
+  });
+</script>
+</body>
+</html>
