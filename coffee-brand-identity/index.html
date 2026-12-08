@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your coffee brand, premium, timeless and warm, Cornelius Chiemika for Abdulbari Kassim</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--espresso:#221407;--roast:#3a2415;--roast2:#4a2f1c;--cream:#f6ede3;--latte:#d9b98f;--gold:#c89b3c;--terra:#c96f3b;--ink:#f6ede3;--muted:#cbb59c;--line:#4a3220}
+  html{scroll-behavior:smooth}
+  body{background:var(--espresso);color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.6}
+  a{color:var(--gold)}
+  header{position:sticky;top:0;z-index:50;background:#1a0f05;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+  .brand{font-weight:800;font-size:19px;color:var(--cream);text-decoration:none;letter-spacing:.06em;text-transform:uppercase}
+  .brand span{color:var(--gold)}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{font-size:13px;color:var(--cream);text-decoration:none;padding:7px 10px;border-radius:999px}
+  nav a.active{background:var(--gold);color:#221407}
+  .approve-pill{font-size:13px;font-weight:700;background:var(--gold);color:#221407;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{position:relative;color:#fff;padding:0;text-align:center;overflow:hidden}
+  .hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,11,3,.78),rgba(20,11,3,.55) 55%,rgba(20,11,3,.92))}
+  .hero .inner{position:relative;padding:64px 20px 44px}
+  .hero .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}
+  .hero h1{font-size:clamp(32px,7.5vw,56px);line-height:1.08;max-width:840px;margin:14px auto 12px;font-weight:800;letter-spacing:-.01em}
+  .hero h1 em{color:var(--gold);font-style:normal}
+  .hero p{max-width:640px;margin:0 auto;font-size:17px;color:#efe3d0}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:26px auto 0;max-width:900px}
+  .fact{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:12px 16px;font-size:13px;color:#fff}
+  .fact b{display:block;font-size:20px;color:var(--gold)}
+  main{max-width:860px;margin:0 auto;padding:8px 20px 40px}
+  section{padding:38px 0 8px;border-bottom:1px solid var(--line)}
+  .num{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:700}
+  h2{font-size:clamp(24px,5vw,32px);line-height:1.25;margin:8px 0 10px;font-weight:800;letter-spacing:-.01em}
+  section>p{max-width:680px;color:#e5d5bf}
+  .card{background:var(--roast);border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:16px}
+  .card h3{font-size:19px;margin-bottom:6px;color:var(--cream)}
+  .card p{font-size:15px;color:#e5d5bf}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+  .tab{font-size:13.5px;font-weight:700;border:1px solid var(--gold);background:transparent;color:var(--gold);border-radius:999px;padding:9px 16px;cursor:pointer}
+  .tab.on{background:var(--gold);color:#221407}
+  .tabpanel{margin-top:12px}
+  .tabpanel[hidden]{display:none}
+  .logopreview{background:#1a0f05;border-radius:14px;padding:28px 18px;text-align:center;color:#fff;margin-bottom:12px}
+  .logopreview.light{background:var(--cream);border:1px solid var(--line);color:#221407}
+  .logopreview svg{max-width:100%;height:auto}
+  .swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:16px}
+  .sw{border-radius:14px;padding:14px 12px;min-height:96px;cursor:pointer;border:1px solid rgba(255,255,255,.12);text-align:left;font-family:inherit}
+  .sw b{display:block;font-size:14px}
+  .sw span{font-size:12px;opacity:.85}
+  .sw small{display:block;margin-top:6px;font-size:11px;opacity:.75}
+  .checklist{list-style:none;margin-top:10px}
+  .checklist li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line);font-size:14.5px;cursor:pointer}
+  .checklist li:first-child{border-top:none}
+  .checklist input{accent-color:var(--gold);width:18px;height:18px;margin-top:2px;flex:none}
+  .counter{font-size:13px;font-weight:700;color:#221407;background:var(--gold);border-radius:999px;padding:6px 12px;display:inline-block;margin-top:12px}
+  .sizetest{background:var(--roast);color:var(--cream);border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:16px;text-align:center}
+  .sizetest .stage{background:rgba(255,255,255,.05);border:1px dashed rgba(255,255,255,.3);border-radius:12px;padding:26px 12px;margin:14px 0;min-height:150px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+  .sizetest input[type=range]{width:100%;accent-color:var(--gold)}
+  .sizetest .size-label{font-size:13px;color:var(--gold);font-weight:700}
+  .steps{display:flex;flex-direction:column;gap:0;margin-top:16px}
+  .step{display:flex;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+  .step:first-child{border-top:none}
+  .step .dot{flex:none;width:34px;height:34px;border-radius:50%;background:var(--gold);color:#221407;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px}
+  .step h4{font-size:17px;color:var(--cream)}
+  .step p{font-size:14.5px;color:#e5d5bf}
+  .photo{border-radius:16px;overflow:hidden;margin-top:16px;border:1px solid var(--line)}
+  .photo img{display:block;width:100%;height:auto}
+  .photo figcaption{font-size:13px;color:var(--muted);padding:10px 14px;background:var(--roast)}
+  .fee{font-size:clamp(22px,5vw,28px);font-weight:800;color:var(--gold)}
+  .fee small{font-size:15px;color:var(--muted);font-weight:400}
+  .honest{background:#3a2a12;border:1px solid #6b5223}
+  .honest h3{color:#f0c96a}
+  .reply{background:#1a0f05;color:var(--cream);border:1px solid var(--line);border-radius:18px;padding:22px;margin-top:26px}
+  .reply h2{color:#fff}
+  .reply p{color:#cbb59c;font-size:15px}
+  .reply textarea{width:100%;min-height:120px;margin-top:12px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:var(--roast);color:var(--cream);padding:12px;font-family:system-ui,sans-serif;font-size:14px;line-height:1.55;resize:vertical}
+  .reply .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+  .reply button,.reply a.btn{font-size:14px;font-weight:700;border:none;border-radius:999px;padding:11px 18px;cursor:pointer;text-decoration:none}
+  .reply button{background:var(--gold);color:#221407}
+  .reply a.btn{background:#fff;color:#221407}
+  footer{max-width:860px;margin:0 auto;padding:28px 20px 44px;text-align:center;color:var(--muted);font-size:14px}
+  footer .sig{font-size:20px;color:var(--cream);margin-top:6px}
+  .note{font-size:13.5px;color:var(--muted)}
+  @media (max-width:560px){nav{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top">Your <span>Coffee Brand</span></a>
+  <nav>
+    <a href="#logo">Logo</a>
+    <a href="#system">System</a>
+    <a href="#lands">Where it lands</a>
+    <a href="#stand">Where I stand</a>
+    <a href="#reply">Reply</a>
+  </nav>
+  <a class="approve-pill" href="#reply">Approve</a>
+</header>
+
+<div class="hero" id="top">
+  <img class="bg" src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1600&amp;q=80" alt="A cup of coffee with latte art, mood image">
+  <div class="shade"></div>
+  <div class="inner">
+    <div class="kicker">Prepared for Abdulbari Kassim, a new coffee brand</div>
+    <h1>Premium, timeless, <em>and warm in every cup.</em></h1>
+    <p>An identity that feels at home on a coffee bag, a cup, a menu and a store sign. This is the plan for your complete brand identity, from the first logo direction to the guidelines your café and your packaging will share.</p>
+    <div class="facts">
+      <div class="fact"><b>7 touchpoints</b>logo to signage</div>
+      <div class="fact"><b>5 days</b>delivery on approval</div>
+      <div class="fact"><b>1 free direction</b>judge on real work</div>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section id="logo">
+    <div class="num">01, The logo</div>
+    <h2>Three directions, one clear winner.</h2>
+    <p>Your brand is launching, so there is no old logo to work around and no brand name shared yet in the posting. These are three proposed directions drawn from your own brief, premium, elegant and timeless, but warm and approachable. Tap each one to see it. Once you share the name, the winning direction takes it on.</p>
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-tab="primary">Wordmark and bean</button>
+      <button class="tab" data-tab="mono">Monogram</button>
+      <button class="tab" data-tab="badge">Badge</button>
+    </div>
+    <div class="card tabpanel" id="tab-primary">
+      <div class="logopreview">
+        <svg width="300" height="130" viewBox="0 0 300 130" role="img" aria-label="Coffee brand primary logo concept, a coffee bean over a wordmark">
+          <ellipse cx="150" cy="38" rx="26" ry="32" fill="#c89b3c" transform="rotate(20 150 38)"/>
+          <path d="M138 14 Q 158 38 146 64" fill="none" stroke="#221407" stroke-width="4" stroke-linecap="round"/>
+          <text x="150" y="112" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="700" letter-spacing="5" fill="#f6ede3">YOUR BRAND</text>
+        </svg>
+        <div style="font-size:13px;color:#cbb59c;margin-top:6px">Primary mark, a single bean above a calm serif wordmark</div>
+      </div>
+      <h3>Direction one, the wordmark and bean</h3>
+      <p>One bean, one word, nothing shouting. It reads premium on a bag and warm on a cup, and the bean becomes your repeatable motif, on pack tape, on a sleeve, on a loyalty card.</p>
+    </div>
+    <div class="card tabpanel" id="tab-mono" hidden>
+      <div class="logopreview light">
+        <svg width="300" height="130" viewBox="0 0 300 130" role="img" aria-label="Coffee brand monogram concept, a C shaped like a steam curl">
+          <path d="M200 30 C 160 10 110 30 110 62 C 110 94 160 112 198 96" fill="none" stroke="#221407" stroke-width="10" stroke-linecap="round"/>
+          <path d="M150 18 q 8 -10 0 -18 M168 22 q 8 -10 0 -18" fill="none" stroke="#c96f3b" stroke-width="4" stroke-linecap="round"/>
+          <text x="150" y="122" text-anchor="middle" font-family="Georgia, serif" font-size="20" font-weight="700" letter-spacing="6" fill="#221407">COFFEE</text>
+        </svg>
+        <div style="font-size:13px;color:#5c4a33;margin-top:6px">Monogram, a C drawn as a steam curl, for small places</div>
+      </div>
+      <h3>Direction two, the monogram</h3>
+      <p>One letter, one curl of steam. This is the version for small places, cup lids, bag seals, social avatars, favicons, where a full wordmark would disappear. It also works stamped in a single colour on a cup.</p>
+    </div>
+    <div class="card tabpanel" id="tab-badge" hidden>
+      <div class="logopreview">
+        <svg width="300" height="150" viewBox="0 0 300 150" role="img" aria-label="Coffee brand badge concept, a circular badge with a bean and steam">
+          <circle cx="150" cy="66" r="54" fill="none" stroke="#c89b3c" stroke-width="3"/>
+          <circle cx="150" cy="66" r="42" fill="none" stroke="#f6ede3" stroke-width="1.5"/>
+          <ellipse cx="150" cy="62" rx="14" ry="18" fill="#c89b3c" transform="rotate(20 150 62)"/>
+          <path d="M143 48 Q 153 62 147 78" fill="none" stroke="#221407" stroke-width="2.5" stroke-linecap="round"/>
+          <text x="150" y="140" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="700" letter-spacing="4" fill="#f6ede3">SPECIALTY COFFEE</text>
+        </svg>
+        <div style="font-size:13px;color:#cbb59c;margin-top:6px">Badge, for bags, loyalty cards and in store signage</div>
+      </div>
+      <h3>Direction three, the badge</h3>
+      <p>A round badge built for the shelf and the counter. Badges age well in food and drink, and this one carries the bean front and centre, so it works even where nobody has heard of the brand yet.</p>
+    </div>
+    <p class="note" style="margin-top:14px">These are starting directions, not finished files. On approval I develop the chosen one into the full set, primary, stacked, mono, reversed and single colour, each checked at large and small sizes, as your brief requires.</p>
+  </section>
+
+  <section id="system">
+    <div class="num">02, Colour and type</div>
+    <h2>Espresso, cream and gold.</h2>
+    <p>The palette below is proposed from your brief, espresso for premium, cream for warmth, gold for the timeless touch, terracotta for the approachable side. Tap any swatch to copy its hex. Your brand name, visual style, target audience and inspiration were left blank in the posting, so this palette is a starting point we tune together once you share them.</p>
+    <div class="swatches">
+      <button class="sw" type="button" data-hex="#221407" style="background:#221407;color:#f6ede3"><b>Espresso</b><span>#221407</span><small>Primary, headers and bags</small></button>
+      <button class="sw" type="button" data-hex="#C89B3C" style="background:#c89b3c;color:#221407"><b>Roast gold</b><span>#C89B3C</span><small>Accent, calls to action</small></button>
+      <button class="sw" type="button" data-hex="#F6EDE3" style="background:#f6ede3;color:#221407"><b>Warm cream</b><span>#F6EDE3</span><small>Page background, cups</small></button>
+      <button class="sw" type="button" data-hex="#C96F3B" style="background:#c96f3b;color:#fff"><b>Terracotta</b><span>#C96F3B</span><small>Warmth, seasonal and new</small></button>
+      <button class="sw" type="button" data-hex="#D9B98F" style="background:#d9b98f;color:#221407"><b>Latte</b><span>#D9B98F</span><small>Backgrounds, soft premium</small></button>
+    </div>
+    <p class="note" id="copyNote" style="margin-top:10px">Tap a swatch to copy its colour code.</p>
+    <div class="card">
+      <h3>Type, two voices</h3>
+      <p><b>Headlines:</b> a warm, confident serif, the voice of a café that has been doing this for years. <b>Body:</b> a clean, open sans, the voice of a menu you can read at a glance. Both are free fonts, so your café, your social posts and your packaging all match without licence fees. Exact font names and sizes ship in the brand guidelines.</p>
+    </div>
+    <div class="sizetest">
+      <h3 style="color:#f6ede3">The size test</h3>
+      <p style="color:#cbb59c;font-size:14.5px">Your brief asks for a mark that works on a bag and on a cup. Drag the slider and watch the wordmark hold up, from a store sign down to a cup lid.</p>
+      <div class="stage"><span id="sizeMark" style="font-weight:700;letter-spacing:.06em;color:#c89b3c;white-space:nowrap;font-family:Georgia,serif">YOUR BRAND</span></div>
+      <input type="range" id="sizeRange" min="14" max="64" value="34" aria-label="Logo size">
+      <div class="size-label" id="sizeLabel">34 px, social avatar size</div>
+    </div>
+  </section>
+
+  <section id="lands">
+    <div class="num">03, Where it lands</div>
+    <h2>One brand, every touchpoint.</h2>
+    <p>Your brief lists seven places the brand must work, the logo, the guidelines, the packaging, social media, the menu and the signage. Here is the full delivery list. Tap each item as we agree it.</p>
+    <figure class="photo">
+      <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=1200&amp;q=80" alt="Roasted coffee beans, mood image">
+      <figcaption>Mood image, roasted beans. Your own product and café photography will replace mood images in the templates once you share it.</figcaption>
+    </figure>
+    <div class="card">
+      <ul class="checklist" id="checklist">
+        <li><input type="checkbox"><span><b>Primary logo, plus variations.</b> Main and icon or secondary versions, stacked, mono, reversed and single colour.</span></li>
+        <li><input type="checkbox"><span><b>Colour palette and typography.</b> Named, coded and ready to hand to a printer or a developer.</span></li>
+        <li><input type="checkbox"><span><b>Brand guidelines.</b> A short, usable document, not a doorstop, covering logo use, colour, type and what never to do.</span></li>
+        <li><input type="checkbox"><span><b>Packaging design.</b> Coffee bags, cups and labels, built to survive print at small sizes.</span></li>
+        <li><input type="checkbox"><span><b>Social media templates.</b> Post and story templates that match the bags and the cups.</span></li>
+        <li><input type="checkbox"><span><b>Menu design.</b> A menu that reads at a glance and still feels premium.</span></li>
+        <li><input type="checkbox"><span><b>Store signage and in store mockups.</b> The brand on the wall, the counter and the window.</span></li>
+      </ul>
+      <span class="counter" id="counter">0 of 7 items checked</span>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="dot">1</div><div><h4>First direction, free</h4><p>You see the first logo direction before committing, and judge the fit on real work.</p></div></div>
+      <div class="step"><div class="dot">2</div><div><h4>Refine the winner</h4><p>One round of changes on the chosen direction, then the full variation set.</p></div></div>
+      <div class="step"><div class="dot">3</div><div><h4>Ship the system</h4><p>Guidelines, templates and print-ready files, delivered within 5 days of approval.</p></div></div>
+    </div>
+  </section>
+
+  <section id="stand">
+    <div class="num">04, Where I stand, honestly</div>
+    <h2>What I bring, and what I do not claim.</h2>
+    <div class="card">
+      <h3>What fits well</h3>
+      <p>Brand identity and logo systems are core work for me, four years of client work across the UK, Australia and Nigeria. My proof: the Koordi brand identity, the Linea Nova social and brand set, the FUTO&rsquo;s Got Talent identity and the Broadmoor Travel case study, all built as systems that hold across shop, social and print.</p>
+    </div>
+    <div class="card honest">
+      <h3>Two honest gaps</h3>
+      <p>First, I have not designed for a coffee brand before, so I am learning your café&rsquo;s visual language from your brief, not from a past coffee client. Second, packaging and in store signage are designed here as part of the identity system, and the print files are checked with your printer before final delivery, rather than claimed as a finished print run I have already shipped.</p>
+    </div>
+    <div class="card">
+      <h3>Fee and first step</h3>
+      <p class="fee">$750 <small>for the full brand identity package, inside your $500 to $1,000 range</small></p>
+      <p style="margin-top:8px">The first logo direction is free, so you judge the quality on real work before we commit. Delivered within 5 days of approval, with one round of changes included.</p>
+    </div>
+    <p class="note" style="margin-top:14px">One note on the record. Your posting leaves the brand name, visual style, target audience and inspiration blank, so the directions and palette on this page are proposed from your brief. The first thing I need on our call is those four details, and the page is tuned to them before anything goes to print.</p>
+  </section>
+
+  <div class="reply" id="reply">
+    <div class="num" style="color:var(--gold)">05, Your reply</div>
+    <h2>If this feels right, say yes in one line.</h2>
+    <p>Tap a line below, edit it if you like, then copy it or open WhatsApp. I will reply the same day.</p>
+    <textarea id="replyText">Hi Cornelius, your plan for our coffee brand reads well. Let us start with the first logo direction and see how it feels. I will send the brand name and anything else you need from our side.</textarea>
+    <div class="btns">
+      <button type="button" id="copyBtn">Copy my reply</button>
+      <a class="btn" id="waBtn" href="https://wa.me/?text=" target="_blank" rel="noopener">Open WhatsApp</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div>Premium, timeless, and warm in every cup.</div>
+  <div class="sig">Prepared by Cornelius Chiemika, CCD Concept</div>
+  <div style="margin-top:6px"><a href="https://chryscorneldesign.site" target="_blank" rel="noopener">chryscorneldesign.site</a> &middot; Owerri, Nigeria &middot; Working remotely, worldwide</div>
+</footer>
+
+<script>
+  var boxes=document.querySelectorAll('#checklist input');
+  var counter=document.getElementById('counter');
+  function updateCount(){var n=0;boxes.forEach(function(b){if(b.checked)n++});counter.textContent=n+' of 7 items checked';}
+  boxes.forEach(function(b){b.addEventListener('change',updateCount)});
+  updateCount();
+  var tabs=document.querySelectorAll('.tab');
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.classList.remove('on')});t.classList.add('on');
+    document.querySelectorAll('.tabpanel').forEach(function(p){p.hidden=true});
+    document.getElementById('tab-'+t.dataset.tab).hidden=false;
+  })});
+  document.querySelectorAll('.sw').forEach(function(sw){
+    sw.addEventListener('click',function(){
+      var hex=sw.dataset.hex;
+      if(navigator.clipboard){navigator.clipboard.writeText(hex);}
+      document.getElementById('copyNote').textContent='Copied '+hex+' to your clipboard.';
+    });
+  });
+  var range=document.getElementById('sizeRange');
+  var mark=document.getElementById('sizeMark');
+  var label=document.getElementById('sizeLabel');
+  function updateSize(){
+    var v=parseInt(range.value,10);
+    mark.style.fontSize=v+'px';
+    var desc=v<=20?'cup lid size':v<=30?'social avatar size':v<=46?'bag label size':'store sign size';
+    label.textContent=v+' px, '+desc;
+  }
+  range.addEventListener('input',updateSize);
+  updateSize();
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var ta=document.getElementById('replyText');ta.select();
+    if(navigator.clipboard){navigator.clipboard.writeText(ta.value);}
+    document.getElementById('copyBtn').textContent='Copied';
+    setTimeout(function(){document.getElementById('copyBtn').textContent='Copy my reply';},2000);
+  });
+  document.getElementById('waBtn').addEventListener('click',function(e){
+    var txt=document.getElementById('replyText').value;
+    this.href='https://wa.me/?text='+encodeURIComponent(txt);
+  });
+</script>
+</body>
+</html>
