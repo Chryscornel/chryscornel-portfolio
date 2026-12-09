@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skincare that educates and empowers, designed to match. A social and print campaign plan for VŌG Skincare</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#241a16;--bg2:#2e211b;--card:#33241d;--rose:#d9a08c;--gold:#c9a25e;--cream:#f6efe6;--ink:#f6efe6;--muted:#cbb9a8;--line:#4a352b;--deep:#1a120e}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--rose)}
+header{position:sticky;top:0;z-index:20;background:rgba(36,26,22,.97);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:12px 18px}
+.wordmark-head{font-size:22px;font-weight:800;letter-spacing:2px;color:var(--ink);text-decoration:none}
+.wordmark-head em{color:var(--rose);font-style:normal}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--rose);color:#241a16!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{padding:0 0 52px;text-align:center}
+.hero img{width:100%;max-height:420px;object-fit:cover;display:block}
+.hero-inner{padding:52px 20px 0}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--rose);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:840px}
+h1 em{color:var(--rose);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--rose);color:#241a16;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left}
+.letter p{margin-bottom:12px}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--rose);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.card p{margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--rose);background:transparent;color:var(--ink);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--rose);color:#241a16}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer;font-size:17px}
+summary .fee-tag{float:right;color:var(--rose);font-family:Arial,sans-serif;font-size:15px}
+details p{margin-top:10px;color:var(--muted)}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;cursor:pointer;font-family:Arial,sans-serif}
+.counter{font-family:Arial,sans-serif;font-weight:800;color:var(--rose);margin-bottom:14px}
+.fee{background:var(--rose);color:#241a16;border-radius:18px;padding:24px;margin-top:18px}
+.fee strong{font-size:26px}
+.fee table{width:100%;font-family:Arial,sans-serif;font-size:15px;margin:14px 0;border-collapse:collapse}
+.fee td{padding:6px 0;border-bottom:1px solid rgba(36,26,22,.25)}
+.fee td:last-child{text-align:right;font-weight:700}
+.reply{background:#2e211b;border:1px solid var(--line);border-radius:20px;padding:28px}
+.reply h2{color:var(--ink)}
+.reply-box{background:#fff;color:#22303c;border-radius:14px;padding:18px;margin:16px 0;font-family:Arial,sans-serif}
+.reply button{background:#fff;color:#241a16;border:none}
+.wa{display:inline-block;margin-left:10px;background:#25d366;color:#241a16;text-decoration:none;padding:10px 15px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+footer{text-align:center;padding:44px 20px;color:var(--muted)}
+footer .wordmark-foot{font-size:clamp(30px,6vw,52px);font-weight:800;color:var(--ink);letter-spacing:2px}
+footer .wordmark-foot em{color:var(--rose);font-style:normal}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:16px}
+.photos img{width:100%;border-radius:16px;display:block}
+.photos figcaption{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:8px}
+.post-idea{border-radius:16px;padding:28px 12px;text-align:center;background:var(--bg2);margin-bottom:14px;border:1px solid var(--line)}
+.post-idea .mark{font-size:64px;line-height:1}
+.post-idea small{display:block;font-size:15px;font-weight:400;color:var(--muted);margin-top:8px;font-family:Arial,sans-serif}
+.type-sample{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:14px}
+.type-sample .serif{font-family:Georgia,serif;font-size:28px}
+.type-sample .sans{font-family:Arial,sans-serif;font-size:18px;color:var(--muted)}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+<a class="wordmark-head" href="#top">VŌG <em>Skincare</em></a>
+<nav><a href="#social">Social pack</a><a href="#print">Print</a><a href="#templates">Templates</a><a href="#deliver">Delivery</a><a href="#reply">Reply</a><a class="approve" href="#reply">Approve</a></nav>
+</header>
+
+<div class="hero" id="top">
+<img src="https://d7447a273812d8bada0c-045f470ada9eda59f558447126194054.ssl.cf2.rackcdn.com/Websitebuilder/20250317014306.jpg" alt="Personalised facial treatment at VŌG Skincare Studio in New Braunfels, from vogskincare.com">
+<div class="hero-inner">
+<div class="eyebrow">Bi-monthly social and print campaign plan for VŌG Skincare</div>
+<h1>Skincare that educates and empowers, <em>designed to match.</em></h1>
+<p class="lead">VŌG Skincare in New Braunfels is an award winning modern medical spa where every facial is personalised and every client leaves understanding their skin better. This plan keeps that feeling in every post and every flyer, clean, sophisticated, warm, elevated and luxurious, on a steady twice monthly rhythm your clients can rely on.</p>
+<div class="facts"><span>First cycle $1,500</span><span>6 to 8 posts, first week of the month</span><span>1 to 2 flyers, every other month</span><span>Templates your team can reuse</span></div>
+<a class="scrollbtn" href="#social">See the first cycle</a>
+<div class="letter"><p><strong>Dear Emily and the VŌG team,</strong></p><p>I read your brief for a twice monthly social pack and a twice monthly print campaign, with templates in Canva, Figma or Adobe Express and final assets delivered by Google Drive. This plan is built on that brief and on your own site, vogskincare.com, including your promise that a visit to VŌG is more than a facial, it is a holistic experience for your well being.</p><p>One honest flag first. I have designed social campaigns for wellness and beauty brands, Origin Biotics, Renue and Plora, but I have not yet designed for a medical spa, so the med spa category is adjacent to my proven work rather than proven itself. That is why the first cycle is scoped as a single fixed fee with one free revision round on every piece, so you can judge the work before we agree the ongoing rhythm. My proven ground is exactly the look you ask for, clean, warm, luxurious social design that sells a feeling, not just a treatment.</p><p>Cornelius</p></div>
+</div>
+</div>
+
+<section id="social">
+<div class="num">01 THE SOCIAL PACK</div>
+<h2>Six to eight posts, every month, in the first week.</h2>
+<p class="sub">Tap a post type to see how it would look in your feed. Every post is treatment focused, seasonally themed or built around a promotion, written from the copy and images you supply, and checked for clean spelling before it ships.</p>
+<div class="picker">
+<button class="active" onclick="showPost(0,this)">Treatment focus</button>
+<button onclick="showPost(1,this)">Seasonal</button>
+<button onclick="showPost(2,this)">Promotion</button>
+<button onclick="showPost(3,this)">Education</button>
+<button onclick="showPost(4,this)">Client voice</button>
+</div>
+<div class="post-idea" id="postBox"><div class="mark">&#10022;</div><small id="postNote">Treatment focus. One treatment, one clear benefit, one calm image from your studio. A custom facial post, for example, leads with the skin analysis, not the price, so the reader understands why it is personal before they book.</small></div>
+<div class="card"><h3 style="color:var(--rose)">What the monthly pack holds</h3><p>6 to 8 static or carousel posts, treatment focused, seasonally themed and promotions, delivered in the first week of every month. Carousels carry the education, single images carry the feeling, and every caption is written in your voice, warm and expert, never pushy. Your product and stock images, plus all text copy, come from you, so nothing is invented about your treatments.</p></div>
+<div class="photos">
+<figure><img src="https://d7447a273812d8bada0c-045f470ada9eda59f558447126194054.ssl.cf2.rackcdn.com/Websitebuilder/20250317014834.png" alt="A luxurious facial at VŌG Skincare Studio, from vogskincare.com"><figcaption>A luxurious facial at your studio. Photo: vogskincare.com</figcaption></figure>
+<figure><img src="https://d7447a273812d8bada0c-045f470ada9eda59f558447126194054.ssl.cf2.rackcdn.com/Websitebuilder/20250128224516.jpg" alt="Rhonda Allison serum held at VŌG Skincare Studio, from vogskincare.com"><figcaption>Your curated retail products, in frame. Photo: vogskincare.com</figcaption></figure>
+</div>
+</section>
+
+<section id="print">
+<div class="num">02 THE PRINT CAMPAIGN</div>
+<h2>One to two flyers, in store, every other month.</h2>
+<p class="sub">Tap each flyer to see what it carries. Flyers are built in Adobe Illustrator and InDesign, treatment focused and seasonally themed, and delivered print ready as well as in the same organised Drive folder as the social pack.</p>
+<details open><summary>1. The seasonal treatment flyer</summary><p>One flyer per print cycle, built around the season and the treatment you want to fill, with a clear headline, three honest benefits and the booking step. Designed to sit at reception and to be handed to a client after their facial, so it reaches people who already trust you.</p></details>
+<details><summary>2. The promotion flyer</summary><p>A second flyer when you are running a promotion, with the offer, the dates and the terms set out plainly, in the same system as the seasonal flyer so the two never clash on the same counter.</p></details>
+<div class="card"><p><strong>Print quality:</strong> every flyer is checked at print size before delivery, with real text, never placeholder, and the VŌG wordmark placed the same way every time.</p></div>
+</section>
+
+<section id="templates">
+<div class="num">03 THE TEMPLATE SET</div>
+<h2>Templates your team can use between cycles.</h2>
+<p class="sub">A set of templates in Canva, so your team can make an extra post in minutes without breaking the look. Each template is labelled for its job, with the fonts, colours and spacing already locked in.</p>
+<div class="type-sample"><div class="serif">Glow on your terms.</div><p class="sans">Headings in a warm serif. This is the voice a client hears first, on the feed, on the flyer and on the wall.</p></div>
+<div class="type-sample"><div class="sans">Custom facials and skincare tailored to your unique needs, with exclusive, high quality products for visible results every time.</div><p class="sans">Body text in a clean sans. Short lines, generous spacing, nothing fussy, so the message stays clear on a phone screen and on paper.</p></div>
+<div class="card"><h3 style="color:var(--rose)">What the template set covers</h3><p>Announcement, treatment spotlight, promotion, education carousel and testimonial templates, each in the VŌG colours and type, with a short one page guide on which template to use and what never to change.</p></div>
+</section>
+
+<section id="deliver">
+<div class="num">04 DELIVERY AND FEES</div>
+<h2>Everything in your brief, one fixed fee for the first cycle.</h2>
+<p class="sub">Tap each deliverable to see what it includes. The total is 1,500 dollars for the first cycle, inside your stated budget of 1,000 to 2,500 dollars. The ongoing twice monthly rhythm, and its price, are agreed on our call once you have seen the first cycle.</p>
+<details open><summary>1. First monthly social pack <span class="fee-tag">$750</span></summary><p>6 to 8 static or carousel posts, treatment focused, seasonally themed and promotions, delivered in the first week of the month, with captions checked for clean spelling and final assets in JPG and PNG in an organised Google Drive folder.</p></details>
+<details><summary>2. First print flyer <span class="fee-tag">$350</span></summary><p>One print ready flyer for your in store campaign, treatment focused and seasonally themed, built in Adobe Illustrator and InDesign, delivered as PDF and in the same Drive folder.</p></details>
+<details><summary>3. Template set and handover <span class="fee-tag">$400</span></summary><p>Templates in Canva, plus a short guide, so your team can create extra posts between cycles, with the fonts, colours and spacing locked in.</p></details>
+<div class="counter" id="counter">0 of 5 agreed</div>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Product and stock images and text copy received from VŌG</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> First social pack reviewed, first revision round</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> First flyer reviewed and approved for print</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Template set handed over, team walkthrough done</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Ongoing twice monthly rhythm and price agreed on a call</label>
+<div class="card"><strong>Timeline:</strong> Days 1 to 2, images and copy received, first post directions shared. Days 3 to 5, full social pack drafted. Days 6 to 8, flyer drafted and reviewed. Days 9 to 10, templates handed over, final files delivered. I work comfortably across time zones, and every update comes with a shared link you can open and comment on.</div>
+<div class="fee"><div>First cycle, as briefed</div><strong>$1,500 total</strong>
+<table>
+<tr><td>First monthly social pack</td><td>$750</td></tr>
+<tr><td>First print flyer</td><td>$350</td></tr>
+<tr><td>Template set and handover</td><td>$400</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>$1,500</strong></td></tr>
+</table>
+<p>Inside your stated budget of 1,000 to 2,500 dollars. One free revision round on every piece. Final delivery is the social pack, the print ready flyer, the template set and the organised Drive folder. The ongoing rhythm is scoped and priced on our call.</p></div>
+</section>
+
+<section>
+<div class="num">05 WHERE I STAND</div>
+<h2>Honest, and specific.</h2>
+<div class="card"><p>I have designed social campaigns for wellness and beauty brands, Origin Biotics, Renue and Plora, and for social first brands like Linea Nova and Sentra, so the clean, warm, luxurious social design you ask for is proven ground. The honest gap is the category: I have not yet designed for a medical spa, so this is adjacent to my proven work rather than proven itself. That is why the first cycle is a single fixed fee with one free revision round on every piece, and why the ongoing rhythm is agreed only after you have seen the work.</p><p>The other flag is the one in my letter above: I work from the images and copy you supply, so the designs stay true to your treatments. Please share the product and stock images and the text copy on kick off, and the first pack will be built on your real treatments from day one.</p></div>
+<p style="font-size:22px;color:var(--rose);text-align:center">Skincare that educates and empowers, designed to match.</p>
+</section>
+
+<section id="reply">
+<div class="reply">
+<div class="num" style="color:var(--rose)">APPROVE OR REPLY</div>
+<h2>Shall we walk through the plan this week?</h2>
+<p>Tap Copy my reply, then send it to me on Behance, or open WhatsApp directly.</p>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like the plan for our first cycle, and the 1,500 dollar total works for us. We will share our images and copy so you can start with our real treatments. Please start, and let us meet online this week to walk through the first social pack. Emily, VŌG Skincare</div>
+<button onclick="copyReply()">Copy my reply</button><a class="wa" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20plan%20for%20our%20first%20cycle%2C%20and%20the%201%2C500%20dollar%20total%20works%20for%20us.%20We%20will%20share%20our%20images%20and%20copy%20so%20you%20can%20start%20with%20our%20real%20treatments.%20Please%20start%2C%20and%20let%20us%20meet%20online%20this%20week%20to%20walk%20through%20the%20first%20social%20pack.%20Emily%2C%20V%C5%8CG%20Skincare" target="_blank" rel="noopener">Open WhatsApp</a>
+</div>
+</section>
+
+<footer><div class="wordmark-foot">VŌG <em>Skincare</em></div><div style="font-size:22px;color:var(--ink)">Social and print campaign plan, prepared for VŌG Skincare, New Braunfels, Texas</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p><p style="margin-top:12px">Thank you for reading this plan. I would love to build this campaign with you.</p></footer>
+
+<script>
+var posts=[
+{mark:'\u2722',note:'Treatment focus. One treatment, one clear benefit, one calm image from your studio. A custom facial post, for example, leads with the skin analysis, not the price, so the reader understands why it is personal before they book.'},
+{mark:'\u2740',note:'Seasonal. The season sets the theme, winter hydration, spring renewal, summer glow, and the treatment follows it. The reader feels the timing is for them, not generic.'},
+{mark:'\u2728',note:'Promotion. One offer, one date, one clear step to book. The offer is set out plainly, with terms visible, so the post builds trust instead of pressure.'},
+{mark:'\u275D',note:'Education. A short carousel that teaches one thing well, how a peel works, or why sun care matters after a facial. This is the educate and empower promise, in post form.'},
+{mark:'\u201C',note:'Client voice. A real client quote, in their words, with the treatment named. Nothing is invented, and the feeling does the selling.'}
+];
+function showPost(i,btn){var d=posts[i];document.querySelector('#postBox .mark').textContent=d.mark;document.getElementById('postNote').textContent=d.note;var b=document.querySelectorAll('.picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+function countChecks(){var c=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=c+' of 5 agreed'}
+function copyReply(){var t=document.getElementById('replyBox').innerText;navigator.clipboard.writeText(t).then(function(){alert('Reply copied.')})}
+</script>
+</body>
+</html>

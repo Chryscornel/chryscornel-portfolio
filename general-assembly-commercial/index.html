@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One outcome, in thirty seconds. A motion graphics commercial plan for General Assembly</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0d0d0d;--bg2:#161616;--card:#1c1c1c;--red:#fa4542;--ink:#ffffff;--muted:#b8b8b8;--line:#2e2e2e;--deep:#000000}
+body{font-family:Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--red)}
+header{position:sticky;top:0;z-index:20;background:rgba(13,13,13,.97);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:12px 18px}
+.wordmark-head{font-size:22px;font-weight:800;letter-spacing:.5px;color:var(--ink);text-decoration:none}
+.wordmark-head em{color:var(--red);font-style:normal}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-size:13px;color:var(--muted);text-decoration:none}
+.approve{background:var(--red);color:#0d0d0d!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{padding:0 0 52px;text-align:center}
+.hero img{width:100%;max-height:420px;object-fit:cover;display:block}
+.hero-inner{padding:52px 20px 0}
+.eyebrow{letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--red);font-weight:700}
+h1{font-family:Georgia,serif;font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:840px}
+h1 em{color:var(--red);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--red);color:#0d0d0d;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left}
+.letter p{margin-bottom:12px}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{color:var(--red);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-family:Georgia,serif;font-size:clamp(30px,5vw,44px);line-height:1.15;margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.card p{margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--red);background:transparent;color:var(--ink);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--red);color:#0d0d0d}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer;font-size:17px}
+summary .fee-tag{float:right;color:var(--red);font-size:15px}
+details p{margin-top:10px;color:var(--muted)}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;cursor:pointer}
+.counter{font-weight:800;color:var(--red);margin-bottom:14px}
+.fee{background:var(--red);color:#0d0d0d;border-radius:18px;padding:24px;margin-top:18px}
+.fee strong{font-size:26px}
+.fee table{width:100%;font-size:15px;margin:14px 0;border-collapse:collapse}
+.fee td{padding:6px 0;border-bottom:1px solid rgba(13,13,13,.25)}
+.fee td:last-child{text-align:right;font-weight:700}
+.reply{background:#161616;border:1px solid var(--line);border-radius:20px;padding:28px}
+.reply h2{color:var(--ink)}
+.reply-box{background:#fff;color:#22303c;border-radius:14px;padding:18px;margin:16px 0}
+.reply button{background:#fff;color:#0d0d0d;border:none}
+.wa{display:inline-block;margin-left:10px;background:#25d366;color:#0d0d0d;text-decoration:none;padding:10px 15px;border-radius:999px;font-weight:700}
+footer{text-align:center;padding:44px 20px;color:var(--muted)}
+footer .wordmark-foot{font-family:Georgia,serif;font-size:clamp(30px,6vw,52px);font-weight:800;color:var(--ink);letter-spacing:.5px}
+footer .wordmark-foot em{color:var(--red);font-style:normal}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:16px}
+.photos img{width:100%;border-radius:16px;display:block}
+.photos figcaption{font-size:13px;color:var(--muted);margin-top:8px}
+.beat{border-radius:16px;padding:28px 12px;text-align:center;background:var(--bg2);margin-bottom:14px;border:1px solid var(--line)}
+.beat .mark{font-size:64px;line-height:1}
+.beat small{display:block;font-size:15px;font-weight:400;color:var(--muted);margin-top:8px}
+.type-sample{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:14px}
+.type-sample .serif{font-family:Georgia,serif;font-size:28px}
+.type-sample .sans{font-size:18px;color:var(--muted)}
+.swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.swatch{border-radius:18px;padding:22px;min-height:130px;cursor:pointer;color:#fff}
+.swatch small{display:block;margin-top:8px;opacity:.9}
+.swatch strong{font-size:18px}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+<a class="wordmark-head" href="#top">General <em>Assembly</em></a>
+<nav><a href="#concept">Concept</a><a href="#system">Motion system</a><a href="#deliver">Deliverables</a><a href="#work">Timeline</a><a href="#reply">Reply</a><a class="approve" href="#reply">Approve</a></nav>
+</header>
+
+<div class="hero" id="top">
+<img src="https://www.generalassemb.ly/_next/image?url=https%3A%2F%2Fgeneralassembly.bynder.com%2Ftransform%2Ff14afba9-0982-44d6-894f-920aa12d5704%2FAdobeStock_537380975&w=3840&q=75" alt="A young woman working in IT development during a team meeting, from generalassemb.ly">
+<div class="hero-inner">
+<div class="eyebrow">Motion graphics commercial plan for General Assembly</div>
+<h1>One outcome, <em>in thirty seconds.</em></h1>
+<p class="lead">General Assembly has spent fifteen years turning skills into careers, and now focuses on AI skills training for teams and enterprises. A 15 to 30 second commercial has to do the same job in one breath: one clear outcome, shown, not explained, in your black, white and red system.</p>
+<div class="facts"><span>Fixed fee $1,500</span><span>15 to 30 seconds, 1080p MP4</span><span>Delivery in 2 weeks</span><span>Project files included</span></div>
+<a class="scrollbtn" href="#concept">See the concept</a>
+<div class="letter"><p><strong>Dear Josh and the General Assembly team,</strong></p><p>I read your brief for a 15 to 30 second commercial with motion graphics, brand elements and on screen text, delivered as a high quality 1080p MP4 plus project files within two weeks, with revisions inside one week. This plan is built on that brief and on your own site, generalassemb.ly, including your move to AI skills training for teams and enterprises.</p><p>One honest flag first. My proven ground is short video ads, Avilo, Crocs, Podium Pump and AG1, where the product, the promise and the call to action land in seconds. Traditional motion graphics for a global education brand is adjacent to that proven work rather than proven itself, and the project files I hand over come from my own editing workflow. If your team needs native After Effects files specifically, tell me on the call and I will confirm the handover format before we start. That is why the fee is a single fixed price with one free revision round, so you judge the cut before anything more is agreed.</p><p>Cornelius</p></div>
+</div>
+</div>
+
+<section id="concept">
+<div class="num">01 THE CONCEPT</div>
+<h2>Learn by doing, in four beats.</h2>
+<p class="sub">Tap a beat to see how the thirty seconds are spent. The commercial is built around one outcome, a team that can use AI in real work, and every beat earns the next one.</p>
+<div class="picker">
+<button class="active" onclick="showBeat(0,this)">Beat 1, the gap</button>
+<button onclick="showBeat(1,this)">Beat 2, the doing</button>
+<button onclick="showBeat(2,this)">Beat 3, the proof</button>
+<button onclick="showBeat(3,this)">Beat 4, the step</button>
+</div>
+<div class="beat" id="beatBox"><div class="mark">&#9679;</div><small id="beatNote">Beat 1, the gap, 0 to 6 seconds. A team staring at AI tools they cannot yet use. One line of on screen text: your team knows AI is here. The red GA mark cuts in, and the pace starts.</small></div>
+<div class="card"><h3 style="color:var(--red)">What the script carries</h3><p>Four beats, no wasted second. The gap, the doing, the proof, the step. On screen text does the talking, so the commercial works with the sound off, and the voice of the brand stays in the type and the motion, not in a narrator the viewer has to trust first.</p></div>
+<div class="photos">
+<figure><img src="https://www.generalassemb.ly/_next/image?url=https%3A%2F%2Fgeneralassembly.bynder.com%2Ftransform%2Fadef1583-75a3-4540-9a1b-08a244f2bdb9%2FDSC03174&w=3840&q=75" alt="General Assembly instructor Sofiat Abdulrazaaq, from generalassemb.ly"><figcaption>A GA instructor, in frame. Photo: generalassemb.ly</figcaption></figure>
+</div>
+</section>
+
+<section id="system">
+<div class="num">02 THE MOTION AND TYPE SYSTEM</div>
+<h2>Black, white, and one red that never shouts.</h2>
+<p class="sub">Tap a colour to see its note. The system is your own, black and white doing the work, GA red reserved for the mark, the outcome and the call to action, so the red keeps its punch.</p>
+<div class="swatches">
+<div class="swatch" style="background:#0d0d0d;border:1px solid #2e2e2e" onclick="pickColour('GA black','#0D0D0D','GA black, the base. For backgrounds and full screen moments, with white type, never red type on black.')"><strong>GA black</strong><small>#0D0D0D, tap for the note</small></div>
+<div class="swatch" style="background:#fa4542;color:#0d0d0d" onclick="pickColour('GA red','#FA4542','GA red, the accent. For the mark, the outcome line and the call to action only, never for long body text.')"><strong>GA red</strong><small>#FA4542, tap for the note</small></div>
+<div class="swatch" style="background:#ffffff;color:#0d0d0d" onclick="pickColour('GA white','#FFFFFF','GA white, the light. For type on black, for cutaway cards and for breathing room between fast beats.')"><strong>GA white</strong><small>#FFFFFF, tap for the note</small></div>
+</div>
+<p class="note" id="colourNote">Tap a colour above to see its note.</p>
+<div class="type-sample"><div class="serif">AI skills your team can use on Monday.</div><p class="sans">Headings in a bold serif. This is the voice the viewer hears first, on the first frame and on the last.</p></div>
+<div class="type-sample"><div class="sans">Hands on training, grounded in real workflows, taught live by AI practitioners from leading organisations.</div><p class="sans">On screen text in a clean sans. Short lines, big sizes, nothing fussy, so every word reads in under two seconds.</p></div>
+</section>
+
+<section id="deliver">
+<div class="num">03 DELIVERABLES AND FEES</div>
+<h2>Everything in your brief, one fixed fee.</h2>
+<p class="sub">Tap each deliverable to see what it includes. The total is 1,500 dollars, inside your stated budget of 1,000 to 2,500 dollars. Extra versions, cutdowns or formats are Phase 2, with scope and price to be agreed on a call.</p>
+<details open><summary>1. The commercial, 15 to 30 seconds <span class="fee-tag">$900</span></summary><p>One high quality 15 to 30 second video, 1080p MP4, with motion graphics, brand elements and on screen text in your black, white and red system, built from the four beat script on this page. One free revision round, with revisions inside one week.</p></details>
+<details><summary>2. Project files <span class="fee-tag">$300</span></summary><p>The project files from my editing workflow, organised and labelled, so your team can open the build and see how every beat is put together. If you need native After Effects files specifically, we confirm the handover format on the call before we start.</p></details>
+<details><summary>3. Script, storyboard and handover <span class="fee-tag">$300</span></summary><p>The final script, a frame by frame storyboard of the four beats, and a short handover note on the type, colours and motion rules, so the next video in the series starts from this one.</p></details>
+</section>
+
+<section id="work">
+<div class="num">04 HOW WE WOULD WORK</div>
+<h2>Steady updates, every two days.</h2>
+<p class="sub">Tick each item as we agree it. The counter updates live. Delivery is within two weeks of kick off, with a written update and a shared link every two days, and one free revision round.</p>
+<div class="counter" id="counter">0 of 5 agreed</div>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Script and four beat storyboard approved</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Brand assets and on screen text received from GA</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> First cut reviewed, revision round used</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Final cut approved, 1080p MP4 delivered</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Project files and handover note delivered</label>
+<div class="card"><strong>Timeline:</strong> Days 1 to 3, script and storyboard approved. Days 4 to 8, motion build, first cut shared. Days 9 to 11, revision round. Days 12 to 14, final cut, project files and handover. I work comfortably across time zones, and every update comes with a shared link you can open and comment on.</div>
+<div class="fee"><div>Commercial, as briefed</div><strong>$1,500 total</strong>
+<table>
+<tr><td>The commercial, 15 to 30 seconds</td><td>$900</td></tr>
+<tr><td>Project files</td><td>$300</td></tr>
+<tr><td>Script, storyboard and handover</td><td>$300</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>$1,500</strong></td></tr>
+</table>
+<p>Inside your stated budget of 1,000 to 2,500 dollars. One free revision round included, with revisions inside one week. Final delivery is the 1080p MP4, the project files, the script and storyboard, and the handover note. Extra versions and cutdowns are Phase 2, scoped and priced on our call.</p></div>
+</section>
+
+<section>
+<div class="num">05 WHERE I STAND</div>
+<h2>Honest, and specific.</h2>
+<div class="card"><p>I make short video ads where the product, the promise and the call to action land in seconds, Avilo, Crocs, Podium Pump and AG1, so the 15 to 30 second commercial itself is proven ground. The honest gap is the category: a motion graphics commercial for a global education brand is adjacent to my proven work rather than proven itself, and the project files come from my own editing workflow rather than a native After Effects build. That is why the plan starts with a script and storyboard to approve, with an update every two days and one free revision round, before the final delivery.</p><p>The other flag is the one in my letter above: if your team needs native After Effects files, tell me on the call and I will confirm the handover format before we start, so there are no surprises at delivery.</p></div>
+<p style="font-size:22px;color:var(--red);text-align:center">One outcome, in thirty seconds.</p>
+</section>
+
+<section id="reply">
+<div class="reply">
+<div class="num" style="color:var(--red)">APPROVE OR REPLY</div>
+<h2>Shall we walk through the plan this week?</h2>
+<p>Tap Copy my reply, then send it to me on Behance, or open WhatsApp directly.</p>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like the plan for the commercial, and the 1,500 dollar total works for us. We will share our brand assets so you can start in our true system. Please start, and let us meet online this week to walk through the script and storyboard. Josh, General Assembly</div>
+<button onclick="copyReply()">Copy my reply</button><a class="wa" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20plan%20for%20the%20commercial%2C%20and%20the%201%2C500%20dollar%20total%20works%20for%20us.%20We%20will%20share%20our%20brand%20assets%20so%20you%20can%20start%20in%20our%20true%20system.%20Please%20start%2C%20and%20let%20us%20meet%20online%20this%20week%20to%20walk%20through%20the%20script%20and%20storyboard.%20Josh%2C%20General%20Assembly" target="_blank" rel="noopener">Open WhatsApp</a>
+</div>
+</section>
+
+<footer><div class="wordmark-foot">General <em>Assembly</em></div><div style="font-size:22px;color:var(--ink)">Motion graphics commercial plan, prepared for General Assembly</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p><p style="margin-top:12px">Thank you for reading this plan. I would love to build this commercial with you.</p></footer>
+
+<script>
+var beats=[
+{mark:'\u25CF',note:'Beat 1, the gap, 0 to 6 seconds. A team staring at AI tools they cannot yet use. One line of on screen text: your team knows AI is here. The red GA mark cuts in, and the pace starts.'},
+{mark:'\u25B6',note:'Beat 2, the doing, 6 to 16 seconds. Hands on training in real workflows, taught live. Quick cuts, real practitioners, the work itself on screen. One line: learn by doing, not by watching.'},
+{mark:'\u2713',note:'Beat 3, the proof, 16 to 24 seconds. Fifteen years, two million alumni, Fortune 500 teams. The numbers land one at a time, in white on black, with the red mark holding the frame.'},
+{mark:'\u2192',note:'Beat 4, the step, 24 to 30 seconds. One clear call to action: get AI training for your team. The GA mark, the line, and the link, held long enough to read and remember.'}
+];
+function showBeat(i,btn){var d=beats[i];document.querySelector('#beatBox .mark').textContent=d.mark;document.getElementById('beatNote').textContent=d.note;var b=document.querySelectorAll('.picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+var colourNotes={
+'GA black':'GA black, the base. For backgrounds and full screen moments, with white type, never red type on black.',
+'GA red':'GA red, the accent. For the mark, the outcome line and the call to action only, never for long body text.',
+'GA white':'GA white, the light. For type on black, for cutaway cards and for breathing room between fast beats.'
+};
+function pickColour(name,hex){document.getElementById('colourNote').textContent=name+' '+hex+'. '+colourNotes[name]}
+function countChecks(){var c=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=c+' of 5 agreed'}
+function copyReply(){var t=document.getElementById('replyBox').innerText;navigator.clipboard.writeText(t).then(function(){alert('Reply copied.')})}
+</script>
+</body>
+</html>
