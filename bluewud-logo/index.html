@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Every home's a story. A minimal logo plan for Bluewud</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#f7f2ea;--bg2:#efe6d6;--card:#ffffff;--navy:#16324f;--navy2:#1e4a73;--wood:#a4713b;--wood2:#7d5327;--cream:#f7f2ea;--ink:#22303c;--muted:#5b6a75;--line:#ddd3c0}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--navy2)}
+header{position:sticky;top:0;z-index:20;background:rgba(247,242,234,.97);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+.brand{font-size:19px;font-weight:700;color:var(--ink);text-decoration:none;letter-spacing:1px}
+.brand span{color:var(--navy2)}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--navy);color:#fff!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{padding:0 0 52px;text-align:center}
+.hero img{width:100%;max-height:420px;object-fit:cover;display:block}
+.hero-inner{padding:52px 20px 0}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--navy2);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:840px}
+h1 em{color:var(--navy2);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--navy);color:#fff;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--navy2);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--navy);background:transparent;color:var(--ink);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--navy);color:#fff}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+.swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.swatch{border-radius:18px;padding:22px;min-height:130px;cursor:pointer;color:#fff}
+.swatch small{display:block;margin-top:8px;opacity:.9}
+.swatch strong{font-size:18px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer;font-size:17px}
+details p{margin-top:10px;color:var(--muted)}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;cursor:pointer;font-family:Arial,sans-serif}
+.counter{font-family:Arial,sans-serif;font-weight:800;color:var(--navy2);margin-bottom:14px}
+.fee{background:var(--navy);color:#fff;border-radius:18px;padding:24px;margin-top:18px}
+.fee strong{font-size:26px}
+.reply{background:var(--navy2);color:#fff;border-radius:20px;padding:28px}
+.reply h2{color:#fff}
+.reply-box{background:#fff;color:var(--ink);border-radius:14px;padding:18px;margin:16px 0;font-family:Arial,sans-serif}
+.reply button{background:#fff;color:var(--navy2);border:none}
+.wa{display:inline-block;margin-left:10px;background:#c98f4e;color:#22303c;text-decoration:none;padding:10px 15px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+footer{text-align:center;padding:44px 20px;color:var(--muted)}
+.wordmark{font-size:clamp(30px,6vw,52px);font-weight:800;text-align:center;padding:28px 12px;border-radius:16px;background:var(--bg2);margin-bottom:14px;letter-spacing:2px}
+.wordmark small{display:block;font-size:15px;font-weight:400;color:var(--muted);margin-top:8px;font-family:Arial,sans-serif;letter-spacing:0}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:16px}
+.photos img{width:100%;border-radius:16px;display:block}
+.photos figcaption{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:8px}
+.iconbox{border-radius:16px;padding:28px 12px;text-align:center;color:#fff;min-height:170px;margin-top:16px}
+.iconbox .mark{font-size:64px;line-height:1}
+.iconbox p{margin-top:10px;font-family:Arial,sans-serif}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">BLUEWUD <span>Logo Plan</span></a>
+<nav><a href="#logo">Logo</a><a href="#finish">Finishes</a><a href="#gets">What you get</a><a href="#work">How we work</a><a href="#reply">Reply</a><a class="approve" href="#reply">Approve</a></nav>
+</header>
+
+<div class="hero" id="top">
+<img src="https://www.bluewud.com/cdn/shop/files/Luxury_final_1.png?v=1783403915&amp;width=900" alt="Bluewud furniture, fresh finds for the bedroom">
+<div class="hero-inner">
+<div class="eyebrow">A minimal logo plan for Abhinav Singh, Bluewud</div>
+<h1>Every home's a story. <em>The logo should tell it in one glance.</em></h1>
+<p class="lead">Bluewud has sold furniture online since 2015, from the Skiddo TV unit to bookshelves and study tables, in Wenge, Walnut, Brown Maple and European Oak. The logo has to feel as calm and premium as the rooms your furniture goes into, minimal, clean and luxurious, and it must never be a letter B.</p>
+<div class="facts"><span>Minimal logo plus icon</span><span>Never a letter B</span><span>Tagline: every home's a story</span></div>
+<a class="scrollbtn" href="#logo">See the logo directions</a>
+<div class="letter"><p><strong>Dear Abhinav,</strong></p><p>I read your brief for a new logo with an icon for Bluewud, a premium furniture and interior design brand, matching the style of bluewud.com, minimal, clean and luxurious, with the tagline every home's a story, and the freedom to start the concept afresh from the website. This plan is built on that brief and on your own site and products. Two honest flags first: I could not find an official Bluewud logo file or brand colour sheet, so the navy and wood palette on this page is proposed, drawn from your name and your finishes, and I have not yet shipped a logo for a furniture brand, so that gap is stated plainly in section 05. Everything visual here is proposed, and the winning direction gets rebuilt in your true brand colours once you confirm them.</p><p>Cornelius</p></div>
+</div>
+</div>
+
+<section id="logo">
+<div class="num">01 THE LOGO</div>
+<h2>Three directions, none of them a B.</h2>
+<p class="sub">Tap a direction to see how the wordmark could look. Each one keeps the tagline, every home's a story, and each one reads in under a second on a website header, a delivery box and a phone screen.</p>
+<div class="picker">
+<button class="active" onclick="showMark(0,this)">Direction 1, The roofline</button>
+<button onclick="showMark(1,this)">Direction 2, The open door</button>
+<button onclick="showMark(2,this)">Direction 3, The grain line</button>
+</div>
+<div class="wordmark" id="markBox">BLUEWUD<small id="markNote">Direction 1, The roofline. A single roofline drawn above the wordmark, one calm line that reads as home before a single word is read. Best for the website header and for a brand that wants quiet confidence, not decoration.</small></div>
+<div class="card"><h3 style="color:var(--navy2)">What the logo must do</h3><p>Read in under a second on the website header. Hold up at favicon size in a browser tab. Sit happily on a delivery box, a care card and an Instagram avatar. Work in one colour when it has to, navy on cream or cream on navy. Each direction above is built to pass all four tests, and the winner gets a full lockup, a stacked version, an icon only version and a small size version.</p></div>
+</section>
+
+<section id="finish">
+<div class="num">02 THE FINISHES</div>
+<h2>Blue, and the wood your customers already know.</h2>
+<p class="sub">Tap a finish to see the logo sit on it. These are your own finishes, Wenge, Walnut, Brown Maple and European Oak, taken from the Skiddo TV unit, your bestseller. The logo must work on all four, because your furniture already does.</p>
+<div class="swatches">
+<div class="swatch" style="background:#2e2018" onclick="pickFinish('Wenge','Wenge, deep and dark. The logo in cream on Wenge reads premium at once, and it is the finish your Skiddo bestseller wears in most living room photos.')"><strong>Wenge</strong><small>#2E2018, tap for the note</small></div>
+<div class="swatch" style="background:#6b4a2f" onclick="pickFinish('Walnut','Walnut, warm and mid brown. The logo in cream on Walnut is the softest of the four, and it suits the bedroom and the study, where the furniture should feel calm.')"><strong>Walnut</strong><small>#6B4A2F, tap for the note</small></div>
+<div class="swatch" style="background:#a4713b" onclick="pickFinish('Brown Maple','Brown Maple, honeyed and bright. The logo in navy on Brown Maple is the liveliest of the four, and it carries the blue in Bluewud the furthest.')"><strong>Brown Maple</strong><small>#A4713B, tap for the note</small></div>
+<div class="swatch" style="background:#d9c39a;color:#22303c" onclick="pickFinish('European Oak','European Oak, pale and light. The logo in navy on European Oak is the cleanest of the four, and it is the one that reads most luxurious on a white website header.')"><strong>European Oak</strong><small>#D9C39A, tap for the note</small></div>
+</div>
+<p class="note" id="finishNote">Tap a finish above to see its note.</p>
+<div class="iconbox" id="finishBox" style="background:#16324f"><div class="mark" id="finishMark">&#8962;</div><p id="finishText"><strong>BLUEWUD</strong><br>every home's a story<br>Logo on navy. The wordmark in cream, the roofline mark above it, the tagline underneath in small capitals.</p></div>
+<div class="photos">
+<figure><img src="https://www.bluewud.com/cdn/shop/products/Skiddo_Pers.jpg?v=1754908260&amp;width=800" alt="Skiddo TV unit in Wenge with white doors in a living room"><figcaption>Skiddo in Wenge, your bestseller, in a living room. Photo: bluewud.com</figcaption></figure>
+<figure><img src="https://www.bluewud.com/cdn/shop/files/TU-SKD-LF-01.jpg?v=1754908261&amp;width=800" alt="Skiddo TV unit in Walnut and white in a styled living room"><figcaption>Skiddo in Walnut and white, styled for the hall. Photo: bluewud.com</figcaption></figure>
+<figure><img src="https://www.bluewud.com/cdn/shop/products/SMfront1copy.jpg?v=1754908262&amp;width=800" alt="Skiddo TV unit in Brown Maple and Frosty White, front view"><figcaption>Skiddo in Brown Maple and Frosty White. Photo: bluewud.com</figcaption></figure>
+</div>
+</section>
+
+<section id="gets">
+<div class="num">03 WHAT YOU GET</div>
+<h2>Logo, icon, tagline, and the files to use them.</h2>
+<p class="sub">Tap each item to see what it includes. The fee covers the logo and icon system with the tagline, for digital use.</p>
+<details open><summary>1. Logo, three directions then one winner</summary><p>Three logo directions, then the winner refined into a full lockup, a stacked version, an icon only version and a small size version, with the tagline every home's a story set in the lockup.</p></details>
+<details><summary>2. Icon that works alone</summary><p>The icon from the winning direction, drawn to work on its own as a favicon, an app icon, a social avatar and a delivery box stamp, in navy, wood and single colour versions.</p></details>
+<details><summary>3. Colour and type guide</summary><p>A one page guide with the navy and wood palette, the tagline setting and the clear space and minimum size rules, so the logo stays consistent wherever your team uses it.</p></details>
+<details><summary>4. Digital files, ready to use</summary><p>Final files for digital use, in the formats you need for the website, the web shop, social profiles and ads, plus the source vector file, so the logo can be resized without losing quality.</p></details>
+<details><summary>5. One free round of changes</summary><p>One free round of changes on the winning direction, with clear notes on what changed and why, before the final files are handed over.</p></details>
+</section>
+
+<section id="work">
+<div class="num">04 HOW WE WOULD WORK</div>
+<h2>Direction first, then the lockup.</h2>
+<p class="sub">Tick each item as we agree it. The counter updates live.</p>
+<div class="counter" id="counter">0 of 5 agreed</div>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Brand colours confirmed, or the proposed navy and wood palette approved</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Logo direction chosen on a call</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Winning lockup, icon and tagline designed and reviewed</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Colour and type guide completed</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Final digital files handed over</label>
+<div class="card"><strong>Timeline:</strong> Day 1, confirm the brand colours. Days 2 to 3, three logo directions and the winning lockup. Days 4 to 5, icon versions, guide and final files. I work comfortably across time zones, and I will present the rationale for every choice, then iterate with you.</div>
+<div class="fee"><div>Minimal logo plus icon, with tagline, for digital use</div><strong>$375</strong><p>Within your 250 to 500 dollar budget. One free round of changes on the winning direction. Full scope and price agreed on a call if the work grows beyond this.</p></div>
+</section>
+
+<section>
+<div class="num">05 WHERE I STAND</div>
+<h2>Honest, and specific.</h2>
+<div class="card"><p>I have built complete identity systems for Koordi, Linea Nova, Amazing Grace Cleaning and PLORA, and logo work for Hatchell, Malik Taylor, Monad Studio and Richard Bale, so I know how to make a wordmark and an icon read as one system across a website, a box and a feed. The honest gap is the category: I have not yet shipped a logo for a furniture brand, so this is adjacent to my proven work rather than proven itself. That is why the plan starts with three directions to judge, with the first direction free and one free round of changes, before the final files. I do not do product photography, and this job does not ask for it.</p><p>The other flag is the one in my letter above: I could not find an official Bluewud logo file or brand colour sheet, so the navy and wood palette here is proposed. Please confirm your brand colours, or approve the proposed palette, and I will rebuild this page in the true direction.</p></div>
+<p style="font-size:22px;color:var(--navy2);text-align:center">Every home's a story. The logo should tell it in one glance.</p>
+</section>
+
+<section id="reply">
+<div class="reply">
+<div class="num" style="color:#cfe0ee">APPROVE OR REPLY</div>
+<h2>Shall we pick a logo direction this week?</h2>
+<p>Tap Copy my reply, then send it to me on WhatsApp, or open WhatsApp directly.</p>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like the roofline direction. Bluewud is the brand, and I will confirm our brand colours. Please start the logo, and let us meet online this week to agree the next steps. Abhinav</div>
+<button onclick="copyReply()">Copy my reply</button><a class="wa" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20roofline%20direction.%20Bluewud%20is%20the%20brand%2C%20and%20I%20will%20confirm%20our%20brand%20colours.%20Please%20start%20the%20logo%2C%20and%20let%20us%20meet%20online%20this%20week%20to%20agree%20the%20next%20steps.%20Abhinav" target="_blank" rel="noopener">Open WhatsApp</a>
+</div>
+</section>
+
+<footer><div style="font-size:22px;color:var(--ink)">Bluewud logo plan, prepared for Abhinav Singh</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p><p style="margin-top:12px">Thank you for reading this plan. I would love to build this brand with you.</p></footer>
+
+<script>
+var marks=[
+{note:'Direction 1, The roofline. A single roofline drawn above the wordmark, one calm line that reads as home before a single word is read. Best for the website header and for a brand that wants quiet confidence, not decoration.'},
+{note:'Direction 2, The open door. An open doorway as the icon, the story opening as you walk in. Best for a brand that wants warmth, and a mark that works alone on a delivery box or a care card.'},
+{note:'Direction 3, The grain line. A single wood grain line running through the wordmark, blue and wood in one stroke. Best for a brand that wants the name itself to carry the material, and a mark that feels crafted.'}
+];
+function showMark(i,btn){document.getElementById('markNote').textContent=marks[i].note;var b=document.querySelectorAll('.picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+var finishes={
+'Wenge':{bg:'#2e2018',fg:'#f7f2ea',text:'Logo in cream on Wenge. The wordmark in cream, the roofline mark above it, the tagline underneath in small capitals.'},
+'Walnut':{bg:'#6b4a2f',fg:'#f7f2ea',text:'Logo in cream on Walnut. The wordmark in cream, the roofline mark above it, the tagline underneath in small capitals.'},
+'Brown Maple':{bg:'#a4713b',fg:'#16324f',text:'Logo in navy on Brown Maple. The wordmark in navy, the roofline mark above it, the tagline underneath in small capitals.'},
+'European Oak':{bg:'#d9c39a',fg:'#16324f',text:'Logo in navy on European Oak. The wordmark in navy, the roofline mark above it, the tagline underneath in small capitals.'}
+};
+var finishNotes={
+'Wenge':'Wenge, deep and dark. The logo in cream on Wenge reads premium at once, and it is the finish your Skiddo bestseller wears in most living room photos.',
+'Walnut':'Walnut, warm and mid brown. The logo in cream on Walnut is the softest of the four, and it suits the bedroom and the study, where the furniture should feel calm.',
+'Brown Maple':'Brown Maple, honeyed and bright. The logo in navy on Brown Maple is the liveliest of the four, and it carries the blue in Bluewud the furthest.',
+'European Oak':'European Oak, pale and light. The logo in navy on European Oak is the cleanest of the four, and it is the one that reads most luxurious on a white website header.'
+};
+function pickFinish(name){document.getElementById('finishNote').textContent=finishNotes[name];var f=finishes[name];var box=document.getElementById('finishBox');box.style.background=f.bg;box.style.color=f.fg;document.getElementById('finishText').innerHTML='<strong>BLUEWUD</strong><br>every home\'s a story<br>'+f.text}
+function countChecks(){var c=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=c+' of 5 agreed'}
+function copyReply(){var t=document.getElementById('replyBox').innerText;navigator.clipboard.writeText(t).then(function(){alert('Reply copied.')})}
+</script>
+</body>
+</html>
