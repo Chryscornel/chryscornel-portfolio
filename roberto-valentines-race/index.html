@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corre con el corazón. Un concepto para la carrera del 14 de febrero</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#14060a;--bg2:#1d0a10;--card:#22090f;--red:#e63946;--deep:#c1121f;--pink:#ffb3c1;--cream:#fff0f3;--muted:#d8a7b1;--line:#3d1420;--gold:#e8b54d}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--cream);line-height:1.6}
+a{color:var(--pink)}
+header{position:sticky;top:0;z-index:20;background:rgba(20,6,10,.97);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:12px 18px}
+header .wordmark-h{font-size:22px;font-weight:800;letter-spacing:2px;color:var(--cream)}
+header .wordmark-h span{color:var(--red)}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--red);color:#fff!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{padding:0 0 52px;text-align:center}
+.hero .banner{width:100%;padding:64px 20px;background:linear-gradient(135deg,#c1121f 0%,#7a0a18 55%,#1d0a10 100%);display:block}
+.hero .banner .heart{font-size:84px;line-height:1}
+.hero .banner p{font-family:Arial,sans-serif;letter-spacing:3px;font-size:13px;text-transform:uppercase;color:var(--pink);margin-top:10px}
+.hero-inner{padding:52px 20px 0}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--pink);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:840px}
+h1 em{color:var(--red);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--red);color:#fff;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left}
+.letter p{margin-bottom:12px}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--pink);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.card p{margin-bottom:10px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--red);background:transparent;color:var(--cream);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--red);color:#fff}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+.swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.swatch{border-radius:18px;padding:22px;min-height:130px;cursor:pointer;color:#fff}
+.swatch small{display:block;margin-top:8px;opacity:.9}
+.swatch strong{font-size:18px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer;font-size:17px}
+summary .fee-tag{float:right;color:var(--pink);font-family:Arial,sans-serif;font-size:15px}
+details p{margin-top:10px;color:var(--muted)}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;cursor:pointer;font-family:Arial,sans-serif}
+.counter{font-family:Arial,sans-serif;font-weight:800;color:var(--pink);margin-bottom:14px}
+.fee{background:var(--red);color:#fff;border-radius:18px;padding:24px;margin-top:18px}
+.fee strong{font-size:26px}
+.fee table{width:100%;font-family:Arial,sans-serif;font-size:15px;margin:14px 0;border-collapse:collapse}
+.fee td{padding:6px 0;border-bottom:1px solid rgba(255,255,255,.25)}
+.fee td:last-child{text-align:right;font-weight:700}
+.reply{background:#2a0d16;border:1px solid var(--line);border-radius:20px;padding:28px}
+.reply-box{background:#fff;color:#22303c;border-radius:14px;padding:18px;margin:16px 0;font-family:Arial,sans-serif}
+.reply button{background:#fff;color:#1d0a10;border:none}
+.wa{display:inline-block;margin-left:10px;background:#25d366;color:#081420;text-decoration:none;padding:10px 15px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+footer{text-align:center;padding:44px 20px;color:var(--muted)}
+.wordmark{font-size:clamp(30px,6vw,52px);font-weight:800;text-align:center;padding:28px 12px;border-radius:16px;background:var(--bg2);margin-bottom:14px;letter-spacing:2px}
+.wordmark small{display:block;font-size:15px;font-weight:400;color:var(--muted);margin-top:8px;font-family:Arial,sans-serif;letter-spacing:0}
+.dodont{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+.dodont .do,.dodont .dont{border-radius:16px;padding:22px;min-height:150px}
+.dodont .do{background:#0d2b26;border:1px solid var(--red)}
+.dodont .dont{background:#2b1414;border:1px solid #c0392b}
+.dodont h3{font-family:Arial,sans-serif;margin-bottom:8px}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}.dodont{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<div class="wordmark-h">CARRERA <span>14 FEB</span></div>
+<nav><a href="#concepto">Concepto</a><a href="#paleta">Paleta</a><a href="#piezas">Piezas</a><a href="#trabajo">Cómo trabajamos</a><a href="#reply">Respuesta</a><a class="approve" href="#reply">Aprobar</a></nav>
+</header>
+
+<div class="hero" id="top">
+<div class="banner"><div class="heart">&#10084;</div><p>Carrera atlética temática, 14 de febrero</p></div>
+<div class="hero-inner">
+<div class="eyebrow">Plan de concepto visual para Roberto Echavarri</div>
+<h1>Corre con el <em>corazón.</em></h1>
+<p class="lead">Buscas el diseño y el concepto visual de una carrera atlética temática del 14 de febrero: una propuesta ilustrada que comunique el evento y su tema romántico, lista para aplicar en toda su comunicación. Este plan muestra tres direcciones, la paleta propuesta, las piezas y el calendario.</p>
+<div class="facts"><span>Fee $350</span><span>Concepto en 3 días</span><span>Diseño final en 7 días</span><span>2 rondas de revisión</span></div>
+<a class="scrollbtn" href="#concepto">Ver el concepto</a>
+<div class="letter"><p><strong>Querido Roberto,</strong></p><p>Leí tu pedido: una propuesta ilustrada para una carrera del 14 de febrero, con el diseño final listo para aplicar en la comunicación del evento. Este plan está construido sobre ese pedido.</p><p>Dos notas honestas primero. El concepto ilustrado es un trabajo adyacente a mi diseño probado de carteles y campañas para eventos, como FUTO's Got Talent y los flyers para D'B Exchange, no mi trabajo central de video, y lo digo en la sección 06. Y trabajo en inglés: esta página está en español para que puedas juzgar el plan sin traducir, y los mensajes breves y escritos funcionan bien entre nosotros.</p><p>Cornelius</p></div>
+</div>
+</div>
+
+<section id="concepto">
+<div class="num">01 EL CONCEPTO</div>
+<h2>Tres direcciones. Una carrera, tres formas de sentirla.</h2>
+<p class="sub">Toca una dirección para ver su nota. La dirección elegida se desarrolla en el diseño final, y las otras dos quedan como reserva si quieres cambiar el rumbo en la primera revisión.</p>
+<div class="picker">
+<button class="active" onclick="showDir(0,this)">Amanecer en pareja</button>
+<button onclick="showDir(1,this)">La ciudad enamorada</button>
+<button onclick="showDir(2,this)">La meta es el corazón</button>
+</div>
+<div class="wordmark" id="dirBox">Amanecer en pareja<small id="dirNote">Amanecer en pareja. Dos corredores al amanecer, con el cielo en rojo profundo y rosa suave. El corazón aparece como la línea de meta, no como un adorno, y el cartel se lee a distancia, en la calle y en el móvil.</small></div>
+<div class="dodont">
+<div class="do"><h3>Siempre</h3><p>El tema romántico se siente en la imagen, no solo en el texto. El cartel funciona en vertical para redes, en horizontal para pancartas y en pequeño para el dorsal. La fecha, la distancia y el lugar se leen en un segundo.</p></div>
+<div class="dont"><h3>Nunca</h3><p>Nunca un corazón genérico de banco de imágenes, nunca rosa infantil, nunca tanto texto que el cartel parezca un formulario. El romance es adulto, atlético y cálido, no cursi.</p></div>
+</div>
+</section>
+
+<section id="paleta">
+<div class="num">02 LA PALETA PROPUESTA</div>
+<h2>Rojo de carrera, rosa de amanecer, carbón de asfalto.</h2>
+<p class="sub">Toca un color para ver su nota. Esta paleta es propuesta, no tomada de una marca existente, porque el evento aún no tiene identidad propia. Se confirma contigo antes del diseño final, y cada color lleva su hex y su uso.</p>
+<div class="swatches">
+<div class="swatch" style="background:#c1121f" onclick="pickColour('Rojo carrera','#C1121F','Rojo carrera, el color principal. Para el titular, el corazón y la línea de meta. Nunca para textos largos.')"><strong>Rojo carrera</strong><small>#C1121F, propuesta, toca para ver la nota</small></div>
+<div class="swatch" style="background:#ffb3c1;color:#1d0a10" onclick="pickColour('Rosa amanecer','#FFB3C1','Rosa amanecer, el color cálido. Para cielos, degradados y detalles, nunca para texto sobre blanco.')"><strong>Rosa amanecer</strong><small>#FFB3C1, propuesta, toca para ver la nota</small></div>
+<div class="swatch" style="background:#fff0f3;color:#1d0a10" onclick="pickColour('Crema','#FFF0F3','Crema, el fondo claro. Para carteles impresos y piezas con mucho texto, con carbón como texto.')"><strong>Crema</strong><small>#FFF0F3, propuesta, toca para ver la nota</small></div>
+<div class="swatch" style="background:#1d0a10" onclick="pickColour('Carbón','#1D0A10','Carbón, el fondo oscuro. Para redes sociales y la web del evento, con crema y rosa como texto.')"><strong>Carbón</strong><small>#1D0A10, propuesta, toca para ver la nota</small></div>
+<div class="swatch" style="background:#e8b54d;color:#1d0a10" onclick="pickColour('Dorado meta','#E8B54D','Dorado meta, el acento. Para la medalla, los detalles de llegada y los ganadores, usado con moderación.')"><strong>Dorado meta</strong><small>#E8B54D, propuesta, toca para ver la nota</small></div>
+</div>
+<p class="note" id="colourNote">Toca un color para ver su nota.</p>
+</section>
+
+<section id="piezas">
+<div class="num">03 LAS PIEZAS</div>
+<h2>Del cartel a la meta, todo con la misma mano.</h2>
+<p class="sub">Toca cada pieza para ver lo que incluye. El diseño final se entrega listo para imprimir y para publicar, con los archivos editables incluidos.</p>
+<details open><summary>1. Cartel principal <span class="fee-tag">La pieza madre</span></summary><p>El cartel principal en vertical y horizontal, con la ilustración, la fecha, la distancia y el lugar. Es la pieza de la que nacen todas las demás, y se entrega en impresión y digital.</p></details>
+<details><summary>2. Redes sociales <span class="fee-tag">Feed, stories y portada</span></summary><p>Piezas para feed y stories, portada de reel y foto de perfil del evento, con el mismo concepto y la misma paleta, listas para publicar y con espacio para el enlace de inscripción.</p></details>
+<details><summary>3. Dorsal, medalla y camiseta <span class="fee-tag">Lo que se lleva el corredor</span></summary><p>Diseño del dorsal con número y nombre, de la medalla con el corazón de la meta, y de la camiseta del evento, con el concepto aplicado y los archivos listos para el proveedor.</p></details>
+<details><summary>4. Señalización y arco de llegada <span class="fee-tag">El día de la carrera</span></summary><p>Arco de llegada, pancartas de ruta y señales de kilómetro, con el corazón como marca de la meta, para que el evento se reconozca en cada foto.</p></details>
+</section>
+
+<section id="trabajo">
+<div class="num">04 CÓMO TRABAJARÍAMOS</div>
+<h2>Primero la dirección, luego el diseño final.</h2>
+<p class="sub">Marca cada paso cuando lo acordemos. El contador se actualiza en vivo. Concepto en 3 días, diseño final en 7 días desde el inicio, con dos rondas de revisión.</p>
+<div class="counter" id="counter">0 de 5 acordados</div>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Dirección de concepto elegida entre las tres</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Paleta propuesta confirmada o ajustada</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Cartel principal revisado, primera ronda</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Piezas de redes, dorsal, medalla y señalización revisadas</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Entrega final, archivos editables, impresión y digital</label>
+<div class="card"><strong>Calendario:</strong> Días 1 a 3, tres direcciones de concepto y elección. Días 4 a 6, diseño final del cartel y las piezas. Día 7, revisión, ajustes y entrega. Trabajo cómodo entre zonas horarias, y cada entrega llega con un enlace que puedes abrir y comentar.</div>
+<div class="fee"><div>Concepto visual y diseño final para la carrera del 14 de febrero</div><strong>$350 total</strong>
+<table>
+<tr><td>Tres direcciones de concepto</td><td>$100</td></tr>
+<tr><td>Cartel principal, vertical y horizontal</td><td>$100</td></tr>
+<tr><td>Redes sociales, dorsal, medalla y camiseta</td><td>$100</td></tr>
+<tr><td>Señalización y arco de llegada</td><td>$50</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>$350</strong></td></tr>
+</table>
+<p>Dentro de tu presupuesto de 250 a 500 dólares. La primera dirección de concepto es para juzgar antes de pagar el resto: si no es la correcta, no pagas el resto. Dos rondas de revisión incluidas.</p></div>
+</section>
+
+<section>
+<div class="num">05 DÓNDE ESTOY</div>
+<h2>Honesto, y específico.</h2>
+<div class="card"><p>Mi terreno probado es el diseño de eventos y campañas: la identidad del evento FUTO's Got Talent, los flyers para D'B Exchange y las visuales de campaña para Broadmoor Travel, además de identidades completas para Koordi y Linea Nova. La brecha honesta es la ilustración pura: este concepto es ilustrado, y mi trabajo de ilustración es adyacente a mi diseño de carteles, no mi especialidad central. Por eso el plan empieza con tres direcciones para juzgar, y la primera es para ver antes de pagar el resto.</p><p>La otra nota es la de mi carta: trabajo en inglés, así que esta página está en español para que juzgues el plan sin traducir, y los mensajes breves y escritos funcionan bien.</p></div>
+<p style="font-size:22px;color:var(--pink);text-align:center">Corre con el corazón.</p>
+</section>
+
+<section id="reply">
+<div class="reply">
+<div class="num" style="color:var(--pink)">APROBAR O RESPONDER</div>
+<h2>¿Hablamos esta semana para elegir la dirección?</h2>
+<p>Toca Copiar mi respuesta, y envíamela por WhatsApp, o abre WhatsApp directamente.</p>
+<div class="reply-box" id="replyBox">Hola Cornelius, me gusta el plan para la carrera del 14 de febrero, y los 350 dólares funcionan para nosotros. Empecemos con las tres direcciones de concepto, y nos reunimos en línea esta semana para elegir una. Roberto</div>
+<button onclick="copyReply()">Copiar mi respuesta</button><a class="wa" href="https://wa.me/?text=Hola%20Cornelius%2C%20me%20gusta%20el%20plan%20para%20la%20carrera%20del%2014%20de%20febrero%2C%20y%20los%20350%20d%C3%B3lares%20funcionan%20para%20nosotros.%20Empecemos%20con%20las%20tres%20direcciones%20de%20concepto%2C%20y%20nos%20reunimos%20en%20l%C3%ADnea%20esta%20semana%20para%20elegir%20una.%20Roberto" target="_blank" rel="noopener">Abrir WhatsApp</a>
+</div>
+</section>
+
+<footer><div style="font-size:22px;color:var(--cream)">Plan de concepto para la carrera del 14 de febrero, preparado para Roberto Echavarri</div><p>Preparado por Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p><p style="margin-top:12px">Gracias por leer este plan. Me encantaría construir este evento contigo.</p></footer>
+
+<script>
+var dirs=[
+{note:'Amanecer en pareja. Dos corredores al amanecer, con el cielo en rojo profundo y rosa suave. El corazón aparece como la línea de meta, no como un adorno, y el cartel se lee a distancia, en la calle y en el móvil.'},
+{note:'La ciudad enamorada. El recorrido dibujado como un corazón sobre las calles de la ciudad, con los puntos de kilómetro como marcas de la ruta. Funciona muy bien como mapa del evento y como cartel.'},
+{note:'La meta es el corazón. Un gran corazón formado por el recorrido, con siluetas de corredores entrando en él. Directo, emotivo y fácil de recordar, y la medalla nace de la misma forma.'}
+];
+function showDir(i,btn){document.getElementById('dirNote').textContent=dirs[i].note;var b=document.querySelectorAll('.picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+var colourNotes={
+'Rojo carrera':'Rojo carrera, el color principal. Para el titular, el corazón y la línea de meta. Nunca para textos largos.',
+'Rosa amanecer':'Rosa amanecer, el color cálido. Para cielos, degradados y detalles, nunca para texto sobre blanco.',
+'Crema':'Crema, el fondo claro. Para carteles impresos y piezas con mucho texto, con carbón como texto.',
+'Carbón':'Carbón, el fondo oscuro. Para redes sociales y la web del evento, con crema y rosa como texto.',
+'Dorado meta':'Dorado meta, el acento. Para la medalla, los detalles de llegada y los ganadores, usado con moderación.'
+};
+function pickColour(name,hex){document.getElementById('colourNote').textContent=name+' '+hex+'. '+colourNotes[name]}
+function countChecks(){var c=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=c+' de 5 acordados'}
+function copyReply(){var t=document.getElementById('replyBox').innerText;navigator.clipboard.writeText(t).then(function(){alert('Respuesta copiada.')})}
+</script>
+</body>
+</html>
