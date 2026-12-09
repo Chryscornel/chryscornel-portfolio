@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clean pages, exact specs, on time. Cornelius Chiemika for Aldrica Lattimore</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#141210;--bg2:#1e1b18;--card:#262220;--red:#c8402f;--redsoft:#e05a45;--paper:#f7f2e9;--muted:#c9bfae;--line:#3d3630;--ink:#f7f2e9}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--redsoft)}
+header{position:sticky;top:0;z-index:20;background:rgba(20,18,16,.96);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+.brand{font-size:19px;font-weight:700;color:var(--paper);text-decoration:none;letter-spacing:.5px}
+.brand span{color:var(--redsoft)}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--red);color:#fff!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{background:linear-gradient(135deg,#2a1410,#141210 55%,#1e1b18);padding:64px 20px 52px;text-align:center}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--redsoft);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:820px;color:var(--paper)}
+h1 em{color:var(--redsoft);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700;color:var(--paper)}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--red);color:#fff;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left;color:var(--paper)}
+.letter p{margin-bottom:10px}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--redsoft);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;color:var(--paper);margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--red);background:transparent;color:var(--paper);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--red);color:#fff}
+.spread-stage{background:var(--bg2);border:1px dashed var(--redsoft);border-radius:16px;padding:26px;text-align:center;min-height:260px}
+.spread-stage svg{max-width:520px;width:100%;height:auto}
+.note{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:12px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;color:var(--paper);font-size:17px}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px;font-family:Arial,sans-serif}
+.check input{width:20px;height:20px;accent-color:var(--red)}
+.counter{font-family:Arial,sans-serif;font-weight:800;color:var(--redsoft);margin:10px 0}
+.reply{background:linear-gradient(135deg,#2a1410,#1e1b18);color:#fff;border-radius:20px;padding:28px;border:1px solid var(--line)}
+.reply h2{color:#fff}
+.reply-box{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:18px;margin:16px 0;font-size:18px}
+.reply button{background:var(--redsoft);border-color:var(--redsoft);color:#141210}
+.reply a.wa{display:inline-block;background:#fff;color:#141210;text-decoration:none;padding:11px 16px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700;margin-left:8px}
+footer{background:#0d0b0a;color:#c9bfae;padding:36px 20px;text-align:center}
+footer a{color:var(--redsoft)}
+.fee{background:var(--card);border:2px solid var(--redsoft);border-radius:18px;padding:22px;text-align:center}
+.fee strong{font-size:34px;color:var(--redsoft)}
+.estimator{font-family:Arial,sans-serif}
+.estimator input[type=range]{width:100%;accent-color:var(--red);margin:14px 0}
+.est-result{font-size:20px;font-weight:800;color:var(--paper)}
+.est-result span{color:var(--redsoft)}
+.sample-title{color:var(--redsoft);font-weight:700}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">Aldrica <span>Lattimore</span></a>
+<nav><a href="#approach">Approach</a><a href="#system">Your system</a><a href="#samples">Samples</a><a href="#turnaround">Turnaround</a><a href="#process">Process</a><a href="#reply">Reply</a><a class="approve" href="#reply">Approve</a></nav>
+</header>
+
+<div class="hero" id="top">
+<div class="eyebrow">A publication layout plan for Aldrica Lattimore, made in Adobe InDesign</div>
+<h1>Clean pages. <em>Exact specs. On time.</em></h1>
+<p class="lead">I will lay out your publication inside your system, page after page, clean and consistent, so every spread looks like it belongs in the same book.</p>
+<div class="facts"><span>Fee $750 fixed, up to 100 pages</span><span>5 days for a 100-page project</span><span>Available immediately</span></div>
+<a class="scrollbtn" href="#approach">See the layout approach</a>
+<div class="letter"><p><strong>Dear Aldrica,</strong></p><p>I read your brief for an InDesign designer for publication layouts of up to 100 pages. You supply the content, the design direction and the detailed layout instructions, and you need clean, editable working files and print ready or digital PDFs, built to exact specification and delivered fast.</p><p>That is the work I do best. I follow the system you give me, I keep the details consistent across every page, and I check my work before it reaches you. No logo, website or brand colours were given in the public posting, so the ink black, warm paper and red direction on this page is proposed, clearly labelled as such, to show the editorial feel I would bring to your pages. Your final layouts will follow your design system, not mine.</p><p>Cornelius</p></div>
+</div>
+
+<section id="approach">
+<div class="num">01 THE LAYOUT APPROACH</div>
+<h2>One system, every spread.</h2>
+<p class="sub">Your publication is built from a small set of repeatable page types. Tap a spread to see how each one works inside the same grid, type and spacing rules.</p>
+<div class="picker">
+<button class="active" onclick="showSpread(0,this)">Cover and opener</button>
+<button onclick="showSpread(1,this)">Feature spread</button>
+<button onclick="showSpread(2,this)">Text and image page</button>
+<button onclick="showSpread(3,this)">Contents and index</button>
+</div>
+<div class="card"><div class="spread-stage" id="spreadStage"></div>
+<p id="spreadText"></p>
+<p class="note">Sample layouts made for this plan to show the method. Your final pages will use your supplied content, type, colours and design system.</p></div>
+</section>
+
+<section id="system">
+<div class="num">02 WORKING INSIDE YOUR SYSTEM</div>
+<h2>Your rules, followed exactly.</h2>
+<p class="sub">This is the checklist I run on every project, and on every page before delivery. Tick each item as we agree it. The counter updates live.</p>
+<div class="counter" id="counter">0 of 6 agreed</div>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Master pages, paragraph and character styles set up from your system</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Margins, columns, gutters and baseline grid kept identical across all pages</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Supplied text, images and captions placed exactly as instructed</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Page numbers, running heads and folios checked on every spread</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Clean, editable InDesign files, with linked assets packaged and named clearly</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Final print ready and digital PDFs exported to your exact specification</label>
+<div class="card"><strong>How I work, in practice.</strong><p>I set up the master pages and styles first, before I lay out a single page of content. Then I build a sample spread for your approval, so we catch any mismatch early. Only then do I roll the layout out across the full project, checking each spread against the spec sheet as I go. If a supplied instruction is unclear, I ask before I guess, because a wrong guess repeated across 100 pages costs us both time.</p></div>
+</section>
+
+<section id="samples">
+<div class="num">03 SAMPLE EDITORIAL WORK</div>
+<h2>Editorial work you can check.</h2>
+<p class="sub">Tap a project to see what it is and why it matters for your publication. These are design case studies from the Editorial section of my website.</p>
+<div class="picker">
+<button class="active" onclick="showSample(0,this)">Patent Profiler</button>
+<button onclick="showSample(1,this)">Hospital Italiano</button>
+<button onclick="showSample(2,this)">Medical Treatment Guide</button>
+</div>
+<div class="card"><p class="sample-title" id="sampleTitle"></p><p id="sampleText"></p><p class="note">See all three in the Editorial section of <a href="https://chryscorneldesign.site">chryscorneldesign.site</a>.</p></div>
+</section>
+
+<section id="turnaround">
+<div class="num">04 TURNAROUND AND FEE</div>
+<h2>Know the date before we start.</h2>
+<p class="sub">Move the slider to your page count and see the estimated turnaround. The fee stays the same, $750 fixed for any project up to 100 pages.</p>
+<div class="card estimator">
+<label for="pages"><strong>Page count: <span id="pageCount">100</span> pages</strong></label>
+<input type="range" id="pages" min="10" max="100" step="10" value="100" oninput="estimate()">
+<div class="est-result" id="estResult">Estimated turnaround: <span>5 days</span></div>
+<p class="note">Estimate assumes your content and layout instructions are supplied up front, and one review round is included. Shorter projects move faster, and I will confirm the exact date on the call before we start.</p>
+</div>
+<div class="fee"><div>Fixed fee per project, up to 100 pages</div><strong>$750</strong><p>Clean, editable InDesign working files plus final print ready and digital PDFs. Available immediately, with ongoing work welcome.</p></div>
+</section>
+
+<section id="process">
+<div class="num">05 THE PRODUCTION PROCESS</div>
+<h2>From your files to finished pages.</h2>
+<details open><summary>1. Set up the system</summary><p>You send the content, design direction and layout instructions. I build the master pages, styles and grid in Adobe InDesign from your system, and I confirm the file setup with you before I start.</p></details>
+<details><summary>2. Sample spread for approval</summary><p>I lay out one spread exactly to your spec, so you can check the type, spacing and image treatment early, while changes are still cheap.</p></details>
+<details><summary>3. Full layout, spread by spread</summary><p>I build the whole publication page by page, keeping the grid, styles and folios consistent, and I check each spread against your spec sheet as I go.</p></details>
+<details><summary>4. Proof and corrections</summary><p>I proof the full document for widows, orphans, image placement, page numbers and running heads, then I send you a PDF for review. One review round is included.</p></details>
+<details><summary>5. Final files and handover</summary><p>You receive the clean, editable InDesign working files, packaged with links, and the final print ready and digital PDFs, ready to print or publish.</p></details>
+</section>
+
+<section>
+<div class="num">06 WHERE I STAND</div>
+<h2>Honest, and specific.</h2>
+<div class="card"><p>I work in Adobe InDesign and the Adobe Creative Suite, and my editorial proof is the design case studies on my website, Patent Profiler, Hospital Italiano and Medical Treatment Guide, in the Editorial section of chryscorneldesign.site. Those show the kind of long, structured documents I build, with consistent grids, type and image handling.</p><p>I have not shipped a 100-page publication for a named client yet, and I will not pretend I have. What I bring to your project is the method on this page, a system set up first, a sample spread for approval, a checklist run on every page, and a fixed fee and date agreed before I start. That is how I close the gap, and the sample spread in step 2 is your chance to judge my work before the full layout begins.</p></div>
+<p style="font-size:22px;color:var(--redsoft);text-align:center">Every page, in its place, on time.</p>
+</section>
+
+<section id="reply">
+<div class="reply">
+<div class="num" style="color:var(--redsoft)">APPROVE OR REPLY</div>
+<h2>Shall I start with your sample spread?</h2>
+<p>Tap Copy my reply, then send it to me on WhatsApp, or open WhatsApp directly.</p>
+<div class="reply-box" id="replyBox">Hi Cornelius, your plan looks right. Please start with the sample spread, and let us meet online this week to confirm the layout specs and the start date. Aldrica</div>
+<button onclick="copyReply()">Copy my reply</button><a class="wa" href="https://wa.me/?text=Hi%20Cornelius%2C%20your%20plan%20looks%20right.%20Please%20start%20with%20the%20sample%20spread%2C%20and%20let%20us%20meet%20online%20this%20week%20to%20confirm%20the%20layout%20specs%20and%20the%20start%20date.%20Aldrica" target="_blank" rel="noopener">Open WhatsApp</a>
+</div>
+</section>
+
+<footer><div style="font-size:22px;color:#fff">Aldrica Lattimore, Publication Layout</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p><p style="margin-top:12px">Thank you for reading this plan. I would love to build your publication with you.</p></footer>
+
+<script>
+var spreads=[
+{svg:'<svg viewBox="0 0 520 260" xmlns="http://www.w3.org/2000/svg"><rect x="30" y="20" width="220" height="220" fill="#f7f2e9"/><rect x="270" y="20" width="220" height="220" fill="#262220"/><rect x="50" y="40" width="180" height="12" fill="#c8402f"/><rect x="50" y="66" width="180" height="42" fill="#141210"/><rect x="50" y="120" width="180" height="6" fill="#8a8074"/><rect x="50" y="134" width="140" height="6" fill="#8a8074"/><rect x="290" y="40" width="180" height="8" fill="#f7f2e9"/><rect x="290" y="60" width="180" height="6" fill="#c9bfae"/><rect x="290" y="72" width="180" height="6" fill="#c9bfae"/><rect x="290" y="84" width="180" height="6" fill="#c9bfae"/><rect x="290" y="100" width="90" height="70" fill="#c8402f"/><text x="140" y="258" text-anchor="middle" font-family="Georgia" font-size="13" fill="#c9bfae">Cover</text><text x="380" y="258" text-anchor="middle" font-family="Georgia" font-size="13" fill="#c9bfae">Opening page</text></svg>',text:'Cover and opener. The cover carries the title and the red rule that runs through the whole publication, and the opening page sets the type, the grid and the tone for everything that follows.'},
+{svg:'<svg viewBox="0 0 520 260" xmlns="http://www.w3.org/2000/svg"><rect x="30" y="20" width="220" height="220" fill="#f7f2e9"/><rect x="270" y="20" width="220" height="220" fill="#f7f2e9"/><rect x="50" y="40" width="180" height="100" fill="#c8402f"/><rect x="50" y="152" width="180" height="8" fill="#141210"/><rect x="50" y="168" width="180" height="6" fill="#8a8074"/><rect x="50" y="180" width="180" height="6" fill="#8a8074"/><rect x="50" y="192" width="180" height="6" fill="#8a8074"/><rect x="290" y="40" width="85" height="6" fill="#8a8074"/><rect x="290" y="52" width="85" height="6" fill="#8a8074"/><rect x="290" y="64" width="85" height="6" fill="#8a8074"/><rect x="385" y="40" width="85" height="6" fill="#8a8074"/><rect x="385" y="52" width="85" height="6" fill="#8a8074"/><rect x="385" y="64" width="85" height="6" fill="#8a8074"/><rect x="290" y="84" width="180" height="90" fill="#262220"/><rect x="290" y="186" width="180" height="6" fill="#8a8074"/><text x="140" y="258" text-anchor="middle" font-family="Georgia" font-size="13" fill="#c9bfae">Left page</text><text x="380" y="258" text-anchor="middle" font-family="Georgia" font-size="13" fill="#c9bfae">Right page</text></svg>',text:'Feature spread. One strong image, one clear headline and two clean text columns, with the same margins and baseline grid on both pages, so the spread reads as one unit.'},
+{svg:'<svg viewBox="0 0 520 260" xmlns="http://www.w3.org/2000/svg"><rect x="30" y="20" width="220" height="220" fill="#f7f2e9"/><rect x="270" y="20" width="220" height="220" fill="#f7f2e9"/><rect x="50" y="40" width="85" height="6" fill="#141210"/><rect x="50" y="52" width="85" height="6" fill="#8a8074"/><rect x="50" y="64" width="85" height="6" fill="#8a8074"/><rect x="50" y="76" width="85" height="6" fill="#8a8074"/><rect x="50" y="88" width="85" height="6" fill="#8a8074"/><rect x="145" y="40" width="85" height="6" fill="#8a8074"/><rect x="145" y="52" width="85" height="6" fill="#8a8074"/><rect x="145" y="64" width="85" height="6" fill="#8a8074"/><rect x="145" y="76" width="85" height="6" fill="#8a8074"/><rect x="50" y="110" width="180" height="90" fill="#c8402f"/><rect x="50" y="210" width="180" height="6" fill="#8a8074"/><rect x="290" y="40" width="180" height="8" fill="#141210"/><rect x="290" y="58" width="180" height="60" fill="#262220"/><rect x="290" y="130" width="180" height="6" fill="#8a8074"/><rect x="290" y="142" width="180" height="6" fill="#8a8074"/><rect x="290" y="154" width="180" height="6" fill="#8a8074"/><rect x="290" y="166" width="180" height="6" fill="#8a8074"/><text x="140" y="258" text-anchor="middle" font-family="Georgia" font-size="13" fill="#c9bfae">Text page</text><text x="380" y="258" text-anchor="middle" font-family="Georgia" font-size="13" fill="#c9bfae">Image page</text></svg>',text:'Text and image page. Body text sits on the baseline grid, captions sit in the same place every time, and images are sized to the column, never stretched and never crowded.'},
+{svg:'<svg viewBox="0 0 520 260" xmlns="http://www.w3.org/2000/svg"><rect x="30" y="20" width="220" height="220" fill="#f7f2e9"/><rect x="270" y="20" width="220" height="220" fill="#f7f2e9"/><rect x="50" y="40" width="120" height="10" fill="#c8402f"/><rect x="50" y="66" width="180" height="6" fill="#8a8074"/><rect x="50" y="80" width="180" height="6" fill="#8a8074"/><rect x="50" y="94" width="180" height="6" fill="#8a8074"/><rect x="50" y="108" width="180" height="6" fill="#8a8074"/><rect x="50" y="122" width="180" height="6" fill="#8a8074"/><rect x="50" y="136" width="180" height="6" fill="#8a8074"/><rect x="290" y="40" width="120" height="10" fill="#c8402f"/><rect x="290" y="66" width="180" height="6" fill="#8a8074"/><rect x="290" y="80" width="180" height="6" fill="#8a8074"/><rect x="290" y="94" width="180" height="6" fill="#8a8074"/><rect x="290" y="108" width="180" height="6" fill="#8a8074"/><rect x="290" y="122" width="180" height="6" fill="#8a8074"/><text x="140" y="258" text-anchor="middle" font-family="Georgia" font-size="13" fill="#c9bfae">Contents</text><text x="380" y="258" text-anchor="middle" font-family="Georgia" font-size="13" fill="#c9bfae">Index</text></svg>',text:'Contents and index. The front and back matter use the same rules as the rest of the book, so the reader can find anything fast, and the page numbers always match.'}
+];
+function showSpread(i,btn){document.getElementById('spreadStage').innerHTML=spreads[i].svg;document.getElementById('spreadText').textContent=spreads[i].text;var b=document.querySelectorAll('#approach .picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+showSpread(0,document.querySelector('#approach .picker button'));
+var samples=[
+{title:'Patent Profiler',text:'A structured editorial document with dense information, tables and clear hierarchy. It shows how I keep long, detailed content readable, with consistent headings, spacing and type across many pages.'},
+{title:'Hospital Italiano',text:'A medical editorial guide with a clean, calm layout and careful image and text balance. It shows how I handle professional, trust driven content where accuracy and clarity matter more than decoration.'},
+{title:'Medical Treatment Guide',text:'A guide built to be followed step by step, with clear sections, numbered content and a steady visual rhythm. It shows the kind of long form document structure your 100-page publication needs.'}
+];
+function showSample(i,btn){document.getElementById('sampleTitle').textContent=samples[i].title;document.getElementById('sampleText').textContent=samples[i].text;var b=document.querySelectorAll('#samples .picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+showSample(0,document.querySelector('#samples .picker button'));
+function countChecks(){var c=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=c+' of 6 agreed'}
+function estimate(){var p=document.getElementById('pages').value;document.getElementById('pageCount').textContent=p;var d=Math.max(1,Math.round(p/20));document.getElementById('estResult').innerHTML='Estimated turnaround: <span>'+d+(d===1?' day':' days')+'</span>'}
+estimate();
+function copyReply(){var t=document.getElementById('replyBox').innerText;navigator.clipboard.writeText(t).then(function(){alert('Reply copied.')})}
+</script>
+</body>
+</html>

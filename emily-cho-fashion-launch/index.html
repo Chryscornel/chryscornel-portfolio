@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soft, but never small. A launch plan for Emily Cho</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#24101e;--bg2:#2f1527;--card:#3a1a2f;--rose:#e89bb0;--rose-deep:#d97b96;--gold:#d4a94e;--cream:#fdf6ec;--muted:#d8c2cb;--line:#5c3549;--ink:#fdf6ec}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--gold)}
+header{position:sticky;top:0;z-index:20;background:rgba(36,16,30,.96);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+.brand{font-size:19px;font-weight:700;color:var(--cream);text-decoration:none;letter-spacing:1px}
+.brand span{color:var(--rose)}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--rose-deep);color:#fff!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{background:linear-gradient(135deg,#4a1f38,#24101e 55%,#3a1a2f);padding:64px 20px 52px;text-align:center}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--gold);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:820px;color:var(--cream)}
+h1 em{color:var(--rose);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700;color:var(--cream)}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--rose-deep);color:#fff;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left;color:var(--cream)}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--gold);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;color:var(--cream);margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--rose-deep);background:transparent;color:var(--cream);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--rose-deep);color:#fff}
+.logo-stage{background:var(--bg2);border:1px dashed var(--gold);border-radius:16px;padding:26px;text-align:center;min-height:230px}
+.logo-stage svg{max-width:280px;width:100%;height:auto}
+.note{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:12px}
+.swatches{display:flex;gap:10px;flex-wrap:wrap}
+.swatch{flex:1;min-width:120px;border-radius:14px;padding:16px;color:#fff;font-family:Arial,sans-serif;cursor:pointer;border:2px solid transparent}
+.swatch small{display:block;opacity:.85}
+.timeline{display:flex;flex-direction:column;gap:0}
+.phase{border-left:3px solid var(--rose-deep);padding:0 0 22px 20px;position:relative}
+.phase:before{content:"";position:absolute;left:-8px;top:4px;width:13px;height:13px;border-radius:50%;background:var(--gold);border:2px solid var(--bg)}
+.phase h3{color:var(--rose);font-size:20px}
+.phase p{color:var(--muted);font-family:Arial,sans-serif;font-size:15px}
+.mood{cursor:pointer}
+.mood.active{border-color:var(--gold);box-shadow:0 0 0 2px var(--gold)}
+.mood h3{color:var(--rose);font-size:20px;margin-bottom:6px}
+.mood p{font-family:Arial,sans-serif;font-size:15px;color:var(--muted)}
+.mood .mood-detail{display:none;margin-top:12px;font-family:Arial,sans-serif;font-size:15px;color:var(--cream);border-top:1px solid var(--line);padding-top:12px}
+.mood.active .mood-detail{display:block}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;color:var(--cream);font-size:17px}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px;font-family:Arial,sans-serif}
+.check input{width:20px;height:20px;accent-color:var(--rose-deep)}
+.counter{font-family:Arial,sans-serif;font-weight:800;color:var(--gold);margin:10px 0}
+.reply{background:linear-gradient(135deg,#4a1f38,#2f1527);color:#fff;border-radius:20px;padding:28px;border:1px solid var(--line)}
+.reply h2{color:#fff}
+.reply-box{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:18px;margin:16px 0;font-size:18px}
+.reply button{background:var(--gold);border-color:var(--gold);color:#24101e}
+.reply a.wa{display:inline-block;background:#fff;color:#24101e;text-decoration:none;padding:11px 16px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700;margin-left:8px}
+footer{background:#170a13;color:#d8c2cb;padding:36px 20px;text-align:center}
+footer a{color:var(--gold)}
+.fee{background:var(--card);border:2px solid var(--gold);border-radius:18px;padding:22px;text-align:center}
+.fee strong{font-size:34px;color:var(--gold)}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">Emily <span>Cho</span></a>
+<nav><a href="#logo">Logo</a><a href="#launch">Launch</a><a href="#shoot">Photoshoot</a><a href="#deliver">Deliverables</a><a href="#reply">Reply</a><a class="approve" href="#reply">Approve</a></nav>
+</header>
+
+<div class="hero" id="top">
+<div class="eyebrow">A logo, launch strategy and photoshoot plan for a hyper-feminine fashion brand</div>
+<h1>Soft, but never small. <em>Make the launch impossible to scroll past.</em></h1>
+<p class="lead">I will build one cohesive visual identity for your brand, a logo, a launch plan and a photoshoot direction that all speak in the same voice, so launch day feels like a debut, not a first draft.</p>
+<div class="facts"><span>Fee $1,500, inside your band</span><span>First logo direction free</span><span>Delivery in 7 days</span></div>
+<a class="scrollbtn" href="#logo">See the three logo directions</a>
+<div class="letter"><p><strong>Dear Emily,</strong></p><p>I read your brief for a logo, a brand launch strategy and photoshoot creative direction, forming one cohesive visual identity for a hyper-feminine fashion brand. No brand name, logo, website or brand colours were given in the public posting, because this is a new launch, so this page is detailed on purpose. The palette, marks and words here are proposed directions drawn from your brief, blush rose, soft cream and deep plum with gold accents, hyper-feminine but sharp, not saccharine, so you can feel the brand before you commit to it. Your final identity will use your brand name and your story.</p><p>Cornelius</p></div>
+</div>
+
+<section id="logo">
+<div class="num">01 THREE LOGO DIRECTIONS</div>
+<h2>Choose how the brand should feel.</h2>
+<p class="sub">These three marks are proposed concepts made for this plan, not your final brand yet. Tap a direction to see it. Every direction is drawn to work small, on a care label, and large, on a launch banner.</p>
+<div class="picker">
+<button class="active" onclick="showLogo(0,this)">Direction 1, The Bloom Monogram</button>
+<button onclick="showLogo(1,this)">Direction 2, The Ribbon Wordmark</button>
+<button onclick="showLogo(2,this)">Direction 3, The Plum Seal</button>
+</div>
+<div class="card"><div class="logo-stage" id="logoStage"></div>
+<p id="logoText"></p>
+<p class="note">Proposed concept made for this plan. Your final mark will use your brand name, your story and your customers.</p></div>
+<div class="card"><h3 style="color:var(--gold)">The proposed palette</h3>
+<div class="swatches" style="margin-top:14px">
+<div class="swatch" style="background:#e89bb0;color:#24101e" onclick="pickColour('Blush rose, soft and romantic. Use it for the logo mark, headlines and the moments that must feel feminine first.')"><strong>Blush Rose</strong><small>#E89BB0</small></div>
+<div class="swatch" style="background:#fdf6ec;color:#24101e;border:1px solid #5c3549" onclick="pickColour('Soft cream, calm and clean. Use it for backgrounds, lookbook pages and the quiet space around the brand.')"><strong>Soft Cream</strong><small>#FDF6EC</small></div>
+<div class="swatch" style="background:#3a1a2f" onclick="pickColour('Deep plum, sharp and grown up. Use it for the wordmark, packaging and the dark backgrounds that make rose and gold glow.')"><strong>Deep Plum</strong><small>#3A1A2F</small></div>
+<div class="swatch" style="background:#d4a94e;color:#24101e" onclick="pickColour('Gold, the sharp edge. Use it for seals, thin lines, hang tags and the details that reward a second look.')"><strong>Gold</strong><small>#D4A94E</small></div>
+</div>
+<p class="note" id="colourNote">Tap a colour above.</p>
+<p style="font-family:Arial,sans-serif;color:var(--muted)">Type: a high contrast serif for headlines and the wordmark, paired with a clean sans for body copy and care labels, so the brand reads as romantic on a lookbook and clear on a price tag.</p></div>
+</section>
+
+<section id="launch">
+<div class="num">02 THE LAUNCH STRATEGY AND ROLLOUT</div>
+<h2>One identity, one story, three beats.</h2>
+<p class="sub">The launch rolls out in three beats, so each one builds on the last. Tease the feeling, reveal the identity, then open the doors with the photoshoot as the proof.</p>
+<div class="timeline">
+<div class="phase"><h3>Beat 1, The Tease, Days 1 to 2</h3><p>Close crops and colour only. A petal, a ribbon edge, a gold line. No logo yet, just the palette, so followers feel the brand before they see it. Three teaser posts, one per day, all in blush rose, cream and plum.</p></div>
+<div class="phase"><h3>Beat 2, The Reveal, Days 3 to 5</h3><p>The logo reveal, the wordmark in full, and the brand story in one short post. The launch film or carousel uses the chosen direction, the palette and the type, so the reveal looks like a brand that already exists, not a work in progress.</p></div>
+<div class="phase"><h3>Beat 3, The Debut, Days 6 to 7</h3><p>The photoshoot goes live. Full looks, styling notes and the first collection, with a clear call to shop or join the list. Every asset, social, lookbook and packaging, carries the same identity, so the debut feels complete.</p></div>
+</div>
+<div class="card"><strong style="color:var(--gold)">What the strategy sets out.</strong><p>The visual direction, the voice, the rollout order and the asset list for each beat, so you know exactly what goes out, when, and in what style. The strategy is written to be used, not filed away.</p></div>
+</section>
+
+<section id="shoot">
+<div class="num">03 PHOTOSHOOT CREATIVE DIRECTION</div>
+<h2>Three concepts, one camera-ready story.</h2>
+<p class="sub">Tap a concept to see the visual direction and styling guidance. These are creative direction concepts made for this plan, not finished photographs.</p>
+<div class="grid">
+<div class="card mood active" onclick="pickMood(this)">
+<h3>Concept 1, Morning in Bloom</h3>
+<p>Soft morning light, cream walls, fresh petals. The romance leads, the clothes follow.</p>
+<div class="mood-detail"><strong>Visual direction:</strong> warm, diffused light, cream and blush backgrounds, shallow depth of field, petals and silk as props. <strong>Styling guidance:</strong> soft fabrics, blush and cream tones, minimal jewellery, hair loose and natural, gold accents only in small details, a thin bracelet or a gold clasp.</div>
+</div>
+<div class="card mood" onclick="pickMood(this)">
+<h3>Concept 2, Plum Hour</h3>
+<p>Deep plum backdrops, gold light, sharp silhouettes. The feminine edge, after dark.</p>
+<div class="mood-detail"><strong>Visual direction:</strong> deep plum seamless backdrops, warm gold rim light, strong shadows, close portraits and full length silhouettes. <strong>Styling guidance:</strong> plum and black with rose accents, statement earrings, structured shoulders, bold lip in rose, heels that catch the light.</div>
+</div>
+<div class="card mood" onclick="pickMood(this)">
+<h3>Concept 3, The Ribbon Run</h3>
+<p>Movement, ribbon and air. The clothes in motion, shot like a film still.</p>
+<div class="mood-detail"><strong>Visual direction:</strong> motion shots, fabric caught mid air, ribbon trails, bright cream studio with one rose wall. <strong>Styling guidance:</strong> flowing skirts and wide sleeves, ribbons in hair or at the waist, soft curls, natural makeup with a rose flush, flat shoes or bare feet for the movement shots.</div>
+</div>
+</div>
+<p class="note">For each concept I will supply a shot list, a styling note per look, and a colour and prop guide, so your photographer and stylist can shoot it exactly as planned. The direction is visual direction and styling guidance, not on-set photography.</p>
+</section>
+
+<section id="deliver">
+<div class="num">04 WHAT YOU GET, AND WHEN</div>
+<h2>The full launch identity, in 7 days.</h2>
+<p class="sub">Tick each item as we agree it. The counter updates live.</p>
+<div class="counter" id="counter">0 of 6 agreed</div>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Primary logo and variations, three directions, one chosen and refined</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Brand launch strategy, visual direction and rollout plan</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Photoshoot creative direction, three concepts with shot lists and styling guidance</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Colour palette and typography, set and named</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Logo files for print, web and social</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Launch asset list for the three beats, ready to use</label>
+<div class="card"><strong>Timeline:</strong> Day 1, direction and story. Days 2 to 3, logo directions and palette. Day 4, launch strategy. Days 5 to 6, photoshoot direction and files. Day 7, review and delivery. One review round included.</div>
+<div class="fee"><div>Full launch identity fee</div><strong>$1,500</strong><p>Inside your US$1,000 to US$2,500 band. First logo direction free, so you can judge the style before you pay for the rest.</p></div>
+</section>
+
+<section>
+<div class="num">05 WHERE I STAND</div>
+<h2>Honest, and specific.</h2>
+<div class="card"><p>I have not shipped a fashion brand launch yet, and I will not pretend I have. My identity work is Linea Nova, Koordi and PLORA, all built as complete systems, with colour, type and clear rules, and my social branding work is Sentra. My method is the same here: a clear direction first, three logo routes to choose from, and a system that holds together across a logo, a launch and a shoot.</p><p>One honest limit: my photoshoot work is visual direction and styling guidance, shot lists, concepts and styling notes, not on-set photography. Your photographer shoots it, I direct what the camera should see.</p><p>The gap is real, and the plan above is how I close it: three directions, a clear fee inside your band, and a first direction free, so you can judge the work before you pay for the rest.</p></div>
+<details><summary>What happens after the launch?</summary><p>Once the identity is live, we can agree the next assets, lookbook, social templates and packaging, scope and price on a call, before that work starts.</p></details>
+<details><summary>What do you need from me to start?</summary><p>Your brand name, the first collection or pieces, and one call to agree the feeling, the customer and the story. Everything else is built from there.</p></details>
+<p style="font-size:22px;color:var(--gold);text-align:center">Feminine is not fragile. It is a decision.</p>
+</section>
+
+<section id="reply">
+<div class="reply">
+<div class="num" style="color:var(--gold)">APPROVE OR REPLY</div>
+<h2>Shall we start with your best direction?</h2>
+<p>Tap Copy my reply, then send it to me on Behance, or open WhatsApp directly.</p>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like the Bloom Monogram direction. Please send the first direction free, and let us meet online this week to choose the route and plan the launch. Emily Cho</div>
+<button onclick="copyReply()">Copy my reply</button><a class="wa" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20Bloom%20Monogram%20direction.%20Please%20send%20the%20first%20direction%20free%2C%20and%20let%20us%20meet%20online%20this%20week%20to%20choose%20the%20route%20and%20plan%20the%20launch.%20Emily%20Cho" target="_blank" rel="noopener">Open WhatsApp</a>
+</div>
+</section>
+
+<footer><div style="font-size:22px;color:#fff">Emily Cho, Hyper-feminine Fashion Brand Launch</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p><p style="margin-top:12px">Thank you for reading this plan. I would love to build this brand with you.</p></footer>
+
+<script>
+var logos=[
+{svg:'<svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg"><circle cx="140" cy="62" r="30" fill="none" stroke="#e89bb0" stroke-width="6"/><circle cx="140" cy="62" r="14" fill="#d4a94e"/><path d="M110 62 Q140 30 170 62 Q140 94 110 62" fill="#e89bb0" opacity="0.7"/><text x="140" y="130" text-anchor="middle" font-family="Georgia" font-size="22" fill="#fdf6ec">Bloom Monogram</text><text x="140" y="152" text-anchor="middle" font-family="Arial" font-size="11" letter-spacing="3" fill="#d4a94e">EMILY CHO</text></svg>',text:'Direction 1, The Bloom Monogram. Romantic and refined, a bloom with a gold centre, for a brand that opens softly and stays remembered.'},
+{svg:'<svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg"><path d="M50 80 Q110 40 140 80 Q170 120 230 80" fill="none" stroke="#d97b96" stroke-width="8" stroke-linecap="round"/><path d="M50 100 Q110 60 140 100 Q170 140 230 100" fill="none" stroke="#d4a94e" stroke-width="3" stroke-linecap="round"/><text x="140" y="140" text-anchor="middle" font-family="Georgia" font-size="24" fill="#fdf6ec">Emily Cho</text></svg>',text:'Direction 2, The Ribbon Wordmark. Flowing and confident, a ribbon line under a serif wordmark, for a brand that moves and never stands still.'},
+{svg:'<svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg"><circle cx="140" cy="70" r="46" fill="none" stroke="#d4a94e" stroke-width="3"/><circle cx="140" cy="70" r="34" fill="#3a1a2f" stroke="#e89bb0" stroke-width="2"/><text x="140" y="78" text-anchor="middle" font-family="Georgia" font-size="28" fill="#fdf6ec">EC</text><text x="140" y="140" text-anchor="middle" font-family="Arial" font-size="11" letter-spacing="3" fill="#d4a94e">EMILY CHO</text></svg>',text:'Direction 3, The Plum Seal. Sharp and grown up, a plum seal with gold trim, for a brand that is feminine and serious at the same time.'}
+];
+function showLogo(i,btn){document.getElementById('logoStage').innerHTML=logos[i].svg;document.getElementById('logoText').textContent=logos[i].text;var b=document.querySelectorAll('.picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+showLogo(0,document.querySelector('.picker button'));
+function pickColour(t){document.getElementById('colourNote').textContent=t}
+function pickMood(el){var m=document.querySelectorAll('.mood');m.forEach(function(x){x.classList.remove('active')});el.classList.add('active')}
+function countChecks(){var c=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=c+' of 6 agreed'}
+function copyReply(){var t=document.getElementById('replyBox').innerText;navigator.clipboard.writeText(t).then(function(){alert('Reply copied.')})}
+</script>
+</body>
+</html>
