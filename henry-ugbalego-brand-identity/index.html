@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beyond Fashion. A Way of Life. A brand identity plan for Henry Ugbalego</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0e0d0b;--bg2:#171512;--card:#1d1a16;--gold:#c9a25e;--ivory:#f4efe6;--ink:#f4efe6;--muted:#b9ad97;--line:#3a332a;--deep:#000000}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--gold)}
+header{position:sticky;top:0;z-index:20;background:rgba(14,13,11,.97);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:12px 18px}
+.wordmark-head{font-size:20px;font-weight:800;letter-spacing:2px;color:var(--ink);text-decoration:none}
+.wordmark-head em{color:var(--gold);font-style:normal}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--gold);color:#0e0d0b!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{padding:0 0 52px;text-align:center}
+.hero-inner{padding:52px 20px 0}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--gold);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:840px}
+h1 em{color:var(--gold);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--gold);color:#0e0d0b;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left}
+.letter p{margin-bottom:12px}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--gold);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.card p{margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--gold);background:transparent;color:var(--ink);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--gold);color:#0e0d0b}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer;font-size:17px}
+summary .fee-tag{float:right;color:var(--gold);font-family:Arial,sans-serif;font-size:15px}
+details p{margin-top:10px;color:var(--muted)}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;cursor:pointer;font-family:Arial,sans-serif}
+.counter{font-family:Arial,sans-serif;font-weight:800;color:var(--gold);margin-bottom:14px}
+.fee{background:var(--gold);color:#0e0d0b;border-radius:18px;padding:24px;margin-top:18px}
+.fee strong{font-size:26px}
+.fee table{width:100%;font-family:Arial,sans-serif;font-size:15px;margin:14px 0;border-collapse:collapse}
+.fee td{padding:6px 0;border-bottom:1px solid rgba(14,13,11,.25)}
+.fee td:last-child{text-align:right;font-weight:700}
+.reply{background:#171512;border:1px solid var(--line);border-radius:20px;padding:28px}
+.reply h2{color:var(--ink)}
+.reply-box{background:#fff;color:#22303c;border-radius:14px;padding:18px;margin:16px 0;font-family:Arial,sans-serif}
+.reply button{background:#fff;color:#0e0d0b;border:none}
+.wa{display:inline-block;margin-left:10px;background:#25d366;color:#0e0d0b;text-decoration:none;padding:10px 15px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+footer{text-align:center;padding:44px 20px;color:var(--muted)}
+footer .wordmark-foot{font-size:clamp(30px,6vw,52px);font-weight:800;color:var(--ink);letter-spacing:2px}
+footer .wordmark-foot em{color:var(--gold);font-style:normal}
+.mono{border-radius:16px;padding:34px 12px;text-align:center;background:var(--bg2);margin-bottom:14px;border:1px solid var(--line)}
+.mono .mark{font-size:72px;line-height:1;color:var(--gold)}
+.mono small{display:block;font-size:15px;font-weight:400;color:var(--muted);margin-top:10px;font-family:Arial,sans-serif}
+.type-sample{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:22px;margin-bottom:14px}
+.type-sample .serif{font-family:Georgia,serif;font-size:28px}
+.type-sample .sans{font-family:Arial,sans-serif;font-size:18px;color:var(--muted)}
+.swatch{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;margin-top:16px}
+.swatch div{border-radius:14px;padding:18px 14px;border:1px solid var(--line);font-family:Arial,sans-serif}
+.swatch strong{display:block;font-size:15px}
+.swatch span{font-size:13px;color:var(--muted)}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+<a class="wordmark-head" href="#top">HENRY <em>UGBALEGO</em></a>
+<nav><a href="#core">Identity core</a><a href="#system">The system</a><a href="#applications">Applications</a><a href="#deliver">Delivery</a><a href="#reply">Reply</a><a class="approve" href="#reply">Approve</a></nav>
+</header>
+
+<div class="hero" id="top">
+<div class="hero-inner">
+<div class="eyebrow">Brand identity plan for an international fashion and lifestyle house</div>
+<h1>Beyond Fashion. <em>A Way of Life.</em></h1>
+<p class="lead">An emerging international fashion and lifestyle house for men, women and children, with a modern luxury position and future expansion into bags, footwear, accessories, beauty and fragrance. This plan builds the identity in the right order. Phase 1 sets the mark, the monogram and the type. The full system follows once the direction is approved.</p>
+<div class="facts"><span>Phase 1 $250</span><span>Primary logo and monogram</span><span>Typography system</span><span>Full scope priced on a call</span></div>
+<a class="scrollbtn" href="#core">See the identity core</a>
+<div class="letter"><p><strong>Dear Henry,</strong></p><p>I read your brief for a distinctive, timeless identity for a house serving men, women and children, with the tagline Beyond Fashion. A Way of Life. One honest flag first. I could not find an existing website, logo or brand colours for the house, so the black, ivory and gold direction on this page is proposed, not your existing branding. It is built from your brief alone, modern luxury, sophisticated, elegant, confident and timeless, and it is yours to approve or redirect in Phase 1.</p><p>The second honest flag is about my ground. I have built brand identities for lifestyle and social first brands, Linea Nova, Koordi and the Amazing Grace brand guidelines, and I have made fashion video ads for Dealistan and Lakshita. I have not yet built a full identity for a fashion house, so this is adjacent to my proven work rather than proven itself. That is why Phase 1 is scoped small, at the top of your band, with one free revision round, so you judge the direction before we agree the full identity and its price.</p><p>Cornelius</p></div>
+</div>
+</div>
+
+<section id="core">
+<div class="num">01 THE IDENTITY CORE</div>
+<h2>One mark, one monogram, unmistakable at any size.</h2>
+<p class="sub">Tap a direction to see how the monogram could lead the identity. Each direction keeps the same promise, sophistication without noise, and each one works on a label, a bag and a storefront.</p>
+<div class="picker">
+<button class="active" onclick="showMono(0,this)">Interlocked HU</button>
+<button onclick="showMono(1,this)">Single H</button>
+<button onclick="showMono(2,this)">Wordmark only</button>
+</div>
+<div class="mono" id="monoBox"><div class="mark">HU</div><small id="monoNote">Interlocked HU. The H and U share one stroke, so the mark reads as a single shape at small sizes and as a crafted detail at large ones. Best on labels, tags and the shopping bag.</small></div>
+<div class="card"><h3 style="color:var(--gold)">What Phase 1 delivers on the mark</h3><p>Primary logo and alternative logo versions, so the identity holds on a garment label, a website header and a storefront without stretching or crowding. A unique monogram or brand symbol, drawn as a vector, not traced from a font. Both are delivered as editable, production ready source files, so your printer and your team can use them without asking me again.</p></div>
+<div class="card"><p><strong>What the mark must never do:</strong> it must never look like a generic luxury logo. Your brief says it plainly, avoid generic luxury branding concepts, so every direction here is tested against that line. If a direction feels like any other fashion house, it is cut in Phase 1, not carried into the system.</p></div>
+</section>
+
+<section id="system">
+<div class="num">02 THE SYSTEM</div>
+<h2>Type and colour that carry the tagline.</h2>
+<p class="sub">The system is what makes the identity feel like a house rather than a single logo. A warm serif leads, a clean sans supports it, and three colours do all the work. This is the proposed direction, built from your brief, and it changes with your approval in Phase 1.</p>
+<div class="type-sample"><div class="serif">Beyond Fashion. A Way of Life.</div><p class="sans">Headings in a warm serif. This is the voice a client hears first, on the bag, on the label and on the site.</p></div>
+<div class="type-sample"><div class="sans">Sophistication, elegance, confidence and timeless appeal, for men, women and children, in every market the house enters.</div><p class="sans">Body text in a clean sans. Short lines, generous spacing, nothing fussy, so the message stays clear on a phone screen and on a swing tag.</p></div>
+<div class="swatch">
+<div style="background:#0e0d0b"><strong>House Black</strong><span>#0E0D0B, the ground of the identity</span></div>
+<div style="background:#f4efe6;color:#0e0d0b"><strong>Ivory</strong><span>#F4EFE6, the light, the label, the bag</span></div>
+<div style="background:#c9a25e;color:#0e0d0b"><strong>Soft Gold</strong><span>#C9A25E, the accent, used sparingly</span></div>
+<div style="background:#3a332a"><strong>Warm Charcoal</strong><span>#3A332A, the quiet second dark</span></div>
+</div>
+<p class="note">Proposed palette, from the brief. No existing brand colours were found to match against, so this direction is presented for your approval, not as your current branding.</p>
+</section>
+
+<section id="applications">
+<div class="num">03 APPLICATIONS</div>
+<h2>Where the identity has to work, from day one.</h2>
+<p class="sub">Tap each application to see what it carries. Phase 1 proves the mark and the type. The full set of applications is scoped and priced on our call, once the direction is approved.</p>
+<details open><summary>1. Packaging and shopping bags</summary><p>The bag is the most seen piece of the identity. A single colour bag in ivory or house black, the monogram centred, the wordmark small and quiet underneath, nothing else competing for attention. Packaging follows the same rule, one mark, one colour, generous space.</p></details>
+<details><summary>2. Clothing labels and tags</summary><p>Woven labels carry the monogram alone, swing tags carry the monogram, the wordmark and the tagline, with care and size information set in the body type so it stays readable at the smallest size.</p></details>
+<details><summary>3. Brand applications and mockups</summary><p>The identity is shown in use, not in a vacuum, on a bag, a label, a tag and a storefront sign, so you can see whether it holds across the pieces your customers actually touch.</p></details>
+<details><summary>4. Complete brand identity guidelines</summary><p>One document that locks the system down, logo clear space, minimum sizes, colour values, type rules, what never to change, so every future piece from any supplier looks like it came from the same house.</p></details>
+<div class="card"><p><strong>What Phase 1 includes, and what it does not:</strong> Phase 1 covers the primary logo and alternatives, the monogram, and the typography direction, with first applications shown as mockups. The full guidelines, final packaging artwork, final label and tag production files, and the complete application set are scoped and priced on our call, so the full identity is never locked into the Phase 1 band.</p></div>
+</section>
+
+<section id="deliver">
+<div class="num">04 DELIVERY AND FEES</div>
+<h2>Phase 1 first, the full identity priced on a call.</h2>
+<p class="sub">Tap each deliverable to see what it includes. Phase 1 is 250 dollars, the top of your stated band of 100 to 250 dollars. The full identity, guidelines, packaging, bags, labels, tags and mockups, is scoped and priced on our call once you have approved the direction.</p>
+<details open><summary>1. Primary logo and alternatives <span class="fee-tag">$100</span></summary><p>Primary logo plus alternative versions for light and dark use, for print and for screen, delivered as editable, production ready source files.</p></details>
+<details><summary>2. Monogram or brand symbol <span class="fee-tag">$75</span></summary><p>A unique monogram, drawn as a vector, with two tested directions to choose from in Phase 1, so the house has a mark that works on a label and on a bag.</p></details>
+<details><summary>3. Typography direction <span class="fee-tag">$75</span></summary><p>The type system, headings in a warm serif, body in a clean sans, with sizes and spacing set out, so every piece from here on speaks in the same voice.</p></details>
+<div class="counter" id="counter">0 of 5 agreed</div>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Monogram direction chosen from the three shown</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Primary logo reviewed, first revision round</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Typography direction approved</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> First applications reviewed as mockups</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Full identity scope and price agreed on a call</label>
+<div class="card"><strong>Timeline:</strong> Days 1 to 2, brief confirmed, three monogram directions shared. Days 3 to 5, primary logo and monogram refined. Days 6 to 7, typography direction set, first applications shown as mockups, source files handed over. I work comfortably across time zones, and every update comes with a shared link you can open and comment on.</div>
+<div class="fee"><div>Phase 1, as briefed</div><strong>$250 total</strong>
+<table>
+<tr><td>Primary logo and alternatives</td><td>$100</td></tr>
+<tr><td>Monogram or brand symbol</td><td>$75</td></tr>
+<tr><td>Typography direction</td><td>$75</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>$250</strong></td></tr>
+</table>
+<p>At the top of your stated band of 100 to 250 dollars. One free revision round on every piece. The full identity, guidelines, packaging, bags, labels, tags and mockups, is scoped and priced on our call, so the full scope is never locked into the Phase 1 band.</p></div>
+</section>
+
+<section>
+<div class="num">05 WHERE I STAND</div>
+<h2>Honest, and specific.</h2>
+<div class="card"><p>I have built brand identities for lifestyle and social first brands, Linea Nova, Koordi and the Amazing Grace brand guidelines, so the modern luxury look your brief asks for is proven ground. I have also made fashion video ads for Dealistan and Lakshita, so the fashion category is familiar. The honest gap is the category itself, I have not yet built a full identity for a fashion house, so this is adjacent to my proven work rather than proven itself. That is why Phase 1 is a single fixed fee at the top of your band with one free revision round, and why the full identity is priced only after you have seen the direction.</p><p>The other flag is the one in my letter above. No existing website, logo or brand colours for the house could be found, so the black, ivory and gold direction on this page is proposed from your brief, not matched to existing branding. If the house has existing assets, please share them at kick off and the direction will be rebuilt on your real brand from day one.</p></div>
+<p style="font-size:22px;color:var(--gold);text-align:center">Beyond fashion. A way of life, designed to last.</p>
+</section>
+
+<section id="reply">
+<div class="reply">
+<div class="num" style="color:var(--gold)">APPROVE OR REPLY</div>
+<h2>Shall we walk through the plan this week?</h2>
+<p>Tap Copy my reply, then send it to me on Behance, or open WhatsApp directly.</p>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like the plan for Phase 1, and the 250 dollar total works for us. The black, ivory and gold direction feels right for the house. Please start with the monogram directions, and let us meet online this week to walk through the logo. Henry, Henry Ugbalego</div>
+<button onclick="copyReply()">Copy my reply</button><a class="wa" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20plan%20for%20Phase%201%2C%20and%20the%20250%20dollar%20total%20works%20for%20us.%20The%20black%2C%20ivory%20and%20gold%20direction%20feels%20right%20for%20the%20house.%20Please%20start%20with%20the%20monogram%20directions%2C%20and%20let%20us%20meet%20online%20this%20week%20to%20walk%20through%20the%20logo.%20Henry%2C%20Henry%20Ugbalego" target="_blank" rel="noopener">Open WhatsApp</a>
+</div>
+</section>
+
+<footer><div class="wordmark-foot">HENRY <em>UGBALEGO</em></div><div style="font-size:22px;color:var(--ink)">Brand identity plan, prepared for Henry Ugbalego</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p><p style="margin-top:12px">Thank you for reading this plan. I would love to build this identity with you.</p></footer>
+
+<script>
+var monos=[
+{mark:'HU',note:'Interlocked HU. The H and U share one stroke, so the mark reads as a single shape at small sizes and as a crafted detail at large ones. Best on labels, tags and the shopping bag.'},
+{mark:'H',note:'Single H. One letter, cut with a quiet diagonal, so the mark is confident without decoration. Best on a storefront sign and on packaging, where it has room to breathe.'},
+{mark:'HU',note:'Wordmark only. No symbol, just the name set in the warm serif with wide tracking, so the name itself does the work. Best when the house name must be learned first, before any symbol.'}
+];
+function showMono(i,btn){var d=monos[i];document.querySelector('#monoBox .mark').textContent=d.mark;document.getElementById('monoNote').textContent=d.note;var b=document.querySelectorAll('.picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+function countChecks(){var c=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=c+' of 5 agreed'}
+function copyReply(){var t=document.getElementById('replyBox').innerText;navigator.clipboard.writeText(t).then(function(){alert('Reply copied.')})}
+</script>
+</body>
+</html>
