@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>São João com cor, ritmo e memória. Cornelius Chiemika para Paula Gewehr</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#122417;--bg2:#0c1a10;--card:#1b3323;--green:#3fae5a;--yellow:#f5b301;--red:#d63a2f;--orange:#e8722a;--cream:#fdf6e3;--muted:#c9d8c2;--line:#33513c;--ink:#fdf6e3}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--yellow)}
+header{position:sticky;top:0;z-index:20;background:rgba(12,26,16,.96);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+.brand{font-size:19px;font-weight:700;color:var(--cream);text-decoration:none}
+.brand span{color:var(--yellow)}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--yellow);color:#122417!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{background:linear-gradient(135deg,#1b3323,#122417 55%,#2a1a0c);padding:64px 20px 52px;text-align:center}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--yellow);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:820px;color:var(--cream)}
+h1 em{color:var(--yellow);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700;color:var(--cream)}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--yellow);color:#122417;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left;color:var(--cream)}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--yellow);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;color:var(--cream);margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--yellow);background:transparent;color:var(--cream);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--yellow);color:#122417}
+.note{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:12px}
+.swatches{display:flex;gap:10px;flex-wrap:wrap}
+.swatch{flex:1;min-width:120px;border-radius:14px;padding:16px;color:#fff;font-family:Arial,sans-serif;cursor:pointer;border:2px solid transparent}
+.swatch small{display:block;opacity:.85}
+.swatch.on{border-color:#fff}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;color:var(--cream);font-size:17px}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px;font-family:Arial,sans-serif}
+.check input{width:20px;height:20px;accent-color:var(--yellow)}
+.counter{font-family:Arial,sans-serif;font-weight:800;color:var(--yellow);margin:10px 0}
+.reply{background:linear-gradient(135deg,#1b3323,#2a1a0c);color:#fff;border-radius:20px;padding:28px;border:1px solid var(--line)}
+.reply h2{color:#fff}
+.reply-box{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:18px;margin:16px 0;font-size:18px}
+.reply button{background:var(--yellow);border-color:var(--yellow);color:#122417}
+.reply a.wa{display:inline-block;background:#fff;color:#122417;text-decoration:none;padding:11px 16px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700;margin-left:8px}
+footer{background:#0a140d;color:#c9d8c2;padding:36px 20px;text-align:center}
+footer a{color:var(--yellow)}
+.flag{background:#3a150f;border:1px solid var(--red);border-radius:14px;padding:18px;margin-bottom:16px;font-family:Arial,sans-serif}
+.flag strong{color:#ffb3ab}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">Festa Junina <span>2026</span></a>
+<nav><a href="#pecas">As 12 peças</a><a href="#estilo">Estilo</a><a href="#calendario">Calendário</a><a href="#resposta">Responder</a><a class="approve" href="#resposta">Aprovar</a></nav>
+</header>
+
+<div class="hero" id="top">
+<p class="eyebrow">Proposta para Paula Gewehr</p>
+<h1>São João com cor, <em>ritmo e memória.</em></h1>
+<p class="lead">Doze peças que contam a mesma festa em quatro formatos. Verde, amarelo, vermelho e laranja, com o calor do arraiá, festivo sem ser infantil, e cada peça a preparar a próxima.</p>
+<div class="facts"><span>12 peças</span><span>US$ 500 a 1.000</span><span>1 mês</span><span>Remoto</span></div>
+<br><a class="scrollbtn" href="#pecas">Ver o plano das 12 peças</a>
+<div class="letter">
+<p>Olá, Paula. Li o seu pedido e a primeira coisa que me ficou foi a frase festivo sem ser infantil. É aí que a campanha ganha. O São João tem fogueira, bandeirola, forró e quadrilha, e tudo isso pode ser desenhado com elegância, com tipografia forte e cor com intenção, sem cair no desenho de festa de escola. Esta página mostra como penso as 12 peças, o estilo e o calendário até ao lançamento.</p>
+</div>
+</div>
+
+<section id="pecas">
+<p class="num">01, AS DOZE PEÇAS</p>
+<h2>Uma festa, quatro formatos, uma só voz.</h2>
+<p class="sub">Toque num formato para ver as três peças e a ideia por trás de cada uma. Todas partilham a mesma paleta e a mesma tipografia, por isso o feed parece uma festa só, não doze cartazes soltos.</p>
+<div class="picker">
+<button class="active" onclick="showSet('feed',this)">Feed, 3 posts</button>
+<button onclick="showSet('stories',this)">Stories, 3</button>
+<button onclick="showSet('carrossel',this)">Carrossel, 3 capas</button>
+<button onclick="showSet('reels',this)">Reels, 3 capas</button>
+</div>
+<div class="card" id="setBox"></div>
+<p class="note">Cada peça é entregue nos formatos do Instagram, pronta a publicar, com ficheiros editáveis incluídos.</p>
+</section>
+
+<section id="estilo">
+<p class="num">02, ESTILO</p>
+<h2>As cores da festa, com ordem.</h2>
+<p class="sub">A paleta vem do seu briefing, verde, amarelo, vermelho e laranja. O verde escuro é o fundo que dá elegância, o amarelo é a luz da fogueira, o vermelho e o laranja entram como acentos, nunca a gritar ao mesmo tempo. Toque numa cor para ver o seu papel.</p>
+<div class="swatches">
+<div class="swatch" style="background:#1b3323" onclick="swatch(this,'Verde escuro, o fundo da campanha. Dá profundidade e deixa o amarelo brilhar como a luz da fogueira.')">Verde escuro<small>Fundo, elegância</small></div>
+<div class="swatch" style="background:#f5b301;color:#122417" onclick="swatch(this,'Amarelo, a luz da festa. Usado nos títulos e nos detalhes que precisam de ser vistos primeiro.')">Amarelo<small>Luz, títulos</small></div>
+<div class="swatch" style="background:#d63a2f" onclick="swatch(this,'Vermelho, a energia do forró. Usado em pequenos acentos e selos, nunca em grandes blocos.')">Vermelho<small>Energia, acentos</small></div>
+<div class="swatch" style="background:#e8722a" onclick="swatch(this,'Laranja, o calor da fogueira. Liga o amarelo ao vermelho e dá movimento às transições.')">Laranja<small>Calor, movimento</small></div>
+</div>
+<p class="note" id="swatchNote">Toque numa cor para ver o seu papel na campanha.</p>
+<div class="card" style="margin-top:18px">
+<p><strong>Tipografia forte, espaço para respirar.</strong> Títulos grandes, uma só fonte de destaque e texto curto. Nenhuma peça leva mais do que uma ideia. As bandeirolas aparecem como textura e moldura, não como enfeite por cima do conteúdo.</p>
+</div>
+</section>
+
+<section id="calendario">
+<p class="num">03, CALENDÁRIO</p>
+<h2>Do primeiro rascunho ao lançamento.</h2>
+<p class="sub">Um mês de trabalho, em quatro semanas claras. Marque cada passo conforme for aprovado e veja o progresso.</p>
+<div class="counter" id="counter">0 de 6 passos concluídos</div>
+<div id="steps">
+<label class="check"><input type="checkbox" onchange="countSteps()"> Semana 1, direção de arte aprovada, paleta, tipografia e três conceitos de capa.</label>
+<label class="check"><input type="checkbox" onchange="countSteps()"> Semana 2, as 3 capas de carrossel e as 3 capas de reels prontas.</label>
+<label class="check"><input type="checkbox" onchange="countSteps()"> Semana 3, os 3 posts do feed e as 3 stories prontas.</label>
+<label class="check"><input type="checkbox" onchange="countSteps()"> Revisão conjunta das 12 peças, uma ronda de alterações incluída.</label>
+<label class="check"><input type="checkbox" onchange="countSteps()"> Entrega final, ficheiros prontos a publicar e editáveis.</label>
+<label class="check"><input type="checkbox" onchange="countSteps()"> Lançamento, primeira peça publicada a 12 de junho.</label>
+</div>
+<div class="flag" style="margin-top:20px">
+<strong>Uma data a confirmar.</strong> O briefing indica o lançamento a 12 de junho de 2026, uma data que já passou. Quero confirmar consigo se a campanha é para junho de 2027 ou se há outra data de lançamento, para que o calendário acima fique certo desde o primeiro dia.
+</div>
+</section>
+
+<section>
+<p class="num">04, ONDE ESTOU</p>
+<h2>Honesto sobre o que já fiz e o que não fiz.</h2>
+<p class="sub">Prefiro dizer isto aqui do que deixar descobrir depois.</p>
+<div class="card">
+<p><strong>O que já fiz.</strong> Design para redes sociais, branding e campanhas para marcas pequenas, incluindo a identidade e as peças sociais da Koordi e da Linea Nova, e cartazes e materiais de evento para o FUTO's Got Talent. Sei construir uma campanha que se reconhece num relance, em vários formatos.</p>
+<p style="margin-top:12px"><strong>O que não fiz.</strong> Nunca desenhei uma campanha de Festa Junina. A cultura junina, a música, a comida e as cores, conheço-as por estudo e por referências, não por um projeto anterior. Se a tradição exata de cada símbolo importar, peço-lhe as referências certas no início, e a primeira peça serve para acertarmos o tom antes de avançar.</p>
+<p style="margin-top:12px"><strong>O que não está neste projeto.</strong> Fotografia e vídeo. As capas de reels são design estático para os seus vídeos, não são a edição dos vídeos.</p>
+</div>
+<details>
+<summary>As peças seguem o meu estilo ou o da festa?</summary>
+<p style="margin-top:10px">O da festa. A paleta e o espírito vêm do seu briefing. O meu trabalho é dar-lhes ordem, hierarquia e consistência.</p>
+</details>
+<details>
+<summary>Posso pedir alterações?</summary>
+<p style="margin-top:10px">Sim. Uma ronda de alterações em cada peça está incluída. Se a primeira peça não estiver certa, não paga o resto.</p>
+</details>
+<details>
+<summary>Em que língua comunicamos?</summary>
+<p style="margin-top:10px">Escrevo esta proposta em português e comunico em português durante o projeto. Se preferir inglês, também serve.</p>
+</details>
+</section>
+
+<section id="resposta">
+<div class="reply">
+<p class="num" style="color:#f5b301">05, RESPOSTA</p>
+<h2>Se isto soa certo, diga sim.</h2>
+<p style="color:#e8ddc2">Copie a mensagem, ou abra o WhatsApp com ela pronta.</p>
+<div class="reply-box" id="replyBox">Olá, Cornelius. Gostei do plano para a Festa Junina, podemos avançar com as 12 peças. A data de lançamento que vale é esta, e aqui estão as minhas referências.</div>
+<button onclick="copyReply()">Copiar a minha resposta</button>
+<a class="wa" href="https://wa.me/?text=Ol%C3%A1%2C%20Cornelius.%20Gostei%20do%20plano%20para%20a%20Festa%20Junina%2C%20podemos%20avan%C3%A7ar%20com%20as%2012%20pe%C3%A7as." target="_blank" rel="noopener">Abrir no WhatsApp</a>
+<p class="note" id="copyNote" style="color:#e8ddc2"></p>
+</div>
+</section>
+
+<footer>
+<p style="font-size:22px;color:#fdf6e3">A festa já existe. O meu trabalho é fazê-la ver-se.</p>
+<p style="margin-top:14px">Preparado por Cornelius Chiemika, CCD Concept</p>
+<p><a href="https://chryscorneldesign.site" target="_blank" rel="noopener">chryscorneldesign.site</a></p>
+<p style="margin-top:8px;font-size:13px">Paleta e espírito da campanha retirados do briefing da Paula Gewehr. Não foi encontrado um site ou logótipo da cliente, por isso esta página usa as cores indicadas no próprio pedido.</p>
+</footer>
+
+<script>
+var sets={
+feed:"<h3 style='margin-bottom:10px'>Feed, 3 posts</h3><p><strong>1, A festa está a chegar.</strong> A fogueira acende-se em tipografia grande, com a data em amarelo. É o anúncio.</p><p style='margin-top:8px'><strong>2, O que é o São João.</strong> Três símbolos, bandeirola, fogueira e forró, numa só imagem limpa. É o coração da campanha.</p><p style='margin-top:8px'><strong>3, Venha para o arraiá.</strong> O convite final, com o apelo à ação em destaque. É o fecho.</p>",
+stories:"<h3 style='margin-bottom:10px'>Stories, 3 peças</h3><p><strong>1, Contagem decrescente.</strong> Um número grande por dia, com a fogueira a crescer atrás. Cria expectativa.</p><p style='margin-top:8px'><strong>2, Sondagem.</strong> Quadrilha ou forró, o público vota. A festa começa antes do dia.</p><p style='margin-top:8px'><strong>3, Bastidores.</strong> A montagem do arraiá em três imagens rápidas. Mostra o trabalho por trás.</p>",
+carrossel:"<h3 style='margin-bottom:10px'>Carrossel, 3 capas</h3><p><strong>1, As cores da festa.</strong> A paleta explicada numa capa que parece um cartaz. Dá vontade de deslizar.</p><p style='margin-top:8px'><strong>2, O programa.</strong> Datas e momentos do São João numa capa ordenada. Informação sem confusão.</p><p style='margin-top:8px'><strong>3, Os sabores.</strong> Canjica, milho e paçoca em imagem e texto curto. O São João também se prova.</p>",
+reels:"<h3 style='margin-bottom:10px'>Reels, 3 capas</h3><p><strong>1, O forró começa aqui.</strong> Um rosto, um título grande e a promessa do vídeo. Feita para parar o dedo.</p><p style='margin-top:8px'><strong>2, A quadrilha em três passos.</strong> Movimento sugerido na capa, com a numeração clara. O vídeo cumpre o que a capa promete.</p><p style='margin-top:8px'><strong>3, A noite da fogueira.</strong> A imagem mais quente da campanha, reservada para o vídeo principal. O fecho da festa.</p>"};
+function showSet(k,btn){document.getElementById('setBox').innerHTML=sets[k];var b=document.querySelectorAll('.picker button');for(var i=0;i<b.length;i++){b[i].classList.remove('active')}btn.classList.add('active')}
+document.getElementById('setBox').innerHTML=sets.feed;
+function swatch(el,txt){document.getElementById('swatchNote').textContent=txt;var s=document.querySelectorAll('.swatch');for(var i=0;i<s.length;i++){s[i].classList.remove('on')}el.classList.add('on')}
+function countSteps(){var c=document.querySelectorAll('#steps input:checked').length;document.getElementById('counter').textContent=c+' de 6 passos concluídos'}
+function copyReply(){var t=document.getElementById('replyBox').innerText;if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){document.getElementById('copyNote').textContent='Copiado, cole onde quiser.'})}else{document.getElementById('copyNote').textContent='Seleccione o texto e copie manualmente.'}}
+</script>
+</body>
+</html>
