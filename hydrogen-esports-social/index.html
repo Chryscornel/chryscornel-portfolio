@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ignite the impossible. One look, every post. HYDROGEN Esports</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#06090f;--bg2:#0c1420;--card:#0e1622;--ink:#f4f7f5;--muted:#93a3b5;--line:#1e2c3d;--teal:#00e5c0;--volt:#c6ff3d;--white:#f4f7f5}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--teal)}
+header{position:sticky;top:0;z-index:20;background:rgba(6,9,15,.97);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+.brand{font-size:19px;font-weight:700;color:var(--ink);text-decoration:none;letter-spacing:1px}
+.brand span{color:var(--teal)}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--teal);color:#06090f!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{padding:0 0 52px;text-align:center}
+.hero-inner{padding:52px 20px 0}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--teal);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:840px}
+h1 em{color:var(--teal);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--teal);color:#06090f;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left}
+.letter p{margin-bottom:12px}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--teal);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--teal);background:transparent;color:var(--ink);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--teal);color:#06090f}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+.swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.swatch{border-radius:18px;padding:22px;min-height:130px;cursor:pointer;color:#fff}
+.swatch small{display:block;margin-top:8px;opacity:.9}
+.swatch strong{font-size:18px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer;font-size:17px}
+details p{margin-top:10px;color:var(--muted)}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;cursor:pointer;font-family:Arial,sans-serif}
+.counter{font-family:Arial,sans-serif;font-weight:800;color:var(--teal);margin-bottom:14px}
+.fee{background:var(--teal);color:#06090f;border-radius:18px;padding:24px;margin-top:18px}
+.fee strong{font-size:26px}
+.reply{background:#12202e;color:#fff;border-radius:20px;padding:28px}
+.reply h2{color:#fff}
+.reply-box{background:#fff;color:#22303c;border-radius:14px;padding:18px;margin:16px 0;font-family:Arial,sans-serif}
+.reply button{background:#fff;color:#0a7a66;border:none}
+.wa{display:inline-block;margin-left:10px;background:#c6ff3d;color:#06090f;text-decoration:none;padding:10px 15px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+footer{text-align:center;padding:44px 20px;color:var(--muted)}
+.postcard{border-radius:16px;padding:28px 12px;text-align:center;color:#06090f;min-height:190px;margin-top:16px;background:var(--teal)}
+.postcard .tag{font-family:Arial,sans-serif;font-size:12px;letter-spacing:2px;font-weight:800;text-transform:uppercase}
+.postcard .big{font-size:clamp(28px,5vw,44px);font-weight:800;line-height:1.1;margin:10px 0}
+.postcard p{font-family:Arial,sans-serif;font-size:14px}
+.mockrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:16px}
+.mock{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;text-align:center}
+.mock .glyph{font-size:44px;line-height:1}
+.mock p{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:10px}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">HYDROGEN <span>Social Plan</span></a>
+<nav><a href="#templates">Templates</a><a href="#palette">Palette</a><a href="#gets">What you get</a><a href="#work">How we work</a><a href="#reply">Reply</a><a class="approve" href="#reply">Approve</a></nav>
+</header>
+
+<div class="hero" id="top">
+<div class="hero-inner">
+<div class="eyebrow">A social and branding plan for HYDROGEN Esports, European VALORANT team</div>
+<h1>Ignite the impossible. <em>One look, every post.</em></h1>
+<p class="lead">HYDROGEN is a rising European VALORANT team, founded in August 2026. What began as a casual Premier team is now an organised competitive project, with structured practices, scrims, professional coaching, VOD reviews and a dedicated management team, all building toward the VCT. The feed has to carry that ambition in every post, one cohesive look from match day to results and roster news.</p>
+<div class="facts"><span>6 branded templates</span><span>First 10 posts included</span><span>One identity, every channel</span></div>
+<a class="scrollbtn" href="#templates">See the templates</a>
+<div class="letter"><p><strong>Hi HYDROGEN team,</strong></p><p>I read your brief for a long term esports designer to keep one cohesive visual identity across every post, and this plan is built on that brief and on what your team already is, a young European VALORANT side with a real structure and a clear goal, the VCT. Two honest flags first, I could not find an official HYDROGEN logo or brand colour sheet, so the teal and volt palette on this page is proposed, and I have not yet shipped branding for an esports team, so that gap is stated plainly in section 05. Everything visual here is proposed, and the winning templates get rebuilt in your true brand colours once you confirm them.</p><p>Cornelius</p></div>
+</div>
+</div>
+
+<section id="templates">
+<div class="num">01 THE TEMPLATES</div>
+<h2>Four templates, one team, every week.</h2>
+<p class="sub">Tap a template to see how the post could look. Each one keeps the same identity, the same type, the same energy, so a fan recognises a HYDROGEN post before reading a word.</p>
+<div class="picker">
+<button class="active" onclick="showPost(0,this)">Match day</button>
+<button onclick="showPost(1,this)">Result</button>
+<button onclick="showPost(2,this)">Roster</button>
+<button onclick="showPost(3,this)">Announcement</button>
+</div>
+<div class="postcard" id="postBox"><div class="tag" id="postTag">Match day</div><div class="big" id="postBig">HYDROGEN vs the world.</div><p id="postNote">Match day template. Date, opponent and time in one glance, with the HYGN mark large and the volt accent on the score line. Built for X, Instagram and Discord from one file.</p></div>
+<div class="card"><h3 style="color:var(--teal)">What the system must do</h3><p>Keep every post recognisable at a glance, on X, Instagram and Discord. Let the team post fast on match days, with the score, the map and the result filled in, not redesigned. Carry the same type, the same colours and the same mark from a roster reveal to a scrim recap. Each template above is built to pass all three tests, and the starter kit ships with a simple guide so anyone on the team can post in the same voice.</p></div>
+<div class="mockrow">
+<div class="mock"><div class="glyph">⚡</div><p><strong>HYGN mark</strong><br>A proposed mark for the team, built from the H in HYDROGEN and the tag HYGN your players already use.</p></div>
+<div class="mock"><div class="glyph">🎯</div><p><strong>Match rhythm</strong><br>Preview, live, result. Three beats every match day, one system, so fans always know where to look.</p></div>
+<div class="mock"><div class="glyph">🏆</div><p><strong>Road to VCT</strong><br>A season tracker template, so every result adds up to the story you are building toward the VCT.</p></div>
+</div>
+</section>
+
+<section id="palette">
+<div class="num">02 THE PALETTE</div>
+<h2>Teal energy, volt ignition.</h2>
+<p class="sub">Tap a colour to see its note. This palette is proposed, because I found no official HYDROGEN colours. Teal carries the name, hydrogen energy, and volt carries the tagline, ignite the impossible.</p>
+<div class="swatches">
+<div class="swatch" style="background:#06090f;border:1px solid #1e2c3d" onclick="pickColor('Black','Black, the arena. Deep and focused, it is the background of every post, and it makes the teal and the volt hit like a stage light.')"><strong>Black</strong><small>#06090F, tap for the note</small></div>
+<div class="swatch" style="background:#00e5c0;color:#06090f" onclick="pickColor('Teal','Teal, the energy of hydrogen. Bright and modern, it is the main colour of the mark, the headlines and the match day posts.')"><strong>Teal</strong><small>#00E5C0, tap for the note</small></div>
+<div class="swatch" style="background:#c6ff3d;color:#06090f" onclick="pickColor('Volt','Volt, the ignition. It is used sparingly, for the score, the win and the call to action, so it never stops feeling electric.')"><strong>Volt</strong><small>#C6FF3D, tap for the note</small></div>
+<div class="swatch" style="background:#f4f7f5;color:#06090f" onclick="pickColor('White','White, the clear voice. It keeps results, rosters and announcements readable at a glance, even on a phone in a crowd.')"><strong>White</strong><small>#F4F7F5, tap for the note</small></div>
+</div>
+<p class="note" id="colorNote">Tap a colour above to see its note.</p>
+<div class="postcard" id="colorBox" style="background:#00e5c0"><div class="tag">HYGN</div><div class="big">IGNITE THE IMPOSSIBLE</div><p>Your tagline set in the proposed identity. Teal field, black type, the mark above it.</p></div>
+</section>
+
+<section id="gets">
+<div class="num">03 WHAT YOU GET</div>
+<h2>Templates, posts, and a guide to keep it consistent.</h2>
+<p class="sub">Tap each item to see what it includes. The fee covers this first phase, the starter kit and the first posts, for your channels.</p>
+<details open><summary>1. Six branded templates</summary><p>Match day, result, roster, announcement, scrim recap and season tracker, each in the sizes you need for X, Instagram and Discord, with the HYGN mark, the type and the colours locked in.</p></details>
+<details><summary>2. First ten posts, designed and ready</summary><p>Your first ten posts designed from the templates, match days, results and roster news, so the feed looks like one team from day one, with captions drafted for each post.</p></details>
+<details><summary>3. One page identity guide</summary><p>A one page guide with the teal and volt palette, the type setting and the rules for the mark, so every post stays consistent no matter who on the team posts it.</p></details>
+<details><summary>4. Source files, ready to reuse</summary><p>Editable source files for every template, so the team can fill in scores, dates and names without redesigning anything, plus the exported files for each channel.</p></details>
+<details><summary>5. One free round of changes</summary><p>One free round of changes on the starter kit, with clear notes on what changed and why, before the final files are handed over.</p></details>
+</section>
+
+<section id="work">
+<div class="num">04 HOW WE WOULD WORK</div>
+<h2>Kit first, then the season rhythm.</h2>
+<p class="sub">Tick each item as we agree it. The counter updates live.</p>
+<div class="counter" id="counter">0 of 5 agreed</div>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Brand colours confirmed, or the proposed teal and volt palette approved</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Template set chosen on a call</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Six templates and identity guide designed and reviewed</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> First ten posts designed and scheduled</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Source files handed over, ongoing monthly scope agreed</label>
+<div class="card"><strong>Timeline:</strong> Day 1, confirm the brand colours. Days 2 to 3, the six templates and the identity guide. Days 4 to 5, the first ten posts and the source files. I work comfortably across time zones, and I will present the reason for every choice, then iterate with you. After this first phase, we agree the ongoing monthly scope and price on a call, so the long term work has a clear rhythm and a clear price.</div>
+<div class="fee"><div>Phase 1, starter kit of six templates plus first ten posts</div><strong>$150</strong><p>Inside your 100 to 250 dollar band, for this first phase only. First template free, delivery in 5 days, one free round of changes. Full ongoing scope and monthly price agreed on a call.</p></div>
+</section>
+
+<section>
+<div class="num">05 WHERE I STAND</div>
+<h2>Honest, and specific.</h2>
+<div class="card"><p>I have built social systems for Linea Nova, Sentra and FUTO's Got Talent 2026, where one template set keeps every post recognisable at a glance, and brand identities for Koordi, Amazing Grace Cleaning and PLORA, so I know how to make a feed read as one team across X, Instagram and Discord. The honest gap is the category, I have not yet shipped branding for an esports team, so this is adjacent to my proven work rather than proven itself. That is why the plan starts with a starter kit to judge, with the first template free and one free round of changes, before any ongoing commitment. I do not do video editing for match footage, and this job does not ask for it.</p><p>The other flag is the one in my letter above, I could not find an official HYDROGEN logo or brand colour sheet, so the teal and volt palette here is proposed. Please confirm your brand colours, or approve the proposed palette, and I will rebuild this page in the true direction. One more honest note, your team was founded in August 2026 and is early in its journey, so this first phase is deliberately small, a kit you can judge quickly, with the long term scope agreed only once it works.</p></div>
+<p style="font-size:22px;color:var(--teal);text-align:center">Ignite the impossible. One look, every post.</p>
+</section>
+
+<section id="reply">
+<div class="reply">
+<div class="num" style="color:#93a3b5">APPROVE OR REPLY</div>
+<h2>Shall we pick the first templates this week?</h2>
+<p>Tap Copy my reply, then send it to me on WhatsApp, or open WhatsApp directly.</p>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like the match day template. HYDROGEN is the team, and I will confirm our brand colours. Please start the starter kit, and let us meet online this week to agree the next steps.</div>
+<button onclick="copyReply()">Copy my reply</button><a class="wa" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20match%20day%20template.%20HYDROGEN%20is%20the%20team%2C%20and%20I%20will%20confirm%20our%20brand%20colours.%20Please%20start%20the%20starter%20kit%2C%20and%20let%20us%20meet%20online%20this%20week%20to%20agree%20the%20next%20steps." target="_blank" rel="noopener">Open WhatsApp</a>
+</div>
+</section>
+
+<footer><div style="font-size:22px;color:var(--ink)">HYDROGEN social plan, prepared for the HYDROGEN Esports team</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p><p style="margin-top:12px">Thank you for reading this plan. I would love to build this brand with you.</p></footer>
+
+<script>
+var posts=[
+{tag:'Match day',big:'HYDROGEN vs the world.',note:'Match day template. Date, opponent and time in one glance, with the HYGN mark large and the volt accent on the score line. Built for X, Instagram and Discord from one file.'},
+{tag:'Result',big:'13 - 7. Job done.',note:'Result template. Score big, map and standout player below, volt on the win. Posted within minutes of the final round, no redesign needed.'},
+{tag:'Roster',big:'Meet the five.',note:'Roster template. One player per card, same layout, same type, so the team reads as a unit and each player still stands out.'},
+{tag:'Announcement',big:'Something is coming.',note:'Announcement template. One line, one date, one mark. For signings, scrims and the road to VCT, with the teal field carrying the news.'}
+];
+function showPost(i,btn){var p=posts[i];document.getElementById('postTag').textContent=p.tag;document.getElementById('postBig').textContent=p.big;document.getElementById('postNote').textContent=p.note;var b=document.querySelectorAll('.picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+var colorNotes={
+'Black':'Black, the arena. Deep and focused, it is the background of every post, and it makes the teal and the volt hit like a stage light.',
+'Teal':'Teal, the energy of hydrogen. Bright and modern, it is the main colour of the mark, the headlines and the match day posts.',
+'Volt':'Volt, the ignition. It is used sparingly, for the score, the win and the call to action, so it never stops feeling electric.',
+'White':'White, the clear voice. It keeps results, rosters and announcements readable at a glance, even on a phone in a crowd.'
+};
+function pickColor(name){document.getElementById('colorNote').textContent=colorNotes[name]}
+function countChecks(){var c=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=c+' of 5 agreed'}
+function copyReply(){var t=document.getElementById('replyBox').innerText;navigator.clipboard.writeText(t).then(function(){alert('Reply copied.')})}
+</script>
+</body>
+</html>

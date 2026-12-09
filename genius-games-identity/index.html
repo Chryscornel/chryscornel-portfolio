@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Un symbole qu'on reconnaît en une seconde. Identité Genius Games</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0b1020;--bg2:#111830;--card:#141b2e;--ink:#f2f5fa;--muted:#9aa7bd;--line:#26304a;--violet:#7c5cff;--cyan:#22d3ee;--white:#f2f5fa}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--cyan)}
+header{position:sticky;top:0;z-index:20;background:rgba(11,16,32,.97);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+.brand{font-size:19px;font-weight:700;color:var(--ink);text-decoration:none;letter-spacing:1px}
+.brand span{color:var(--violet)}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--violet);color:#fff!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{padding:0 0 52px;text-align:center}
+.hero-inner{padding:52px 20px 0}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--cyan);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:840px}
+h1 em{color:var(--violet);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--violet);color:#fff;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left}
+.letter p{margin-bottom:12px}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--cyan);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--violet);background:transparent;color:var(--ink);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--violet);color:#fff}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+.swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.swatch{border-radius:18px;padding:22px;min-height:130px;cursor:pointer;color:#fff}
+.swatch small{display:block;margin-top:8px;opacity:.9}
+.swatch strong{font-size:18px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer;font-size:17px}
+details p{margin-top:10px;color:var(--muted)}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;cursor:pointer;font-family:Arial,sans-serif}
+.counter{font-family:Arial,sans-serif;font-weight:800;color:var(--cyan);margin-bottom:14px}
+.fee{background:var(--violet);color:#fff;border-radius:18px;padding:24px;margin-top:18px}
+.fee strong{font-size:26px}
+.reply{background:#1a2340;color:#fff;border-radius:20px;padding:28px}
+.reply h2{color:#fff}
+.reply-box{background:#fff;color:#22303c;border-radius:14px;padding:18px;margin:16px 0;font-family:Arial,sans-serif}
+.reply button{background:#fff;color:var(--violet);border:none}
+.wa{display:inline-block;margin-left:10px;background:#22d3ee;color:#0b1020;text-decoration:none;padding:10px 15px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+footer{text-align:center;padding:44px 20px;color:var(--muted)}
+.wordmark{font-size:clamp(30px,6vw,52px);font-weight:800;text-align:center;padding:28px 12px;border-radius:16px;background:var(--bg2);margin-bottom:14px;letter-spacing:2px}
+.wordmark small{display:block;font-size:15px;font-weight:400;color:var(--muted);margin-top:8px;font-family:Arial,sans-serif;letter-spacing:0}
+.iconbox{border-radius:16px;padding:28px 12px;text-align:center;color:#fff;min-height:170px;margin-top:16px}
+.iconbox .mark{font-size:64px;line-height:1}
+.iconbox p{margin-top:10px;font-family:Arial,sans-serif}
+.mockrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:16px}
+.mock{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;text-align:center}
+.mock .glyph{font-size:44px;line-height:1}
+.mock p{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:10px}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">GENIUS GAMES <span>Identité</span></a>
+<nav><a href="#logo">Logo</a><a href="#palette">Palette</a><a href="#livrables">Livrables</a><a href="#travail">Méthode</a><a href="#reponse">Réponse</a><a class="approve" href="#reponse">Approuver</a></nav>
+</header>
+
+<div class="hero" id="top">
+<div class="hero-inner">
+<div class="eyebrow">Un plan d'identité visuelle pour Genius Games, studio de jeux vidéo</div>
+<h1>Un symbole qu'on reconnaît <em>en une seconde.</em></h1>
+<p class="lead">Genius Games est un studio indépendant en forte croissance, 100 pour cent distant, une équipe de 20 à 30 collaborateurs, des jeux en Unreal Engine 5, et des univers de jeu de rôle en ligne comme Zenkai, inspiré de Naruto, et Ryukai, inspiré de One Piece. L'identité doit porter cette énergie du gaming avec la crédibilité d'un studio tech, clean, moderne et premium, sans cartoon et sans mascotte eSport générique.</p>
+<div class="facts"><span>Logo plus symbole autonome</span><span>4 à 5 déclinaisons par univers</span><span>Charte graphique complète</span></div>
+<a class="scrollbtn" href="#logo">Voir les directions du logo</a>
+<div class="letter"><p><strong>Bonjour, équipe Genius Games,</strong></p><p>J'ai lu votre brief pour l'identité complète du studio, un logo avec un symbole fort et mémorable, capable de vivre seul, comme le poing de Riot Games ou le R de Rockstar, décliné par produit et par univers, avec une typographie soignée, une palette maîtrisée et des guidelines complètes. Ce plan est construit sur ce brief et sur ce que je sais de votre studio, vos jeux en Unreal Engine 5, votre launcher, votre Discord et vos réseaux. Deux remarques honnêtes d'abord, je n'ai trouvé ni logo officiel, ni palette, ni site du studio à reprendre, donc la palette violette et cyan de cette page est proposée, et je n'ai pas encore livré d'identité pour un studio de jeux vidéo, ce point est dit clairement dans la section 05. Tout ce qui est visuel ici est proposé, et la direction gagnante sera reconstruite dans vos vraies couleurs une fois que vous les aurez confirmées.</p><p>Cornelius</p></div>
+</div>
+</div>
+
+<section id="logo">
+<div class="num">01 LE LOGO</div>
+<h2>Trois directions, un seul symbole fort.</h2>
+<p class="sub">Touchez une direction pour voir comment le mot symbole pourrait se présenter. Chacune vit seule en favicon, en avatar Discord, en filigrane et en pin's, et chacune se décline par univers sans perdre la cohérence de la marque mère.</p>
+<div class="picker">
+<button class="active" onclick="showMark(0,this)">Direction 1, Le signal</button>
+<button onclick="showMark(1,this)">Direction 2, L'éclat</button>
+<button onclick="showMark(2,this)">Direction 3, Le portail</button>
+</div>
+<div class="wordmark" id="markBox">GENIUS GAMES<small id="markNote">Direction 1, Le signal. Un chevron ascendant, un signal qui monte, comme un joueur qui progresse. Lisible en une seconde, fort en petit, et facile à décliner, une couleur par univers, une même forme pour le studio.</small></div>
+<div class="card"><h3 style="color:var(--cyan)">Ce que le logo doit réussir</h3><p>Se lire en moins d'une seconde sur un splash screen, un launcher et un avatar Discord. Tenir en favicon dans un onglet de navigateur. Rester reconnaissable en une seule couleur, violet sur fond sombre ou blanc sur violet. Se décliner en 4 à 5 variantes, une par jeu ou service, tout en gardant la cohérence de la marque mère. Chaque direction ci-dessus est construite pour passer ces quatre tests, et la gagnante reçoit un logotype complet, une version empilée, une version icône seule et une version petite taille.</p></div>
+<div class="mockrow">
+<div class="mock"><div class="glyph">⬢</div><p><strong>Zenkai</strong><br>Variante ninja, violet profond et cyan, pour votre univers principal.</p></div>
+<div class="mock"><div class="glyph">⬡</div><p><strong>Ryukai</strong><br>Variante pirate, même forme, accent cyan, pour votre deuxième serveur.</p></div>
+<div class="mock"><div class="glyph">⬣</div><p><strong>Launcher</strong><br>Variante neutre, pour le launcher, le site et la boutique.</p></div>
+</div>
+</section>
+
+<section id="palette">
+<div class="num">02 LA PALETTE</div>
+<h2>Le violet de l'énergie, le cyan de la tech.</h2>
+<p class="sub">Touchez une couleur pour voir sa note. Cette palette est proposée, car je n'ai trouvé aucune couleur officielle du studio. Elle porte l'énergie du gaming avec la crédibilité d'un studio tech, sombre et premium, jamais criarde.</p>
+<div class="swatches">
+<div class="swatch" style="background:#0b1020;border:1px solid #26304a" onclick="pickColor('Nuit','Nuit, le fond du studio. Profond et premium, c\'est le fond du launcher, du site et des splash screens, et c\'est lui qui fait ressortir le violet et le cyan.')"><strong>Nuit</strong><small>#0B1020, touchez pour la note</small></div>
+<div class="swatch" style="background:#7c5cff" onclick="pickColor('Violet électrique','Violet électrique, la couleur du symbole. Ambitieuse et reconnaissable, c\'est elle qui porte la marque, sur Discord, sur X et sur le merch.')"><strong>Violet électrique</strong><small>#7C5CFF, touchez pour la note</small></div>
+<div class="swatch" style="background:#22d3ee;color:#0b1020" onclick="pickColor('Cyan','Cyan, l\'accent tech. Il sert aux détails, aux états actifs et aux micro interactions, et il rappelle vos jeux en Unreal Engine 5.')"><strong>Cyan</strong><small>#22D3EE, touchez pour la note</small></div>
+<div class="swatch" style="background:#f2f5fa;color:#0b1020" onclick="pickColor('Blanc cassé','Blanc cassé, la lumière du texte. Doux pour les yeux sur fond sombre, il garde la typographie lisible sur le site, le launcher et les guidelines.')"><strong>Blanc cassé</strong><small>#F2F5FA, touchez pour la note</small></div>
+</div>
+<p class="note" id="colorNote">Touchez une couleur ci-dessus pour voir sa note.</p>
+<div class="iconbox" id="colorBox" style="background:#7c5cff"><div class="mark" id="colorMark">⬢</div><p id="colorText"><strong>GENIUS GAMES</strong><br>Le symbole sur violet. Le mot symbole en blanc cassé, le chevron au-dessus, la promesse d'un studio premium.</p></div>
+</section>
+
+<section id="livrables">
+<div class="num">03 CE QUE VOUS RECEVEZ</div>
+<h2>Logo, déclinaisons, charte et kit complet.</h2>
+<p class="sub">Touchez chaque élément pour voir ce qu'il contient. Le tarif couvre l'identité complète du studio, avec les fichiers sources vectoriels.</p>
+<details open><summary>1. Logo principal, trois directions puis un gagnant</summary><p>Trois directions créatives, puis la gagnante affinée en logotype complet, version empilée, version icône seule et version petite taille, avec le symbole autonome qui vit seul en favicon, avatar Discord, pin's et filigrane.</p></details>
+<details><summary>2. Système de déclinaisons, 4 à 5 variantes</summary><p>Le symbole décliné pour chaque produit et univers du studio, Zenkai, Ryukai, le launcher et les services, avec une couleur d'accent propre à chaque univers, tout en gardant la cohérence de la marque mère.</p></details>
+<details><summary>3. Charte graphique complète</summary><p>Palette de couleurs, typographie, règles d'utilisation, do's and don'ts, espace de sécurité et taille minimale, dans un PDF de charte que toute l'équipe peut suivre.</p></details>
+<details><summary>4. Kit d'application</summary><p>Avatars Discord, bannières pour Twitter et X, YouTube et Discord, favicon et splash screen, prêts à poser sur vos canaux.</p></details>
+<details><summary>5. Mockups et fichiers sources</summary><p>Mockups de mise en situation, merch, écrans et supports, plus les fichiers sources vectoriels AI et EPS, et les exports PNG et SVG, avec un tour de retouches offert sur la direction gagnante.</p></details>
+</section>
+
+<section id="travail">
+<div class="num">04 COMMENT NOUS TRAVAILLERIONS</div>
+<h2>Direction d'abord, puis le système.</h2>
+<p class="sub">Cochez chaque étape quand nous la validons. Le compteur se met à jour.</p>
+<div class="counter" id="counter">0 sur 5 validées</div>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Palette confirmée, ou palette proposée approuvée</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Direction du logo choisie lors d'un appel</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Logotype gagnant, icône et déclinaisons dessinés et revus</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Charte graphique et kit d'application terminés</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Fichiers sources et exports remis</label>
+<div class="card"><strong>Calendrier :</strong> Jour 1, confirmation de la palette. Jours 2 à 5, trois directions et le logotype gagnant. Jours 6 à 10, déclinaisons, charte, kit et fichiers finaux. Je travaille confortablement sur tous les fuseaux horaires, en français ou en anglais, et je présente la raison de chaque choix, puis j'itère avec vous.</div>
+<div class="fee"><div>Identité complète du studio, logo, déclinaisons, charte et kit</div><strong>2 500 $</strong><p>Au bas de votre fourchette de 2 500 à 5 000 dollars. Première direction offerte, livraison en 10 jours, un tour de retouches offert. La portée complète et le prix sont convenus lors d'un appel si le travail s'élargit au-delà de ce plan.</p></div>
+</section>
+
+<section>
+<div class="num">05 OÙ J'EN SUIS</div>
+<h2>Honnête, et précis.</h2>
+<div class="card"><p>J'ai construit des systèmes d'identité complets pour Koordi, Linea Nova, Amazing Grace Cleaning et PLORA, et des logos pour Hatchell, Malik Taylor, Monad Studio, Richard Bale et Bluewud, donc je sais faire d'un mot symbole et d'une icône un seul système, sur un site, une boîte et un fil social. Le point honnête est la catégorie, je n'ai pas encore livré d'identité pour un studio de jeux vidéo, donc ce travail est adjacent à mon travail prouvé plutôt que prouvé lui-même. C'est pour cela que le plan commence par trois directions à juger, avec la première direction offerte et un tour de retouches offert, avant les fichiers finaux. Je ne fais pas de motion design pour le jeu, et ce poste ne le demande pas, il demande l'identité.</p><p>L'autre remarque est celle de ma lettre ci-dessus, je n'ai trouvé ni logo officiel, ni palette, ni site du studio, donc la palette violette et cyan ici est proposée. Veuillez confirmer vos couleurs de marque, ou approuver la palette proposée, et je reconstruirai cette page dans la vraie direction. À noter, le site geniusgames.com appartient à un autre studio américain, je ne l'ai pas utilisé ici.</p></div>
+<p style="font-size:22px;color:var(--cyan);text-align:center">Un symbole qu'on reconnaît en une seconde.</p>
+</section>
+
+<section id="reponse">
+<div class="reply">
+<div class="num" style="color:#9aa7bd">APPROUVER OU RÉPONDRE</div>
+<h2>Choisissons une direction cette semaine ?</h2>
+<p>Touchez Copier ma réponse, puis envoyez-la moi sur WhatsApp, ou ouvrez WhatsApp directement.</p>
+<div class="reply-box" id="replyBox">Bonjour Cornelius, la direction du signal me plaît. Genius Games est la marque, et je vais confirmer nos couleurs. Merci de commencer le logo, et retrouvons-nous en ligne cette semaine pour convenir des prochaines étapes.</div>
+<button onclick="copyReply()">Copier ma réponse</button><a class="wa" href="https://wa.me/?text=Bonjour%20Cornelius%2C%20la%20direction%20du%20signal%20me%20pla%C3%AEt.%20Genius%20Games%20est%20la%20marque%2C%20et%20je%20vais%20confirmer%20nos%20couleurs.%20Merci%20de%20commencer%20le%20logo%2C%20et%20retrouvons-nous%20en%20ligne%20cette%20semaine%20pour%20convenir%20des%20prochaines%20%C3%A9tapes." target="_blank" rel="noopener">Ouvrir WhatsApp</a>
+</div>
+</section>
+
+<footer><div style="font-size:22px;color:var(--ink)">Plan d'identité Genius Games, préparé pour l'équipe Genius Games</div><p>Préparé par Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p><p style="margin-top:12px">Merci d'avoir lu ce plan. J'aimerais beaucoup construire cette marque avec vous.</p></footer>
+
+<script>
+var marks=[
+{note:'Direction 1, Le signal. Un chevron ascendant, un signal qui monte, comme un joueur qui progresse. Lisible en une seconde, fort en petit, et facile à décliner, une couleur par univers, une même forme pour le studio.'},
+{note:'Direction 2, L\'éclat. Une étincelle géométrique, nette et premium, qui évoque l\'idée de génie sans tomber dans le cartoon. Idéale pour une marque qui veut de l\'énergie avec la crédibilité d\'un studio tech.'},
+{note:'Direction 3, Le portail. Un cadre ouvert, une porte vers vos mondes de jeu, qui se décline naturellement par univers, un cadre, une couleur, un monde. Idéale pour un studio qui vit par ses univers.'}
+];
+function showMark(i,btn){document.getElementById('markNote').textContent=marks[i].note;var b=document.querySelectorAll('.picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+var colors={
+'Nuit':{bg:'#0b1020',fg:'#f2f5fa',text:'Le symbole en blanc cassé sur Nuit. Le mot symbole en blanc, le chevron au-dessus, la promesse d\'un studio premium.'},
+'Violet électrique':{bg:'#7c5cff',fg:'#ffffff',text:'Le symbole en blanc sur Violet électrique. Le mot symbole en blanc, le chevron au-dessus, la couleur qui porte la marque.'},
+'Cyan':{bg:'#22d3ee',fg:'#0b1020',text:'Le symbole en Nuit sur Cyan. Le mot symbole en nuit, le chevron au-dessus, l\'accent tech qui rappelle vos jeux en Unreal Engine 5.'},
+'Blanc cassé':{bg:'#f2f5fa',fg:'#0b1020',text:'Le symbole en Nuit sur Blanc cassé. Le mot symbole en nuit, le chevron au-dessus, la version claire pour les documents et le merch.'}
+};
+var colorNotes={
+'Nuit':'Nuit, le fond du studio. Profond et premium, c\'est le fond du launcher, du site et des splash screens, et c\'est lui qui fait ressortir le violet et le cyan.',
+'Violet électrique':'Violet électrique, la couleur du symbole. Ambitieuse et reconnaissable, c\'est elle qui porte la marque, sur Discord, sur X et sur le merch.',
+'Cyan':'Cyan, l\'accent tech. Il sert aux détails, aux états actifs et aux micro interactions, et il rappelle vos jeux en Unreal Engine 5.',
+'Blanc cassé':'Blanc cassé, la lumière du texte. Doux pour les yeux sur fond sombre, il garde la typographie lisible sur le site, le launcher et les guidelines.'
+};
+function pickColor(name){document.getElementById('colorNote').textContent=colorNotes[name];var f=colors[name];var box=document.getElementById('colorBox');box.style.background=f.bg;box.style.color=f.fg;document.getElementById('colorText').innerHTML='<strong>GENIUS GAMES</strong><br>'+f.text}
+function countChecks(){var c=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=c+' sur 5 validées'}
+function copyReply(){var t=document.getElementById('replyBox').innerText;navigator.clipboard.writeText(t).then(function(){alert('Réponse copiée.')})}
+</script>
+</body>
+</html>
