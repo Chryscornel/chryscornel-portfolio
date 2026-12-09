@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One standard, every touchpoint. Cornelius Chiemika for Milo Jewels</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#faf6ef;--bg2:#f1e9db;--card:#ffffff;--gold:#c6a15b;--golddeep:#9a7b3f;--charcoal:#1c1a17;--blush:#e8dcc8;--cream:#faf6ef;--muted:#6b6257;--line:#e0d5c1;--ink:#1c1a17}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--golddeep)}
+header{position:sticky;top:0;z-index:20;background:rgba(250,246,239,.97);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+.brand{font-size:19px;font-weight:700;color:var(--charcoal);text-decoration:none;letter-spacing:3px}
+.brand span{color:var(--golddeep)}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--gold);color:#1c1a17!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{background:linear-gradient(rgba(28,26,23,.72),rgba(28,26,23,.72)),url('https://milojewels.com/cdn/shop/files/Visit_Our_Store.jpg?v=1788793034&width=1200') center/cover;padding:64px 20px 52px;text-align:center;color:#faf6ef}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--gold);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:820px;color:#faf6ef}
+h1 em{color:var(--gold);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:#e8dcc8}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:rgba(255,255,255,.12);border:1px solid rgba(198,161,91,.7);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700;color:#faf6ef}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--gold);color:#1c1a17;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:rgba(255,255,255,.96);border:1px solid var(--line);border-radius:16px;text-align:left;color:var(--charcoal)}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--golddeep);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;color:var(--charcoal);margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--golddeep);background:transparent;color:var(--charcoal);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--gold);color:#1c1a17}
+.logo-stage{background:var(--bg2);border:1px dashed var(--golddeep);border-radius:16px;padding:26px;text-align:center;min-height:230px}
+.logo-stage svg{max-width:280px;width:100%;height:auto}
+.note{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:12px}
+.swatches{display:flex;gap:10px;flex-wrap:wrap}
+.swatch{flex:1;min-width:120px;border-radius:14px;padding:16px;color:#fff;font-family:Arial,sans-serif;cursor:pointer;border:2px solid transparent}
+.swatch small{display:block;opacity:.85}
+.apps{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-start;justify-content:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.mock{width:170px;border-radius:16px;overflow:hidden;font-family:Arial,sans-serif;text-align:center;background:var(--bg2);border:1px solid var(--line)}
+.mock img{width:100%;display:block}
+.mock p{padding:12px;font-weight:700;color:var(--charcoal);font-size:14px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;color:var(--charcoal);font-size:17px}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px;font-family:Arial,sans-serif}
+.check input{width:20px;height:20px;accent-color:var(--golddeep)}
+.counter{font-family:Arial,sans-serif;font-weight:800;color:var(--golddeep);margin:10px 0}
+.reply{background:linear-gradient(135deg,#1c1a17,#3a3227);color:#fff;border-radius:20px;padding:28px;border:1px solid var(--line)}
+.reply h2{color:#fff}
+.reply-box{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:18px;margin:16px 0;font-size:18px}
+.reply button{background:var(--gold);border-color:var(--gold);color:#1c1a17}
+.reply a.wa{display:inline-block;background:#fff;color:#1c1a17;text-decoration:none;padding:11px 16px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700;margin-left:8px}
+footer{background:#1c1a17;color:#e8dcc8;padding:36px 20px;text-align:center}
+footer a{color:var(--gold)}
+.fee{background:var(--card);border:2px solid var(--gold);border-radius:18px;padding:22px;text-align:center}
+.fee strong{font-size:34px;color:var(--golddeep)}
+.toggle-row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.type-demo{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:24px}
+.type-demo h3{font-size:30px;color:var(--charcoal)}
+.type-demo p{font-family:Arial,sans-serif;color:var(--muted)}
+.hero-img{width:100%;border-radius:16px;display:block}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">MILO <span>JEWELS</span></a>
+<nav><a href="#system">System</a><a href="#colour">Colour</a><a href="#templates">Templates</a><a href="#delivery">Delivery</a><a href="#reply">Reply</a><a class="approve" href="#reply">Approve</a></nav>
+</header>
+
+<div class="hero" id="top">
+<div class="eyebrow">A graphics management plan for Bhavya Shah, prepared for Milo Jewels</div>
+<h1>One standard, <em>every touchpoint.</em></h1>
+<p class="lead">Milo Jewels already has the product and three Mumbai showrooms, and I will make sure the graphics match that standard everywhere a customer meets the brand, online and in store.</p>
+<div class="facts"><span>Fee $400 for the first month</span><span>System ready in 7 days</span><span>Three stores, one voice</span></div>
+<a class="scrollbtn" href="#system">See the system</a>
+<div class="letter"><p><strong>Dear Bhavya,</strong></p><p>I read your brief for ongoing graphics management across the Milo Jewels brand, online and in store. Your brand is clear from your site, lab grown diamonds, IGI certified, BIS hallmarked gold, designed for everyday wear, with showrooms at Kemps Corner, Bandra and Borivali. The photos and the gold and ivory palette on this page come from milojewels.com, so the plan is built in your brand, not a generic template. What I will build first is one system your whole team can use, then I will manage the weekly graphics from it, so a customer sees the same Milo on Instagram, in the store window and at the counter.</p><p>Cornelius</p></div>
+</div>
+
+<section id="system">
+<div class="num">01 THE GRAPHICS SYSTEM</div>
+<h2>One system, online and in store.</h2>
+<p class="sub">Tap each item to see what it includes. The system is built once, then every graphic, from a social post to a store card, comes from the same rules.</p>
+<details open><summary>1. Social feed and story system</summary><p>Feed tiles, stories and reels covers for new pieces, collections and offers, in the Milo gold and ivory palette, with clear rules for photography, type and price callouts, so the feed looks like one brand, not a new design every week.</p></details>
+<details><summary>2. In store cards, signage and counter graphics</summary><p>Showroom cards for collections, price and offer signage, counter displays and care cards, sized for Kemps Corner, Bandra and Borivali, so the store experience matches the website.</p></details>
+<details><summary>3. Launch and offer graphics</summary><p>Templates for new collection launches, festive offers, permanent bracelet days and exchange events, ready to adapt in hours, not days, when a date is set.</p></details>
+<details><summary>4. Product and collection templates</summary><p>Clean product templates for rings, earrings, pendants, necklaces and bracelets, with consistent framing, gold tones and the Milo Promise, IGI certified, BIS hallmarked, lifetime exchange, on every piece.</p></details>
+<details><summary>5. Brand rules, kept in one place</summary><p>A short, usable graphics guide, palette with hex values, type pairing, photography direction and file naming, so anyone on your team can make a graphic that still looks like Milo.</p></details>
+</section>
+
+<section id="colour">
+<div class="num">02 COLOUR AND TYPE</div>
+<h2>Gold, ivory and quiet confidence.</h2>
+<p class="sub">Your colours, taken from milojewels.com. Tap a colour to copy its hex code and see where it leads. Gold for the luxury cue, ivory for the clean space, charcoal for the words that must be read, blush for the warmth.</p>
+<div class="swatches">
+<div class="swatch" style="background:#c6a15b;color:#1c1a17" onclick="pickColour('Gold','Gold, the luxury cue. Use it for the logo accent, seals, foil details and the moments that reward a second look.')"><strong>Gold</strong><small>#C6A15B, tap to copy</small></div>
+<div class="swatch" style="background:#faf6ef;color:#1c1a17;border:1px solid #e0d5c1" onclick="pickColour('Ivory','Ivory, clean and open. Use it for backgrounds, product cards and the quiet space that lets the jewellery shine.')"><strong>Ivory</strong><small>#FAF6EF, tap to copy</small></div>
+<div class="swatch" style="background:#1c1a17" onclick="pickColour('Charcoal','Charcoal, the voice. Use it for headlines, prices and the words that must be read clearly.')"><strong>Charcoal</strong><small>#1C1A17, tap to copy</small></div>
+<div class="swatch" style="background:#e8dcc8;color:#1c1a17" onclick="pickColour('Blush','Blush, soft and warm. Use it for secondary panels, gifting graphics and the gentle voice of the brand.')"><strong>Blush</strong><small>#E8DCC8, tap to copy</small></div>
+</div>
+<p class="note" id="colourNote">Tap a colour above to copy its hex code.</p>
+<div class="card"><h3 style="color:var(--golddeep)">Type that reads like fine jewellery, clear and considered</h3>
+<div class="toggle-row">
+<button class="active" id="typeBtnA" onclick="showType('a',this)">Pairing A, Serif Headlines</button>
+<button id="typeBtnB" onclick="showType('b',this)">Pairing B, Modern Sans</button>
+</div>
+<div class="type-demo" id="typeDemo"></div>
+<p class="note">Pairing A is the recommended route. Serif headlines for the luxury voice, clean sans body copy for prices, details and calls to action. Pairing B is all modern sans, for a younger, everyday feel. Tap to compare.</p></div>
+</section>
+
+<section id="templates">
+<div class="num">03 TEMPLATES IN USE</div>
+<h2>Your pieces, in the system.</h2>
+<p class="sub">Product photography from milojewels.com, shown inside the proposed templates. These are layout concepts made for this plan, not finished adverts, and they show how one system holds a necklace, a pair of earrings and a store visit together.</p>
+<div class="apps">
+<div class="mock"><img src="https://milojewels.com/cdn/shop/files/Homepage_Product_Feature_-_Necklace.png?v=1764661619&width=500" alt="Milo Jewels necklace"><p>Necklace, feed tile</p></div>
+<div class="mock"><img src="https://milojewels.com/cdn/shop/files/Homepage_Product_Feature_-_Earrings_1.png?v=1764662043&width=500" alt="Milo Jewels earrings"><p>Earrings, story cover</p></div>
+<div class="mock"><img src="https://milojewels.com/cdn/shop/files/Homepage_Product_Feature_-_Earrings_2.png?v=1764662104&width=500" alt="Milo Jewels earrings"><p>Earrings, collection card</p></div>
+</div>
+<p class="note">Photography: milojewels.com. Templates shown are concepts for this plan.</p>
+<div class="card"><div class="picker">
+<button class="active" onclick="showTemplate(0,this)">Template 1, New Arrival</button>
+<button onclick="showTemplate(1,this)">Template 2, In Store Event</button>
+<button onclick="showTemplate(2,this)">Template 3, Everyday Piece</button>
+</div>
+<div class="logo-stage" id="templateStage" style="border-color:var(--golddeep)"></div>
+<p id="templateText"></p></div>
+</section>
+
+<section id="delivery">
+<div class="num">04 WHAT YOU GET, AND WHEN</div>
+<h2>The system in 7 days, then weekly graphics.</h2>
+<p class="sub">Tick each item as we agree it. The counter updates live.</p>
+<div class="counter" id="counter">0 of 6 agreed</div>
+<label class="check"><input type="checkbox" onchange="countChecks()"> One graphics system for online and in store use, palette, type and templates</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Social feed and story templates for new pieces, collections and offers</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> In store cards, signage and counter graphics for all three showrooms</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Launch and offer templates, ready to adapt when a date is set</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> First month of weekly graphics managed from the system</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> One review round, with rationale presented at each step</label>
+<div class="card"><strong>Timeline:</strong> Day 1, audit of your current graphics and the system outline. Days 2 to 4, templates for social, in store and launch use. Day 5, first batch of graphics in the system. Days 6 to 7, review round and the short graphics guide. After that, weekly graphics managed from the system, with a short check in each week. I work comfortably across time zones and with AI tools, and I will present the rationale for every choice, then iterate with you.</div>
+<div class="fee"><div>First month of graphics management</div><strong>$400</strong><p>Inside your US$250 to US$500 band. The system is built in the first 7 days, then the weekly graphics run from it. Ongoing months are agreed after the first month, once the system is proven.</p></div>
+</section>
+
+<section>
+<div class="num">05 WHERE I STAND</div>
+<h2>Honest, and specific.</h2>
+<div class="card"><p>I have built complete identity and social systems for Koordi, Amazing Grace Cleaning, Linea Nova and PLORA, all with colour, type and clear rules, and for Origin Biotics, a health brand, which shows I can build a modern, minimal system for products people wear and use every day. I have managed social graphics and brand systems across online channels, and my social design work includes Linea Nova and Sentra. I have not managed a jewellery brand's graphics yet, and I will not pretend I have. What I bring to this job is the same method, a system first, templates that hold together across a feed and a store counter, and weekly delivery you can plan around.</p><p>The gap is real, and the plan above is how I close it: one system built in your brand in 7 days, a first month inside your band so you can judge the work before committing further, and the first batch shown before you pay for the rest.</p></div>
+<p style="font-size:22px;color:var(--golddeep);text-align:center">Fine jewellery deserves graphics as considered as the pieces themselves.</p>
+</section>
+
+<section id="reply">
+<div class="reply">
+<div class="num" style="color:var(--gold)">APPROVE OR REPLY</div>
+<h2>Shall we start with the first batch?</h2>
+<p>Tap Copy my reply, then send it to me on WhatsApp, or open WhatsApp directly.</p>
+<div class="reply-box" id="replyBox">Hi Cornelius, the system looks right for Milo. Please build it, and let us meet online this week to agree the first batch and the weekly rhythm. Bhavya Shah</div>
+<button onclick="copyReply()">Copy my reply</button><a class="wa" href="https://wa.me/?text=Hi%20Cornelius%2C%20the%20system%20looks%20right%20for%20Milo.%20Please%20build%20it%2C%20and%20let%20us%20meet%20online%20this%20week%20to%20agree%20the%20first%20batch%20and%20the%20weekly%20rhythm.%20Bhavya%20Shah" target="_blank" rel="noopener">Open WhatsApp</a>
+</div>
+</section>
+
+<footer><div style="font-size:22px;color:#fff">MILO JEWELS, prepared for Bhavya Shah</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p><p style="margin-top:12px">Thank you for reading this plan. I would love to build this system with you.</p><p style="margin-top:8px;font-size:13px">Photography on this page is from milojewels.com.</p></footer>
+
+<script>
+var templates=[
+{svg:'<svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="16" width="240" height="128" fill="#faf6ef" stroke="#c6a15b" stroke-width="2"/><text x="140" y="52" text-anchor="middle" font-family="Georgia" font-size="15" letter-spacing="3" fill="#9a7b3f">MILO JEWELS</text><text x="140" y="88" text-anchor="middle" font-family="Georgia" font-size="24" fill="#1c1a17">New Arrival</text><text x="140" y="116" text-anchor="middle" font-family="Arial" font-size="13" fill="#6b6257">The Vault collection, in store now</text></svg>',text:'Template 1, New Arrival. A serif headline, the gold Milo wordmark and one clear line, for a new piece landing in store and online on the same day.'},
+{svg:'<svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="16" width="240" height="128" fill="#1c1a17"/><text x="140" y="52" text-anchor="middle" font-family="Georgia" font-size="15" letter-spacing="3" fill="#c6a15b">MILO JEWELS</text><text x="140" y="88" text-anchor="middle" font-family="Georgia" font-size="24" fill="#faf6ef">Permanent Bracelets</text><text x="140" y="116" text-anchor="middle" font-family="Arial" font-size="13" fill="#e8dcc8">This weekend, Kemps Corner and Bandra</text></svg>',text:'Template 2, In Store Event. A dark card with gold type, for an event that needs to feel special, with the store names doing the inviting.'},
+{svg:'<svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg"><rect x="20" y="16" width="240" height="128" fill="#e8dcc8"/><text x="140" y="52" text-anchor="middle" font-family="Georgia" font-size="15" letter-spacing="3" fill="#9a7b3f">MILO JEWELS</text><text x="140" y="88" text-anchor="middle" font-family="Georgia" font-size="24" fill="#1c1a17">Made for every day</text><text x="140" y="116" text-anchor="middle" font-family="Arial" font-size="13" fill="#6b6257">Lab grown diamonds, IGI certified</text></svg>',text:'Template 3, Everyday Piece. A warm blush card with the Milo Promise in small print, for the pieces your customer wears every day, not only on occasions.'}
+];
+function showTemplate(i,btn){document.getElementById('templateStage').innerHTML=templates[i].svg;document.getElementById('templateText').textContent=templates[i].text;var b=document.querySelectorAll('.picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+showTemplate(0,document.querySelector('.picker button'));
+var hexes={'Gold':'#C6A15B','Ivory':'#FAF6EF','Charcoal':'#1C1A17','Blush':'#E8DCC8'};
+function pickColour(name,t){document.getElementById('colourNote').textContent=t+' Copied '+hexes[name]+'.';if(navigator.clipboard){navigator.clipboard.writeText(hexes[name])}}
+var types={
+a:'<h3>Fine jewellery, clearly spoken.</h3><p style="font-family:Arial,sans-serif">Headlines in a classic serif, body copy in a clear modern sans. Editorial and luxurious, for launch materials, lookbooks and store cards.</p>',
+b:'<h3 style="font-family:Arial,sans-serif">Fine jewellery, clearly spoken.</h3><p style="font-family:Arial,sans-serif">Headlines in a strong modern sans, body copy in the same family at a lighter weight. Clean, legible and confident on a feed tile, a story and a counter card.</p>'
+};
+function showType(k,btn){document.getElementById('typeDemo').innerHTML=types[k];var b=document.querySelectorAll('.toggle-row button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+showType('a',document.getElementById('typeBtnA'));
+function countChecks(){var c=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=c+' of 6 agreed'}
+function copyReply(){var t=document.getElementById('replyBox').innerText;navigator.clipboard.writeText(t).then(function(){alert('Reply copied.')})}
+</script>
+</body>
+</html>

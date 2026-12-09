@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A logo the night remembers. Cornelius Chiemika for Odom Sok</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0b0b14;--bg2:#14101f;--card:#171226;--violet:#7c3aed;--pink:#ff2e88;--cyan:#22d3ee;--cream:#f5f2ff;--muted:#b9b3d6;--line:#2e2450;--ink:#f5f2ff}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--cyan)}
+header{position:sticky;top:0;z-index:20;background:rgba(11,11,20,.96);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+.brand{font-size:19px;font-weight:700;color:var(--cream);text-decoration:none}
+.brand span{color:var(--pink)}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--pink);color:#0b0b14!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{background:linear-gradient(135deg,#2a1155,#0b0b14 55%,#14101f);padding:64px 20px 52px;text-align:center}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--pink);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:820px;color:var(--cream)}
+h1 em{color:var(--pink);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700;color:var(--cream)}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--pink);color:#0b0b14;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left;color:var(--cream)}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--pink);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;color:var(--cream);margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--pink);background:transparent;color:var(--cream);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--pink);color:#0b0b14}
+.logo-stage{background:var(--bg2);border:1px dashed var(--pink);border-radius:16px;padding:26px;text-align:center;min-height:230px}
+.logo-stage svg{max-width:280px;width:100%;height:auto}
+.note{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:12px}
+.swatches{display:flex;gap:10px;flex-wrap:wrap}
+.swatch{flex:1;min-width:120px;border-radius:14px;padding:16px;color:#fff;font-family:Arial,sans-serif;cursor:pointer;border:2px solid transparent}
+.swatch small{display:block;opacity:.85}
+.apps{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-end;justify-content:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.mock{width:150px;height:150px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Arial,sans-serif;font-weight:700;text-align:center;padding:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;color:var(--cream);font-size:17px}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px;font-family:Arial,sans-serif}
+.check input{width:20px;height:20px;accent-color:var(--pink)}
+.counter{font-family:Arial,sans-serif;font-weight:800;color:var(--pink);margin:10px 0}
+.reply{background:linear-gradient(135deg,#2a1155,#14101f);color:#fff;border-radius:20px;padding:28px;border:1px solid var(--line)}
+.reply h2{color:#fff}
+.reply-box{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:18px;margin:16px 0;font-size:18px}
+.reply button{background:var(--pink);border-color:var(--pink);color:#0b0b14}
+.reply a.wa{display:inline-block;background:#fff;color:#0b0b14;text-decoration:none;padding:11px 16px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700;margin-left:8px}
+footer{background:#07070d;color:#b9b3d6;padding:36px 20px;text-align:center}
+footer a{color:var(--cyan)}
+.fee{background:var(--card);border:2px solid var(--pink);border-radius:18px;padding:22px;text-align:center}
+.fee strong{font-size:34px;color:var(--pink)}
+.toggle-row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.type-demo{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:24px}
+.type-demo h3{font-size:30px;color:var(--cream)}
+.type-demo p{font-family:Arial,sans-serif;color:var(--muted)}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">Your Nightclub <span>Identity</span></a>
+<nav><a href="#directions">Directions</a><a href="#colour">Colour</a><a href="#system">In Use</a><a href="#delivery">Delivery</a><a href="#reply">Reply</a><a class="approve" href="#reply">Approve</a></nav>
+</header>
+
+<div class="hero" id="top">
+<div class="eyebrow">A logo and branding plan for Odom Sok, prepared for your nightclub</div>
+<h1>A logo the night <em>remembers.</em></h1>
+<p class="lead">I will build an identity people recognise in a dark room and remember the next morning, a logo and a set of visual assets that hold the brand together from the door to the flyer to the social feed.</p>
+<div class="facts"><span>Fee $750, inside your band</span><span>First logo direction free</span><span>Delivery in 7 days</span></div>
+<a class="scrollbtn" href="#directions">See the three directions</a>
+<div class="letter"><p><strong>Dear Odom,</strong></p><p>I read your brief for a logo and branding visual assets for your nightclub. No club name, logo, website or brand colours were given in the public posting, and I could not find existing brand assets for the club, so everything on this page is proposed, not taken from existing branding. The colours, marks and words here are directions drawn from your brief, so you can feel the brand before you commit to it. Your final identity will use your club name, your nights and your crowd. One note: the palette here is proposed. Once you share your club name and any existing assets, I will rebuild the page in your true colours.</p><p>Cornelius</p></div>
+</div>
+
+<section id="directions">
+<div class="num">01 THREE LOGO DIRECTIONS</div>
+<h2>Choose how the night should feel.</h2>
+<p class="sub">These three marks are sample concepts made for this plan, not client work and not your final brand yet. Tap a direction to see it.</p>
+<div class="picker">
+<button class="active" onclick="showLogo(0,this)">Direction 1, The Pulse</button>
+<button onclick="showLogo(1,this)">Direction 2, The Waveform</button>
+<button onclick="showLogo(2,this)">Direction 3, The Door</button>
+</div>
+<div class="card"><div class="logo-stage" id="logoStage"></div>
+<p id="logoText"></p>
+<p class="note">Sample concept made for this plan. Your final mark will use your club name, your nights and your crowd.</p></div>
+</section>
+
+<section id="colour">
+<div class="num">02 COLOUR AND TYPE</div>
+<h2>Dark, electric and unmistakable after midnight.</h2>
+<p class="sub">A proposed palette, clearly labelled as proposed. Tap a colour to copy its hex code and see where it leads. Near black for the room, violet for the depth, hot pink for the energy, cyan for the light that cuts through it.</p>
+<div class="swatches">
+<div class="swatch" style="background:#0b0b14;border:1px solid #2e2450" onclick="pickColour('Near Black','Near black, the room itself. Use it for backgrounds, the door, the flyer base and the quiet space that makes the neon work.')"><strong>Near Black</strong><small>#0B0B14, tap to copy</small></div>
+<div class="swatch" style="background:#7c3aed" onclick="pickColour('Violet','Violet, deep and electric. Use it for the logo, the primary brand colour and the glow behind the mark.')"><strong>Violet</strong><small>#7C3AED, tap to copy</small></div>
+<div class="swatch" style="background:#ff2e88" onclick="pickColour('Hot Pink','Hot pink, the energy. Use it for headlines, the nights that matter most and the moments that reward a second look.')"><strong>Hot Pink</strong><small>#FF2E88, tap to copy</small></div>
+<div class="swatch" style="background:#22d3ee;color:#0b0b14" onclick="pickColour('Cyan','Cyan, the light. Use it for accents, line work, tickets and the details that need to read in the dark.')"><strong>Cyan</strong><small>#22D3EE, tap to copy</small></div>
+</div>
+<p class="note" id="colourNote">Tap a colour above to copy its hex code.</p>
+<div class="card"><h3 style="color:var(--pink)">Type that reads in the dark, and shouts when it has to</h3>
+<div class="toggle-row">
+<button class="active" id="typeBtnA" onclick="showType('a',this)">Pairing A, Bold Sans</button>
+<button id="typeBtnB" onclick="showType('b',this)">Pairing B, Serif Nights</button>
+</div>
+<div class="type-demo" id="typeDemo"></div>
+<p class="note">Pairing A is the recommended route. Big, bold and legible at every size, from a wristband to a street poster. Pairing B adds a serif headline for a more editorial, late night voice. Tap to compare.</p></div>
+<div class="apps">
+<div class="mock" style="background:#7c3aed;color:#f5f2ff"><span style="font-size:20px">FRIDAY<br>NIGHT</span><span style="font-size:12px;color:#22d3ee;margin-top:8px">Flyer</span></div>
+<div class="mock" style="background:#ff2e88;color:#0b0b14"><span style="font-size:20px">THIS<br>WEEKEND</span><span style="font-size:12px;margin-top:8px">Social tile</span></div>
+<div class="mock" style="background:#0b0b14;color:#f5f2ff;border:2px solid #22d3ee"><span style="font-size:20px">ENTRY<br>PASS</span><span style="font-size:12px;color:#22d3ee;margin-top:8px">Ticket card</span></div>
+</div>
+<p class="note">Simple application concepts made for this plan, not finished products. They show how one identity can hold a flyer, a social tile and a ticket together.</p>
+</section>
+
+<section id="system">
+<div class="num">03 THE IDENTITY SYSTEM</div>
+<h2>One identity, every surface of the night.</h2>
+<p class="sub">Tap each item to see what it includes. The identity is designed as a system, so new nights, DJs and seasons can join without starting over.</p>
+<details open><summary>1. Primary logo and supporting variations</summary><p>Primary logo, secondary lockups and a mark only version, with clear space, minimum sizes and what never to do with the logo, on a flyer and off it.</p></details>
+<details><summary>2. Flyers, posters and social templates</summary><p>A flyer system for weekly nights and special events, poster layouts that read from across the street, and social templates for stories, feed posts and line up announcements.</p></details>
+<details><summary>3. Door, ticket and wristband assets</summary><p>Entry passes, wristband art and door signage that carry the same identity from the queue to the dance floor, so the brand is felt before the first song.</p></details>
+<details><summary>4. Merch and in venue use</summary><p>How the identity behaves on staff tees, drink menus, coasters and the bar, plus the look for the venue walls and the photo moments guests share.</p></details>
+<details><summary>5. Brand guidelines</summary><p>The full identity in one usable document, palette with hex, RGB and CMYK values, type pairing and hierarchy, photography direction and print ready file guidance.</p></details>
+</section>
+
+<section id="delivery">
+<div class="num">04 WHAT YOU GET, AND WHEN</div>
+<h2>The full identity, in 7 days.</h2>
+<p class="sub">Tick each item as we agree it. The counter updates live.</p>
+<div class="counter" id="counter">0 of 6 agreed</div>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Primary logo, plus secondary lockups and mark only version</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Full identity system, colour palette, typography and visual direction</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Flyer, poster and social templates for weekly nights and events</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Door, ticket and wristband assets</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Brand guidelines, clear and usable, plus print ready files</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> One review round, with rationale presented at each step</label>
+<div class="card"><strong>Timeline:</strong> Day 1, direction and story. Days 2 to 3, logo directions and refinement. Day 4, colour, type and visual direction. Days 5 to 6, flyer, social and door assets. Day 7, guidelines, review round and final files. I work comfortably across time zones and with AI tools, and I will present the rationale for every choice, then iterate with you.</div>
+<div class="fee"><div>Full logo and branding fee</div><strong>$750</strong><p>Inside your US$500 to US$1,000 band. First logo direction free, so you can judge the style before you pay for the rest.</p></div>
+</section>
+
+<section>
+<div class="num">05 WHERE I STAND</div>
+<h2>Honest, and specific.</h2>
+<div class="card"><p>I have built complete identity systems for Koordi, Amazing Grace Cleaning, Linea Nova and PLORA, all with colour, type and clear rules, and for Origin Biotics, a health brand. I have not shipped a nightclub identity yet, and I will not pretend I have. What I bring to this job is the same method, a clear direction first, vector work in Figma and Adobe Creative Suite, and a system that holds together across a flyer, a door sign and a social feed. I am comfortable presenting rationale, iterating on feedback and working with AI tools.</p><p>The gap is real, and the plan above is how I close it: three directions, an identity system built for weekly nights from day one, a clear fee inside your band, and the first direction free so you can judge the work before you commit.</p></div>
+<p style="font-size:22px;color:var(--pink);text-align:center">A great night deserves a mark people remember in the morning.</p>
+</section>
+
+<section id="reply">
+<div class="reply">
+<div class="num" style="color:var(--pink)">APPROVE OR REPLY</div>
+<h2>Shall we start with your best direction?</h2>
+<p>Tap Copy my reply, then send it to me on WhatsApp, or open WhatsApp directly.</p>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like The Pulse direction. Please send the first direction free, and let us meet online this week to choose the route and agree the next steps. Odom Sok</div>
+<button onclick="copyReply()">Copy my reply</button><a class="wa" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20The%20Pulse%20direction.%20Please%20send%20the%20first%20direction%20free%2C%20and%20let%20us%20meet%20online%20this%20week%20to%20choose%20the%20route%20and%20agree%20the%20next%20steps.%20Odom%20Sok" target="_blank" rel="noopener">Open WhatsApp</a>
+</div>
+</section>
+
+<footer><div style="font-size:22px;color:#fff">Your Nightclub Identity, prepared for Odom Sok</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p><p style="margin-top:12px">Thank you for reading this plan. I would love to build this brand with you.</p></footer>
+
+<script>
+var logos=[
+{svg:'<svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg"><circle cx="140" cy="70" r="40" fill="none" stroke="#ff2e88" stroke-width="5"/><circle cx="140" cy="70" r="26" fill="none" stroke="#7c3aed" stroke-width="5"/><circle cx="140" cy="70" r="12" fill="#22d3ee"/><text x="140" y="142" text-anchor="middle" font-family="Georgia" font-size="22" fill="#f5f2ff">The Pulse</text></svg>',text:'Direction 1, The Pulse. A single beat at the centre of the room, rings of violet and pink around a cyan core, for a club built on the drop.'},
+{svg:'<svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg"><rect x="52" y="60" width="10" height="40" fill="#7c3aed"/><rect x="72" y="42" width="10" height="76" fill="#ff2e88"/><rect x="92" y="28" width="10" height="104" fill="#22d3ee"/><rect x="112" y="50" width="10" height="60" fill="#7c3aed"/><rect x="132" y="34" width="10" height="92" fill="#ff2e88"/><rect x="152" y="58" width="10" height="44" fill="#22d3ee"/><rect x="172" y="44" width="10" height="72" fill="#7c3aed"/><rect x="192" y="64" width="10" height="32" fill="#ff2e88"/><rect x="212" y="52" width="10" height="56" fill="#22d3ee"/><text x="140" y="150" text-anchor="middle" font-family="Georgia" font-size="22" fill="#f5f2ff">The Waveform</text></svg>',text:'Direction 2, The Waveform. The night as sound, bars of violet, pink and cyan rising and falling, for a club where the music is the brand.'},
+{svg:'<svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg"><path d="M70 130 L70 70 Q140 10 210 70 L210 130 L182 130 L182 82 Q140 48 98 82 L98 130 Z" fill="none" stroke="#ff2e88" stroke-width="6"/><circle cx="140" cy="98" r="10" fill="#22d3ee"/><text x="140" y="152" text-anchor="middle" font-family="Georgia" font-size="22" fill="#f5f2ff">The Door</text></svg>',text:'Direction 3, The Door. An arch that opens onto the night, a single cyan point of light inside, for a club that feels like an invitation.'}
+];
+function showLogo(i,btn){document.getElementById('logoStage').innerHTML=logos[i].svg;document.getElementById('logoText').textContent=logos[i].text;var b=document.querySelectorAll('.picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+showLogo(0,document.querySelector('.picker button'));
+var hexes={'Near Black':'#0B0B14','Violet':'#7C3AED','Hot Pink':'#FF2E88','Cyan':'#22D3EE'};
+function pickColour(name,t){document.getElementById('colourNote').textContent=t+' Copied '+hexes[name]+'.';if(navigator.clipboard){navigator.clipboard.writeText(hexes[name])}}
+var types={
+a:'<h3 style="font-family:Arial,sans-serif">Loud, clear, after midnight.</h3><p style="font-family:Arial,sans-serif">Headlines in a strong modern sans, body copy in the same family at a lighter weight. Bold, legible and confident on a flyer, a poster and a social tile.</p>',
+b:'<h3>Loud, clear, after midnight.</h3><p style="font-family:Arial,sans-serif">Headlines in a classic serif, body copy in a clear modern sans. Editorial and late night, for launch materials, lookbooks and formal invitations.</p>'
+};
+function showType(k,btn){document.getElementById('typeDemo').innerHTML=types[k];var b=document.querySelectorAll('.toggle-row button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+showType('a',document.getElementById('typeBtnA'));
+function countChecks(){var c=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=c+' of 6 agreed'}
+function copyReply(){var t=document.getElementById('replyBox').innerText;navigator.clipboard.writeText(t).then(function(){alert('Reply copied.')})}
+</script>
+</body>
+</html>
