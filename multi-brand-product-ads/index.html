@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>Multi Brand AI Product Ads Strategy · Chryscornel Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- design-decisions
+ROLE: A private strategy page sent with an Upwork proposal to a company that owns several brands and wants a long term AI video creator for 15 to 30 second direct response product ads.
+STANCE: A long term role across many brands is a systems problem. The creative has to convert, and the process has to repeat without the product drifting. So the page shows the ad structure and the brand by brand workflow.
+CLAIMS AND INTERACTIONS:
+1. Different products need different openings: a product type picker.
+2. A direct response ad has a fixed spine: a 15 or 30 second toggle with five beats.
+3. Each brand is set up once: a brand sheet checklist.
+4. Output is predictable: two sliders for brands and ads per brand per week.
+STING: Send one brand and one product, and the first ad follows.
+BRAND: The client is not named in the post, so this page uses the designer's own brand. Navy = structure. Amber = the hook, the thing that earns the next second.
+TYPE: Montserrat.
+-->
+<style>
+:root{--navy:#000131;--amber:#ffb703;--amber-text:#8a5d00;--paper:#fff;--tint:#f5f4ef;--line:#e4e2da;--ink:#0c0c1f;--soft:#555570;--r:14px;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Montserrat,system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.12;font-weight:800}
+section{padding:72px 16px}
+.wrap{max-width:780px;margin:0 auto}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber-text);margin-bottom:12px}
+h2{font-size:clamp(26px,5vw,38px);margin-bottom:14px}
+.lede{color:var(--soft);font-size:16.5px;max-width:640px;margin-bottom:28px}
+.rule{width:44px;height:4px;background:var(--amber);border-radius:2px;margin-bottom:20px}
+.alt{background:var(--tint)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+.hero{background:var(--navy);color:#fff;padding:96px 16px 76px;position:relative}
+.hero::before,.close::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--amber)}
+.hero .tag{display:inline-block;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#d6d6ea;margin-bottom:26px}
+.hero h1{font-size:clamp(32px,6.6vw,58px);max-width:700px;margin-bottom:20px}
+.hero h1 em,.close h2 em{font-style:normal;color:var(--navy);background:var(--amber);padding:0 .16em;border-radius:6px}
+.hero p{color:#c9c9e3;font-size:17px;max-width:580px;margin-bottom:30px}
+.hero .by{border-top:1px solid rgba(255,255,255,.18);padding-top:16px;font-size:14px;color:#aeaed0;display:flex;flex-wrap:wrap;gap:8px 24px}
+.hero .by b{color:#fff}.hero a{color:var(--amber)}
+
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.pick button{font:inherit;font-weight:600;font-size:14px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:10px 16px;cursor:pointer;transition:all .25s var(--ease)}
+.pick button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.say{display:grid;gap:10px}
+@media(min-width:640px){.say{grid-template-columns:1fr 1fr}}
+.say .box{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--paper)}
+.say .box small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--amber-text);margin-bottom:6px}
+.say .box.hot{background:var(--navy);border-color:var(--navy);color:#fff}
+.say .box.hot small{color:var(--amber)}
+.say .box.wide{grid-column:1/-1}
+.say .q{font-size:19px;font-weight:700;line-height:1.3}
+
+.len{display:flex;gap:8px;margin-bottom:16px}
+.len button{font:inherit;font-weight:700;font-size:14px;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:12px 22px;cursor:pointer;transition:all .25s var(--ease)}
+.len button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.spine{display:flex;height:64px;border-radius:12px;overflow:hidden;border:1px solid var(--line);margin-bottom:12px}
+.spine button{font:inherit;border:0;border-right:1px solid var(--paper);background:var(--paper);cursor:pointer;display:grid;place-items:center;align-content:center;gap:2px;transition:flex .4s var(--ease),background .25s;overflow:hidden;min-width:0;padding:0 4px}
+.spine button b{font-size:11px;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.spine button small{font-size:11px;color:var(--soft)}
+.spine button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.spine button[aria-pressed="true"] small{color:var(--amber)}
+.sdet{border-left:4px solid var(--amber);padding:12px 16px;background:var(--paper);border-radius:0 10px 10px 0;min-height:76px}
+
+.cl{display:grid;gap:8px;margin-bottom:14px}
+.cl label{display:flex;gap:12px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:14px;cursor:pointer;transition:all .3s var(--ease)}
+.cl input{appearance:none;-webkit-appearance:none;flex:none;width:22px;height:22px;border-radius:6px;border:2px solid var(--navy);margin-top:2px;display:grid;place-items:center;cursor:pointer}
+.cl input:checked{background:var(--navy)}
+.cl input:checked::after{content:"";width:6px;height:11px;border:solid var(--amber);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.cl label:has(input:checked){border-color:var(--navy);background:var(--tint)}
+.cl b{display:block;font-size:15px}.cl span{color:var(--soft);font-size:14px}
+.ready{border-radius:12px;padding:16px 18px;font-weight:700;background:var(--tint);border:1px solid var(--line);transition:all .4s var(--ease)}
+.ready.go{background:var(--amber);border-color:var(--amber);color:var(--navy)}
+
+.mx{display:grid;gap:16px}
+.sl label{display:flex;justify-content:space-between;font-weight:700;font-size:15px;margin-bottom:6px}
+.sl label span{color:var(--amber-text)}
+.sl input[type=range]{width:100%;accent-color:var(--navy);height:28px;cursor:pointer}
+.tot{background:var(--navy);color:#fff;border-radius:var(--r);padding:20px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.tot .n{font-size:52px;font-weight:800;color:var(--amber);line-height:1;letter-spacing:-.03em}
+.tot p{color:#c9c9e3;font-size:15px;flex:1;min-width:200px}
+
+.close{background:var(--navy);color:#fff;padding:88px 16px;position:relative}
+.close h2{color:#fff;font-size:clamp(30px,6vw,46px);max-width:660px}
+.close p{color:#c9c9e3;max-width:560px;margin-bottom:28px}
+.sign{border-top:1px solid rgba(255,255,255,.18);padding-top:20px;font-size:14px;color:#aeaed0}
+.sign b{display:block;color:var(--amber);letter-spacing:.06em;font-size:15px;margin-bottom:2px}
+.sign a{color:#fff;margin-right:14px}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="tag">Strategy for your AI product advertising</div>
+    <h1>Many brands. One system. <em>Ads that convert.</em></h1>
+    <p>How I would turn your product images into 15 to 30 second AI video ads with strong hooks, accurate packaging and a repeatable process that works across every brand you add.</p>
+    <div class="by">
+      <span>By <b>Cornelius Chiemika</b>, Chryscornel Design</span>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">The hook</div>
+    <h2>Every product earns its attention differently</h2>
+    <div class="rule"></div>
+    <p class="lede">The same trick does not stop every scroll. Pick a sample product type to see the opening, the scene and the call to action I would reach for first.</p>
+    <div class="pick" id="pick"></div>
+    <div class="say" id="say" aria-live="polite"></div>
+    <p class="note">These are sample products and sample lines to show the method. Your ads start from your real product images, features and offers.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">The structure</div>
+    <h2>A direct response ad has a spine</h2>
+    <div class="rule"></div>
+    <p class="lede">Switch between a 15 and a 30 second cut and tap each beat. The order never changes, only the room each beat gets.</p>
+    <div class="len" id="len">
+      <button aria-pressed="true" data-l="15">15 seconds</button>
+      <button aria-pressed="false" data-l="30">30 seconds</button>
+    </div>
+    <div class="spine" id="spine"></div>
+    <div class="sdet" id="sdet" aria-live="polite"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">The setup</div>
+    <h2>Each brand is set up once, then it repeats</h2>
+    <div class="rule"></div>
+    <p class="lede">With several brands, the risk is drift: the wrong colour, a changed label, a tone that does not sound like the brand. A short brand sheet per brand fixes that. Tick what I collect.</p>
+    <div class="cl" id="cl">
+      <label><input type="checkbox"><div><b>Product images and packaging</b><span>The reference for every shot, with the label shown exactly as it is.</span></div></label>
+      <label><input type="checkbox"><div><b>Brand voice and claims</b><span>What the brand says, how it sounds, and what it must never say.</span></div></label>
+      <label><input type="checkbox"><div><b>Offer and audience</b><span>Who the ad is for and what action it asks them to take.</span></div></label>
+      <label><input type="checkbox"><div><b>Winning examples</b><span>Any ads you already like, so I match the standard you want.</span></div></label>
+    </div>
+    <div class="ready" id="ready">0 of 4 collected</div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">The output</div>
+    <h2>Predictable volume across brands</h2>
+    <div class="rule"></div>
+    <p class="lede">Set how many brands you want covered and how many ads each gets per week. This is the batch you would receive.</p>
+    <div class="mx card">
+      <div class="sl"><label for="b">Brands <span id="bv">3</span></label><input type="range" id="b" min="1" max="6" value="3"></div>
+      <div class="sl"><label for="a">Ads per brand each week <span id="av">2</span></label><input type="range" id="a" min="1" max="5" value="2"></div>
+      <div class="tot"><div class="n" id="tn">6</div><p id="tp"></p></div>
+    </div>
+    <p class="note">Actual volume is agreed with you, based on how many hours a week suit the budget and how complex each product is.</p>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--amber)">Next step</div>
+    <h2>Send one brand and one product. <em>The first ad</em> follows.</h2>
+    <p>You see the hook, the packaging accuracy and the finish on your own product before a long term plan is decided.</p>
+    <div class="sign">
+      <b>CORNELIUS CHIEMIKA</b>
+      Brand and Content Designer, Chryscornel Design<br>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a><a href="https://www.behance.net/cornelichiemik" target="_blank" rel="noopener noreferrer">Behance portfolio</a>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var P=[
+    {n:"Skincare",h:"Watch what happens when this hits skin in the morning light.",s:"Close up texture, a hand, a face catching the glow.",c:"Shop the routine."},
+    {n:"Snack or drink",h:"The first sip you actually look forward to.",s:"Pour, fizz, a hand reaching, a friendly gathering.",c:"Try the first pack."},
+    {n:"Gadget",h:"Here is the 10 second fix for the thing that annoys you every day.",s:"Problem moment, the product snapping into place, the result.",c:"Get yours today."},
+    {n:"Pet product",h:"My dog stopped doing this the day we switched.",s:"A relatable pet moment, the product, a happy ending.",c:"See why owners switch."}
+  ];
+  var pk=document.getElementById('pick'),say=document.getElementById('say');
+  function showP(i){
+    var d=P[i];
+    Array.prototype.forEach.call(pk.children,function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false')});
+    say.innerHTML='<div class="box wide"><small>Product type</small><div class="q">'+d.n+'</div></div>'+
+      '<div class="box hot"><small>Opening hook</small>'+d.h+'</div>'+
+      '<div class="box"><small>Scene</small>'+d.s+'</div>'+
+      '<div class="box wide"><small>Call to action</small>'+d.c+'</div>';
+  }
+  P.forEach(function(d,i){var b=document.createElement('button');b.textContent=d.n;b.addEventListener('click',function(){showP(i)});pk.appendChild(b)});
+  showP(0);
+
+  var BE=[
+    {n:"Hook",w:[3,4],t:"Stop the scroll",d:"A striking visual or a direct line in the first seconds. No logo, no wind up."},
+    {n:"Problem",w:[3,6],t:"Name the need",d:"The situation the viewer recognises, shown in a single clear scene."},
+    {n:"Product",w:[5,9],t:"Show the product working",d:"The real packaging, in motion, with the key feature or benefit made visible."},
+    {n:"Proof",w:[2,7],t:"Make it believable",d:"A result, a detail, a lifestyle moment that makes the claim feel true."},
+    {n:"Action",w:[2,4],t:"Tell them what to do",d:"One call to action, with the product and brand on screen."}
+  ];
+  var len=0,sel=0,sp=document.getElementById('spine'),sd=document.getElementById('sdet'),ln=document.getElementById('len');
+  function drawS(){
+    sp.innerHTML='';
+    BE.forEach(function(b,i){
+      var e=document.createElement('button');e.style.flex=b.w[len];e.setAttribute('aria-pressed',i===sel?'true':'false');
+      e.innerHTML='<b>'+b.n+'</b><small>'+b.w[len]+'s</small>';
+      e.addEventListener('click',function(){sel=i;drawS()});sp.appendChild(e);
+    });
+    var b=BE[sel];sd.innerHTML='<b>'+b.t+'.</b> '+b.d+' <span style="color:var(--amber-text);font-weight:700">'+b.w[len]+' seconds in the '+(len?30:15)+' second cut.</span>';
+  }
+  Array.prototype.forEach.call(ln.children,function(b,i){b.addEventListener('click',function(){len=i;Array.prototype.forEach.call(ln.children,function(x,k){x.setAttribute('aria-pressed',k===i?'true':'false')});drawS()})});
+  drawS();
+
+  var bx=document.querySelectorAll('#cl input'),rd=document.getElementById('ready');
+  function chk(){
+    var n=0;bx.forEach(function(b){if(b.checked)n++});
+    rd.textContent=n===4?'Brand sheet complete. Every ad for this brand starts from it.':n+' of 4 collected';
+    rd.classList.toggle('go',n===4);
+  }
+  bx.forEach(function(b){b.addEventListener('change',chk)});chk();
+
+  var b=document.getElementById('b'),a=document.getElementById('a');
+  function mul(){
+    var x=+b.value,y=+a.value,t=x*y;
+    document.getElementById('bv').textContent=x;document.getElementById('av').textContent=y;
+    document.getElementById('tn').textContent=t;
+    document.getElementById('tp').textContent=x+' brand'+(x>1?'s':'')+' with '+y+' ad'+(y>1?'s':'')+' each is '+t+' finished ads a week, reviewed in one batch so your feedback arrives together.';
+  }
+  b.addEventListener('input',mul);a.addEventListener('input',mul);mul();
+})();
+</script>
+</body>
+</html>
