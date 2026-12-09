@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One brand. Every surface. A guidelines plan for CQR</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#081420;--bg2:#0b1e2e;--card:#0e2233;--teal:#2ec4b6;--cyan:#35c8e8;--ink:#e8f1f5;--muted:#9db4c0;--line:#1d3a4d;--navy:#0a1a28}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--cyan)}
+header{position:sticky;top:0;z-index:20;background:rgba(8,20,32,.97);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:12px 18px}
+header img.logo{height:34px;display:block}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--teal);color:#081420!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{padding:0 0 52px;text-align:center}
+.hero img{width:100%;max-height:420px;object-fit:cover;display:block}
+.hero-inner{padding:52px 20px 0}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--teal);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:840px}
+h1 em{color:var(--teal);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--teal);color:#081420;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left}
+.letter p{margin-bottom:12px}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--teal);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.card p{margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--teal);background:transparent;color:var(--ink);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--teal);color:#081420}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+.swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.swatch{border-radius:18px;padding:22px;min-height:130px;cursor:pointer;color:#fff}
+.swatch small{display:block;margin-top:8px;opacity:.9}
+.swatch strong{font-size:18px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer;font-size:17px}
+summary .fee-tag{float:right;color:var(--teal);font-family:Arial,sans-serif;font-size:15px}
+details p{margin-top:10px;color:var(--muted)}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;cursor:pointer;font-family:Arial,sans-serif}
+.counter{font-family:Arial,sans-serif;font-weight:800;color:var(--teal);margin-bottom:14px}
+.fee{background:var(--teal);color:#081420;border-radius:18px;padding:24px;margin-top:18px}
+.fee strong{font-size:26px}
+.fee table{width:100%;font-family:Arial,sans-serif;font-size:15px;margin:14px 0;border-collapse:collapse}
+.fee td{padding:6px 0;border-bottom:1px solid rgba(8,20,32,.25)}
+.fee td:last-child{text-align:right;font-weight:700}
+.reply{background:#0e2a3d;border:1px solid var(--line);border-radius:20px;padding:28px}
+.reply h2{color:var(--ink)}
+.reply-box{background:#fff;color:#22303c;border-radius:14px;padding:18px;margin:16px 0;font-family:Arial,sans-serif}
+.reply button{background:#fff;color:#0a1a28;border:none}
+.wa{display:inline-block;margin-left:10px;background:#25d366;color:#081420;text-decoration:none;padding:10px 15px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+footer{text-align:center;padding:44px 20px;color:var(--muted)}
+footer img{height:44px;margin-bottom:14px}
+.wordmark{font-size:clamp(30px,6vw,52px);font-weight:800;text-align:center;padding:28px 12px;border-radius:16px;background:var(--bg2);margin-bottom:14px;letter-spacing:2px}
+.wordmark small{display:block;font-size:15px;font-weight:400;color:var(--muted);margin-top:8px;font-family:Arial,sans-serif;letter-spacing:0}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:16px}
+.photos img{width:100%;border-radius:16px;display:block}
+.photos figcaption{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:8px}
+.dodont{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+.dodont .do,.dodont .dont{border-radius:16px;padding:22px;min-height:150px}
+.dodont .do{background:#0d2b26;border:1px solid var(--teal)}
+.dodont .dont{background:#2b1414;border:1px solid #c0392b}
+.dodont h3{font-family:Arial,sans-serif;margin-bottom:8px}
+.iconrow{display:flex;gap:14px;flex-wrap:wrap;margin-top:16px}
+.iconcell{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:20px 12px;text-align:center;flex:1;min-width:120px}
+.iconcell .mark{font-size:44px;line-height:1;color:var(--teal)}
+.iconcell p{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:8px}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}.dodont{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+<img class="logo" src="https://cqr.com.sa/assets/CQR_Logo.svg" alt="CQR logo">
+<nav><a href="#logo">Logo</a><a href="#colour">Colour</a><a href="#type">Type and icons</a><a href="#cats">Categories</a><a href="#work">How we work</a><a href="#reply">Reply</a><a class="approve" href="#reply">Approve</a></nav>
+</header>
+
+<div class="hero" id="top">
+<img src="https://cqr.com.sa/assets/card_ot_scada.webp" alt="CQR engineer working on a PLC and SCADA control panel on the plant floor">
+<div class="hero-inner">
+<div class="eyebrow">Brand guidelines plan for Khalid Q, CQR</div>
+<h1>One brand. <em>Every surface. No guessing.</em></h1>
+<p class="lead">CQR protects the operational technology behind Saudi Arabia's critical infrastructure, with the FENNEC platform built in the Kingdom. Your guidelines must be as disciplined as the engineering: one approved logo, one palette, one set of rules, applied the same way from a boardroom deck to a site sign.</p>
+<div class="facts"><span>Fixed fee $2,000</span><span>Delivery in 21 days</span><span>9 categories</span><span>3 revision rounds</span></div>
+<a class="scrollbtn" href="#logo">See the system</a>
+<div class="letter"><p><strong>Dear Khalid,</strong></p><p>I read your brief for comprehensive brand guidelines for CQR, built on your approved logo, with a secondary colour palette, a consistent editable icon set, and rules for logo placement, clear space, minimum size, typography, primary colours, patterns and image use, applied across nine categories from stationery to the company profile and pitch deck. This plan is built on that brief and on your own site, cqr.com.sa.</p><p>Two honest flags first. I have not yet received your approved logo file or existing visual identity files, so the palette and icon work on this page is proposed and starts from your logo as supplied on kick off, and I have not yet shipped guidelines for a cybersecurity firm, so that gap is stated plainly in section 06. My proven ground is complete identity systems, Koordi, Linea Nova, Amazing Grace Cleaning and PLORA, plus investor pitch decks, which covers the company profile and marketing category directly.</p><p>Cornelius</p></div>
+</div>
+</div>
+
+<section id="logo">
+<div class="num">01 THE LOGO SYSTEM</div>
+<h2>The approved logo, protected by rules.</h2>
+<p class="sub">Tap a rule to see it in practice. The logo is always used as supplied, never redrawn, never retyped, never stretched. Every rule below lands in the guidelines document with a picture beside it, so anyone on your team can follow it without asking.</p>
+<div class="picker">
+<button class="active" onclick="showRule(0,this)">Clear space</button>
+<button onclick="showRule(1,this)">Minimum size</button>
+<button onclick="showRule(2,this)">Placement</button>
+</div>
+<div class="wordmark" id="ruleBox">CQR<small id="ruleNote">Clear space. A quiet zone around the logo equal to the height of the Q on all four sides, so nothing crowds it on a slide, a sign or a letterhead. The zone is measured from the logo edge, never from the page edge.</small></div>
+<div class="dodont">
+<div class="do"><h3>Always do</h3><p>Use the logo as supplied, in full colour on light, white on dark. Keep the clear space. Place it top left on documents and top right on slides, so it sits in the same place every time.</p></div>
+<div class="dont"><h3>Never do</h3><p>Never stretch, recolour, add a shadow or place the logo on a busy photo. Never set the logo smaller than the minimum size, and never rebuild it in another font.</p></div>
+</div>
+</section>
+
+<section id="colour">
+<div class="num">02 THE COLOUR SYSTEM</div>
+<h2>Your navy and teal, plus a secondary palette that works beside them.</h2>
+<p class="sub">Tap a proposed secondary colour to see its note. Your primary colours stay as they are on your site, deep navy and teal. The secondary palette is built to sit beside them, for charts, diagrams, icons and templates, and every colour ships with its hex, its print values and which text colour goes on it.</p>
+<div class="swatches">
+<div class="swatch" style="background:#0a1a28;border:1px solid #1d3a4d" onclick="pickColour('Primary navy','#0A1A28','Primary navy, your base. Every document, deck and template starts here. White and teal text only, never grey on navy.')"><strong>Primary navy</strong><small>#0A1A28, tap for the note</small></div>
+<div class="swatch" style="background:#2ec4b6;color:#081420" onclick="pickColour('Primary teal','#2EC4B6','Primary teal, your accent. Used for rules, highlights and calls to action, never for long body text.')"><strong>Primary teal</strong><small>#2EC4B6, tap for the note</small></div>
+<div class="swatch" style="background:#5b7a8c" onclick="pickColour('Steel blue','#5B7A8C','Steel blue, proposed secondary. For secondary headings, table headers and diagram fills where teal would be too loud.')"><strong>Steel blue</strong><small>#5B7A8C, proposed, tap for the note</small></div>
+<div class="swatch" style="background:#c9a86a;color:#081420" onclick="pickColour('Desert sand','#C9A86A','Desert sand, proposed secondary. A warm note from the Kingdom for events, exhibitions and merchandise, used sparingly so the brand stays technical.')"><strong>Desert sand</strong><small>#C9A86A, proposed, tap for the note</small></div>
+<div class="swatch" style="background:#e8f1f5;color:#081420" onclick="pickColour('Mist','#E8F1F5','Mist, proposed secondary. For light backgrounds, document pages and digital templates, with navy text, never teal text on mist.')"><strong>Mist</strong><small>#E8F1F5, proposed, tap for the note</small></div>
+<div class="swatch" style="background:#1d3a4d" onclick="pickColour('Deep slate','#1D3A4D','Deep slate, proposed secondary. For footers, captions and secondary panels, a step lighter than navy so sections stay distinct.')"><strong>Deep slate</strong><small>#1D3A4D, proposed, tap for the note</small></div>
+</div>
+<p class="note" id="colourNote">Tap a colour above to see its note.</p>
+<div class="photos">
+<figure><img src="https://cqr.com.sa/assets/card_saudi_tech.webp" alt="Saudi technology, CQR nationwide OT cybersecurity coverage"><figcaption>Built in Saudi Arabia, committed to global critical infrastructure protection. Photo: cqr.com.sa</figcaption></figure>
+<figure><img src="https://cqr.com.sa/assets/card_vision2030.webp" alt="Saudi Vision 2030 emblem above the Riyadh skyline"><figcaption>Vision 2030 alignment, securing the OT systems behind energy, water and industry. Photo: cqr.com.sa</figcaption></figure>
+</div>
+</section>
+
+<section id="type">
+<div class="num">03 TYPE AND ICONS</div>
+<h2>One type scale, one icon family.</h2>
+<p class="sub">Typography is set once, in a clear scale for headings, body and captions, in print and on screen. The icon set is drawn on one grid, in one stroke weight, so a shield, a network node and a document all read as the same family. Tap an icon to see where it is used.</p>
+<div class="iconrow">
+<div class="iconcell" onclick="pickIcon('Shield','Shield, for protection and assurance. Used in the FENNEC platform pages, security statements and the company profile.')"><div class="mark">&#128737;</div><p><strong>Shield</strong><br>Protection</p></div>
+<div class="iconcell" onclick="pickIcon('Network','Network, for connected OT systems. Used in diagrams, platform pages and operational templates.')"><div class="mark">&#127760;</div><p><strong>Network</strong><br>Connected systems</p></div>
+<div class="iconcell" onclick="pickIcon('Grid','Grid, for control and monitoring. Used in dashboards, signage and HR templates.')"><div class="mark">&#9783;</div><p><strong>Grid</strong><br>Control</p></div>
+<div class="iconcell" onclick="pickIcon('Document','Document, for guidelines and reports. Used in stationery, company profile pages and operational templates.')"><div class="mark">&#128196;</div><p><strong>Document</strong><br>Records</p></div>
+</div>
+<p class="note" id="iconNote">Tap an icon above to see where it is used.</p>
+<div class="card"><h3 style="color:var(--teal)">What the type scale covers</h3><p>Headings, subheadings, body, captions and table text, each with a size for print and for screen, a line height and a weight. The scale is tested at the smallest size it will ever be used, on a phone screen and on a printed page, before it is locked in.</p></div>
+</section>
+
+<section id="cats">
+<div class="num">04 THE NINE CATEGORIES</div>
+<h2>Every category, one fixed fee each.</h2>
+<p class="sub">Tap each category to see what it includes. The total is 2,000 dollars, your stated budget, with a fixed fee per category as your brief asks.</p>
+<details open><summary>1. Brand guidelines <span class="fee-tag">$350</span></summary><p>The core document: logo rules, clear space, minimum size, typography, primary and secondary colours, patterns and image use, with a picture beside every rule, plus a final index linking each deliverable to its source files.</p></details>
+<details><summary>2. Corporate stationery <span class="fee-tag">$150</span></summary><p>Letterhead, business cards, envelopes and email signature, in print ready and digital formats, built on the approved logo and the colour system.</p></details>
+<details><summary>3. Office and signage <span class="fee-tag">$200</span></summary><p>Office branding and signage templates, including reception, meeting rooms and site signs, with placement and sizing rules for each.</p></details>
+<details><summary>4. HR and internal communications <span class="fee-tag">$150</span></summary><p>Internal memo, announcement and onboarding templates your HR team can edit without a designer, with the icon set and colour rules built in.</p></details>
+<details><summary>5. Digital templates <span class="fee-tag">$250</span></summary><p>Social, presentation and document templates for digital use, with the logo, palette and type scale locked in, so every post and slide looks like CQR.</p></details>
+<details><summary>6. Company profile and marketing, including pitch deck <span class="fee-tag">$300</span></summary><p>The company profile and a pitch deck template, built on your story: Saudi built technology, OT exclusive specialization and Vision 2030 alignment. Pitch decks are proven ground for me, including investor decks.</p></details>
+<details><summary>7. Events and exhibitions <span class="fee-tag">$200</span></summary><p>Event and exhibition templates: banners, stands, badges and handouts, with the desert sand secondary used sparingly so the brand stays technical.</p></details>
+<details><summary>8. Merchandise and giveaways <span class="fee-tag">$150</span></summary><p>Merchandise and giveaway templates, with logo placement, minimum size and single colour rules for each item, so the brand survives on small surfaces.</p></details>
+<details><summary>9. Operational templates <span class="fee-tag">$250</span></summary><p>Operational templates for reports, assessments and compliance documents, built for the way your engineers actually work, with tables, diagrams and the icon set.</p></details>
+</section>
+
+<section id="work">
+<div class="num">05 HOW WE WOULD WORK</div>
+<h2>Steady updates, every two days.</h2>
+<p class="sub">Tick each item as we agree it. The counter updates live. Delivery is within 21 calendar days of kick off, with a written update and a shared link every two days, and up to three revision rounds.</p>
+<div class="counter" id="counter">0 of 5 agreed</div>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Approved logo and existing visual identity files received</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Secondary palette and icon set direction agreed</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Core guidelines document reviewed, first revision round</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> All nine category templates built and reviewed</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Final delivery, editable source files, print ready PDFs, AI format files, digital exports and licence details</label>
+<div class="card"><strong>Timeline:</strong> Days 1 to 3, logo audit, palette and icon directions. Days 4 to 10, core guidelines document. Days 11 to 18, the nine category templates. Days 19 to 21, final review, revision rounds and delivery. I work comfortably across time zones, and every update comes with a shared link you can open and comment on.</div>
+<div class="fee"><div>Brand guidelines, all nine categories, fixed fee per category</div><strong>$2,000 total</strong>
+<table>
+<tr><td>Brand guidelines</td><td>$350</td></tr>
+<tr><td>Corporate stationery</td><td>$150</td></tr>
+<tr><td>Office and signage</td><td>$200</td></tr>
+<tr><td>HR and internal communications</td><td>$150</td></tr>
+<tr><td>Digital templates</td><td>$250</td></tr>
+<tr><td>Company profile and marketing, incl. pitch deck</td><td>$300</td></tr>
+<tr><td>Events and exhibitions</td><td>$200</td></tr>
+<tr><td>Merchandise and giveaways</td><td>$150</td></tr>
+<tr><td>Operational templates</td><td>$250</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>$2,000</strong></td></tr>
+</table>
+<p>Your stated budget. Three revision rounds included. Final delivery is the approved guidelines, editable source files, office templates, linked assets, print ready PDFs, AI format files, digital exports, licence details and a final index.</p></div>
+</section>
+
+<section>
+<div class="num">06 WHERE I STAND</div>
+<h2>Honest, and specific.</h2>
+<div class="card"><p>I have built complete identity systems for Koordi, Linea Nova, Amazing Grace Cleaning and PLORA, and pitch decks for investors, so the brand system and the company profile category are proven ground. The honest gap is the category: I have not yet shipped brand guidelines for a cybersecurity firm, so this is adjacent to my proven work rather than proven itself. That is why the plan starts with the logo audit and the palette and icon directions to judge, with an update every two days and three revision rounds, before the final delivery.</p><p>The other flag is the one in my letter above: I have not yet received your approved logo file or existing visual identity files, so the palette and icon work here is proposed. Please share the logo files on kick off, and I will rebuild this page in your true colours before the first review.</p></div>
+<p style="font-size:22px;color:var(--teal);text-align:center">One brand. Every surface. No guessing.</p>
+</section>
+
+<section id="reply">
+<div class="reply">
+<div class="num" style="color:var(--teal)">APPROVE OR REPLY</div>
+<h2>Shall we walk through the plan this week?</h2>
+<p>Tap Copy my reply, then send it to me on WhatsApp, or open WhatsApp directly.</p>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like the plan for the CQR brand guidelines, and the 2,000 dollar total across the nine categories works for us. I will share the approved logo files so you can start with our true colours. Please start, and let us meet online this week to walk through the palette and icon directions. Khalid</div>
+<button onclick="copyReply()">Copy my reply</button><a class="wa" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20plan%20for%20the%20CQR%20brand%20guidelines%2C%20and%20the%202%2C000%20dollar%20total%20across%20the%20nine%20categories%20works%20for%20us.%20I%20will%20share%20the%20approved%20logo%20files%20so%20you%20can%20start%20with%20our%20true%20colours.%20Please%20start%2C%20and%20let%20us%20meet%20online%20this%20week%20to%20walk%20through%20the%20palette%20and%20icon%20directions.%20Khalid" target="_blank" rel="noopener">Open WhatsApp</a>
+</div>
+</section>
+
+<footer><img src="https://cqr.com.sa/assets/CQR_Logo.svg" alt="CQR logo"><div style="font-size:22px;color:var(--ink)">CQR brand guidelines plan, prepared for Khalid Q</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p><p style="margin-top:12px">Thank you for reading this plan. I would love to build this brand system with you.</p></footer>
+
+<script>
+var rules=[
+{note:'Clear space. A quiet zone around the logo equal to the height of the Q on all four sides, so nothing crowds it on a slide, a sign or a letterhead. The zone is measured from the logo edge, never from the page edge.'},
+{note:'Minimum size. The logo never goes below the minimum size in the guidelines, in print or on screen, so it stays legible on a badge, a favicon and a footer.'},
+{note:'Placement. The logo sits top left on documents and top right on slides, in the same place every time, so your team and your clients always know where to find it.'}
+];
+function showRule(i,btn){document.getElementById('ruleNote').textContent=rules[i].note;var b=document.querySelectorAll('.picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+var colourNotes={
+'Primary navy':'Primary navy, your base. Every document, deck and template starts here. White and teal text only, never grey on navy.',
+'Primary teal':'Primary teal, your accent. Used for rules, highlights and calls to action, never for long body text.',
+'Steel blue':'Steel blue, proposed secondary. For secondary headings, table headers and diagram fills where teal would be too loud.',
+'Desert sand':'Desert sand, proposed secondary. A warm note from the Kingdom for events, exhibitions and merchandise, used sparingly so the brand stays technical.',
+'Mist':'Mist, proposed secondary. For light backgrounds, document pages and digital templates, with navy text, never teal text on mist.',
+'Deep slate':'Deep slate, proposed secondary. For footers, captions and secondary panels, a step lighter than navy so sections stay distinct.'
+};
+function pickColour(name,hex){document.getElementById('colourNote').textContent=name+' '+hex+'. '+colourNotes[name]}
+var iconNotes={
+'Shield':'Shield, for protection and assurance. Used in the FENNEC platform pages, security statements and the company profile.',
+'Network':'Network, for connected OT systems. Used in diagrams, platform pages and operational templates.',
+'Grid':'Grid, for control and monitoring. Used in dashboards, signage and HR templates.',
+'Document':'Document, for guidelines and reports. Used in stationery, company profile pages and operational templates.'
+};
+function pickIcon(name){document.getElementById('iconNote').textContent=iconNotes[name]}
+function countChecks(){var c=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=c+' of 5 agreed'}
+function copyReply(){var t=document.getElementById('replyBox').innerText;navigator.clipboard.writeText(t).then(function(){alert('Reply copied.')})}
+</script>
+</body>
+</html>
