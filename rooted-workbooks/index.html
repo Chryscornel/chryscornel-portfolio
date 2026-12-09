@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A workbook system children love and teachers can print. Cornelius Chiemika for Sydney Friera, Rooted</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#17122b;--bg2:#221a3d;--card:#241d45;--sun:#ffc53d;--berry:#e4572e;--leaf:#2fa84f;--sky:#2e86de;--grape:#7b5ea7;--cream:#fff8ec;--muted:#c9bfe8;--line:#453a73;--ink:#fff8ec}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--sun)}
+header{position:sticky;top:0;z-index:20;background:rgba(23,18,43,.96);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+.brand{font-size:19px;font-weight:700;color:var(--cream);text-decoration:none}
+.brand span{color:var(--sun)}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--sun);color:#17122b!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{background:linear-gradient(135deg,#2b1f5e,#17122b 55%,#241d45);padding:64px 20px 52px;text-align:center}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--sun);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:820px;color:var(--cream)}
+h1 em{color:var(--sun);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700;color:var(--cream)}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--sun);color:#17122b;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left;color:var(--cream)}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--sun);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;color:var(--cream);margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--sun);background:transparent;color:var(--cream);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--sun);color:#17122b}
+.note{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:12px}
+.swatches{display:flex;gap:10px;flex-wrap:wrap}
+.swatch{flex:1;min-width:120px;border-radius:14px;padding:16px;color:#fff;font-family:Arial,sans-serif;cursor:pointer;border:2px solid transparent}
+.swatch small{display:block;opacity:.85}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;color:var(--cream);font-size:17px}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px;font-family:Arial,sans-serif}
+.check input{width:20px;height:20px;accent-color:var(--sun)}
+.counter{font-family:Arial,sans-serif;font-weight:800;color:var(--sun);margin:10px 0}
+.reply{background:linear-gradient(135deg,#2b1f5e,#241d45);color:#fff;border-radius:20px;padding:28px;border:1px solid var(--line)}
+.reply h2{color:#fff}
+.reply-box{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:18px;margin:16px 0;font-size:18px}
+.reply button{background:var(--sun);border-color:var(--sun);color:#17122b}
+.reply a.wa{display:inline-block;background:#fff;color:#17122b;text-decoration:none;padding:11px 16px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700;margin-left:8px}
+footer{background:#0d0a1c;color:#c9bfe8;padding:36px 20px;text-align:center}
+footer a{color:var(--sun)}
+.fee{background:var(--card);border:2px solid var(--sun);border-radius:18px;padding:22px;text-align:center}
+.fee strong{font-size:34px;color:var(--sun)}
+.spread{background:#fff8ec;border-radius:16px;padding:22px;color:#17122b;display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.spread .page{width:150px;min-height:200px;border-radius:10px;padding:14px;font-family:Arial,sans-serif;position:relative}
+.spread .cover{background:var(--sun);color:#17122b}
+.spread .inside{background:#fff;border:2px solid var(--sky);color:#17122b}
+.spread .page b{font-size:16px}
+.spread .page p{font-size:12px;margin-top:8px}
+.spread .dot{width:26px;height:26px;border-radius:50%;display:inline-block;margin:6px 4px 0 0}
+.spread.bw{filter:grayscale(1)}
+.iconbox{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.iconcard{flex:1;min-width:130px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;text-align:center;cursor:pointer;font-family:Arial,sans-serif}
+.iconcard .glyph{font-size:44px;line-height:1}
+.iconcard b{display:block;margin-top:10px;color:var(--cream)}
+.iconcard small{color:var(--muted)}
+.iconcard.active{border-color:var(--sun);box-shadow:0 0 0 2px var(--sun)}
+.wordgrid{font-family:Arial,sans-serif;display:grid;grid-template-columns:repeat(8,1fr);gap:4px;max-width:340px;margin:0 auto}
+.wordgrid span{background:#fff;color:#17122b;border-radius:6px;text-align:center;padding:8px 0;font-weight:700}
+.wordgrid span.hit{background:var(--sun)}
+.maze{font-family:monospace;font-size:15px;line-height:1.5;background:#fff;color:#17122b;border-radius:12px;padding:16px;max-width:340px;margin:0 auto;text-align:center}
+.matchrow{display:flex;justify-content:space-between;gap:10px;max-width:420px;margin:0 auto;font-family:Arial,sans-serif}
+.matchrow div{background:#fff;color:#17122b;border-radius:10px;padding:12px 14px;margin-bottom:8px;font-weight:700;text-align:center;flex:1}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">Rooted <span>Workbook Plan</span></a>
+<nav><a href="#system">The system</a><a href="#icons">Chapter icons</a><a href="#activities">Activities</a><a href="#gets">What you get</a><a href="#reply">Reply</a><a class="approve" href="#reply">Approve</a></nav>
+</header>
+
+<div class="hero" id="top">
+<div class="eyebrow">A reusable editorial design system for Sydney Friera, Rooted</div>
+<h1>Workbooks children love, <em>teachers can print.</em></h1>
+<p class="lead">One system for the whole Rooted collection. Bold and playful for children, practical for the classroom, and built to work in full colour and in black and white.</p>
+<div class="facts"><span>A5, 12 pages per book</span><span>Colour and black and white</span><span>Phase 1 inside your band</span></div>
+<a class="scrollbtn" href="#system">See the system</a>
+<div class="letter"><p><strong>Dear Sydney,</strong></p><p>I read your brief for a reusable design system for Rooted, your educational workbook collection. No Rooted website or brand assets could be found by search, so the palette and the samples on this page are proposed from your brief, not taken from your site. Everything here is a starting point I will rebuild in your true colours once you share them. The palette is bold and playful because your brief asks for strong colour, clear shapes and a child friendly feel, and every layout is drawn to survive a classroom printer.</p><p>Cornelius</p></div>
+</div>
+
+<section id="system">
+<div class="num">01 THE SYSTEM</div>
+<h2>One layout, every book, colour or black and white.</h2>
+<p class="sub">Tap the toggle to see the same A5 spread in full colour and in black and white. The system is drawn so nothing important depends on colour alone. Icons, shapes and bold type carry the meaning, so a black and white print is still clear and fun.</p>
+<div class="picker">
+<button class="active" onclick="setPrint('colour',this)">Full colour</button>
+<button onclick="setPrint('bw',this)">Black and white</button>
+</div>
+<div class="spread" id="spread">
+<div class="page cover"><b>ROOTED</b><p style="font-size:22px;font-weight:800;line-height:1.2">My First Garden Adventure</p><p>Workbook 1, A5, 12 pages</p><span class="dot" style="background:#e4572e"></span><span class="dot" style="background:#2fa84f"></span><span class="dot" style="background:#2e86de"></span><span class="dot" style="background:#7b5ea7"></span></div>
+<div class="page inside"><b>Chapter 2, Grow</b><p>Read the words. Match each picture to its name. Colour the plant that grows tallest.</p><p style="margin-top:14px"><span style="background:#ffc53d;border-radius:8px;padding:6px 10px;font-weight:700">1. Sun</span> <span style="background:#2fa84f;color:#fff;border-radius:8px;padding:6px 10px;font-weight:700">2. Seed</span></p><p style="margin-top:10px">Big type, wide lines and plenty of room to write, draw and colour.</p></div>
+</div>
+<p class="note">Proposed palette, drawn from your brief, not from a Rooted website. Tap a colour to copy its hex code and see where it leads.</p>
+<div class="swatches">
+<div class="swatch" style="background:#ffc53d;color:#17122b" onclick="pickColour('Sunshine Yellow','Sunshine yellow, the warmth. Use it for covers, star moments and the joy in every book.')"><strong>Sunshine Yellow</strong><small>#FFC53D, tap to copy</small></div>
+<div class="swatch" style="background:#e4572e" onclick="pickColour('Berry Red','Berry red, the energy. Use it for chapter markers, callouts and the parts that say look here.')"><strong>Berry Red</strong><small>#E4572E, tap to copy</small></div>
+<div class="swatch" style="background:#2fa84f" onclick="pickColour('Leaf Green','Leaf green, the growth. Use it for Rooted nature themes, progress and the good job moments.')"><strong>Leaf Green</strong><small>#2FA84F, tap to copy</small></div>
+<div class="swatch" style="background:#2e86de" onclick="pickColour('Sky Blue','Sky blue, the calm. Use it for reading pages, instructions and the quiet space to think.')"><strong>Sky Blue</strong><small>#2E86DE, tap to copy</small></div>
+<div class="swatch" style="background:#7b5ea7" onclick="pickColour('Grape Purple','Grape purple, the wonder. Use it for stickers, posters and the pages children keep.')"><strong>Grape Purple</strong><small>#7B5EA7, tap to copy</small></div>
+</div>
+<p class="note" id="colourNote">Tap a colour above to copy its hex code.</p>
+</section>
+
+<section id="icons">
+<div class="num">02 FOUR CHAPTER ICONS</div>
+<h2>Four icons a child can read at a glance.</h2>
+<p class="sub">Tap an icon to see what it stands for and where it lives in the book. Each icon is a simple, bold shape that stays clear at sticker size and in black and white print.</p>
+<div class="iconbox">
+<div class="iconcard active" onclick="showIcon(0,this)"><div class="glyph">🌱</div><b>Grow</b><small>Tap to see more</small></div>
+<div class="iconcard" onclick="showIcon(1,this)"><div class="glyph">🔍</div><b>Discover</b><small>Tap to see more</small></div>
+<div class="iconcard" onclick="showIcon(2,this)"><div class="glyph">🧩</div><b>Play and Learn</b><small>Tap to see more</small></div>
+<div class="iconcard" onclick="showIcon(3,this)"><div class="glyph">⭐</div><b>Celebrate</b><small>Tap to see more</small></div>
+</div>
+<div class="card" style="margin-top:14px"><p id="iconTitle" style="font-size:20px;font-weight:700"></p><p id="iconText" style="color:var(--muted)"></p></div>
+</section>
+
+<section id="activities">
+<div class="num">03 ACTIVITY PAGES</div>
+<h2>Maze, matching and word search, one system.</h2>
+<p class="sub">Tap an activity to preview it. Every activity page uses the same grid, the same type and the same icon language, so a teacher can print any page on its own and it still feels like Rooted.</p>
+<div class="picker">
+<button class="active" onclick="showActivity(0,this)">Maze</button>
+<button onclick="showActivity(1,this)">Matching</button>
+<button onclick="showActivity(2,this)">Word search</button>
+</div>
+<div class="card"><p id="actTitle" style="font-size:20px;font-weight:700"></p><p id="actText" style="color:var(--muted);margin-bottom:16px"></p><div id="actVisual"></div></div>
+<div class="card"><h3 style="color:var(--sun)">Plus a sticker sheet and a poster page in every book</h3><p>Each book closes with a sticker sheet of its four chapter icons and key words, and a poster page children can pin up. Both reuse the same artwork, so nothing extra needs to be drawn from scratch for each new title.</p></div>
+</section>
+
+<section id="gets">
+<div class="num">04 WHAT YOU GET</div>
+<h2>Phase 1 first, then the full collection.</h2>
+<p class="sub">Tap each item to see what it includes. The 100 to 250 dollar band covers Phase 1 only, the cover and inside page layout system plus the four chapter icons, as the small paid design test. The full collection system and price are agreed on a call once Phase 1 is approved.</p>
+<details open><summary>1. Cover and inside page layout system</summary><p>A reusable A5 cover and inside page layout for the whole collection, with master styles for headings, body type, activity boxes and page numbers, built in InDesign or Affinity so every new title starts from the same file.</p></details>
+<details><summary>2. Four themed chapter icons</summary><p>Four child friendly icons in a matching style, drawn to work in colour and in black and white, at cover size and at sticker size.</p></details>
+<details><summary>3. Themed activity pages</summary><p>Activity page templates for a maze, a matching activity and a word search, each themed to the book, with clear instructions a child can follow alone.</p></details>
+<details><summary>4. Sticker sheet and poster page</summary><p>A sticker sheet and a poster page template for each book, reusing the icons and artwork from the system, ready for colour or black and white printing.</p></details>
+<details><summary>5. Full collection, agreed on a call</summary><p>After Phase 1 is approved, we agree the full scope on a call or in chat, how many titles, how many activity pages, the timeline and the price, before more work starts.</p></details>
+<div class="counter" id="counter" style="margin-top:20px">0 of 5 agreed</div>
+<p class="sub" style="margin-bottom:10px">Tick each item as we agree it. The counter updates live.</p>
+<label class="check"><input type="checkbox" onchange="countChecks()"> First book chosen together on a call</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Cover and inside page layout, free to judge before the full scope</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Four chapter icons in a matching child friendly style</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Activity pages that print clearly in colour and black and white</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Full collection scope and price agreed on a call, before more work starts</label>
+<div class="card" style="margin-top:14px"><strong>Timeline:</strong> Day 1, choose the first book on a call. Days 2 to 4, cover and inside page layout plus the four chapter icons. Day 5, review round with one free round of changes. Day 6, agree the full collection scope and price on a call. I work comfortably across time zones and with InDesign and Affinity, and I will present the reason for every choice, then iterate with you.</div>
+<div class="fee"><div>Phase 1, layout system plus four icons</div><strong>US$100 to $250</strong><p>The band covers Phase 1 only, the cover and inside page layout system plus the four chapter icons. The first piece is free to judge, then the full collection scope and price are agreed on a call.</p></div>
+</section>
+
+<section>
+<div class="num">05 WHERE I STAND</div>
+<h2>Honest, and specific.</h2>
+<div class="card"><p>I have built editorial systems for print, including Patent Profiler, Hospital Italiano and a Medical Treatment Guide, where clear hierarchy, readable type and a layout that holds across many pages matter most, and I have made playful youth branding for FUTO's Got Talent 2026. That is the closest proof I have for Rooted. I have not shipped a children's workbook collection yet, and I will not pretend I have. What I bring is the same method, a reusable system first, bold shapes and type that survive a classroom printer, and activity pages a child can follow alone.</p><p>The gap is real, and the plan above is how I close it: Phase 1 first, the layout system plus the four icons free to judge, one free round of changes, and the full collection scope and price agreed on a call, not locked into the first band.</p></div>
+<p style="font-size:22px;color:var(--sun);text-align:center">Make the pages so clear a child can play and a teacher can print.</p>
+</section>
+
+<section id="reply">
+<div class="reply">
+<div class="num" style="color:var(--sun)">APPROVE OR REPLY</div>
+<h2>Shall we start with the first book?</h2>
+<p>Tap Copy my reply, then send it to me on WhatsApp, or open WhatsApp directly.</p>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like the system. Please build the cover and inside page layout plus the four chapter icons as Phase 1, and let us meet online this week to choose the first book and agree the next steps. Sydney Friera</div>
+<button onclick="copyReply()">Copy my reply</button><a class="wa" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20system.%20Please%20build%20the%20cover%20and%20inside%20page%20layout%20plus%20the%20four%20chapter%20icons%20as%20Phase%201%2C%20and%20let%20us%20meet%20online%20this%20week%20to%20choose%20the%20first%20book%20and%20agree%20the%20next%20steps.%20Sydney%20Friera" target="_blank" rel="noopener">Open WhatsApp</a>
+</div>
+</section>
+
+<footer><div style="font-size:22px;color:#fff">Rooted workbook plan, prepared for Sydney Friera</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p><p style="margin-top:12px">Thank you for reading this plan. I would love to build this system with you.</p></footer>
+
+<script>
+function setPrint(mode,btn){var s=document.getElementById('spread');if(mode==='bw'){s.classList.add('bw')}else{s.classList.remove('bw')}var b=document.querySelectorAll('#system .picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+var hexes={'Sunshine Yellow':'#FFC53D','Berry Red':'#E4572E','Leaf Green':'#2FA84F','Sky Blue':'#2E86DE','Grape Purple':'#7B5EA7'};
+function pickColour(name,t){document.getElementById('colourNote').textContent=t+' Copied '+hexes[name]+'.';if(navigator.clipboard){navigator.clipboard.writeText(hexes[name])}}
+var icons=[
+{title:'Grow, the seedling',text:'The opening chapter. A small seedling that grows as the book goes on, so children can see their progress. Used on the cover, at the start of each Grow chapter, and as a sticker for finishing the chapter.'},
+{title:'Discover, the magnifying glass',text:'The look closer chapter. A bold magnifying glass that marks search, spot and find activities. Used on word searches, matching pages and anywhere a child is asked to look carefully.'},
+{title:'Play and Learn, the puzzle piece',text:'The hands on chapter. A chunky puzzle piece that marks mazes, games and make it yourself pages. Used wherever the learning happens by doing, not by reading.'},
+{title:'Celebrate, the star',text:'The well done chapter. A bright star that marks the end of each book and the poster page. Used for praise, for the sticker sheet, and for the moment a child finishes a book.'}
+];
+function showIcon(i,el){document.getElementById('iconTitle').textContent=icons[i].title;document.getElementById('iconText').textContent=icons[i].text;var c=document.querySelectorAll('.iconcard');c.forEach(function(x){x.classList.remove('active')});el.classList.add('active')}
+showIcon(0,document.querySelector('.iconcard'));
+var acts=[
+{title:'Maze, help the seed find the sun',text:'One clear path, wide corridors and a friendly start and finish. The maze uses the chapter icon at the start, so a child knows where to begin without reading a word.',visual:'<div class="maze">START 🌱<br>┌───┐&nbsp;&nbsp;&nbsp;┌───┐<br>│&nbsp;&nbsp;&nbsp;│&nbsp;&nbsp;│&nbsp;&nbsp;&nbsp;│<br>│&nbsp;╰──╯&nbsp;╰──╯&nbsp;│<br>│&nbsp;┌──┐&nbsp;┌──┐&nbsp;│<br>└─┘&nbsp;&nbsp;└─┘&nbsp;&nbsp;└─┘<br>FINISH ☀️</div>'},
+{title:'Matching, pair each picture with its word',text:'Pictures on the left, words on the right, big and bold. Children draw a line to match them. The same grid works for words, numbers, shapes and seasons across the collection.',visual:'<div class="matchrow"><div><div>🌱 Seed</div><div>☀️ Sun</div><div>💧 Water</div></div><div><div>Water</div><div>Seed</div><div>Sun</div></div></div>'},
+{title:'Word search, find the growing words',text:'Eight letters across, big enough to circle with a pencil, with three hidden words from the chapter. The found words are highlighted in sunshine yellow, so a teacher can check at a glance.',visual:'<div class="wordgrid"><span class="hit">S</span><span class="hit">E</span><span class="hit">E</span><span class="hit">D</span><span>R</span><span>A</span><span>I</span><span>N</span><span>U</span><span>N</span><span>M</span><span>O</span><span>P</span><span>L</span><span>A</span><span>N</span><span>T</span><span class="hit">S</span><span class="hit">U</span><span class="hit">N</span><span>O</span><span>W</span><span>E</span><span>R</span><span>T</span><span>E</span><span>L</span><span>R</span><span>O</span><span>O</span><span>T</span><span>B</span><span>A</span><span>C</span><span>F</span><span>G</span><span>R</span><span>O</span><span>W</span><span>K</span><span>I</span><span>D</span></div>'}
+];
+function showActivity(i,btn){document.getElementById('actTitle').textContent=acts[i].title;document.getElementById('actText').textContent=acts[i].text;document.getElementById('actVisual').innerHTML=acts[i].visual;var b=document.querySelectorAll('#activities .picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+showActivity(0,document.querySelector('#activities .picker button'));
+function countChecks(){var c=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=c+' of 5 agreed'}
+function copyReply(){var t=document.getElementById('replyBox').innerText;navigator.clipboard.writeText(t).then(function(){alert('Reply copied.')})}
+</script>
+</body>
+</html>

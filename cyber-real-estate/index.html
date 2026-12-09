@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A logo that still feels like home. Cornelius Chiemika for Joelyn Kong, Cyber Real Estate</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0c1524;--bg2:#122036;--card:#16263f;--gold:#c9a227;--goldsoft:#e3c766;--cream:#f5efe3;--muted:#b9c4d4;--line:#2c3f5c;--ink:#f5efe3;--navy:#0e1b2e}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--goldsoft)}
+header{position:sticky;top:0;z-index:20;background:rgba(12,21,36,.96);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+.brand{font-size:19px;font-weight:700;color:var(--cream);text-decoration:none}
+.brand span{color:var(--goldsoft)}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--gold);color:#0c1524!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{background:linear-gradient(135deg,#1a2c47,#0c1524 55%,#16263f);padding:64px 20px 52px;text-align:center}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--goldsoft);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:820px;color:var(--cream)}
+h1 em{color:var(--goldsoft);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700;color:var(--cream)}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--gold);color:#0c1524;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left;color:var(--cream)}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--goldsoft);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;color:var(--cream);margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--gold);background:transparent;color:var(--cream);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--gold);color:#0c1524}
+.note{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:12px}
+.swatches{display:flex;gap:10px;flex-wrap:wrap}
+.swatch{flex:1;min-width:120px;border-radius:14px;padding:16px;color:#fff;font-family:Arial,sans-serif;cursor:pointer;border:2px solid transparent}
+.swatch small{display:block;opacity:.85}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;color:var(--cream);font-size:17px}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px;font-family:Arial,sans-serif}
+.check input{width:20px;height:20px;accent-color:var(--gold)}
+.counter{font-family:Arial,sans-serif;font-weight:800;color:var(--goldsoft);margin:10px 0}
+.reply{background:linear-gradient(135deg,#1a2c47,#16263f);color:#fff;border-radius:20px;padding:28px;border:1px solid var(--line)}
+.reply h2{color:#fff}
+.reply-box{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:18px;margin:16px 0;font-size:18px}
+.reply button{background:var(--gold);border-color:var(--gold);color:#0c1524}
+.reply a.wa{display:inline-block;background:#fff;color:#0c1524;text-decoration:none;padding:11px 16px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700;margin-left:8px}
+footer{background:#080f1a;color:#b9c4d4;padding:36px 20px;text-align:center}
+footer a{color:var(--goldsoft)}
+.fee{background:var(--card);border:2px solid var(--gold);border-radius:18px;padding:22px;text-align:center}
+.fee strong{font-size:34px;color:var(--goldsoft)}
+.logostage{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:36px 24px;text-align:center;min-height:220px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+.mark{width:92px;height:92px;border:2px solid var(--gold);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:700;color:var(--goldsoft);background:#0e1b2e}
+.mark.round{border-radius:50%}
+.mark.plain{border:none;background:transparent}
+.mark.wm{opacity:.35;border-color:#f5efe3;color:#f5efe3}
+.wordmark{font-size:26px;letter-spacing:6px;font-weight:700;color:var(--cream)}
+.wordmark small{display:block;font-size:11px;letter-spacing:5px;color:var(--goldsoft);margin-top:6px}
+.roof{font-size:44px;color:var(--goldsoft);line-height:1}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">Cyber Real Estate <span>Logo Plan</span></a>
+<nav><a href="#directions">Directions</a><a href="#variations">Variations</a><a href="#gets">What you get</a><a href="#work">How we work</a><a href="#reply">Reply</a><a class="approve" href="#reply">Approve</a></nav>
+</header>
+
+<div class="hero" id="top">
+<div class="eyebrow">A logo refresh and brand identity plan for Joelyn Kong, Cyber Real Estate</div>
+<h1>A logo that still feels <em>like home.</em></h1>
+<p class="lead">A refresh, not a reinvention. Your logo should feel familiar to the clients who already trust you, and sharper to the ones meeting you for the first time.</p>
+<div class="facts"><span>Phase 1, refined logo concept</span><span>First concept free to judge</span><span>Full identity agreed on a call</span></div>
+<a class="scrollbtn" href="#directions">See the directions</a>
+<div class="letter"><p><strong>Dear Joelyn,</strong></p><p>I read your brief for a refresh of the Cyber Real Estate logo and a cohesive identity for the agency, open to new creative directions while keeping a professional, timeless and sophisticated look. No Cyber Real Estate website or logo could be found by search, so nothing visual on this page is taken from your site. The deep navy and gold palette here is proposed from your brief, not your existing branding. Once you share your current logo and brand assets, I will rebuild the page in your true colours and refine from what you already have.</p><p>Cornelius</p></div>
+</div>
+
+<section id="directions">
+<div class="num">01 THREE DIRECTIONS</div>
+<h2>One mark, three ways to say it.</h2>
+<p class="sub">Tap a direction to preview it. Phase 1 delivers one refined direction, chosen with you, as the primary mark plus one variation. The other directions stay on the table for the full identity.</p>
+<div class="picker">
+<button class="active" onclick="showDirection(0,this)">Direction 1, Classic monogram</button>
+<button onclick="showDirection(1,this)">Direction 2, Modern wordmark</button>
+<button onclick="showDirection(2,this)">Direction 3, Property mark</button>
+</div>
+<div class="card"><div class="logostage"><div id="dirMark" class="mark">CR</div><p id="dirTitle" style="font-size:20px;font-weight:700"></p><p id="dirText" style="color:var(--muted);max-width:560px"></p></div>
+<p class="note">Sketches made for this plan, not finished artwork. Your refined logo will be drawn from your current mark, your name and your market.</p></div>
+</section>
+
+<section id="variations">
+<div class="num">02 LOGO VARIATIONS AND PALETTE</div>
+<h2>One identity, ready for every surface.</h2>
+<p class="sub">Tap a variation to see how the mark behaves, from a business card to a watermark on property photography. The palette below is proposed from your brief, deep navy for trust, gold for warmth, cream for space. Tap a colour to copy its hex code.</p>
+<div class="picker">
+<button class="active" onclick="showVariation(0,this)">Primary</button>
+<button onclick="showVariation(1,this)">Secondary</button>
+<button onclick="showVariation(2,this)">Simplified</button>
+<button onclick="showVariation(3,this)">Watermark</button>
+</div>
+<div class="card"><div class="logostage"><div id="varMark" class="mark">CR</div><div id="varWord" class="wordmark">CYBER REAL ESTATE<small>PROFESSIONAL, TIMELESS, SOPHISTICATED</small></div><p id="varText" style="color:var(--muted);max-width:560px"></p></div></div>
+<div class="swatches">
+<div class="swatch" style="background:#0e1b2e;border:1px solid #2c3f5c" onclick="pickColour('Deep Navy','Deep navy, the trust. Use it for the logo, headings and the frame around every property photo.')"><strong>Deep Navy</strong><small>#0E1B2E, tap to copy</small></div>
+<div class="swatch" style="background:#c9a227;color:#0c1524" onclick="pickColour('Gold','Gold, the warmth. Use it for the mark, the key line and the detail that rewards a second look.')"><strong>Gold</strong><small>#C9A227, tap to copy</small></div>
+<div class="swatch" style="background:#f5efe3;color:#0c1524;border:1px solid #2c3f5c" onclick="pickColour('Cream','Cream, clean and open. Use it for letterheads, cards and the space that lets the logo breathe.')"><strong>Cream</strong><small>#F5EFE3, tap to copy</small></div>
+<div class="swatch" style="background:#5a6b84" onclick="pickColour('Slate','Slate, the quiet support. Use it for secondary text, captions and the fine print that must stay readable.')"><strong>Slate</strong><small>#5A6B84, tap to copy</small></div>
+</div>
+<p class="note" id="colourNote">Tap a colour above to copy its hex code.</p>
+</section>
+
+<section id="gets">
+<div class="num">03 WHAT YOU GET</div>
+<h2>Phase 1 first, then the full identity.</h2>
+<p class="sub">Tap each item to see what it includes. The under $100 band covers Phase 1 only, the refined logo concept with one variation. The full identity system, cards, letterhead, email signature and watermark, plus its price, are agreed on a call once the direction is approved.</p>
+<details open><summary>1. Refined logo concept, Phase 1</summary><p>One refined direction, chosen with you from the three above, delivered as the primary mark plus one variation. This is the first concept free to judge, with one free round of changes, before you pay for the rest.</p></details>
+<details><summary>2. Alternative concepts</summary><p>The other directions, kept as clear alternatives with notes on where each one works best, so the choice is a real decision, not a guess.</p></details>
+<details><summary>3. Logo variations</summary><p>Primary, secondary and simplified versions of the approved mark, drawn to work at a large size on a sign and at a small size on a card, plus a company watermark for property photography.</p></details>
+<details><summary>4. Stationery and signature</summary><p>Business cards, letterhead and an email signature in the same system, so every message from the agency looks like it came from one place.</p></details>
+<details><summary>5. Source files and full rights</summary><p>Editable source files and high resolution formats, with full commercial usage rights and copyright transfer, agreed in writing before the full identity is delivered.</p></details>
+</section>
+
+<section id="work">
+<div class="num">04 HOW WE WOULD WORK</div>
+<h2>Refine first, then agree the rest.</h2>
+<p class="sub">Tick each item as we agree it. The counter updates live.</p>
+<div class="counter" id="counter">0 of 5 agreed</div>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Current logo and brand assets shared, and the direction chosen together on a call</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Refined logo concept delivered, free to judge before you pay for the rest</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> One free round of changes, with clear notes on what changed and why</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Variations, watermark and stationery built from the approved mark</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Full identity scope and price agreed on a call, before more work starts</label>
+<div class="card"><strong>Timeline:</strong> Day 1, share your current logo and choose a direction on a call. Days 2 to 3, refined concept and one variation. Day 4, review round. Day 5, agree the full identity scope and price on a call. I work comfortably across time zones, and I will present the rationale for every choice, then iterate with you.</div>
+<div class="fee"><div>Phase 1, refined logo concept</div><strong>Under $100</strong><p>The under $100 band covers Phase 1 only, the refined logo concept with one variation. First concept free to judge, then the full identity scope and price are agreed on a call.</p></div>
+</section>
+
+<section>
+<div class="num">05 WHERE I STAND</div>
+<h2>Honest, and specific.</h2>
+<div class="card"><p>I have built brand identities for Koordi and Linea Nova, and for Amazing Grace Cleaning, all shown on my website, so I know how to carry one clear idea through a logo, a card, a letterhead and a feed. I have also made a walkthrough film for Albion Residences for Arcvelop, a property developer, so I know how a real estate brand needs to look on photography. I have not refreshed a real estate agency logo before, and I will not pretend I have. That is why Phase 1 is one refined concept free to judge, with one free round of changes, before the full identity is agreed.</p><p>The gap is real, and the plan above is how I close it: start from your current mark, refine it in the open, and agree the full scope and price on a call, not locked into the first band.</p></div>
+<p style="font-size:22px;color:var(--goldsoft);text-align:center">Familiar to the clients who trust you. Sharper to the ones meeting you now.</p>
+</section>
+
+<section id="reply">
+<div class="reply">
+<div class="num" style="color:var(--goldsoft)">APPROVE OR REPLY</div>
+<h2>Shall we start with your current logo?</h2>
+<p>Tap Copy my reply, then send it to me on WhatsApp, or open WhatsApp directly.</p>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like the classic monogram direction. Please refine the first logo concept free, and let us meet online this week to choose the direction and agree the next steps. Joelyn Kong</div>
+<button onclick="copyReply()">Copy my reply</button><a class="wa" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20classic%20monogram%20direction.%20Please%20refine%20the%20first%20logo%20concept%20free%2C%20and%20let%20us%20meet%20online%20this%20week%20to%20choose%20the%20direction%20and%20agree%20the%20next%20steps.%20Joelyn%20Kong" target="_blank" rel="noopener">Open WhatsApp</a>
+</div>
+</section>
+
+<footer><div style="font-size:22px;color:#fff">Cyber Real Estate logo plan, prepared for Joelyn Kong</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p><p style="margin-top:12px">Thank you for reading this plan. I would love to refresh this mark with you.</p></footer>
+
+<script>
+var directions=[
+{mark:'CR',cls:'mark',title:'Direction 1, Classic monogram',text:'A timeless CR monogram in a gold frame on deep navy. Quiet, confident and built to last on a card, a sign and a letterhead. Best if you want the refresh to feel like an evolution, not a restart.'},
+{mark:'CYBER',cls:'mark plain',title:'Direction 2, Modern wordmark',text:'A clean, spaced wordmark with no icon at all. The name does the work, with gold used sparingly for the one line underneath. Best if you want a lighter, more modern feel that still reads as serious and professional.'},
+{mark:'⌂',cls:'mark round',title:'Direction 3, Property mark',text:'A simple roofline drawn into the mark, so the logo says property in one glance. Best if you want the identity to speak to buyers and sellers before they read a single word.'}
+];
+function showDirection(i,btn){document.getElementById('dirMark').textContent=directions[i].mark;document.getElementById('dirMark').className=directions[i].cls;document.getElementById('dirTitle').textContent=directions[i].title;document.getElementById('dirText').textContent=directions[i].text;var b=document.querySelectorAll('#directions .picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+showDirection(0,document.querySelector('#directions .picker button'));
+var variations=[
+{mark:'CR',cls:'mark',word:true,text:'Primary, the full mark. The monogram with the full name underneath, for signs, the website header and the front of the business card.'},
+{mark:'CR',cls:'mark round',word:true,text:'Secondary, the round mark. The same monogram in a circle, for social profiles, stamps and anywhere a square mark will not fit.'},
+{mark:'CR',cls:'mark plain',word:false,text:'Simplified, the mark alone. No frame, no name, for small sizes, favicons and the corner of a document where space is tight.'},
+{mark:'CR',cls:'mark wm',word:false,text:'Watermark, the quiet mark. Low contrast, so it protects your property photography without fighting the photo itself.'}
+];
+function showVariation(i,btn){document.getElementById('varMark').textContent=variations[i].mark;document.getElementById('varMark').className=variations[i].cls;document.getElementById('varWord').style.display=variations[i].word?'block':'none';document.getElementById('varText').textContent=variations[i].text;var b=document.querySelectorAll('#variations .picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+showVariation(0,document.querySelector('#variations .picker button'));
+var hexes={'Deep Navy':'#0E1B2E','Gold':'#C9A227','Cream':'#F5EFE3','Slate':'#5A6B84'};
+function pickColour(name,t){document.getElementById('colourNote').textContent=t+' Copied '+hexes[name]+'.';if(navigator.clipboard){navigator.clipboard.writeText(hexes[name])}}
+function countChecks(){var c=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=c+' of 5 agreed'}
+function copyReply(){var t=document.getElementById('replyBox').innerText;navigator.clipboard.writeText(t).then(function(){alert('Reply copied.')})}
+</script>
+</body>
+</html>
