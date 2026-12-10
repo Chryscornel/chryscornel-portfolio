@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your invitation is the party, before the party. Cornelius Chiemika for EZPZ Party Planning</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--plum:#4a1030;--berry:#8e2a5c;--gold:#e8b64c;--blush:#f7e3ee;--cream:#fdf7f2;--ink:#2b1220;--muted:#7a5a6d;--card:#ffffff;--line:#ecd9e2}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+  a{color:#8e2a5c}
+  header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .brand img{height:40px;width:auto;display:block}
+  .brand span{font-family:Georgia,serif;font-weight:700;font-size:19px;color:var(--plum)}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;color:var(--ink);text-decoration:none;padding:7px 10px;border-radius:999px}
+  nav a.active{background:var(--plum);color:#fff}
+  .approve-pill{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;background:var(--plum);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{background:linear-gradient(180deg,#4a1030,#6d1c46 70%,#4a1030);color:#fdf3f7;padding:52px 20px 0;text-align:center}
+  .eyebrow{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+  .hero h1{font-size:44px;line-height:1.1;margin:16px auto 14px;max-width:760px}
+  .hero h1 em{color:var(--gold);font-style:normal}
+  .hero .lede{font-size:18px;color:#f6d9e8;max-width:680px;margin:0 auto}
+  .hero .lede strong{color:#fff}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+  .facts span{font-family:system-ui,sans-serif;font-size:13px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px}
+  .gold-btn{display:inline-block;font-family:system-ui,sans-serif;font-weight:700;background:var(--gold);color:#4a1030;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+  .hero-img{max-width:980px;margin:0 auto}
+  .hero-img img{width:100%;height:auto;display:block;border-radius:16px 16px 0 0;object-fit:cover;max-height:420px;background:#fff}
+  .hero-img figcaption{font-family:system-ui,sans-serif;font-size:12px;color:#e8c4d6;padding:10px 0 22px}
+  .wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+  .letter{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+  .letter p{font-size:17px}
+  .letter .sign{font-style:italic;margin-top:10px}
+  section{margin-top:52px}
+  .num{font-size:52px;line-height:1;color:#ecc7da;font-weight:700}
+  .sec-label{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.2em;color:#8e2a5c;text-transform:uppercase}
+  h2{font-size:28px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  button{font-family:system-ui,sans-serif;cursor:pointer}
+  .beats{display:flex;gap:8px;margin-bottom:14px;overflow-x:auto}
+  .beats button{flex:0 0 auto;background:#f9eef4;color:var(--ink);border:1px solid #dcc3d2;border-radius:10px;padding:10px 12px;font-size:14px}
+  .beats button.active{background:var(--berry);border-color:var(--gold);color:#fff}
+  .beat-body h3{font-size:19px;margin-bottom:6px}
+  .beat-body p{font-size:15px}
+  .beat-body .time{font-family:system-ui,sans-serif;font-size:13px;color:#8e2a5c;letter-spacing:.1em;text-transform:uppercase}
+  .shot{margin-top:14px;border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+  .shot img{width:100%;height:auto;display:block}
+  .shot figcaption{font-family:system-ui,sans-serif;font-size:12px;color:var(--muted);padding:10px 12px;background:#fff}
+  .check{list-style:none}
+  .check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .check li:last-child{border-bottom:0}
+  .check input{margin-top:4px;accent-color:var(--berry);width:18px;height:18px}
+  .counter{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;color:#8e2a5c}
+  .swatches{display:flex;gap:10px;margin-bottom:14px}
+  .swatches button{flex:1;border-radius:12px;padding:14px 6px;font-size:14px;border:2px solid transparent;color:#2b1220;font-weight:700}
+  .swatches button.active{border-color:#2b1220}
+  .sw-gold{background:linear-gradient(135deg,#e8b64c,#8e2a5c);color:#fff}
+  .sw-blush{background:linear-gradient(135deg,#f7c6dd,#e8b64c)}
+  .sw-midnight{background:linear-gradient(135deg,#4a1030,#1d0a16);color:#fff}
+  .mock{border-radius:14px;padding:22px;text-align:center;transition:background .3s}
+  .mock.gold{background:linear-gradient(135deg,#4a1030,#2b1220);border:3px solid #e8b64c;color:#fdf3f7}
+  .mock.blush{background:linear-gradient(135deg,#f7c6dd,#f9eef4);border:3px solid #8e2a5c;color:#4a1030}
+  .mock.midnight{background:linear-gradient(135deg,#1d0a16,#4a1030);border:3px solid #e8b64c;color:#fdf3f7}
+  .mock .star{font-size:44px;line-height:1}
+  .mock h3{font-size:26px;margin:8px 0 4px;letter-spacing:.04em}
+  .mock p{font-size:15px;opacity:.92}
+  .mock .date-big{font-family:system-ui,sans-serif;font-size:20px;font-weight:800;color:var(--gold);margin-top:10px}
+  .mock.blush .date-big{color:#8e2a5c}
+  .steps{display:flex;flex-direction:column}
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+  .step:last-child{border-bottom:0}
+  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:var(--berry);color:#fff;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
+  .step h3{font-size:17px}
+  .step p{font-size:14px;color:var(--muted);display:none}
+  .step.open p{display:block}
+  .stand{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:20px}
+  .stand li{font-size:15px;margin:8px 0 8px 18px}
+  .role{background:linear-gradient(135deg,#8e2a5c,#4a1030);border:1px solid var(--gold);border-radius:14px;padding:22px;color:#fdf3f7}
+  .role .big{font-size:26px;font-weight:700}
+  .role p{font-size:15px;color:#fdf3f7}
+  .role ul{list-style:none;margin-top:10px}
+  .role li{font-size:15px;padding:5px 0}
+  .approval{background:var(--plum);color:#fdf3f7;border-radius:16px;padding:24px;margin-top:52px}
+  .approval h2{color:#fff}
+  .approval p{font-size:15px;color:#f6d9e8}
+  .choice-group{margin:16px 0}
+  .choice-group p{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .choice-group button{background:rgba(255,255,255,.12);color:#fdf3f7;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+  .choice-group button.active{background:var(--gold);color:#4a1030;border-color:var(--gold)}
+  .reply-box{background:#fff;color:var(--ink);border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+  .approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+  .approval .actions button,.approval .actions a{font-family:system-ui,sans-serif;font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+  .copy-btn{background:var(--gold);color:#4a1030;border:0}
+  .wa-btn{background:transparent;color:#fdf3f7;border:1px solid #fdf3f7}
+  .closing{margin-top:52px;text-align:center}
+  .closing h2{font-size:30px}
+  .closing p{color:var(--muted)}
+  footer{margin-top:52px;border-top:1px solid var(--line);padding-top:22px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:var(--muted)}
+  footer img{height:44px;width:auto;display:block;margin:0 auto 10px}
+  @media (max-width:560px){.hero h1{font-size:34px}.wrap{padding:28px 16px 48px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="https://www.ezpzpartyplanning.com/" target="_blank" rel="noopener"><img src="https://static.wixstatic.com/media/8b5b6e_dabe44db0ea842519fb9479baaa86e61~mv2.png/v1/crop/x_1272,y_0,w_5218,h_2537/fill/w_568,h_275,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/logo_-02.png" alt="EZPZ Party Planning logo"><span>EZPZ Party Planning</span></a>
+  <nav>
+    <a href="#beats" class="active">The invitation</a>
+    <a href="#deliverables">What you get</a>
+    <a href="#look">The look</a>
+    <a href="#plan">The plan</a>
+  </nav>
+  <a class="approve-pill" href="#reply">Approve</a>
+</header>
+
+<div class="hero">
+  <div class="eyebrow">Prepared for Janna Enriquez, EZPZ Party Planning</div>
+  <h1>Your invitation is the party, <em>before the party.</em></h1>
+  <p class="lede">A short AI video invitation that makes guests feel the celebration the moment they open it, then a social set and branding assets that carry the same feeling everywhere EZPZ shows up. Built for the school Kim Perrymond spent 13 years growing, and for the community of 60,000 planners who learn from it.</p>
+  <div class="facts"><span>13+ years of parties</span><span>60,000+ planner community</span><span>Digital invitation, social set, branding</span></div>
+  <a class="gold-btn" href="#beats">See the invitation plan</a>
+  <figure class="hero-img">
+    <img src="https://static.wixstatic.com/media/494eee_27172faf55614d11a16bf13f595d4ac3~mv2.png/v1/fill/w_425,h_584,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Artboard%201.png" alt="EZPZ digital resources and templates">
+    <figcaption>EZPZ's own digital resources. Your invitation will match this same polished, ready to use feeling.</figcaption>
+  </figure>
+</div>
+
+<div class="wrap">
+  <div class="letter">
+    <p>Hi Janna,</p>
+    <p>I read your brief and I could picture it straight away, a guest opening their phone and seeing the party before a single balloon goes up. That is what I do, short AI videos and social design that make people feel something in the first three seconds. I made a Crocs ad and a walkthrough film for Habitat Noosa in the same spirit, and I would love to bring that energy to EZPZ.</p>
+    <p class="sign">Cornelius Chiemika, CCD Concept</p>
+  </div>
+
+  <section id="beats">
+    <div class="num">01</div>
+    <div class="sec-label">The invitation, beat by beat</div>
+    <h2>A 30 second video that feels like walking into the room</h2>
+    <p class="sub">Tap each beat to see how the invitation unfolds. Every beat is built from your theme, your colours and your words, never a generic template.</p>
+    <div class="card">
+      <div class="beats" id="beatTabs">
+        <button class="active" data-beat="0">Beat 1, The hook</button>
+        <button data-beat="1">Beat 2, The theme</button>
+        <button data-beat="2">Beat 3, The details</button>
+        <button data-beat="3">Beat 4, The host</button>
+        <button data-beat="4">Beat 5, The RSVP</button>
+      </div>
+      <div class="beat-body" id="beatBody"></div>
+      <figure class="shot">
+        <img src="https://static.wixstatic.com/media/494eee_a705f7072e5344b6968defdb5d001037~mv2.png/v1/crop/x_0,y_826,w_3881,h_1062/fill/w_784,h_214,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Artboard%202.png" alt="EZPZ party planning resources">
+        <figcaption>Your theme, your colours, your words. The video is built around the party you are actually planning.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="deliverables">
+    <div class="num">02</div>
+    <div class="sec-label">What you get</div>
+    <h2>One invitation, ready for every screen</h2>
+    <p class="sub">Tick the pieces as we confirm them. Everything below is included in the plan, and the fee for Phase 1 covers the invitation video itself.</p>
+    <div class="card">
+      <p class="counter"><span id="doneCount">0</span> of 6 pieces confirmed</p>
+      <ul class="check" id="checklist">
+        <li><input type="checkbox"><span><strong>AI video invitation, about 30 seconds,</strong> vertical for phones and square for feeds</span></li>
+        <li><input type="checkbox"><span><strong>Social graphics set,</strong> feed post, story and reel cover in your theme</span></li>
+        <li><input type="checkbox"><span><strong>Branding assets,</strong> your logo and colours applied cleanly across every piece</span></li>
+        <li><input type="checkbox"><span><strong>Captions and RSVP wording,</strong> written in EZPZ's warm, confident voice</span></li>
+        <li><input type="checkbox"><span><strong>One free round of changes</strong> on the video, so it lands exactly right</span></li>
+        <li><input type="checkbox"><span><strong>Delivery within 5 days,</strong> files ready to send the moment you approve</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="look">
+    <div class="num">03</div>
+    <div class="sec-label">The look</div>
+    <h2>Pick the feeling. The video follows it.</h2>
+    <p class="sub">Three directions drawn from EZPZ's celebratory brand. Tap one to preview the invitation card in that colourway.</p>
+    <div class="swatches" id="swatches">
+      <button class="sw-gold active" data-theme="gold">Gold Luxe</button>
+      <button class="sw-blush" data-theme="blush">Blush Celebration</button>
+      <button class="sw-midnight" data-theme="midnight">Midnight Party</button>
+    </div>
+    <div class="mock gold" id="mockCard">
+      <div class="star">&#10022;</div>
+      <h3 id="mockTitle">You Are Invited</h3>
+      <p id="mockText">An EZPZ celebration, made unforgettable before the first guest arrives.</p>
+      <div class="date-big" id="mockDate">Save the date, details inside</div>
+    </div>
+    <figure class="shot" style="margin-top:16px">
+      <img src="https://static.wixstatic.com/media/494eee_87c0cb3d802c47ee81c0fc4ce952288b~mv2.png/v1/fill/w_214,h_214,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Copy%20of%20RESOURCE%20MOCKUPS%20(1).png" alt="EZPZ resource mockups">
+      <figcaption>EZPZ's resource mockups, the same tidy, ready to use standard your invitation will meet.</figcaption>
+    </figure>
+  </section>
+
+  <section id="plan">
+    <div class="num">04</div>
+    <div class="sec-label">The plan</div>
+    <h2>From theme to send in five days</h2>
+    <p class="sub">Tap each step to see what happens and what I need from you.</p>
+    <div class="steps" id="steps">
+      <div class="step open"><div class="dot">1</div><div><h3>Day 1, theme lock</h3><p>You share the party theme, date, venue and any photos or colours. I confirm the video beats and the look with you.</p></div></div>
+      <div class="step"><div class="dot">2</div><div><h3>Day 2 to 3, first cut</h3><p>I build the AI video invitation and the social graphics, then send you the first cut to watch on your phone.</p></div></div>
+      <div class="step"><div class="dot">3</div><div><h3>Day 4, your changes</h3><p>One free round of changes on the video. We tighten the wording, the pacing and the colours until it feels right.</p></div></div>
+      <div class="step"><div class="dot">4</div><div><h3>Day 5, delivery</h3><p>Final files in vertical and square formats, plus the social set and branding assets, ready to send to your guests.</p></div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="num">05</div>
+    <div class="sec-label">Where I stand</div>
+    <h2>Honest, before you decide</h2>
+    <div class="stand">
+      <ul>
+        <li><strong>What matches:</strong> short AI video, social graphics and branding are my core work. My Crocs ad and my Habitat Noosa walkthrough film show the same craft your invitation needs, and my social design for Linea Nova and FUTO's Got Talent shows I can carry one look across a full set.</li>
+        <li><strong>What is new:</strong> I have not made a video for a party planning company before, and this would be my first event invitation. That is why the first invitation video is free if it is not right, so you risk nothing by trying me.</li>
+        <li><strong>What I will not do:</strong> I will not reuse a generic party template or pretend EZPZ's brand is mine. Every piece is built from your theme, your colours and your words.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-label">The fee</div>
+    <h2>Phase 1 first, the rest on a call</h2>
+    <div class="role">
+      <div class="big">$200 for Phase 1</div>
+      <p>The digital invitation video, inside your $100 to $250 band. The full social set and branding assets are priced with you on a call, once you have seen the first video and liked it.</p>
+      <ul>
+        <li>&#10003; First invitation video free if it is not right</li>
+        <li>&#10003; One free round of changes on the video</li>
+        <li>&#10003; Delivery within 5 days</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="approval" id="reply">
+    <h2>Shall we start with your next party theme?</h2>
+    <p>Pick a reply, copy it, and send it to me on Behance. Or open WhatsApp and tell me the theme in your own words.</p>
+    <div class="choice-group">
+      <p>Your reply</p>
+      <button class="active" data-reply="Hi Cornelius, let's start with the invitation video. Our next party theme is below, and I will send the details.">Start with the invitation</button>
+      <button data-reply="Hi Cornelius, I like the plan. Let's talk about the invitation video plus the social set and branding assets on a quick call.">Invitation plus the full set</button>
+      <button data-reply="Hi Cornelius, thanks for the plan. Can we book a quick call this week to talk through the invitation and the fee?">Book a quick call</button>
+    </div>
+    <div class="reply-box" id="replyBox">Hi Cornelius, let's start with the invitation video. Our next party theme is below, and I will send the details.</div>
+    <div class="actions">
+      <button class="copy-btn" id="copyBtn">Copy my reply</button>
+      <a class="wa-btn" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20saw%20your%20plan%20for%20our%20EZPZ%20invitation%20video." target="_blank" rel="noopener">Open WhatsApp</a>
+    </div>
+  </div>
+
+  <div class="closing">
+    <h2>Let us make the invite feel like the party already started.</h2>
+    <p>One video, one theme, one feeling, from the first tap to the last guest.</p>
+  </div>
+
+  <footer>
+    <img src="https://static.wixstatic.com/media/8b5b6e_dabe44db0ea842519fb9479baaa86e61~mv2.png/v1/crop/x_1272,y_0,w_5218,h_2537/fill/w_568,h_275,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/logo_-02.png" alt="EZPZ Party Planning logo">
+    <p>Prepared by Cornelius Chiemika, CCD Concept</p>
+    <p><a href="https://chryscorneldesign.site" target="_blank" rel="noopener">chryscorneldesign.site</a> &middot; <a href="https://www.ezpzpartyplanning.com/" target="_blank" rel="noopener">ezpzpartyplanning.com</a></p>
+  </footer>
+</div>
+
+<script>
+var beats=[
+ {t:"0 to 5 seconds",h:"The hook, confetti before a word",p:"Gold light, a burst of confetti, your party name in big type. Nobody scrolls past a celebration that already looks this good."},
+ {t:"5 to 12 seconds",h:"The theme, revealed in motion",p:"The theme unfolds in three quick shots, colours, textures and one line of copy that tells guests exactly what kind of night this is."},
+ {t:"12 to 20 seconds",h:"The details, clear and calm",p:"Date, time and venue on a clean card, held long enough to read and screenshot. No guessing, no squinting."},
+ {t:"20 to 26 seconds",h:"The host, front and centre",p:"A warm line from the host, or from Kim, inviting guests personally. This is the moment a digital invite feels human."},
+ {t:"26 to 30 seconds",h:"The RSVP, one clear ask",p:"One button, one ask, reply yes. The video ends on your logo and the date, so the feeling stays after the screen goes dark."}
+];
+var beatBody=document.getElementById('beatBody');
+function showBeat(i){
+  beatBody.innerHTML='<div class="time">'+beats[i].t+'</div><h3>'+beats[i].h+'</h3><p>'+beats[i].p+'</p>';
+  document.querySelectorAll('#beatTabs button').forEach(function(b,j){b.classList.toggle('active',j===i);});
+}
+document.getElementById('beatTabs').addEventListener('click',function(e){if(e.target.tagName==='BUTTON'){showBeat(+e.target.dataset.beat);}});
+showBeat(0);
+var boxes=document.querySelectorAll('#checklist input');
+var done=document.getElementById('doneCount');
+function countDone(){var n=0;boxes.forEach(function(b){if(b.checked)n++;});done.textContent=n;}
+boxes.forEach(function(b){b.addEventListener('change',countDone);});
+var mock=document.getElementById('mockCard');
+var mockTitle=document.getElementById('mockTitle');
+var mockText=document.getElementById('mockText');
+var mockDate=document.getElementById('mockDate');
+var themes={
+ gold:{t:"You Are Invited",x:"An EZPZ celebration, made unforgettable before the first guest arrives.",d:"Save the date, details inside"},
+ blush:{t:"Come Celebrate With Us",x:"Soft colour, big feeling, and a night your guests will talk about for weeks.",d:"Save the date, details inside"},
+ midnight:{t:"Tonight, We Celebrate",x:"Lights low, music up, and a room full of people who love the guest of honour.",d:"Save the date, details inside"}
+};
+document.getElementById('swatches').addEventListener('click',function(e){
+ if(e.target.tagName!=='BUTTON')return;
+ var th=e.target.dataset.theme;
+ mock.className='mock '+th;
+ mockTitle.textContent=themes[th].t;
+ mockText.textContent=themes[th].x;
+ mockDate.textContent=themes[th].d;
+ document.querySelectorAll('#swatches button').forEach(function(b){b.classList.toggle('active',b===e.target);});
+});
+document.querySelectorAll('#steps .step').forEach(function(s){s.addEventListener('click',function(){s.classList.toggle('open');});});
+var replyBox=document.getElementById('replyBox');
+document.querySelector('.choice-group').addEventListener('click',function(e){
+ if(e.target.tagName!=='BUTTON')return;
+ replyBox.textContent=e.target.dataset.reply;
+ document.querySelectorAll('.choice-group button').forEach(function(b){b.classList.toggle('active',b===e.target);});
+});
+document.getElementById('copyBtn').addEventListener('click',function(){
+ var t=replyBox.textContent;
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){document.getElementById('copyBtn').textContent='Copied';});}
+ else{var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();document.execCommand('copy');document.body.removeChild(ta);document.getElementById('copyBtn').textContent='Copied';}
+});
+</script>
+</body>
+</html>
