@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verständlich. Ruhig. In jedem Video. Ein Videoplan für NeuroNation MED</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#081426;--bg2:#0d1f3c;--card:#10294d;--blue:#4da3ff;--blue2:#2f80ed;--ice:#eef4ff;--ink:#eef4ff;--muted:#b8c8e2;--line:#24466e;--deep:#050d1a}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--blue)}
+header{position:sticky;top:0;z-index:20;background:rgba(8,20,38,.97);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:12px 18px}
+.wordmark-head{font-size:19px;font-weight:800;letter-spacing:1px;color:var(--ink);text-decoration:none;font-family:Arial,sans-serif}
+.wordmark-head em{color:var(--blue);font-style:normal}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--blue);color:#081426!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{padding:0 0 52px;text-align:center}
+.hero-inner{padding:52px 20px 0}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--blue);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:840px}
+h1 em{color:var(--blue);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--blue);color:#081426;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left}
+.letter p{margin-bottom:12px}
+.hero-img{max-width:760px;margin:34px auto 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.hero-img img{width:100%;display:block}
+.hero-img small{display:block;padding:10px 14px;font-family:Arial,sans-serif;font-size:13px;color:var(--muted);background:var(--card);text-align:left}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--blue);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.card p{margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--blue);background:transparent;color:var(--ink);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--blue);color:#081426}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer;font-size:17px}
+summary .fee-tag{float:right;color:var(--blue);font-family:Arial,sans-serif;font-size:15px}
+details p{margin-top:10px;color:var(--muted)}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;cursor:pointer;font-family:Arial,sans-serif}
+.counter{font-family:Arial,sans-serif;font-weight:800;color:var(--blue);margin-bottom:14px}
+.fee{background:var(--blue);color:#081426;border-radius:18px;padding:24px;margin-top:18px}
+.fee strong{font-size:26px}
+.fee table{width:100%;font-family:Arial,sans-serif;font-size:15px;margin:14px 0;border-collapse:collapse}
+.fee td{padding:6px 0;border-bottom:1px solid rgba(8,20,38,.25)}
+.fee td:last-child{text-align:right;font-weight:700}
+.reply{background:#0d1f3c;border:1px solid var(--line);border-radius:20px;padding:28px}
+.reply h2{color:var(--ink)}
+.reply-box{background:#fff;color:#22303c;border-radius:14px;padding:18px;margin:16px 0;font-family:Arial,sans-serif}
+.reply button{background:#fff;color:#081426;border:none}
+.wa{display:inline-block;margin-left:10px;background:#25d366;color:#081426;text-decoration:none;padding:10px 15px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+footer{text-align:center;padding:44px 20px;color:var(--muted)}
+footer .wordmark-foot{font-size:clamp(28px,6vw,50px);font-weight:800;color:var(--ink);letter-spacing:1px;font-family:Arial,sans-serif}
+footer .wordmark-foot em{color:var(--blue);font-style:normal}
+.sec-img{border-radius:16px;overflow:hidden;border:1px solid var(--line);margin-bottom:16px}
+.sec-img img{width:100%;display:block}
+.sec-img small{display:block;padding:10px 14px;font-family:Arial,sans-serif;font-size:13px;color:var(--muted);background:var(--card)}
+.style-box{border-radius:16px;padding:30px 18px;text-align:center;background:var(--bg2);margin-bottom:14px;border:1px solid var(--line)}
+.style-box .mark{font-size:56px;line-height:1}
+.style-box small{display:block;font-size:15px;color:var(--muted);margin-top:10px;font-family:Arial,sans-serif}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+<a class="wordmark-head" href="#top">NEURONATION <em>MED</em></a>
+<nav><a href="#stile">Videostile</a><a href="#bereiche">Trainingsbereiche</a><a href="#ablauf">Ablauf</a><a href="#honorar">Honorar</a><a href="#antwort">Antwort</a><a class="approve" href="#antwort">Genehmigen</a></nav>
+</header>
+
+<div class="hero" id="top">
+<div class="hero-inner">
+<div class="eyebrow">Videoplan für digitale Gesundheitsanwendungen, Synaptikon GmbH</div>
+<h1>Verständlich. Ruhig. <em>In jedem Video.</em></h1>
+<p class="lead">NeuroNation MED ist Gehirntraining auf Rezept, geprüft vom BfArM, kostenlos für Patientinnen und Patienten, mit 23 Übungen in vier Bereichen. Ihre Videos sollen diese Inhalte professionell und verständlich vermitteln. Dieser Plan zeigt, wie die ersten Videos aussehen, klingen und ankommen.</p>
+<div class="facts"><span>Phase 1, 1.500 Dollar</span><span>Drei Videos</span><span>Erstes Video kostenlos zur Beurteilung</span><span>Lieferung in 5 Tagen</span></div>
+<a class="scrollbtn" href="#stile">Die Videostile sehen</a>
+<div class="letter"><p><strong>Lieber Simon,</strong></p><p>ich habe mir NeuroNation MED angesehen, das personalisierte Training, die vier Bereiche, die 2 Minuten Selbsttest und die Stimmen von Kerstin, Nele und Volkmar auf Ihrer Seite. Ihre Videos müssen das Gleiche leisten wie die App selbst, ruhig erklären, Mut machen und nie überfordern.</p><p>Zwei ehrliche Anmerkungen vorab. Ich arbeite auf Englisch. Ihre Videos tragen deutschen Text und Sprechertext nach Ihren Skripten, und alle Briefings laufen schriftlich, damit nichts verloren geht. Und ich habe Erklärvideos für Gesundheit gemacht, für Avilo Health und drei Stoffwechsel Erklärvideos, aber noch kein Video innerhalb einer zugelassenen DiGA. Das erste Video erstelle ich deshalb kostenlos, damit Sie den Stil beurteilen, bevor Sie etwas zahlen.</p><p>Cornelius</p></div>
+<div class="hero-img"><img src="https://optim.tildacdn.net/tild3534-6536-4261-b263-363336613631/-/resize/914x/-/format/webp/Neuronation_Med_app_.png.webp" alt="NeuroNation MED App"><small>Die NeuroNation MED App, Bild von neuronation-med.de</small></div>
+</div>
+</div>
+
+<section id="stile">
+<div class="num">01 DIE VIDEOSTILE</div>
+<h2>Drei Stile, ein Ton, ruhig und klar.</h2>
+<p class="sub">Tippen Sie auf einen Stil, um zu sehen, wofür er am besten passt. Alle drei halten denselben Ton, langsam genug zum Verstehen, lebendig genug zum Dranbleiben.</p>
+<div class="picker">
+<button class="active" onclick="showStyle(0,this)">Erklären, Schritt für Schritt</button>
+<button onclick="showStyle(1,this)">Die App in Aktion</button>
+<button onclick="showStyle(2,this)">Stimmen aus der Praxis</button>
+</div>
+<div class="style-box" id="styleBox"><div class="mark">&#9654;</div><small id="styleNote">Erklären, Schritt für Schritt. Ein ruhiges Erklärvideo. Eine Stimme, klare Bilder, ein Gedanke pro Szene. Am besten für neue Übungen und für Patientinnen und Patienten, die die App zum ersten Mal öffnen.</small></div>
+<div class="sec-img"><img src="https://thb.tildacdn.net/tild3635-3738-4233-b733-353432623131/-/empty/Phone-features-1.png" alt="NeuroNation MED Funktionen auf dem Telefon"><small>Übungen und Funktionen der App, Bild von neuronation-med.de</small></div>
+<div class="card"><h3 style="color:var(--blue)">Was jedes Video trägt</h3><p>Deutschen Text und Sprechertext nach Ihren Skripten, große, lesbare Schrift, ruhige Schnitte und eine klare Struktur, ein Gedanke pro Szene. Die Videos werden als fertige Dateien geliefert, bereit für die Integration in die App.</p></div>
+<div class="card"><p><strong>Beispiele aus meiner Arbeit:</strong> ein Erklärvideo für Avilo Health und drei Stoffwechsel Erklärvideos, alle in demselben ruhigen, verständlichen Stil. Die Clips finden Sie hier: <a href="https://drive.google.com/drive/folders/1MW2hI4XbyWVBYQndy2hQhHc_FEex99qZ" target="_blank" rel="noopener">Gesundheitserklärvideos ansehen</a>.</p></div>
+</section>
+
+<section id="bereiche">
+<div class="num">02 DIE VIER TRAININGSBEREICHE</div>
+<h2>Ein Video pro Bereich, passend zur Übung.</h2>
+<p class="sub">Tippen Sie auf einen Bereich, um zu sehen, wie das Video ihn erklärt. Die 23 Übungen verteilen sich auf diese vier Bereiche, und jedes Video folgt demselben ruhigen Aufbau.</p>
+<div class="sec-img"><img src="https://thb.tildacdn.net/tild6365-6531-4536-a330-336164363534/-/empty/Group_2866.png" alt="NeuroNation MED Trainingsbereiche"><small>Die Trainingsbereiche der App, Bild von neuronation-med.de</small></div>
+<details open><summary>1. Aufmerksamkeit</summary><p>Ein Video, das zeigt, wie eine Übung die Konzentration lenkt, mit ruhigen Schnitten und einem klaren Ziel pro Szene. Der Zuschauer versteht zuerst, was zu tun ist, und dann, warum es hilft.</p></details>
+<details><summary>2. Gedächtnis</summary><p>Ein Video, das den Ablauf einer Gedächtnisübung Schritt für Schritt erklärt, ohne Eile, mit einer Wiederholung der wichtigsten Punkte am Ende, damit nichts verloren geht.</p></details>
+<details><summary>3. Schlussfolgerndes Denken</summary><p>Ein Video, das logisches Denken an einem einfachen Beispiel aus dem Alltag zeigt, damit die Übung sofort verständlich wird, auch für Menschen, die lange nicht trainiert haben.</p></details>
+<details><summary>4. Geschwindigkeit</summary><p>Ein kurzes, lebendiges Video, das Tempo zeigt, aber nie hetzt, mit deutlichen Signalen für Start und Ziel, damit die Übung fordernd bleibt und trotzdem sicher wirkt.</p></details>
+<div class="card"><p><strong>Ein Aufbau für alle vier Bereiche:</strong> Was die Übung trainiert, wie sie abläuft, worauf man achten sollte. Derselbe Aufbau in jedem Video, damit Patientinnen und Patienten sich schnell zurechtfinden.</p></div>
+</section>
+
+<section id="ablauf">
+<div class="num">03 ABLAUF</div>
+<h2>Von Ihren Skripten zur fertigen Datei in 5 Tagen.</h2>
+<p class="sub">Tippen Sie die Schritte an, wenn sie vereinbart sind. Das erste Video erstelle ich kostenlos, damit Sie den Stil beurteilen, bevor Sie etwas zahlen.</p>
+<div class="counter" id="counter">0 von 5 vereinbart</div>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Skripte und Stil abgestimmt, Ihre deutschen Texte, mein Stil</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Erstes Video erstellt, kostenlos zur Beurteilung</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Zwei weitere Videos nach Ihrer Freigabe</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Eine kostenlose Änderungsrunde pro Video</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Fertige Dateien für die App, Umfang und Preis für weitere Videos auf einem Call vereinbart</label>
+<div class="card"><strong>Zeitplan:</strong> Tag 1 bis 2, Skripte und Stil abgestimmt. Tag 3 bis 4, erstes Video erstellt und zur Beurteilung geschickt. Tag 5, Änderungsrunde, zwei weitere Videos, fertige Dateien übergeben. Ich arbeite bequem über Zeitzonen hinweg, und jede Aktualisierung kommt mit einem Link, den Sie öffnen und kommentieren können.</div>
+</section>
+
+<section id="honorar">
+<div class="num">04 LIEFERUNG UND HONORAR</div>
+<h2>Phase 1 zuerst, der volle Umfang auf einem Call.</h2>
+<p class="sub">Tippen Sie auf ein Video, um zu sehen, was es enthält. Phase 1 kostet 1.500 Dollar für drei Videos. Die genaue Zahl der Videos für die ganze App steht noch nicht fest, deshalb wird der volle Umfang erst nach Phase 1 vereinbart und nie in die Phase 1 Bandbreite gesperrt.</p>
+<div class="sec-img"><img src="https://thb.tildacdn.net/tild3230-6332-4565-b462-643531316565/-/empty/noroot1.png" alt="NeuroNation MED"><small>NeuroNation MED, Bild von neuronation-med.de</small></div>
+<details open><summary>1. Erstes Video, kostenlos zur Beurteilung <span class="fee-tag">0 Dollar</span></summary><p>Ein Video in einem der drei Stile, nach Ihrem Skript, mit deutschem Text und Sprechertext. Sie beurteilen es in Ruhe. Wenn es nicht passt, zahlen Sie nichts für den Rest.</p></details>
+<details><summary>2. Zweites Video <span class="fee-tag">750 Dollar</span></summary><p>Ein Video in einem zweiten Stil oder für einen zweiten Trainingsbereich, mit einer kostenlosen Änderungsrunde, geliefert als fertige Datei für die App.</p></details>
+<details><summary>3. Drittes Video <span class="fee-tag">750 Dollar</span></summary><p>Ein Video, das den Aufbau festigt, damit die drei Videos zusammen wie eine Serie wirken, mit einer kostenlosen Änderungsrunde, geliefert als fertige Datei für die App.</p></details>
+<div class="fee"><div>Phase 1, wie angefragt</div><strong>1.500 Dollar gesamt</strong>
+<table>
+<tr><td>Erstes Video, kostenlos zur Beurteilung</td><td>0 Dollar</td></tr>
+<tr><td>Zweites Video</td><td>750 Dollar</td></tr>
+<tr><td>Drittes Video</td><td>750 Dollar</td></tr>
+<tr><td><strong>Gesamt</strong></td><td><strong>1.500 Dollar</strong></td></tr>
+</table>
+<p>In der Mitte Ihrer Bandbreite von 1.000 bis 2.500 Dollar. Eine kostenlose Änderungsrunde pro Video. Der volle Umfang für die App und sein Preis werden auf einem Call vereinbart, sobald Sie die ersten Videos gesehen haben.</p></div>
+</section>
+
+<section>
+<div class="num">05 WO ICH STEHE</div>
+<h2>Ehrlich und konkret.</h2>
+<div class="card"><p>Ich habe Erklärvideos für Gesundheit gemacht, für Avilo Health und drei Stoffwechsel Erklärvideos, deshalb ist der ruhige, verständliche Stil bewiesen. Die ehrliche Lücke ist die Kategorie selbst, ich habe noch kein Video innerhalb einer zugelassenen DiGA erstellt, deshalb ist das erste Video kostenlos und Phase 1 bewusst klein gehalten.</p><p>Die zweite Anmerkung steht in meinem Brief oben. Ich arbeite auf Englisch, Ihre Videos tragen deutschen Text und Sprechertext nach Ihren Skripten, und alle Briefings laufen schriftlich. Wenn Sie einen deutschsprachigen Ansprechpartner für die Abstimmung brauchen, sagen Sie es mir am Anfang, dann richten wir den Ablauf danach ein.</p></div>
+<p style="font-size:22px;color:var(--blue);text-align:center">Verständlich in jedem Video, für jeden Menschen, der trainiert.</p>
+</section>
+
+<section id="antwort">
+<div class="reply">
+<div class="num" style="color:var(--blue)">GENEHMIGEN ODER ANTWORTEN</div>
+<h2>Sollen wir diese Woche kurz sprechen?</h2>
+<p>Tippen Sie auf Antwort kopieren und senden Sie sie mir auf Behance, oder öffnen Sie WhatsApp direkt.</p>
+<div class="reply-box" id="replyBox">Hallo Cornelius, Ihr Plan für unsere ersten Videos gefällt uns, und die 1.500 Dollar für Phase 1 passen. Bitte starten Sie mit dem ersten Video, damit wir den Stil beurteilen können. Wir sprechen diese Woche kurz online. Simon, Synaptikon GmbH</div>
+<button onclick="copyReply()">Antwort kopieren</button><a class="wa" href="https://wa.me/?text=Hallo%20Cornelius%2C%20Ihr%20Plan%20f%C3%BCr%20unsere%20ersten%20Videos%20gef%C3%A4llt%20uns%2C%20und%20die%201.500%20Dollar%20f%C3%BCr%20Phase%201%20passen.%20Bitte%20starten%20Sie%20mit%20dem%20ersten%20Video%2C%20damit%20wir%20den%20Stil%20beurteilen%20k%C3%B6nnen.%20Wir%20sprechen%20diese%20Woche%20kurz%20online.%20Simon%2C%20Synaptikon%20GmbH" target="_blank" rel="noopener">WhatsApp öffnen</a>
+</div>
+</section>
+
+<footer><div class="wordmark-foot">NEURONATION <em>MED</em></div><div style="font-size:22px;color:var(--ink)">Videoplan, vorbereitet für Simon Ladwig, Synaptikon GmbH</div><p>Vorbereitet von Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p><p style="margin-top:12px">Danke, dass Sie diesen Plan gelesen haben. Ich würde gern diese Videos für Sie bauen.</p></footer>
+
+<script>
+var styles=[
+{mark:'\u25B6',note:'Erklären, Schritt für Schritt. Ein ruhiges Erklärvideo. Eine Stimme, klare Bilder, ein Gedanke pro Szene. Am besten für neue Übungen und für Patientinnen und Patienten, die die App zum ersten Mal öffnen.'},
+{mark:'\u25A3',note:'Die App in Aktion. Eine geführte Demo direkt aus der App. Der Bildschirm führt, die Stimme erklärt nur, was man sieht. Am besten, um zu zeigen, wie eine Übung funktioniert.'},
+{mark:'\u2764',note:'Stimmen aus der Praxis. Kurze Videos, die auf den Erfahrungen aufbauen, die bereits auf Ihrer Seite stehen. Ruhige Worte, echte Situationen, ohne Übertreibung. Am besten, um Vertrauen aufzubauen.'}
+];
+function showStyle(i,btn){var d=styles[i];document.querySelector('#styleBox .mark').textContent=d.mark;document.getElementById('styleNote').textContent=d.note;var b=document.querySelectorAll('.picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+function countChecks(){var c=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=c+' von 5 vereinbart'}
+function copyReply(){var t=document.getElementById('replyBox').innerText;navigator.clipboard.writeText(t).then(function(){alert('Antwort kopiert.')})}
+</script>
+</body>
+</html>
