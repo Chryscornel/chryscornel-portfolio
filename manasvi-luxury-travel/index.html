@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Make them feel the journey. Cornelius Chiemika for Manasvi Sinha, Luxury Travel</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0e2f2e;--bg2:#123a38;--card:#143f3d;--gold:#d9a441;--sand:#e8dcc3;--cream:#faf6ee;--muted:#c4d2c9;--line:#2a5552;--ink:#faf6ee}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--gold)}
+header{position:sticky;top:0;z-index:20;background:rgba(14,47,46,.96);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+.brand{font-size:19px;font-weight:700;color:var(--cream);text-decoration:none}
+.brand span{color:var(--gold)}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--gold);color:#0e2f2e!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{background:linear-gradient(135deg,#16423f,#0e2f2e 55%,#143f3d);padding:64px 20px 52px;text-align:center}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--gold);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:820px;color:var(--cream)}
+h1 em{color:var(--gold);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700;color:var(--cream)}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--gold);color:#0e2f2e;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left;color:var(--cream)}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--gold);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;color:var(--cream);margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--gold);background:transparent;color:var(--cream);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--gold);color:#0e2f2e}
+.note{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:12px}
+.swatches{display:flex;gap:10px;flex-wrap:wrap}
+.swatch{flex:1;min-width:120px;border-radius:14px;padding:16px;color:#fff;font-family:Arial,sans-serif;cursor:pointer;border:2px solid transparent}
+.swatch small{display:block;opacity:.85}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;color:var(--cream);font-size:17px}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px;font-family:Arial,sans-serif}
+.check input{width:20px;height:20px;accent-color:var(--gold)}
+.counter{font-family:Arial,sans-serif;font-weight:800;color:var(--gold);margin:10px 0}
+.reply{background:linear-gradient(135deg,#16423f,#143f3d);color:#fff;border-radius:20px;padding:28px;border:1px solid var(--line)}
+.reply h2{color:#fff}
+.reply-box{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:18px;margin:16px 0;font-size:18px}
+.reply button{background:var(--gold);border-color:var(--gold);color:#0e2f2e}
+.reply a.wa{display:inline-block;background:#fff;color:#0e2f2e;text-decoration:none;padding:11px 16px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700;margin-left:8px}
+footer{background:#081f1e;color:#c4d2c9;padding:36px 20px;text-align:center}
+footer a{color:var(--gold)}
+.fee{background:var(--card);border:2px solid var(--gold);border-radius:18px;padding:22px;text-align:center}
+.fee strong{font-size:34px;color:var(--gold)}
+.player{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:24px;text-align:center}
+.player .bar{height:8px;background:#2a5552;border-radius:999px;margin:18px 0 10px;overflow:hidden}
+.player .bar i{display:block;height:100%;width:0;background:var(--gold)}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">Luxury Travel <span>Video Plan</span></a>
+<nav><a href="#first">First reel</a><a href="#look">Look</a><a href="#gets">What you get</a><a href="#work">How we work</a><a href="#reply">Reply</a><a class="approve" href="#reply">Approve</a></nav>
+</header>
+
+<div class="hero" id="top">
+<div class="eyebrow">A luxury travel video and graphic design plan for Manasvi Sinha</div>
+<h1>Make them feel the journey, <em>not just see it.</em></h1>
+<p class="lead">Luxury travel video is not a prettier slideshow. It is a feeling in the first three seconds, then a place, then a reason to go, cut so the viewer stays to the end and remembers the brand after.</p>
+<div class="facts"><span>First video as Phase 1</span><span>First edit free to judge</span><span>Full scope agreed on a call</span></div>
+<a class="scrollbtn" href="#first">See the first reel</a>
+<div class="letter"><p><strong>Dear Manasvi,</strong></p><p>Following your message about travel and hospitality work, and your new posting for a luxury travel video editor and graphic designer, this plan shows how I would cut your first reel. Your Behance profile carries no projects, no website and no brand assets yet, so no logo, brand colours or photos from your brand appear on this page. Everything visual here is proposed, not taken from existing branding, and the palette below is labelled proposed. Once you share your brand assets and your first destination, I will rebuild the page in your true colours.</p><p>Cornelius</p></div>
+</div>
+
+<section id="first">
+<div class="num">01 THE FIRST REEL</div>
+<h2>One short reel, built around a feeling.</h2>
+<p class="sub">Tap a reel angle to see how the first edit would be cut. The first edit is Phase 1, so you can judge the work before we agree the full scope and price.</p>
+<div class="picker">
+<button class="active" onclick="showAngle(0,this)">Angle 1, The arrival</button>
+<button onclick="showAngle(1,this)">Angle 2, The place</button>
+<button onclick="showAngle(2,this)">Angle 3, The feeling</button>
+</div>
+<div class="card"><div class="player"><div style="font-size:44px">▶</div><p id="angleTitle" style="font-size:20px;font-weight:700"></p><p id="angleText" style="color:var(--muted)"></p><div class="bar"><i id="angleBar"></i></div><p class="note" id="angleNote">Tap play in your head, then tap an angle above to change the cut.</p><button onclick="playAngle()">Play the cut</button></div>
+<p class="note">Sample approach made for this plan, not finished client work. Your first reel will use your footage, your destination and your brand.</p></div>
+</section>
+
+<section id="look">
+<div class="num">02 LOOK AND FEEL</div>
+<h2>Calm, premium and unmistakable in the feed.</h2>
+<p class="sub">A proposed palette, clearly labelled as proposed. Tap a colour to copy its hex code and see where it leads. Deep sea teal for the calm, warm gold for the luxury, sand for the light, cream for the quiet space around it.</p>
+<div class="swatches">
+<div class="swatch" style="background:#0e3a3a" onclick="pickColour('Deep Sea Teal','Deep sea teal, the calm. Use it for backgrounds, titles and the quiet that lets the destination breathe.')"><strong>Deep Sea Teal</strong><small>#0E3A3A, tap to copy</small></div>
+<div class="swatch" style="background:#d9a441;color:#0e2f2e" onclick="pickColour('Warm Gold','Warm gold, the luxury. Use it for the opening frame, the key line and the moments that reward a second look.')"><strong>Warm Gold</strong><small>#D9A441, tap to copy</small></div>
+<div class="swatch" style="background:#e8dcc3;color:#0e2f2e" onclick="pickColour('Sand','Sand, the light. Use it for people, close ups and the warmth of the place.')"><strong>Sand</strong><small>#E8DCC3, tap to copy</small></div>
+<div class="swatch" style="background:#faf6ee;color:#0e2f2e;border:1px solid #2a5552" onclick="pickColour('Cream','Cream, clean and open. Use it for captions, end cards and the space that lets the message land.')"><strong>Cream</strong><small>#FAF6EE, tap to copy</small></div>
+</div>
+<p class="note" id="colourNote">Tap a colour above to copy its hex code.</p>
+<div class="card"><h3 style="color:var(--gold)">The reel, in three beats</h3><p>Beat one, the feeling, in the first three seconds. Beat two, the place, told with real detail, light, texture and movement. Beat three, the message, short, clear and easy to remember. Matching social graphics carry the same look from the video to the feed, so the story holds everywhere.</p></div>
+</section>
+
+<section id="gets">
+<div class="num">03 WHAT YOU GET</div>
+<h2>Phase 1 first, then the full scope.</h2>
+<p class="sub">Tap each item to see what it includes. The under 100 dollar band covers the first video as Phase 1 only. The full scope and price are agreed on a call once you have seen the first edit.</p>
+<details open><summary>1. First short travel reel</summary><p>One short cinematic reel, paced for the feeling first, then the place, with subtitles, transitions, music and an end card. This is the first edit free to judge, before you pay for the rest.</p></details>
+<details><summary>2. Matching social graphics</summary><p>Social creatives and thumbnails in the same look, for the feed and for launch, so the story holds from the first frame to the post around it.</p></details>
+<details><summary>3. Short cutdowns</summary><p>Shorter versions of the same reel, cut for the feed, so one story can run in more than one place without starting over.</p></details>
+<details><summary>4. Review and refine</summary><p>One review round on the first reel, with clear notes on what changed and why, then we agree the next videos, the scope and the price together.</p></details>
+<details><summary>5. Full scope, agreed on a call</summary><p>After the first reel, we agree the full scope on a call or in chat, how many videos, how many graphics, the timeline and the price, before more work starts.</p></details>
+</section>
+
+<section id="work">
+<div class="num">04 HOW WE WOULD WORK</div>
+<h2>Feel first, then agree the rest.</h2>
+<p class="sub">Tick each item as we agree it. The counter updates live.</p>
+<div class="counter" id="counter">0 of 5 agreed</div>
+<label class="check"><input type="checkbox" onchange="countChecks()"> First destination chosen together on a call</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> First reel cut, free to judge before you pay for the rest</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Matching social graphics in the same look</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> One review round, with clear notes on what changed</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Full scope and price agreed on a call, before more work starts</label>
+<div class="card"><strong>Timeline:</strong> Day 1, choose the first destination. Days 2 to 3, first reel and graphics. Day 4, review round. Day 5, agree the full scope and price on a call. I work comfortably across time zones and with AI tools, and I will present the rationale for every choice, then iterate with you.</div>
+<div class="fee"><div>Phase 1, first video</div><strong>Under $100</strong><p>The under 100 dollar band covers the first video as Phase 1 only. First edit free to judge, then the full scope and price are agreed on a call.</p></div>
+</section>
+
+<section>
+<div class="num">05 WHERE I STAND</div>
+<h2>Honest, and specific.</h2>
+<div class="card"><p>I have filmed walkthroughs for NPS Villas, Habitat Noosa and Crystal Travel, and made AI video ads for Crocs and Avilo, with explainers for Avilo and Niyo Group, so I know how to hold attention in a short cut and how to make a place feel real in a few seconds. I have not cut a luxury travel film for your brand yet, and I will not pretend I have. I also do not do long form video of 30 minutes or more, or podcast edits, and this job is not that. What I bring is the same method, a feeling first, a clear story, vector and video work in Figma and Adobe Creative Suite, and a system that holds together across a video and a social feed.</p><p>The gap is real, and the plan above is how I close it: one first reel free to judge, matching graphics, a review round, and the full scope and price agreed on a call, not locked into the first band.</p></div>
+<p style="font-size:22px;color:var(--gold);text-align:center">Make them feel the journey, and they will want to live it.</p>
+</section>
+
+<section id="reply">
+<div class="reply">
+<div class="num" style="color:var(--gold)">APPROVE OR REPLY</div>
+<h2>Shall we start with your first destination?</h2>
+<p>Tap Copy my reply, then send it to me on WhatsApp, or open WhatsApp directly.</p>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like the arrival angle. Please cut the first reel free, and let us meet online this week to choose the first destination and agree the next steps. Manasvi Sinha</div>
+<button onclick="copyReply()">Copy my reply</button><a class="wa" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20arrival%20angle.%20Please%20cut%20the%20first%20reel%20free%2C%20and%20let%20us%20meet%20online%20this%20week%20to%20choose%20the%20first%20destination%20and%20agree%20the%20next%20steps.%20Manasvi%20Sinha" target="_blank" rel="noopener">Open WhatsApp</a>
+</div>
+</section>
+
+<footer><div style="font-size:22px;color:#fff">Luxury travel video plan, prepared for Manasvi Sinha</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p><p style="margin-top:12px">Thank you for reading this plan. I would love to cut this story with you.</p></footer>
+
+<script>
+var angles=[
+{title:'Angle 1, The arrival',text:'The journey begins before the destination. A door opens, light changes, the sound of a new place. Best for a reel that makes the viewer want to be there.',bar:35},
+{title:'Angle 2, The place',text:'The destination itself, told with real detail. Light, texture and movement, then the people who make it feel alive. Best for a reel that sells the stay.',bar:60},
+{title:'Angle 3, The feeling',text:'One feeling, held for the whole reel. Slow, calm and cinematic, with the brand arriving gently at the end. Best for a story that lives on luxury.',bar:85}
+];
+var current=0;
+function showAngle(i,btn){current=i;document.getElementById('angleTitle').textContent=angles[i].title;document.getElementById('angleText').textContent=angles[i].text;document.getElementById('angleBar').style.width=angles[i].bar+'%';var b=document.querySelectorAll('.picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+showAngle(0,document.querySelector('.picker button'));
+function playAngle(){var w=0;var bar=document.getElementById('angleBar');var t=setInterval(function(){w+=5;if(w>=100){w=100;clearInterval(t);document.getElementById('angleNote').textContent='Cut finished. Tap an angle above to try another.'}bar.style.width=w+'%';},120)}
+var hexes={'Deep Sea Teal':'#0E3A3A','Warm Gold':'#D9A441','Sand':'#E8DCC3','Cream':'#FAF6EE'};
+function pickColour(name,t){document.getElementById('colourNote').textContent=t+' Copied '+hexes[name]+'.';if(navigator.clipboard){navigator.clipboard.writeText(hexes[name])}}
+function countChecks(){var c=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=c+' of 5 agreed'}
+function copyReply(){var t=document.getElementById('replyBox').innerText;navigator.clipboard.writeText(t).then(function(){alert('Reply copied.')})}
+</script>
+</body>
+</html>
