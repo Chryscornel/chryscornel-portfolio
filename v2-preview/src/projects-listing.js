@@ -1,16 +1,27 @@
 /* Projects listing page.
-   Two-column staggered grid on mobile and desktop, with the fold.
+   Two-column grid, pairs level, with a paper curl fold.
    The whole listing behaves like one continuous sheet fed through a
    roller, never truly flat. A fixed fold line sits just below the
-   pinned heading. As a card scrolls up past the line, its image bends
-   backward and foreshortens, the top edge arching and the corners
-   pulling in, while the title strip below stays flat and legible a
-   beat longer, then the whole card folds away under the heading.
+   pinned heading and the visible filter row. The two cards in a row
+   share one fixed 4:3 media frame, so the pair is the same height and
+   folds together at the same pace, and the pair below rises as a pair
+   to fill the space, leaving no void.
+   The curl is built from horizontal strips. Each card's media is cut
+   into six strips, every strip showing its own band of the same image
+   or video. Each strip rotates around its own top edge, the top
+   strips turning further than the ones below, so the sheet curls
+   instead of hinging flat and the picture itself bends with the
+   frame. The top edge of the card arches as it folds, the sides
+   bow inward slightly, and the strips overlap by 1px at each
+   boundary so the sheet reads as one piece, with no seam. The media
+   wrapper's height follows the projected height of the curled
+   strips, so the title strip below stays attached to the image as
+   one sheet: flat and legible a beat longer, then bending and
+   flipping over the crest with the card.
    Cards are at their flattest mid-viewport and arrive from the bottom
-   slightly curled. The two columns move with a slight stagger, so
-   pairings shift as you scroll. Slow and damped: every card eases
-   toward its fold target each frame. With prefers-reduced-motion the
-   cards stay flat and the fold is off.
+   slightly curled. Slow and damped: every card eases toward its fold
+   target each frame. With prefers-reduced-motion the cards stay flat
+   and the fold is off.
    The WebGL stream is not used for the cards any more; it stays
    hidden on this route and its code is kept for later use. */
 
@@ -21,6 +32,11 @@ import { cardMedia } from './data.js'
 gsap.registerPlugin(ScrollTrigger)
 
 const EASE = 'expo.out'
+const STRIPS = 6
+const MAX_ANGLE = 65
+const INFO_MAX_ANGLE = 95
+const ARCH_MAX = 22
+const LERP = 0.12
 
 function footerHTML() {
   return `
@@ -75,7 +91,7 @@ export function renderListing(app, { projects, stream, router, filters, lenis })
   app.innerHTML = `
     <div class="projects-page">
       <div class="grid-intro" id="gridIntro">
-        <h1><span class="serif-accent">Projects</span></h1>
+        <h1><span class="serif-accent">Selected</span><span>Projects</span></h1>
       </div>
       <section class="grid-list" aria-label="Projects">
         <ul class="grid" id="projectGrid"></ul>
@@ -87,15 +103,29 @@ export function renderListing(app, { projects, stream, router, filters, lenis })
   const grid = document.getElementById('projectGrid')
   let cards = []
 
-  function cardHTML(p) {
+  /* One band of the card's picture. The inner element is six times
+     the strip height and shifted up by its band, so the strip shows
+     exactly its own slice of the same image or video. */
+  function mediaStrips(p) {
     const media = cardMedia(p)
-    const mediaHtml = media.type === 'video'
-      ? `<video src="${media.src}" poster="${media.poster || ''}" muted loop playsinline preload="none" aria-label="${escapeHtml(p.title)} video"></video>`
-      : `<img src="${media.src}" alt="${escapeHtml(p.title)} project visual" loading="lazy" />`
+    let inner = ''
+    if (media.type === 'video') {
+      inner = `<video src="${media.src}" poster="${media.poster || ''}" muted loop playsinline preload="none" aria-label="${escapeHtml(p.title)} video"></video>`
+    } else if (media.src) {
+      inner = `<img src="${media.src}" alt="${escapeHtml(p.title)} project visual" loading="lazy" />`
+    }
+    let strips = ''
+    for (let i = 0; i < STRIPS; i++) {
+      strips += `<div class="fold-strip" data-strip="${i}"><div class="fold-strip-inner" style="transform: translateY(${(-i * 100 / STRIPS).toFixed(3)}%)">${inner}</div></div>`
+    }
+    return strips
+  }
+
+  function cardHTML(p) {
     return `<li class="grid-card">
       <article>
         <a href="/projects/${p.slug}" data-nav data-card-link="${p.slug}" aria-label="${escapeHtml(p.title)}, ${escapeHtml(p.descriptor)}">
-          <div class="grid-card-media">${mediaHtml}</div>
+          <div class="grid-card-media">${mediaStrips(p)}</div>
           <div class="grid-card-info">
             <div class="grid-card-title">${escapeHtml(p.title)}</div>
             <div class="grid-card-desc">${escapeHtml(p.descriptor)}</div>
@@ -106,34 +136,80 @@ export function renderListing(app, { projects, stream, router, filters, lenis })
     </li>`
   }
 
+  /* Videos play only while their card is in view and mostly unfolded.
+     All six slices of one card play and pause together, so the picture
+     stays whole. A card that is curling away pauses its video, so the
+     browser is never decoding a dozen videos at once. */
   function watchVideos() {
     if (io) io.disconnect()
-    const videos = grid.querySelectorAll('video')
+    const byMedia = new Map(cards.map((c) => [c.media, c]))
     io = new IntersectionObserver(
       (entries) => {
         for (const entry of entries) {
-          const video = entry.target
           if (destroyed) return
-          if (entry.isIntersecting) video.play().catch(() => {})
-          else video.pause()
+          const card = byMedia.get(entry.target)
+          if (!card) continue
+          if (reducedMotion) {
+            /* With the fold off there is no tick to manage playback,
+               so the observer plays and pauses directly. */
+            const videos = card.videos
+            if (entry.isIntersecting) videos.forEach((v) => v.play().catch(() => {}))
+            else videos.forEach((v) => v.pause())
+          } else {
+            card.inView = entry.isIntersecting
+          }
         }
       },
-      { threshold: 0.4 }
+      { threshold: 0.25 }
     )
-    videos.forEach((v) => io.observe(v))
+    cards.forEach((c) => io.observe(c.media))
+  }
+
+  /* Keep the slices of one video in step. The first slice is the
+     master; if another slice drifts more than a tenth of a second
+     behind it, it is pulled back to the master's time. */
+  function syncVideoSlices(card) {
+    if (!card.videos || card.videos.length < 2) return
+    const master = card.videos[0]
+    const onTime = () => {
+      if (destroyed) return
+      for (let i = 1; i < card.videos.length; i++) {
+        const v = card.videos[i]
+        if (Math.abs(v.currentTime - master.currentTime) > 0.12) {
+          v.currentTime = master.currentTime
+        }
+      }
+    }
+    master.addEventListener('timeupdate', onTime)
+    card.unsync = () => master.removeEventListener('timeupdate', onTime)
   }
 
   function buildCards(list) {
     grid.innerHTML = list.map(cardHTML).join('')
-    cards = [...grid.querySelectorAll('.grid-card')].map((el, i) => ({
-      el,
-      media: el.querySelector('.grid-card-media'),
-      info: el.querySelector('.grid-card-info'),
-      right: i % 2 === 1,
-      fold: 0,
-      entry: 1,
-      lerp: i % 2 === 1 ? 0.09 : 0.13
-    }))
+    cards = [...grid.querySelectorAll('.grid-card')].map((el) => {
+      const media = el.querySelector('.grid-card-media')
+      const info = el.querySelector('.grid-card-info')
+      const strips = [...el.querySelectorAll('.fold-strip')].map((s) => ({ el: s }))
+      const videos = [...media.querySelectorAll('video')]
+      const card = {
+        el,
+        media,
+        info,
+        strips,
+        videos,
+        fold: 0,
+        entry: 1,
+        inView: false,
+        playing: false,
+        frameH: media.offsetWidth * 0.75,
+        infoH: info.offsetHeight,
+        restH: 0,
+        unsync: null
+      }
+      card.restH = card.frameH + card.infoH
+      syncVideoSlices(card)
+      return card
+    })
     watchVideos()
   }
 
@@ -141,10 +217,62 @@ export function renderListing(app, { projects, stream, router, filters, lenis })
     return Math.max(min, Math.min(max, v))
   }
 
+  function smooth(t) {
+    return t * t * (3 - 2 * t)
+  }
+
+  /* The paper curl, applied to one card. The strips turn progressively:
+     the top strip starts first and turns furthest, the bottom strip
+     starts later and turns least, so the bend travels down the sheet
+     instead of hinging it flat. The wrapper's height follows the
+     projected height of the curled strips, so the title below stays
+     attached to the picture and the row below rises as the pair
+     folds, leaving no void. */
+  function applyCurl(c) {
+    const f = c.fold
+    const entryAngle = 2 + c.entry * 10
+    const stripH = c.frameH / STRIPS
+    let y = 0
+    for (let i = 0; i < STRIPS; i++) {
+      const delay = (i / (STRIPS - 1)) * 0.25
+      const fi = smooth(clamp((f - delay) / 0.65, 0, 1))
+      const angle = fi * MAX_ANGLE + entryAngle
+      const proj = stripH * Math.cos((angle * Math.PI) / 180)
+      const s = c.strips[i]
+      /* Each strip overlaps the one above by 1px. The projected height
+         is a cosine approximation, and the perspective divide leaves a
+         sub-pixel seam at each boundary; the overlap covers it, and the
+         image is continuous across the boundary, so the seam is
+         invisible. */
+      s.el.style.top = (y - i).toFixed(1) + 'px'
+      s.el.style.height = stripH.toFixed(1) + 'px'
+      /* The arch belongs to the top edge of the card alone. Giving
+         every strip an arched top edge opened a dark seam at each
+         internal boundary, so the card read as segmented instead of
+         one sheet of paper. */
+      const arch = i === 0 ? Math.round(fi * ARCH_MAX) : 0
+      const sx = 1 - fi * 0.05
+      s.el.style.transform = `perspective(1100px) rotateX(${angle.toFixed(2)}deg) scaleX(${sx.toFixed(3)})`
+      s.el.style.borderRadius = arch > 0 ? `50% 50% 0 0 / ${arch}px ${arch}px 0 0` : ''
+      y += proj
+    }
+    c.media.style.height = Math.max(0, y - (STRIPS - 1)).toFixed(1) + 'px'
+    /* The title is the last segment of the sheet. It stays flat while
+       the picture curls, then bends and flips over the crest. */
+    const infoFold = clamp((f - 0.55) / 0.45, 0, 1)
+    const infoAngle = infoFold * INFO_MAX_ANGLE + c.entry * 4
+    const infoProj = Math.max(0, c.infoH * Math.cos((Math.min(infoAngle, 90) * Math.PI) / 180))
+    c.info.style.height = infoProj.toFixed(1) + 'px'
+    c.info.style.transform = `perspective(1100px) rotateX(${infoAngle.toFixed(2)}deg)`
+    c.info.style.opacity = String(1 - clamp((infoFold - 0.6) / 0.4, 0, 1) * 0.9)
+  }
+
   /* The fold. Runs every frame while the listing is mounted so the
      curl eases toward its target instead of snapping to the scroll
-     position. The right column folds at a line 26px lower and eases
-     more slowly, which is the stagger between the two columns. */
+     position. One fold line for both columns, one pace, so each row
+     folds as a pair. The crest is the bottom edge of the pinned
+     heading, measured live, so it follows the taller two-line
+     heading and the visible filter row. */
   function tick() {
     if (destroyed) return
     raf = requestAnimationFrame(tick)
@@ -154,28 +282,38 @@ export function renderListing(app, { projects, stream, router, filters, lenis })
     for (const c of cards) {
       const rect = c.el.getBoundingClientRect()
       if (rect.bottom < -80 || rect.top > vh + 400) continue
-      const foldY = foldBase + (c.right ? 26 : 0)
-      const foldTarget = clamp((foldY - rect.top) / (rect.height * 0.85), 0, 1)
+      const foldTarget = clamp((foldBase - rect.top) / (c.restH * 0.85), 0, 1)
       const entryTarget = clamp((rect.top - vh * 0.62) / (vh * 0.38), 0, 1)
-      c.fold += (foldTarget - c.fold) * c.lerp
-      c.entry += (entryTarget - c.entry) * c.lerp
-      /* 2 degrees of permanent curl keeps the sheet from ever reading
-         as truly flat, then the fold bends it back up to 68 degrees
-         and the entry curl adds up to 14 degrees. */
-      const angle = 2 + c.fold * 66 + c.entry * 14
-      const scaleY = 1 - c.fold * 0.5 - c.entry * 0.05
-      const scaleX = 1 - c.fold * 0.04
-      c.media.style.transform = `perspective(1000px) rotateX(${angle.toFixed(2)}deg) scale(${scaleX.toFixed(3)}, ${scaleY.toFixed(3)})`
-      c.media.style.opacity = String(1 - c.fold * 0.85)
-      const topRadius = 18 + c.fold * 26
-      c.media.style.borderRadius = `${topRadius.toFixed(0)}px ${topRadius.toFixed(0)}px 18px 18px`
-      /* The title strip stays flat and legible until the card is
-         almost folded away, then it fades with the rest. */
-      const infoFade = clamp((c.fold - 0.45) / 0.55, 0, 1)
-      c.info.style.opacity = String(1 - infoFade)
+      c.fold += (foldTarget - c.fold) * LERP
+      c.entry += (entryTarget - c.entry) * LERP
+      applyCurl(c)
+      /* Play only while in view and mostly unfolded. A card that is
+         curling away freezes on its current frame. */
+      if (c.videos.length) {
+        const shouldPlay = c.inView && c.fold < 0.5
+        if (shouldPlay !== c.playing) {
+          c.playing = shouldPlay
+          c.videos.forEach((v) => {
+            if (shouldPlay) v.play().catch(() => {})
+            else v.pause()
+          })
+        }
+      }
       c.el.style.pointerEvents = c.fold > 0.6 ? 'none' : ''
     }
   }
+
+  /* Card sizes change with the viewport, so re-measure the frame and
+     title heights after a resize and let the fold re-derive. */
+  function onResize() {
+    for (const c of cards) {
+      c.info.style.height = ''
+      c.frameH = c.media.offsetWidth * 0.75
+      c.infoH = c.info.offsetHeight
+      c.restH = c.frameH + c.infoH
+    }
+  }
+  window.addEventListener('resize', onResize)
 
   buildCards(current)
   if (!reducedMotion) raf = requestAnimationFrame(tick)
@@ -229,6 +367,8 @@ export function renderListing(app, { projects, stream, router, filters, lenis })
       destroyed = true
       cancelAnimationFrame(raf)
       if (io) io.disconnect()
+      for (const c of cards) if (c.unsync) c.unsync()
+      window.removeEventListener('resize', onResize)
       grid.removeEventListener('click', onGridClick)
       app.innerHTML = ''
     },

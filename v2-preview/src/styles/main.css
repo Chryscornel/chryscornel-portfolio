@@ -365,32 +365,6 @@ ol {
   pointer-events: auto;
 }
 
-.brand {
-  grid-column: 2;
-  justify-self: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.35rem;
-  text-align: center;
-}
-
-.brand-logo {
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  object-fit: cover;
-  background: var(--paper);
-}
-
-.brand-name {
-  font-family: var(--font-heading);
-  font-weight: 700;
-  font-size: 0.8rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
 .menu-toggle {
   grid-column: 3;
   grid-row: 1;
@@ -433,15 +407,8 @@ ol {
   transform: translateX(-5.5px) scale(1.4);
 }
 
-body.dark-ui .brand-name,
 body.dark-ui .menu-toggle {
   color: var(--paper);
-}
-
-/* On a light case study page the header sits on the project colour, so
-   the brand name needs the dark ink. On the dark list it stays light. */
-body[data-route="case-study"]:not(.dark-ui) .brand-name {
-  color: var(--navy);
 }
 
 body.dark-ui .menu-toggle {
@@ -723,6 +690,10 @@ body[data-route="projects"] .card-label-rule {
   text-transform: uppercase;
 }
 
+.grid-intro h1 > span {
+  display: block;
+}
+
 .grid-intro h1 .serif-accent {
   font-family: var(--font-serif-accent);
   font-style: italic;
@@ -781,9 +752,9 @@ body[data-route="projects"] .card-label-rule {
   gap: 0.75rem 2rem;
 }
 
-/* Two-column staggered grid. Wide gutters, large images, title
-   underneath in two lines with the disciplines below and a small arrow
-   at the right end of the title row. */
+/* Two-column grid, pairs level. Both cards in a row share one fixed
+   4:3 media frame, so the pair is the same height and folds together
+   at the same pace. No column stagger. */
 .grid-list {
   position: relative;
   z-index: 10;
@@ -796,16 +767,11 @@ body[data-route="projects"] .card-label-rule {
   grid-template-columns: 1fr 1fr;
   column-gap: 5vw;
   row-gap: 3.5rem;
-  align-items: start;
-}
-
-/* Stagger: the right column sits lower, so pairings shift as you scroll. */
-.grid-card:nth-child(even) {
-  margin-top: 16vh;
+  align-items: stretch;
 }
 
 .grid-card {
-  perspective: 1100px;
+  min-width: 0;
 }
 
 .grid-card-media {
@@ -813,21 +779,62 @@ body[data-route="projects"] .card-label-rule {
   overflow: hidden;
   border-radius: 18px;
   background: var(--bg-dark-soft);
-  /* Hinge at the top edge: the image folds back over its top as it
-     passes the fold line, compressing toward the heading. */
-  transform-origin: top center;
-  will-change: transform, opacity;
+  /* One shared frame: the media height comes from the frame, never
+     from the image or video inside it, so a tall video and a square
+     image produce the same frame height. */
+  aspect-ratio: 4 / 3;
+  will-change: height;
 }
 
-.grid-card-media img,
-.grid-card-media video {
+/* Paper curl strips. Each card's media is cut into horizontal strips.
+   Every strip shows its own band of the same image or video, and each
+   strip rotates around its own top edge, the top strips turning
+   further than the ones below, so the sheet curls instead of hinging
+   flat and the picture itself bends with the frame. */
+.fold-strip {
+  position: absolute;
+  left: 0;
+  top: 0;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: 16.6667%;
+  overflow: hidden;
+  transform-origin: top center;
+  backface-visibility: hidden;
+  will-change: transform, top;
+}
+
+/* Static layout when the fold loop is off: the strips stack in order. */
+.fold-strip:nth-child(2) { top: 16.6667%; }
+.fold-strip:nth-child(3) { top: 33.3333%; }
+.fold-strip:nth-child(4) { top: 50%; }
+.fold-strip:nth-child(5) { top: 66.6667%; }
+.fold-strip:nth-child(6) { top: 83.3333%; }
+
+.fold-strip-inner {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 600%;
+}
+
+.fold-strip-inner img,
+.fold-strip-inner video {
+  display: block;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
 }
 
 .grid-card-info {
   padding-top: 0.85rem;
+  overflow: hidden;
+  /* The title strip is the last segment of the same sheet. It stays
+     flat a beat longer, then bends and flips over the crest with the
+     image instead of scrolling away flat. */
+  transform-origin: top center;
+  backface-visibility: hidden;
+  will-change: transform, height, opacity;
 }
 
 .grid-card-title {
@@ -1179,6 +1186,47 @@ body[data-route="projects"] .card-label-rule {
   font-size: 0.78rem;
   color: var(--ink-60);
   padding: 0.6rem 0.2rem 0;
+}
+
+/* Concept groups. A pair lays two large cards side by side, a
+   feature gives one card its own full page. Both keep their true
+   aspect ratio with no crop, and both are larger than the old
+   slider cards. On a phone the pair stacks so each card stays big. */
+.cs-concept-pair {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  padding: 0 var(--gutter) 2.5rem;
+  align-items: start;
+}
+
+.cs-concept-feature {
+  padding: 0 0 2.5rem;
+}
+
+.cs-concept-pair-item,
+.cs-concept-feature-item {
+  background: var(--paper-warm);
+}
+
+.cs-concept-pair-item img,
+.cs-concept-feature-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.cs-concept-pair-item figcaption,
+.cs-concept-feature-item figcaption {
+  font-size: 0.78rem;
+  color: var(--ink-60);
+  padding: 0.6rem 0.2rem 0;
+}
+
+@media (min-width: 768px) {
+  .cs-concept-pair {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 
 /* Narrative */

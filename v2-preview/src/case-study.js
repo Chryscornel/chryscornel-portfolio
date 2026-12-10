@@ -21,21 +21,28 @@ function escapeHtml(text) {
     .replace(/"/g, '&quot;')
 }
 
-function mediaFigure(item, { lazy = true } = {}) {
+/* The second frame for a tall video: the full video at its true
+   portrait aspect ratio, never cropped or reframed. */
+function fullFrameFigure(item) {
+  const ratio = item.aspect === '4:5' ? '4 / 5' : '9 / 16'
+  return `<figure class="cs-full-frame">
+    <video src="${item.src}" ${item.poster ? `poster="${item.poster}"` : ''} muted loop playsinline preload="none" style="aspect-ratio: ${ratio}; object-fit: contain" aria-label="${escapeHtml((item.alt || 'Project video') + ', full frame')}"></video>
+    <figcaption>Full frame</figcaption>
+  </figure>`
+}
+
+function mediaFigure(item, { lazy = true, includeFullFrame = true } = {}) {
   if (item.type === 'video') {
     const first = `<figure>
       <video src="${item.src}" ${item.poster ? `poster="${item.poster}"` : ''} muted loop playsinline preload="none" aria-label="${escapeHtml(item.alt || 'Project video')}"></video>
       ${item.caption ? `<figcaption>${escapeHtml(item.caption)}</figcaption>` : ''}
     </figure>`
     /* Tall social videos play twice: the frame as designed, then the full
-       video at its true portrait aspect ratio, never cropped or reframed. */
-    if (item.tall) {
-      const ratio = item.aspect === '4:5' ? '4 / 5' : '9 / 16'
-      const second = `<figure class="cs-full-frame">
-        <video src="${item.src}" ${item.poster ? `poster="${item.poster}"` : ''} muted loop playsinline preload="none" style="aspect-ratio: ${ratio}; object-fit: contain" aria-label="${escapeHtml((item.alt || 'Project video') + ', full frame')}"></video>
-        <figcaption>Full frame</figcaption>
-      </figure>`
-      return first + second
+       video at its true portrait aspect ratio, never cropped or reframed.
+       The hero's full frame is placed after the brief instead, so the
+       hero only carries the first frame when it is moved. */
+    if (item.tall && includeFullFrame) {
+      return first + fullFrameFigure(item)
     }
     return first
   }
@@ -45,9 +52,31 @@ function mediaFigure(item, { lazy = true } = {}) {
   </figure>`
 }
 
+/* Concept groups, used only when a project splits its concept images
+   into groups. A pair lays two cards side by side, a feature gives
+   one card its own full page. Images keep their true aspect ratio
+   and are never cropped. Projects without groups keep the slider. */
+function conceptGroups(groups, project) {
+  return groups.map((g) => {
+    const items = g.images.map((img) => {
+      const cls = g.layout === 'feature' ? 'cs-concept-feature-item' : 'cs-concept-pair-item'
+      return `<figure class="${cls}"><img src="${img.src}" alt="${escapeHtml(img.alt || project.title + ' concept')}" loading="lazy" draggable="false" />${img.caption ? `<figcaption>${escapeHtml(img.caption)}</figcaption>` : ''}</figure>`
+    }).join('')
+    return g.layout === 'feature'
+      ? `<div class="cs-concept-feature">${items}</div>`
+      : `<div class="cs-concept-pair">${items}</div>`
+  }).join('')
+}
+
 export function renderCaseStudy(app, { project, next, router, stream }) {
   const s = project.sections || {}
   const hero = s.hero_media || null
+  /* A tall hero video plays twice: the first frame at the top, and the
+     full frame after the brief, before the cut. Projects without a
+     narrative keep the full frame right after the hero. */
+  const heroFullFrame = hero && hero.type === 'video' && hero.tall && (s.narrative || []).length
+    ? fullFrameFigure({ ...hero, alt: project.title + ' hero media' })
+    : null
   const tags = project.tags && project.tags.length ? project.tags : [project.category]
   const triggers = []
   const observers = []
@@ -104,7 +133,7 @@ export function renderCaseStudy(app, { project, next, router, stream }) {
       </div>
     </section>` : ''}` : ''}
 
-    ${hero ? `<section class="cs-hero-media">${mediaFigure({ ...hero, alt: project.title + ' hero media' }, { lazy: false })}</section>` : ''}
+    ${hero ? `<section class="cs-hero-media">${mediaFigure({ ...hero, alt: project.title + ' hero media' }, { lazy: false, includeFullFrame: !heroFullFrame })}</section>` : ''}
 
     ${s.concept ? `
     <section class="cs-section cs-concept">
@@ -112,18 +141,22 @@ export function renderCaseStudy(app, { project, next, router, stream }) {
         <p class="cs-label">${escapeHtml(s.concept.label || 'Concept exploration')}</p>
         ${s.concept.caption ? `<p>${escapeHtml(s.concept.caption)}</p>` : ''}
       </div>
+      ${s.concept.groups && s.concept.groups.length ? conceptGroups(s.concept.groups, project) : `
       <div class="cs-slider" data-slider>
         <div class="cs-slider-track">
           ${s.concept.images.map((img) => `<figure class="cs-slider-item"><img src="${img.src}" alt="${escapeHtml(img.alt || project.title + ' concept')}" loading="lazy" draggable="false" />${img.caption ? `<figcaption>${escapeHtml(img.caption)}</figcaption>` : ''}</figure>`).join('')}
         </div>
-      </div>
+      </div>`}
     </section>` : ''}
 
-    ${(s.narrative || []).map((n) => `
+    ${(s.narrative || []).map((n, i) => `
     <section class="cs-section cs-narrative" data-narrative>
       <h2>${escapeHtml(n.heading)}</h2>
       <p data-words>${escapeHtml(n.text)}</p>
-    </section>`).join('')}
+    </section>${i === 0 && heroFullFrame ? `
+    <section class="cs-section cs-stack">
+      ${heroFullFrame}
+    </section>` : ''}`).join('')}
 
     ${s.stack && s.stack.length ? `
     <section class="cs-section cs-stack">
@@ -190,7 +223,7 @@ export function renderCaseStudy(app, { project, next, router, stream }) {
   gsap.fromTo(maskSpans, { yPercent: 110 }, { yPercent: 0, duration: 1.1, stagger: 0.08, ease: EASE, delay: 0.15 })
 
   /* Media reveal on enter */
-  const figures = app.querySelectorAll('.cs-hero-media figure, .cs-stack figure, .cs-brand-gallery figure')
+  const figures = app.querySelectorAll('.cs-hero-media figure, .cs-stack figure, .cs-brand-gallery figure, .cs-concept-pair figure, .cs-concept-feature figure')
   figures.forEach((fig) => {
     const trigger = ScrollTrigger.create({
       trigger: fig,

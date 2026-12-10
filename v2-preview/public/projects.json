@@ -276,6 +276,30 @@
               "src": "/media/originbiotics-3.webp",
               "alt": "Origin Biotics concept 3"
             }
+          ],
+          "groups": [
+            {
+              "layout": "pair",
+              "images": [
+                {
+                  "src": "/media/originbiotics-1.webp",
+                  "alt": "Origin Biotics concept 1"
+                },
+                {
+                  "src": "/media/originbiotics-3.webp",
+                  "alt": "Origin Biotics concept 3"
+                }
+              ]
+            },
+            {
+              "layout": "feature",
+              "images": [
+                {
+                  "src": "/media/originbiotics-2.webp",
+                  "alt": "Origin Biotics concept 2"
+                }
+              ]
+            }
           ]
         },
         "collage": {
@@ -1128,6 +1152,14 @@
         {
           "image": "/media/pitch-deck-project-preview-1.webp",
           "alt": "Investor Pitch Deck project visual"
+        },
+        {
+          "image": "/media/investor-pitch-deck-mockup-laptop.webp",
+          "alt": "Investor pitch deck on a laptop screen"
+        },
+        {
+          "image": "/media/investor-pitch-deck-mockup-printed.webp",
+          "alt": "Printed investor pitch deck pages fanned out"
         }
       ],
       "videos": [],
@@ -1159,7 +1191,18 @@
         "brand": {
           "heading": "Creating the deck",
           "text": "Each slide earns the next one. The design keeps the numbers readable at a glance and the narrative tight, so the pitch lands in a single read-through.",
-          "images": []
+          "images": [
+            {
+              "src": "/media/investor-pitch-deck-mockup-laptop.webp",
+              "alt": "Investor pitch deck on a laptop screen",
+              "caption": "The deck on screen"
+            },
+            {
+              "src": "/media/investor-pitch-deck-mockup-printed.webp",
+              "alt": "Printed investor pitch deck pages fanned out",
+              "caption": "Printed pages"
+            }
+          ]
         },
         "delivered": [
           "Investor pitch deck",
@@ -1322,6 +1365,14 @@
         {
           "image": "/media/pitch-deck-project-preview-2.webp",
           "alt": "Presentation Design project visual"
+        },
+        {
+          "image": "/media/presentation-design-mockup-screen.webp",
+          "alt": "Judix AI deck on a conference room screen"
+        },
+        {
+          "image": "/media/presentation-design-mockup-tablet.webp",
+          "alt": "Judix AI deck on a tablet"
         }
       ],
       "videos": [],
@@ -1351,7 +1402,18 @@
         "brand": {
           "heading": "Creating the deck",
           "text": "The deck was built around the message, not the decoration. Every slide has one job, and the design gets out of the way so the point lands.",
-          "images": []
+          "images": [
+            {
+              "src": "/media/presentation-design-mockup-screen.webp",
+              "alt": "Judix AI deck on a conference room screen",
+              "caption": "The deck on the big screen"
+            },
+            {
+              "src": "/media/presentation-design-mockup-tablet.webp",
+              "alt": "Judix AI deck on a tablet",
+              "caption": "The deck on a tablet"
+            }
+          ]
         },
         "delivered": [
           "Presentation design",
@@ -1555,6 +1617,14 @@
         {
           "image": "/media/print-banner-design-project-preview.webp",
           "alt": "Print Banner Design project visual"
+        },
+        {
+          "image": "/media/print-banner-mockup-rollup.webp",
+          "alt": "Scanova banner as a roll-up stand at an expo"
+        },
+        {
+          "image": "/media/print-banner-mockup-wall.webp",
+          "alt": "Scanova banner as a wall graphic in an office lobby"
         }
       ],
       "videos": [],
@@ -1586,7 +1656,18 @@
         "brand": {
           "heading": "Creating the banner",
           "text": "The layout was built for distance first. Type, colour and image are arranged so the message lands in a single glance.",
-          "images": []
+          "images": [
+            {
+              "src": "/media/print-banner-mockup-rollup.webp",
+              "alt": "Scanova banner as a roll-up stand at an expo",
+              "caption": "The banner as a roll-up stand"
+            },
+            {
+              "src": "/media/print-banner-mockup-wall.webp",
+              "alt": "Scanova banner as a wall graphic in an office lobby",
+              "caption": "The banner on the wall"
+            }
+          ]
         },
         "delivered": [
           "Large-format banner design",
