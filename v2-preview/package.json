@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "gsap": "^3.13.0",
+    "lenis": "^1.3.4",
+    "split-type": "^0.3.4",
+    "three": "^0.170.0"
+  },
+  "description": "Portfolio site for Cornelius Chiemika, Social Media Branding and AI Video Content Creator. Projects listing as a Three.js depth stream and case study pages, following the structure, layout and motion language of the Unseen Studio reference spec.",
+  "devDependencies": {
+    "vite": "^6.0.0"
+  },
+  "name": "chryscornel-portfolio-v2",
+  "private": true,
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview",
+    "prebuild": "node scripts/fetch-media.mjs"
+  },
+  "type": "module",
+  "version": "2.0.0"
+}

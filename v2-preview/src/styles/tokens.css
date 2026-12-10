@@ -1,0 +1,56 @@
+/* Design tokens for the Cornelius Chiemika portfolio.
+   Motion values follow the motion_tokens in the Unseen Studio reference
+   spec (reconstructed to match the feel, not copied numbers).
+   No em dashes are used anywhere in this project. */
+
+:root {
+  /* Brand colour */
+  --navy: #000131;
+  --navy-soft: #0a0a2e;
+  --amber: #ffb703;
+  --paper: #f6f4ef;
+  --paper-warm: #f3efe5;
+  --ink: #000131;
+  --ink-60: rgb(0 1 49 / 0.6);
+  --ink-40: rgb(0 1 49 / 0.4);
+  --ink-12: rgb(0 1 49 / 0.12);
+  --white: #ffffff;
+  --white-80: rgb(255 255 255 / 0.8);
+
+  /* Type. Mont is a licensed commercial font. Where Mont is not installed,
+     Montserrat renders instead, so the stack always falls back cleanly. */
+  --font-heading: 'Mont', 'Montserrat', sans-serif;
+  --font-body: 'Montserrat', sans-serif;
+  --font-serif-accent: 'Instrument Serif', Georgia, serif;
+
+  /* Type scale, mobile first */
+  --h1-size: clamp(2.6rem, 11vw, 6.5rem);
+  --h2-size: clamp(1.9rem, 6vw, 3.4rem);
+  --label-size: 0.72rem;
+  --body-size: 1rem;
+  --body-size-lg: clamp(1.05rem, 2vw, 1.25rem);
+
+  /* Layout */
+  --gutter: 14px;
+  --gutter-desktop: 2.5vw;
+  --radius-card: 24px;
+  --radius-pill: 999px;
+
+  /* Motion tokens, from the reference spec */
+  --ease-primary: cubic-bezier(0.19, 1, 0.22, 1);
+  --ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-text-reveal: 1s;
+  --duration-page-transition: 1.4s;
+  --stagger-lines: 0.08s;
+  --stagger-chars-menu: 0.018s;
+  --smooth-scroll-lerp: 0.09;
+
+  /* Per project background, set from projects.json at runtime */
+  --project-bg: var(--paper);
+}
+
+@media (min-width: 768px) {
+  :root {
+    --gutter: var(--gutter-desktop);
+  }
+}

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cornelius Chiemika, Social Media Branding and AI Video Content Creator</title>
+  <meta name="description" content="Projects by Cornelius Chiemika, a Social Media Branding and AI Video Content Creator based in Nigeria. Brand identity, social media branding, AI video ads and presentation design." />
+  <meta name="theme-color" content="#000131" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Cornelius Chiemika, Projects" />
+  <meta property="og:description" content="Social Media Branding and AI Video Content Creator based in Nigeria. Selected projects and case studies." />
+  <meta property="og:site_name" content="Cornelius Chiemika" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/webp" href="/media/logo.webp" />
+</head>
+<body data-route="projects" data-light-mode="true">
+  <a class="skip-link" href="#app">Skip to projects</a>
+
+  <!-- Loader gate -->
+  <div id="loader" class="loader" role="dialog" aria-label="Welcome" aria-modal="true">
+    <div class="loader-inner">
+      <div class="loader-monogram" aria-hidden="true">
+        <span class="loader-monogram-letter">C</span>
+        <span class="loader-monogram-ring"></span>
+      </div>
+      <p class="loader-name">Cornelius Chiemika</p>
+      <p class="loader-line">Social Media Branding and AI Video Content Creator, based in Nigeria.</p>
+      <div class="loader-progress" aria-hidden="true">
+        <div class="loader-progress-fill" id="loaderProgressFill"></div>
+      </div>
+      <p class="loader-percent" id="loaderPercent" aria-live="polite">0%</p>
+      <button class="pill pill-solid" id="loaderEnter" type="button" disabled>
+        <span class="pill-label"><span>Enter</span><span aria-hidden="true">Enter</span></span>
+      </button>
+      <button class="loader-quiet" id="loaderEnterQuiet" type="button">Enter without audio</button>
+    </div>
+  </div>
+
+  <!-- Page transition wipe -->
+  <div class="page-wipe" aria-hidden="true">
+    <div class="page-wipe-panel"></div>
+    <div class="page-wipe-panel"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="/projects" data-nav aria-label="Cornelius Chiemika, home">
+      <img class="brand-logo" src="/media/logo.webp" alt="" width="40" height="40" />
+      <span class="brand-name">Cornelius Chiemika</span>
+    </a>
+    <button class="pill pill-filter" id="filterPill" type="button" aria-expanded="false" aria-controls="filterPanel">
+      <span class="pill-label"><span>Filter</span><span aria-hidden="true">Filter</span></span>
+      <span class="filter-count" id="filterCount"></span>
+    </button>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="menuOverlay" aria-label="Open menu">
+      <span class="menu-toggle-dot"></span>
+      <span class="menu-toggle-dot"></span>
+    </button>
+  </header>
+
+  <!-- Filter dropdown -->
+  <div class="filter-backdrop" id="filterBackdrop" hidden></div>
+  <section class="filter-panel" id="filterPanel" aria-label="Filter projects" hidden>
+    <p class="filter-panel-title">Filter projects</p>
+    <div class="filter-chips" id="filterChips" role="group" aria-label="Project categories"></div>
+  </section>
+
+  <!-- Full screen menu -->
+  <nav class="menu-overlay" id="menuOverlay" aria-label="Main menu" aria-hidden="true">
+    <ul class="menu-list">
+      <li class="menu-item" data-menu-route="/projects" data-menu-anchor="">
+        <a href="/projects" data-nav><span class="menu-num">01</span><span class="menu-label" data-text="Work">Work</span></a>
+      </li>
+      <li class="menu-item" data-menu-route="/projects" data-menu-anchor="">
+        <a href="/projects" data-nav><span class="menu-num">02</span><span class="menu-label" data-text="Projects">Projects</span></a>
+      </li>
+      <li class="menu-item" data-menu-route="/projects" data-menu-anchor="about">
+        <a href="/projects#about" data-nav><span class="menu-num">03</span><span class="menu-label" data-text="About">About</span></a>
+      </li>
+      <li class="menu-item" data-menu-route="/projects" data-menu-anchor="contact">
+        <a href="/projects#contact" data-nav><span class="menu-num">04</span><span class="menu-label" data-text="Contact">Contact</span></a>
+      </li>
+    </ul>
+    <div class="menu-footer">
+      <div class="menu-footer-left">
+        <a href="mailto:cornechrys@gmail.com">cornechrys@gmail.com</a>
+        <a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ2BHZqGSmb9yETQ2szUt-K9wJyzTR8wUHy74JMJxfzsRLvS3IvO89488cWNVAKyWjOf4ywAGrT0" target="_blank" rel="noopener">Book a discovery call</a>
+      </div>
+      <div class="menu-footer-right">
+        <a href="https://www.instagram.com/chryscorneldesign" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@chryscorneldesign" target="_blank" rel="noopener">TikTok</a>
+        <a href="https://www.behance.net/cornelichiemik" target="_blank" rel="noopener">Behance</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- WebGL canvas (behind the DOM) -->
+  <canvas id="gl" aria-hidden="true"></canvas>
+
+  <!-- DOM labels that track the 3D cards -->
+  <div id="cardLabels" class="card-labels" aria-hidden="false"></div>
+
+  <main id="app" class="app" tabindex="-1"></main>
+
+  <!-- Film grain and vignette overlays -->
+  <div class="grain" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <div class="cursor-ring" id="cursorRing">
+      <span class="cursor-icon cursor-icon-drag" aria-hidden="true">&#8596;</span>
+      <span class="cursor-icon cursor-icon-play" aria-hidden="true">&#9654;</span>
+      <span class="cursor-icon cursor-icon-pause" aria-hidden="true">&#10074;&#10074;</span>
+    </div>
+    <span class="cursor-label" id="cursorLabel"></span>
+  </div>
+
+  <noscript>
+    <p style="padding: 2rem; font-family: sans-serif;">This portfolio needs JavaScript to show the project stream. Please enable JavaScript and reload.</p>
+  </noscript>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
