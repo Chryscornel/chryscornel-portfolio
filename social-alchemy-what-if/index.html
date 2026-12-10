@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Social Alchemy, What If Content Series Plan, Cornelius Chiemika, CCD Concept</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    --bg:#0a1e28; --bg2:#102c3c; --card:#123544; --line:#1d4556;
+    --ink:#eef6f8; --muted:#a7c2cd; --blue:#2096ba; --blue-dark:#17748f;
+    --pink:#f24b78; --white:#ffffff; --soft:#d3e6ec; --cloud:#e7edf2;
+  }
+  body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:50;background:rgba(10,30,40,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .head-in{max-width:720px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .brand{display:flex;align-items:center;gap:10px}
+  .mark{width:40px;height:34px;border-radius:9px;background:#ffffff;display:flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0}
+  .mark img{max-width:34px;max-height:28px;display:block}
+  .brand b{font-size:15px;letter-spacing:.14em}
+  .brand small{display:block;font-size:11px;color:var(--muted);letter-spacing:.08em}
+  .pill{background:var(--blue);color:#04222a;font-weight:700;font-size:12px;padding:7px 14px;border-radius:999px;text-decoration:none;white-space:nowrap}
+  .hero{padding:52px 0 34px;background:linear-gradient(180deg,#102c3c 0%,#0a1e28 100%)}
+  .kicker{color:var(--blue);font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+  h1{font-size:clamp(32px,8vw,52px);line-height:1.08;margin:14px 0 16px;letter-spacing:-.01em}
+  h1 span{color:var(--blue)}
+  h1 em{color:var(--pink);font-style:normal}
+  .lede{color:var(--soft);font-size:17px;max-width:560px}
+  .facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .fact{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:12px 14px;font-size:13px}
+  .fact b{display:block;color:var(--blue);font-size:20px;line-height:1.1}
+  .hero-img{margin-top:28px;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .hero-img img{width:100%;display:block}
+  .hero-img figcaption{padding:10px 14px;font-size:12px;color:var(--muted);background:var(--bg2)}
+  section{padding:40px 0;border-top:1px solid var(--line)}
+  .num{color:var(--blue);font-weight:800;font-size:13px;letter-spacing:.18em}
+  h2{font-size:26px;line-height:1.2;margin:8px 0 10px}
+  .sub{color:var(--muted);font-size:15px;margin-bottom:22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+  .tab{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600;cursor:pointer}
+  .tab.active{background:var(--blue);color:#04222a;border-color:var(--blue)}
+  .post{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .post-top{padding:18px}
+  .post-tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--pink);margin-bottom:8px}
+  .post h3{font-size:21px;line-height:1.25}
+  .post p{color:var(--muted);font-size:14px;margin-top:8px}
+  .post-foot{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+  .post-foot b{color:var(--blue)}
+  .swatches{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .sw{border-radius:14px;padding:16px;min-height:110px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid var(--line)}
+  .sw b{font-size:15px}
+  .sw span{font-size:12px;opacity:.85}
+  .sw.deep{background:#102c3c;color:#eef6f8}
+  .sw.blue{background:#2096ba;color:#04222a}
+  .sw.pink{background:#f24b78;color:#ffffff}
+  .sw.cloud{background:#e7edf2;color:#102c3c}
+  .type-row{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+  .type-chip{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:13px}
+  .type-chip b{display:block;font-size:15px}
+  .founders{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+  .founder{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg2)}
+  .founder img{width:100%;display:block;aspect-ratio:1/1;object-fit:cover}
+  .founder div{padding:12px 14px}
+  .founder b{display:block;font-size:15px}
+  .founder span{font-size:12px;color:var(--muted)}
+  label{display:block;font-size:13px;font-weight:700;color:var(--muted);margin:14px 0 6px}
+  select{width:100%;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:12px;font-size:15px}
+  .caption-out{background:var(--bg2);border:1px dashed var(--blue-dark);border-radius:12px;padding:16px;margin-top:16px;font-size:15px;white-space:pre-line}
+  .btn{display:inline-block;background:var(--blue);color:#04222a;font-weight:700;border:none;border-radius:999px;padding:12px 22px;font-size:15px;cursor:pointer;margin-top:14px}
+  .btn.ghost{background:transparent;color:var(--blue);border:1px solid var(--blue)}
+  .check{display:flex;gap:12px;align-items:flex-start;padding:13px 0;border-bottom:1px solid var(--line);cursor:pointer}
+  .check:last-child{border-bottom:none}
+  .check input{width:20px;height:20px;accent-color:var(--blue);margin-top:3px;flex-shrink:0}
+  .check b{display:block;font-size:15px}
+  .check span{color:var(--muted);font-size:13px}
+  .counter{font-size:14px;font-weight:700;color:var(--blue);margin-bottom:6px}
+  .bar{height:8px;background:var(--bg2);border-radius:99px;overflow:hidden;margin-bottom:18px}
+  .bar i{display:block;height:100%;background:var(--blue);width:0%;transition:width .3s}
+  .acc{border:1px solid var(--line);border-radius:12px;margin-bottom:10px;overflow:hidden}
+  .acc-h{width:100%;background:var(--card);color:var(--ink);border:none;text-align:left;padding:16px;font-size:15px;font-weight:700;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+  .acc-h span{color:var(--blue)}
+  .acc-b{display:none;padding:0 16px 16px;color:var(--muted);font-size:14px;background:var(--card)}
+  .acc.open .acc-b{display:block}
+  .stand{background:#12232e;border-left:4px solid var(--pink);border-radius:12px;padding:20px}
+  .stand h2{margin-top:0}
+  .stand p{color:var(--soft);font-size:15px}
+  .stand p+p{margin-top:10px}
+  .close{text-align:center;padding:48px 0 20px}
+  .close h2{font-size:30px}
+  .close p{color:var(--muted);margin-top:10px}
+  .reply{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:24px;text-align:left}
+  .reply p{font-size:15px;color:var(--soft)}
+  .reply .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+  footer{border-top:1px solid var(--line);padding:28px 0 40px;text-align:center;color:var(--muted);font-size:13px}
+  footer a{color:var(--blue);text-decoration:none}
+  footer img{height:30px;margin-bottom:8px}
+  .proof{font-size:13px;color:var(--muted);margin-top:14px}
+  .proof b{color:var(--soft)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="head-in">
+    <div class="brand">
+      <div class="mark"><img src="https://socialalchemy.co/hero/logo.png" alt="Social Alchemy logo"></div>
+      <div><b>SOCIAL ALCHEMY</b><small>FULL SERVICE SOCIAL GROWTH PARTNER</small></div>
+    </div>
+    <a class="pill" href="#reply">Approve</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="kicker">Social media design, What If content series</div>
+    <h1>What if every graphic <span>stopped the scroll?</span></h1>
+    <p class="lede">The What If series already proves the idea works. What If Apple Water reached 7.7M views. This plan turns that one hit into a repeatable graphic system, so every new What If idea ships fast, looks like Social Alchemy, and still earns its own stop.</p>
+    <div class="facts">
+      <div class="fact"><b>1.9B+</b> organic views driven by Social Alchemy</div>
+      <div class="fact"><b>20+</b> brands grown on organic social</div>
+      <div class="fact"><b>Phase 1</b> first set of 5 graphics, $90</div>
+    </div>
+    <figure class="hero-img">
+      <img src="https://media-staging.socialalchemy.co/images/2026/10/85e65ca6-7d11-4b6a-8006-fa6d0957ba63.png" alt="The Social Alchemy team working together in the studio">
+      <figcaption>The Social Alchemy team at work, from socialalchemy.co</figcaption>
+    </figure>
+    <p class="proof">Relevant work: <b>Sentra</b> and <b>Linea Nova</b> (social media systems), <b>Origin Biotics</b> (health and lifestyle brand design). Full case studies on my Behance profile.</p>
+  </div>
+</div>
+
+<div class="wrap">
+
+<section>
+  <div class="num">01, THE SERIES</div>
+  <h2>One system, endless What Ifs</h2>
+  <p class="sub">Tap a concept to preview it. Every graphic follows the same grid, the same type scale and the same bold colour rules, so the series looks like one brand while each idea still surprises.</p>
+  <div class="tabs" id="tabs">
+    <button class="tab active" data-t="apple">What If Apple Water</button>
+    <button class="tab" data-t="bero">What If BERO</button>
+    <button class="tab" data-t="halfday">What If Halfday</button>
+  </div>
+  <div class="post">
+    <div class="post-top">
+      <div class="post-tag" id="postTag">Proven format, 7.7M views</div>
+      <h3 id="postTitle">What If Apple sold water?</h3>
+      <p id="postBody">The original What If film, rebuilt as a feed graphic: a clean product hero, one impossible idea in huge type, and the Social Alchemy treatment that made the video travel. Portrait 4:5 for the feed, 16:9 for everywhere else.</p>
+    </div>
+    <div class="post-foot"><span>Formats: 4:5 portrait + 16:9 landscape</span><b id="postUse">For the feed and beyond</b></div>
+  </div>
+</section>
+
+<section>
+  <div class="num">02, THE LOOK</div>
+  <h2>Your colours, your energy</h2>
+  <p class="sub">This palette is sampled from socialalchemy.co, so the graphics feel like your site from day one. Deep alchemy navy for backgrounds, signal blue for the idea, hot pink for the punch, cloud for breathing room.</p>
+  <div class="swatches">
+    <div class="sw deep"><b>Deep Alchemy</b><span>#102C3C, backgrounds</span></div>
+    <div class="sw blue"><b>Signal Blue</b><span>#2096BA, accent</span></div>
+    <div class="sw pink"><b>Hot Pink</b><span>#F24B78, highlights</span></div>
+    <div class="sw cloud"><b>Cloud</b><span>#E7EDF2, breathing room</span></div>
+  </div>
+  <div class="type-row">
+    <div class="type-chip"><b>Headlines</b>Bold, huge, one impossible idea</div>
+    <div class="type-chip"><b>Body</b>Short, plain, easy to read at thumb size</div>
+    <div class="type-chip"><b>Labels</b>Small caps, signal blue</div>
+  </div>
+  <div class="founders">
+    <div class="founder">
+      <img src="https://media-staging.socialalchemy.co/images/2026/10/5ce73a24-28f3-4efc-a53b-868c0e7159dc.jpg" alt="Ari Savitsky, Co-Founder and CEO of Social Alchemy">
+      <div><b>Ari Savitsky</b><span>Co-Founder and CEO</span></div>
+    </div>
+    <div class="founder">
+      <img src="https://media-staging.socialalchemy.co/images/2026/10/0ddf82e8-b8d7-4941-b645-4b14591a2422.jpg" alt="Luke Evenson, Co-Founder and Creative Director of Social Alchemy">
+      <div><b>Luke Evenson</b><span>Co-Founder and Creative Director</span></div>
+    </div>
+  </div>
+  <p class="proof">Ari and Luke founded Social Alchemy in early 2025: winning on social is not luck, it is repeatable creative systems. This graphic system is built on exactly that idea.</p>
+</section>
+
+<section>
+  <div class="num">03, THE WORDS</div>
+  <h2>Hooks that earn the stop</h2>
+  <p class="sub">Pick a What If idea and a tone, and the composer drafts the hook and caption your graphic will carry. Every hook is written to make the thumb pause, then hand over to the idea.</p>
+  <label for="idea">What If idea</label>
+  <select id="idea">
+    <option value="apple">What If Apple sold water?</option>
+    <option value="bero">What If BERO made a sports drink?</option>
+    <option value="halfday">What If Halfday sold breakfast?</option>
+    <option value="general">What If your brand did the unexpected?</option>
+  </select>
+  <label for="tone">Tone</label>
+  <select id="tone">
+    <option value="bold">Bold and playful</option>
+    <option value="curious">Curious and clever</option>
+    <option value="short">Short and punchy</option>
+  </select>
+  <button class="btn" onclick="compose()">Draft my hook</button>
+  <div class="caption-out" id="capOut">Your hook draft will appear here. Tap "Draft my hook" to try it.</div>
+  <p class="proof">Note: hooks are drafted from your own series ideas and client brands, never invented from thin air.</p>
+</section>
+
+<section>
+  <div class="num">04, THE CHECKLIST</div>
+  <h2>Before any graphic ships</h2>
+  <p class="sub">A series lives or dies on consistency. This is the exact checklist I run on every design before delivery.</p>
+  <div class="counter" id="counter">0 of 6 checks done</div>
+  <div class="bar"><i id="barFill"></i></div>
+  <div id="checks">
+    <label class="check"><input type="checkbox" onchange="count()"><span><b>Hook lands in one second</b><span>The idea is clear before anyone reads the caption.</span></span></label>
+    <label class="check"><input type="checkbox" onchange="count()"><span><b>Readable at thumb size</b><span>Headline legible on a phone, no tiny text.</span></span></label>
+    <label class="check"><input type="checkbox" onchange="count()"><span><b>Brand rules followed</b><span>Colours, logo space and type scale match the system.</span></span></label>
+    <label class="check"><input type="checkbox" onchange="count()"><span><b>Both formats complete</b><span>Portrait 4:5 for the feed and 16:9 landscape, both finished.</span></span></label>
+    <label class="check"><input type="checkbox" onchange="count()"><span><b>Editable files attached</b><span>Clean, organised source files your team can edit and reuse.</span></span></label>
+    <label class="check"><input type="checkbox" onchange="count()"><span><b>Series fit checked</b><span>The graphic sits naturally beside the last What If post.</span></span></label>
+  </div>
+</section>
+
+<section>
+  <div class="num">05, HOW IT WORKS</div>
+  <h2>Simple process, no surprises</h2>
+  <p class="sub">Tap a question to open it.</p>
+  <div class="acc">
+    <button class="acc-h" onclick="toggleAcc(this)">What do I get in Phase 1? <span>+</span></button>
+    <div class="acc-b">A first set of 5 What If graphics for $90, each in portrait 4:5 and landscape 16:9, with clean editable files your team can reuse, and one free round of changes on every graphic. If the first graphic is not right, you do not pay for the rest.</div>
+  </div>
+  <div class="acc">
+    <button class="acc-h" onclick="toggleAcc(this)">How do you keep the series consistent? <span>+</span></button>
+    <div class="acc-b">One template system: the same grid, type scale and colour rules on every graphic, so the feed reads as one series while each idea still feels fresh. New ideas drop into the system instead of starting from zero.</div>
+  </div>
+  <div class="acc">
+    <button class="acc-h" onclick="toggleAcc(this)">What do you need from us? <span>+</span></button>
+    <div class="acc-b">Your logo and any brand files you have, plus your next What If idea. The palette here is sampled from your site, and once your files arrive the system is rebuilt in your exact colours at no extra design cost in Phase 1.</div>
+  </div>
+  <div class="acc">
+    <button class="acc-h" onclick="toggleAcc(this)">What happens after Phase 1? <span>+</span></button>
+    <div class="acc-b">If the first set feels right, we agree the full scope and price on a call: a monthly rhythm for the series, more ideas per month, and templates your team can run with.</div>
+  </div>
+  <div class="acc">
+    <button class="acc-h" onclick="toggleAcc(this)">How fast is delivery? <span>+</span></button>
+    <div class="acc-b">The first graphic is delivered within 5 days of receiving your logo, brand files and first idea, with one free round of changes on every graphic.</div>
+  </div>
+</section>
+
+<section>
+  <div class="stand">
+    <div class="num">WHERE I STAND</div>
+    <h2>Honest note</h2>
+    <p>I have designed social systems for Sentra and Linea Nova, and brand and social work for health and lifestyle brands including Origin Biotics. I have not designed for Social Alchemy before, and your What If series is video led, so I will not pretend the graphic system is the whole show. What I bring is the feed side of the series: bold, consistent graphics that carry each idea across formats your videos do not reach.</p>
+    <p>One gap to name plainly: no official Social Alchemy brand guide was publicly available, so the palette here is sampled from your website. Once you share your logo and brand files, the system is rebuilt in your exact colours at no extra design cost in Phase 1.</p>
+  </div>
+</section>
+
+<div class="close">
+  <div class="num">THE CLOSE</div>
+  <h2>What if the next one is the one that breaks through?</h2>
+  <p>Let us start with your next What If idea, and make the first graphic one your team is proud to post.</p>
+  <div class="reply" id="reply">
+    <p><b>Your reply, ready to send:</b><br>"Hi Cornelius, let us start with our next What If idea. Here is our logo and brand files."</p>
+    <div class="btns">
+      <button class="btn" onclick="copyReply()">Copy my reply</button>
+      <a class="btn ghost" href="https://www.behance.net/joblist?sort=recent&freelanceJobId=586729">Open the job post</a>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<footer>
+  <img src="https://socialalchemy.co/hero/logo.png" alt="Social Alchemy logo"><br>
+  Prepared by Cornelius Chiemika, CCD Concept<br>
+  <a href="https://chryscorneldesign.site">chryscorneldesign.site</a> &middot; Behance: behance.net/cornelichiemik
+</footer>
+
+<script>
+var posts = {
+  apple: {tag:"Proven format, 7.7M views", title:"What If Apple sold water?", body:"The original What If film, rebuilt as a feed graphic: a clean product hero, one impossible idea in huge type, and the Social Alchemy treatment that made the video travel. Portrait 4:5 for the feed, 16:9 for everywhere else.", use:"For the feed and beyond"},
+  bero: {tag:"Client series idea", title:"What If BERO made a sports drink?", body:"A BERO idea in the same system: the non alcoholic beer brand your team already grows, reimagined as the drink for the morning after. Same grid, same energy, a new surprise for the feed.", use:"For a client series"},
+  halfday: {tag:"Client series idea", title:"What If Halfday sold breakfast?", body:"A Halfday idea in the same system: the iced tea brand, reimagined as the first thing on the breakfast table. One bold product hero, one impossible idea, instantly recognisable as a What If.", use:"For a client series"}
+};
+document.querySelectorAll("#tabs .tab").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    document.querySelectorAll("#tabs .tab").forEach(function(b){b.classList.remove("active")});
+    btn.classList.add("active");
+    var p = posts[btn.dataset.t];
+    document.getElementById("postTag").textContent = p.tag;
+    document.getElementById("postTitle").textContent = p.title;
+    document.getElementById("postBody").textContent = p.body;
+    document.getElementById("postUse").textContent = p.use;
+  });
+});
+function count(){
+  var boxes = document.querySelectorAll("#checks input");
+  var done = 0;
+  boxes.forEach(function(b){ if(b.checked) done++; });
+  document.getElementById("counter").textContent = done + " of 6 checks done";
+  document.getElementById("barFill").style.width = (done/6*100) + "%";
+}
+function toggleAcc(btn){
+  var acc = btn.parentElement;
+  var open = acc.classList.contains("open");
+  document.querySelectorAll(".acc").forEach(function(a){a.classList.remove("open")});
+  if(!open) acc.classList.add("open");
+  btn.querySelector("span").textContent = open ? "+" : "-";
+}
+function compose(){
+  var idea = document.getElementById("idea").value;
+  var tone = document.getElementById("tone").value;
+  var lines = {
+    apple: "What If Apple sold water?",
+    bero: "What If BERO made a sports drink?",
+    halfday: "What If Halfday sold breakfast?",
+    general: "What If your brand did the unexpected?"
+  };
+  var openers = {
+    bold: "Stop. Imagine this on your feed. ",
+    curious: "Here is an idea we could not shake. ",
+    short: "What if? "
+  };
+  var closers = {
+    bold: "Bold ideas win the scroll. Tell us your What If in the comments.",
+    curious: "Would you try it? Tell us in the comments.",
+    short: "Your turn. What is your What If?"
+  };
+  var out = lines[idea] + "\n\n" + openers[tone] + "Social Alchemy turns impossible ideas into the posts people remember. " + closers[tone] + "\n\n#WhatIf #SocialAlchemy #SocialMediaDesign";
+  document.getElementById("capOut").textContent = out;
+}
+function copyReply(){
+  var txt = "Hi Cornelius, let us start with our next What If idea. Here is our logo and brand files.";
+  if(navigator.clipboard){ navigator.clipboard.writeText(txt); }
+  alert("Reply copied. Paste it into your Behance message to Cornelius.");
+}
+</script>
+</body>
+</html>
