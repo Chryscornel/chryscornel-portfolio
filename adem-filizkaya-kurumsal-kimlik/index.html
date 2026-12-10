@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Önce logo. Sonra her yerde aynı dil. Adem Filizkaya için kurumsal kimlik planı</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0b1f3a;--bg2:#10294d;--card:#122c52;--gold:#e8a317;--gold2:#f5c04a;--ice:#f6f4ef;--ink:#f6f4ef;--muted:#b9c6da;--line:#24466e;--deep:#071426}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--gold)}
+header{position:sticky;top:0;z-index:20;background:rgba(11,31,58,.97);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:12px 18px}
+.wordmark-head{font-size:18px;font-weight:800;letter-spacing:1px;color:var(--ink);text-decoration:none;font-family:Arial,sans-serif}
+.wordmark-head em{color:var(--gold);font-style:normal}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--gold);color:#0b1f3a!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{padding:0 0 52px;text-align:center}
+.hero-inner{padding:52px 20px 0}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--gold);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:840px}
+h1 em{color:var(--gold);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--gold);color:#0b1f3a;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left}
+.letter p{margin-bottom:12px}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--gold);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.card p{margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--gold);background:transparent;color:var(--ink);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--gold);color:#0b1f3a}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer;font-size:17px}
+summary .fee-tag{float:right;color:var(--gold);font-family:Arial,sans-serif;font-size:15px}
+details p{margin-top:10px;color:var(--muted)}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;cursor:pointer;font-family:Arial,sans-serif}
+.counter{font-family:Arial,sans-serif;font-weight:800;color:var(--gold);margin-bottom:14px}
+.fee{background:var(--gold);color:#0b1f3a;border-radius:18px;padding:24px;margin-top:18px}
+.fee strong{font-size:26px}
+.fee table{width:100%;font-family:Arial,sans-serif;font-size:15px;margin:14px 0;border-collapse:collapse}
+.fee td{padding:6px 0;border-bottom:1px solid rgba(11,31,58,.25)}
+.fee td:last-child{text-align:right;font-weight:700}
+.reply{background:#10294d;border:1px solid var(--line);border-radius:20px;padding:28px}
+.reply h2{color:var(--ink)}
+.reply-box{background:#fff;color:#22303c;border-radius:14px;padding:18px;margin:16px 0;font-family:Arial,sans-serif}
+.reply button{background:#fff;color:#0b1f3a;border:none}
+.wa{display:inline-block;margin-left:10px;background:#25d366;color:#0b1f3a;text-decoration:none;padding:10px 15px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+footer{text-align:center;padding:44px 20px;color:var(--muted)}
+footer .wordmark-foot{font-size:clamp(28px,6vw,50px);font-weight:800;color:var(--ink);letter-spacing:1px;font-family:Arial,sans-serif}
+footer .wordmark-foot em{color:var(--gold);font-style:normal}
+.style-box{border-radius:16px;padding:30px 18px;text-align:center;background:var(--bg2);margin-bottom:14px;border:1px solid var(--line)}
+.style-box .mark{font-size:56px;line-height:1}
+.style-box small{display:block;font-size:15px;color:var(--muted);margin-top:10px;font-family:Arial,sans-serif}
+.swatches{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.swatch{flex:1;min-width:120px;border-radius:12px;padding:14px;font-family:Arial,sans-serif;font-size:13px;font-weight:700;border:1px solid var(--line)}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+<a class="wordmark-head" href="#top">ADEM <em>FİLİZKAYA</em></a>
+<nav><a href="#logo">Logo Yönleri</a><a href="#uyarlama">Uyarlamalar</a><a href="#teslim">Teslim</a><a href="#ucret">Ücret</a><a href="#cevap">Cevap</a><a class="approve" href="#cevap">Onayla</a></nav>
+</header>
+
+<div class="hero" id="top">
+<div class="hero-inner">
+<div class="eyebrow">Kurumsal Kimlik Planı, Adem Filizkaya için</div>
+<h1>Önce logo. <em>Sonra her yerde aynı dil.</em></h1>
+<p class="lead">Web siteniz yolda ve önce kimlik lazım. Önce logoyu tasarlıyoruz, sonra aynı logoyu e-posta imzanızda, kartvizitinizde ve antetli kağıdınızda kullanıyoruz. Bu plan, ilk adımı, uyarlamaları ve teslimi gösteriyor.</p>
+<div class="facts"><span>Faz 1, 200 Dolar</span><span>Logo + 3 uyarlama</span><span>İlk logo konsepti ücretsiz</span><span>Teslim 5 gün</span></div>
+<a class="scrollbtn" href="#logo">Logo yönlerini gör</a>
+<div class="letter"><p><strong>Merhaba Adem,</strong></p><p>İsteğinizi okudum. Önce logo, sonra e-posta imzası, kartvizit ve antetli kağıt için uyarlama. Web siteniz hazır olduğunda kimliğiniz de hazır olmalı, bu plan tam da bunu yapıyor.</p><p>İki dürüst not. İngilizce çalışıyorum, bu yüzden brifingler yazılı oluyor ve onayladığınız Türkçe metinleri aynen kullanıyorum. İkincisi, henüz bir şirket adı, sektör veya mevcut bir logo vermediniz, bu yüzden bu sayfadaki renkler ve logo yönleri birer öneridir. Birlikte seçiyoruz, ben dayatmıyorum.</p><p>Cornelius</p></div>
+</div>
+</div>
+
+<section id="logo">
+<div class="num">01 LOGO YÖNLERİ</div>
+<h2>Üç yön, bir seçim, sizin kararınız.</h2>
+<p class="sub">Bir yöne dokunun. Üçü de aynı logodan doğar, ama farklı bir karakter taşır. Seçtiğiniz yönü birlikte geliştiriyoruz.</p>
+<div class="picker">
+<button class="active" onclick="showStyle(0,this)">Modern ve sade</button>
+<button onclick="showStyle(1,this)">Klasik ve güvenilir</button>
+<button onclick="showStyle(2,this)">Cesur ve akılda kalıcı</button>
+</div>
+<div class="style-box" id="styleBox"><div class="mark">A</div><small id="styleNote">Modern ve sade. Temiz bir yazı tipi, gereksiz çizgi yok. Küçük bir e-posta imzasında da, büyük bir antetli kağıtta da net okunur. Web siteniz için en rahat büyüyen yön.</small></div>
+<div class="card"><h3 style="color:var(--gold)">Önerilen renkler</h3><p>Henüz bir markanız olmadığı için renkler de öneridir. Seçtiğiniz logo yönüne göre birlikte netleştiriyoruz.</p>
+<div class="swatches">
+<div class="swatch" style="background:#0b1f3a;color:#f6f4ef">Lacivert<br>#0B1F3A</div>
+<div class="swatch" style="background:#e8a317;color:#0b1f3a">Altın<br>#E8A317</div>
+<div class="swatch" style="background:#f6f4ef;color:#0b1f3a">Kırık beyaz<br>#F6F4EF</div>
+<div class="swatch" style="background:#6b7280;color:#fff">Gri<br>#6B7280</div>
+</div>
+<p class="note">Lacivert güven verir, altın dikkat çeker, kırık beyaz baskıda temiz durur. Son palet, şirket adınız ve sektörünüz netleşince seçilir.</p></div>
+<div class="card"><p><strong>Örnek işlerim:</strong> Koordi ve Linea Nova için logo ve kimlik sistemleri, Amazing Grace için marka rehberi hazırladım. Hepsini Behance profilimde görebilirsiniz: <a href="https://www.behance.net/cornelichiemik" target="_blank" rel="noopener">behance.net/cornelichiemik</a>.</p></div>
+</section>
+
+<section id="uyarlama">
+<div class="num">02 UYARLAMALAR</div>
+<h2>Bir logo, üç yerde aynı görünüm.</h2>
+<p class="sub">Logo hazır olunca aynı sistem üç uyarlamaya dönüşür. Her biri için neyin teslim edildiğini görmek için dokunun.</p>
+<details open><summary>1. E-posta imzası</summary><p>Logo, adınız, unvanınız, telefonunuz ve web adresiniz, her e-postada aynı düzende. Kopyalayıp yapıştırabileceğiniz hazır imza dosyası ile teslim edilir.</p></details>
+<details><summary>2. Kartvizit</summary><p>Ön yüzde logo, arka yüzde iletişim bilgileri. Baskıya hazır dosya olarak teslim edilir, matbaaya doğrudan gönderilebilir.</p></details>
+<details><summary>3. Antetli kağıt</summary><p>Üstte logo, altta iletişim bilgileri. Teklif ve resmi yazılar için hazır şablon, Word ve PDF olarak teslim edilir.</p></details>
+<div class="card"><p><strong>Hepsi aynı sistem:</strong> bir logo, üç uyarlama, her temas noktasında aynı dil. Web siteniz hazır olduğunda aynı kimlik oraya da taşınır, bu Faz 1 sonrası ayrı bir adım olur.</p></div>
+</section>
+
+<section id="teslim">
+<div class="num">03 TESLİM</div>
+<h2>Beş günde, adım adım.</h2>
+<p class="sub">Adımlara dokunun, tamamlananları işaretleyin. İlk logo konseptini ücretsiz gösteriyorum, beğenmezseniz devam etmiyorsunuz.</p>
+<div class="counter" id="counter">0 / 5 tamamlandı</div>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Üç logo yönü sunuldu, siz birini seçtiniz</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Seçilen logo son hâline getirildi</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> E-posta imzası dosyası teslim edildi</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Kartvizit baskı dosyası teslim edildi</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Antetli kağıt şablonu ve mini marka rehberi teslim edildi</label>
+<div class="card"><strong>Zaman çizelgesi:</strong> 1. ve 2. gün, üç logo yönü hazırlanır. 3. ve 4. gün, seçtiğiniz yön geliştirilir. 5. gün, üç uyarlama ve dosyalar teslim edilir. Her güncellemede size bir bağlantı gönderirim, açıp yorum yazabilirsiniz.</div>
+</section>
+
+<section id="ucret">
+<div class="num">04 TESLİM VE ÜCRET</div>
+<h2>Faz 1 önce, tam kapsam bir görüşmede.</h2>
+<p class="sub">Bir kaleme dokunun. Faz 1, 200 dolar, logo ve üç uyarlamayı kapsar. Web sitesi için tam marka sistemi henüz net değil, bu yüzden tam kapsam ve fiyatı Faz 1 sonrası bir görüşmede netleştiriyoruz, asla Faz 1 bandına kilitlemiyoruz.</p>
+<details open><summary>1. İlk logo konsepti, ücretsiz <span class="fee-tag">0 Dolar</span></summary><p>Üç yönden birini seçmeden önce ilk konsepti ücretsiz görüyorsunuz. Beğenmezseniz devam etmiyorsunuz, kalanı ödemiyorsunuz.</p></details>
+<details><summary>2. Logo, son hâli <span class="fee-tag">120 Dolar</span></summary><p>Seçilen yönün son hâli, renkli ve tek renk sürümleri, web ve baskı dosyaları. Bir ücretsiz değişiklik turu dahil.</p></details>
+<details><summary>3. Üç uyarlama <span class="fee-tag">80 Dolar</span></summary><p>E-posta imzası, kartvizit ve antetli kağıt, logonuzla aynı sistemde. Bir ücretsiz değişiklik turu dahil.</p></details>
+<div class="fee"><div>Faz 1, istendiği gibi</div><strong>200 Dolar toplam</strong>
+<table>
+<tr><td>İlk logo konsepti, ücretsiz</td><td>0 Dolar</td></tr>
+<tr><td>Logo, son hâli</td><td>120 Dolar</td></tr>
+<tr><td>E-posta imzası, kartvizit, antetli kağıt</td><td>80 Dolar</td></tr>
+<tr><td><strong>Toplam</strong></td><td><strong>200 Dolar</strong></td></tr>
+</table>
+<p>100 ile 250 dolar aralığınızın içinde. Her parçada bir ücretsiz değişiklik turu var. Teslim 5 gün.</p></div>
+</section>
+
+<section>
+<div class="num">05 DÜRÜST BİR NOT</div>
+<h2>Ne biliyorum, ne bilmiyorum.</h2>
+<div class="card"><p>Marka kimliği benim işim. Koordi ve Linea Nova için logo ve kimlik sistemleri, Amazing Grace için marka rehberi hazırladım, bu yüzden logo, kartvizit ve antetli kağıt tarafı kanıtlanmış bir iş.</p><p>Dürüst sınırlar: şirket adınızı, sektörünüzü ve web sitenizin içeriğini henüz bilmiyorum, bu yüzden renkler ve logo yönleri öneri olarak duruyor. İngilizce çalışıyorum, brifingler yazılı oluyor ve onayladığınız Türkçe metinleri aynen kullanıyorum. Bu yüzden ilk konsept ücretsiz, yönü görmeden ödeme yapmıyorsunuz.</p></div>
+<p style="font-size:22px;color:var(--gold);text-align:center">Bir logo, her yerde aynı hikâye.</p>
+</section>
+
+<section id="cevap">
+<div class="reply">
+<div class="num" style="color:var(--gold)">ONAYLAYIN VEYA CEVAP VERİN</div>
+<h2>Bu hafta kısa bir görüşme yapalım mı?</h2>
+<p>Cevabı kopyalayın ve Behance üzerinden bana gönderin, veya WhatsApp ile doğrudan açın.</p>
+<div class="reply-box" id="replyBox">Merhaba Cornelius, planınız hoşumuza gitti, Faz 1 için 200 dolar uygun. Lütfen ilk logo konsepti ile başlayın, yönü birlikte seçelim. Bu hafta kısa bir görüşme yapalım. Adem</div>
+<button onclick="copyReply()">Cevabı kopyala</button><a class="wa" href="https://wa.me/?text=Merhaba%20Cornelius%2C%20plan%C4%B1n%C4%B1z%20ho%C5%9Fumuza%20gitti%2C%20Faz%201%20i%C3%A7in%20200%20dolar%20uygun.%20L%C3%BCtfen%20ilk%20logo%20konsepti%20ile%20ba%C5%9Flay%C4%B1n%2C%20y%C3%B6n%C3%BC%20birlikte%20se%C3%A7elim.%20Bu%20hafta%20k%C4%B1sa%20bir%20g%C3%B6r%C3%BC%C5%9Fme%20yapal%C4%B1m.%20Adem" target="_blank" rel="noopener">WhatsApp ile aç</a>
+</div>
+</section>
+
+<footer><div class="wordmark-foot">ADEM <em>FİLİZKAYA</em></div><div style="font-size:22px;color:var(--ink)">Kurumsal kimlik planı, Adem Filizkaya için hazırlandı</div><p>Hazırlayan: Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p><p style="margin-top:12px">Bu planı okuduğunuz için teşekkürler. Logonuzu sizin için yapmayı isterim.</p></footer>
+
+<script>
+var styles=[
+{mark:'A',note:'Modern ve sade. Temiz bir yazı tipi, gereksiz çizgi yok. Küçük bir e-posta imzasında da, büyük bir antetli kağıtta da net okunur. Web siteniz için en rahat büyüyen yön.'},
+{mark:'AF',note:'Klasik ve güvenilir. Dengeli bir serif yazı tipi, sakin ve oturaklı bir duruş. Resmi yazılar ve teklifler için güven verir, yıllarca eskimez.'},
+{mark:'◆',note:'Cesur ve akılda kalıcı. Güçlü bir sembol, kartvizitte ilk bakışta fark edilir. Rakiplerden ayrılmak isteyen bir marka için en iddialı yön.'}
+];
+function showStyle(i,btn){var d=styles[i];document.querySelector('#styleBox .mark').textContent=d.mark;document.getElementById('styleNote').textContent=d.note;var b=document.querySelectorAll('.picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+function countChecks(){var c=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=c+' / 5 tamamlandı'}
+function copyReply(){var t=document.getElementById('replyBox').innerText;navigator.clipboard.writeText(t).then(function(){alert('Cevap kopyalandı.')})}
+</script>
+</body>
+</html>
