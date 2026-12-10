@@ -1,0 +1,1680 @@
+{
+  "projects": [
+    {
+      "slug": "koordi",
+      "title": "Koordi",
+      "descriptor": "Brand identity for an event app",
+      "category": "Branding",
+      "internal_or_external": 0,
+      "images": [
+        {
+          "image": "/media/koordi-event-app-branding-product-amp-visual-system-cover.webp",
+          "alt": "Koordi project visual"
+        }
+      ],
+      "videos": [],
+      "models": false,
+      "bg_color": "#f3efe5",
+      "light_mode": true,
+      "tags": [
+        "Brand Identity",
+        "Product Visual System"
+      ],
+      "services": [
+        "Brand Identity",
+        "Product Visual System"
+      ],
+      "client": "Koordi",
+      "sections": {
+        "hero_media": {
+          "type": "image",
+          "src": "/media/koordi-event-app-branding-product-amp-visual-system-cover.webp",
+          "alt": "Koordi project visual"
+        },
+        "overview": "Koordi simplifies event planning by connecting users with trusted, verified vendors. A full identity and product visual system for the event-tech platform, built from the logo and colour system through to the design language used inside the app.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "Koordi needed one identity that could carry an event app from the app store to the venue floor. The work covers the logo, the colour system and the visual language used inside the product."
+          },
+          {
+            "heading": "The problem",
+            "text": "Planning was scattered. Communication was spread out, vendors were unverified, and coordination was poor."
+          },
+          {
+            "heading": "The brand concept",
+            "text": "Connection and coordination. The K mark is made of touchpoints coming together, with a central orange node for coordination, and rounded geometry to keep it friendly and accessible."
+          },
+          {
+            "heading": "The visual direction",
+            "text": "A deep purple gradient with an orange accent, Sora typography, and minimal layered compositions inspired by the app interface."
+          },
+          {
+            "heading": "Tools used",
+            "text": "Adobe Illustrator, Adobe Photoshop and Canva."
+          }
+        ],
+        "brand": {
+          "heading": "Creating the brand",
+          "text": "The system was built to be practical first. A mark and colour palette that stay legible at small sizes, with a visual language the product team can extend without the brand drifting.",
+          "images": []
+        },
+        "delivered": [
+          "Logo and colour system",
+          "Product visual system",
+          "In-app design language"
+        ],
+        "stack": [
+          {
+            "src": "/media/koordi-behance-01.webp",
+            "alt": "Koordi Behance presentation, image 1 of 10"
+          },
+          {
+            "src": "/media/koordi-behance-02.webp",
+            "alt": "Koordi Behance presentation, image 2 of 10"
+          },
+          {
+            "src": "/media/koordi-behance-03.webp",
+            "alt": "Koordi Behance presentation, image 3 of 10"
+          },
+          {
+            "src": "/media/koordi-behance-04.webp",
+            "alt": "Koordi Behance presentation, image 4 of 10"
+          },
+          {
+            "src": "/media/koordi-behance-05.webp",
+            "alt": "Koordi Behance presentation, image 5 of 10"
+          },
+          {
+            "src": "/media/koordi-behance-06.webp",
+            "alt": "Koordi Behance presentation, image 6 of 10"
+          },
+          {
+            "src": "/media/koordi-behance-07.webp",
+            "alt": "Koordi Behance presentation, image 7 of 10"
+          },
+          {
+            "src": "/media/koordi-behance-08.webp",
+            "alt": "Koordi Behance presentation, image 8 of 10"
+          },
+          {
+            "src": "/media/koordi-behance-09.webp",
+            "alt": "Koordi Behance presentation, image 9 of 10"
+          },
+          {
+            "src": "/media/koordi-behance-10.webp",
+            "alt": "Koordi Behance presentation, image 10 of 10"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "crocs",
+      "title": "Crocs",
+      "descriptor": "AI video ad for a footwear commercial",
+      "category": "AI Video",
+      "internal_or_external": 0,
+      "link": null,
+      "images": [
+        {
+          "image": "/media/crocs-commercial-poster.jpg",
+          "alt": "Crocs project visual"
+        },
+        {
+          "image": "/media/ai-product-ad-demo-poster.jpg",
+          "alt": "Crocs project visual"
+        }
+      ],
+      "videos": [
+        {
+          "src": "/media/crocs-commercial.mp4",
+          "poster": "/media/crocs-commercial-poster.jpg"
+        },
+        {
+          "src": "/media/ai-product-ad-demo.mp4",
+          "poster": "/media/crocs-commercial-poster.jpg"
+        }
+      ],
+      "models": false,
+      "bg_color": "#fdf0d3",
+      "light_mode": true,
+      "tags": [
+        "AI Video",
+        "UGC and Product Video"
+      ],
+      "services": [
+        "AI Video",
+        "UGC and Product Video"
+      ],
+      "client": "Crocs",
+      "sections": {
+        "hero_media": {
+          "type": "video",
+          "src": "/media/crocs-commercial.mp4",
+          "poster": "/media/crocs-commercial-poster.jpg",
+          "alt": "Crocs video"
+        },
+        "overview": "A short AI video ad for Crocs, built as a product commercial for the feed, with the product and the energy of the brand doing the talking.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "A product commercial for the feed. Bold, fast and playful, the way Crocs is, with the shoe at the centre of every shot."
+          },
+          {
+            "heading": "The cut",
+            "text": "Built as an AI video ad. The commercial leads with the product, keeps the pace high and the shots short, and ends on the brand, so it works with or without sound. Also in the series: the AI Product Ad Demo, a seventeen second unbranded spot showing the product and the result."
+          }
+        ],
+        "concept": {
+          "label": "Concept exploration",
+          "caption": "Directions explored for Crocs.",
+          "images": [
+            {
+              "src": "/media/crocs-commercial-poster.jpg",
+              "alt": "Crocs concept 1"
+            },
+            {
+              "src": "/media/ai-product-ad-demo-poster.jpg",
+              "alt": "Crocs concept 2"
+            }
+          ]
+        },
+        "stack": [
+          {
+            "type": "video",
+            "src": "/media/ai-product-ad-demo.mp4",
+            "poster": "/media/ai-product-ad-demo-poster.jpg",
+            "caption": "Also in the series: the AI Product Ad Demo, a seventeen second unbranded spot showing the product and the result.",
+            "tall": true,
+            "aspect": "9:16"
+          }
+        ],
+        "delivered": [
+          "AI video commercial",
+          "Product-focused cut",
+          "Built for social feeds"
+        ]
+      }
+    },
+    {
+      "slug": "origin-biotics",
+      "title": "Origin Biotics",
+      "descriptor": "Supplement brand identity and packaging",
+      "category": "Branding",
+      "internal_or_external": 0,
+      "link": null,
+      "images": [
+        {
+          "image": "/media/origin-biotics-project-preview.webp",
+          "alt": "Origin Biotics project visual"
+        },
+        {
+          "image": "/media/originbiotics-1.webp",
+          "alt": "Origin Biotics project visual"
+        },
+        {
+          "image": "/media/originbiotics-2.webp",
+          "alt": "Origin Biotics project visual"
+        },
+        {
+          "image": "/media/originbiotics-3.webp",
+          "alt": "Origin Biotics project visual"
+        },
+        {
+          "image": "/media/originbiotics-4.webp",
+          "alt": "Origin Biotics project visual"
+        },
+        {
+          "image": "/media/originbiotics-5.webp",
+          "alt": "Origin Biotics project visual"
+        },
+        {
+          "image": "/media/originbiotics-6.webp",
+          "alt": "Origin Biotics project visual"
+        }
+      ],
+      "videos": [],
+      "models": false,
+      "bg_color": "#eef0e2",
+      "light_mode": true,
+      "tags": [
+        "Brand Identity",
+        "Packaging"
+      ],
+      "services": [
+        "Brand Identity",
+        "Packaging",
+        "Social System"
+      ],
+      "client": "Origin Biotics",
+      "sections": {
+        "hero_media": {
+          "type": "image",
+          "src": "/media/origin-biotics-project-preview.webp",
+          "alt": "Origin Biotics project visual"
+        },
+        "overview": "A complete supplement brand built end to end, from the wordmark and packaging through to the social system that keeps it consistent.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "Origin Biotics needed one brand that held together across a pill box, a shelf, and an Instagram grid. The identity pairs a high-contrast serif with a clean sans, anchored by a microbiome mark that works from a capsule blister to a shipping carton."
+          }
+        ],
+        "concept": {
+          "label": "Concept exploration",
+          "caption": "Early directions for the Origin Biotics identity.",
+          "images": [
+            {
+              "src": "/media/originbiotics-1.webp",
+              "alt": "Origin Biotics concept 1"
+            },
+            {
+              "src": "/media/originbiotics-2.webp",
+              "alt": "Origin Biotics concept 2"
+            },
+            {
+              "src": "/media/originbiotics-3.webp",
+              "alt": "Origin Biotics concept 3"
+            }
+          ],
+          "groups": [
+            {
+              "layout": "pair",
+              "images": [
+                {
+                  "src": "/media/originbiotics-1.webp",
+                  "alt": "Origin Biotics concept 1"
+                },
+                {
+                  "src": "/media/originbiotics-3.webp",
+                  "alt": "Origin Biotics concept 3"
+                }
+              ]
+            },
+            {
+              "layout": "feature",
+              "images": [
+                {
+                  "src": "/media/originbiotics-2.webp",
+                  "alt": "Origin Biotics concept 2"
+                }
+              ]
+            }
+          ]
+        },
+        "collage": {
+          "images": [
+            "/media/originbiotics-4.webp",
+            "/media/originbiotics-5.webp",
+            "/media/originbiotics-6.webp"
+          ]
+        },
+        "brand": {
+          "heading": "Creating the brand",
+          "text": "The social system was built as templates so the team can keep posting without the look drifting. Every piece of the brand, from packaging to the grid, uses the same mark, the same type and the same rules.",
+          "images": []
+        },
+        "delivered": [
+          "Wordmark and microbiome symbol",
+          "Packaging design across the product line",
+          "Shipping and unboxing collateral",
+          "Instagram grid and post templates",
+          "Benefits diagram and product education layouts",
+          "Art direction for product photography"
+        ]
+      }
+    },
+    {
+      "slug": "calle-villalar",
+      "title": "Calle Villalar",
+      "descriptor": "Real estate walkthrough edit in Madrid",
+      "category": "AI Video",
+      "internal_or_external": 0,
+      "link": null,
+      "images": [
+        {
+          "image": "/media/calle-villalar-walkthrough-poster.jpg",
+          "alt": "Calle Villalar project visual"
+        }
+      ],
+      "videos": [
+        {
+          "src": "/media/calle-villalar-walkthrough.mp4",
+          "poster": "/media/calle-villalar-walkthrough-poster.jpg"
+        }
+      ],
+      "models": false,
+      "bg_color": "#efe6dc",
+      "light_mode": true,
+      "tags": [
+        "Video Editing",
+        "Real Estate Walkthrough"
+      ],
+      "services": [
+        "Video Editing",
+        "Real Estate Walkthrough"
+      ],
+      "client": "Coleccion Palazzo",
+      "location": "Madrid, Spain",
+      "date": "December 2026",
+      "sections": {
+        "hero_media": {
+          "type": "video",
+          "src": "/media/calle-villalar-walkthrough.mp4",
+          "poster": "/media/calle-villalar-walkthrough-poster.jpg",
+          "alt": "Calle Villalar video",
+          "tall": true,
+          "aspect": "9:16"
+        },
+        "overview": "A 48 second walkthrough of a luxury apartment on Calle Villalar in Madrid, cut to let the rooms and the light carry the viewing.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "A luxury apartment in the Recoletos neighbourhood, filmed room by room. The edit follows the natural path through the home, holding each space long enough to feel it and cutting before the eye wanders."
+          },
+          {
+            "heading": "The cut",
+            "text": "This is an edit, not an AI video. Real footage, cut with a steady pace, warm colour and quiet transitions, so the apartment sells itself the way a good viewing does."
+          }
+        ],
+        "delivered": [
+          "48 second walkthrough edit",
+          "Vertical format for social and listings",
+          "Colour and pacing for property viewing"
+        ]
+      }
+    },
+    {
+      "slug": "plora",
+      "title": "PLORA",
+      "descriptor": "Ritual hygiene brand identity and packaging",
+      "category": "Branding",
+      "internal_or_external": 0,
+      "link": null,
+      "images": [
+        {
+          "image": "/media/plora-project-preview.webp",
+          "alt": "PLORA project visual"
+        },
+        {
+          "image": "/media/plora-1.webp",
+          "alt": "PLORA project visual"
+        }
+      ],
+      "videos": [],
+      "models": false,
+      "bg_color": "#efe6f2",
+      "light_mode": true,
+      "tags": [
+        "Brand Identity",
+        "Packaging"
+      ],
+      "services": [
+        "Brand Identity",
+        "Packaging",
+        "Retail Concept"
+      ],
+      "client": "PLORA",
+      "sections": {
+        "hero_media": {
+          "type": "image",
+          "src": "/media/plora-project-preview.webp",
+          "alt": "PLORA project visual"
+        },
+        "overview": "A ritual hygiene brand pushed to a high-contrast, near-editorial place: chrome, acid green and hyper violet.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "PLORA was built around a single tension, clinical precision against something closer to fashion. The mark reads as both a cross and a flower depending on how it is used."
+          }
+        ],
+        "brand": {
+          "heading": "Creating the brand",
+          "text": "The palette is deliberately uncomfortable, and the retail concept carries it into a physical space with sculptural fixtures and screen-led display. The brand is made to be noticed before it is understood.",
+          "images": [
+            {
+              "src": "/media/plora-1.webp",
+              "alt": "PLORA brand visual"
+            }
+          ]
+        },
+        "delivered": [
+          "Primary mark and wordmark",
+          "Two-colour brand palette with references",
+          "Product and packaging design",
+          "Gift set and unboxing design",
+          "Retail environment concept",
+          "Product construction diagrams"
+        ]
+      }
+    },
+    {
+      "slug": "dealistan",
+      "title": "Dealistan",
+      "descriptor": "AI video ad for a fashion e-commerce app",
+      "category": "AI Video",
+      "internal_or_external": 0,
+      "link": null,
+      "images": [
+        {
+          "image": "/media/dealistan-fashion-ad-poster.jpg",
+          "alt": "Dealistan project visual"
+        }
+      ],
+      "videos": [
+        {
+          "src": "/media/dealistan-fashion-ad.mp4",
+          "poster": "/media/dealistan-fashion-ad-poster.jpg"
+        }
+      ],
+      "models": false,
+      "bg_color": "#f3e8f7",
+      "light_mode": true,
+      "tags": [
+        "AI Video",
+        "Fashion E-commerce Ad"
+      ],
+      "services": [
+        "AI Video",
+        "Fashion E-commerce Ad"
+      ],
+      "client": "Dealistan",
+      "location": "Pakistan",
+      "date": "December 2026",
+      "sections": {
+        "hero_media": {
+          "type": "video",
+          "src": "/media/dealistan-fashion-ad.mp4",
+          "poster": "/media/dealistan-fashion-ad-poster.jpg",
+          "alt": "Dealistan video",
+          "tall": true,
+          "aspect": "9:16"
+        },
+        "overview": "An AI video ad for Dealistan, a Pakistani fashion e-commerce app, showing virtual try-on and the path from browsing to buying.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "A fashion app that lets shoppers try clothes on virtually. The ad follows one shopper from the storefront to the product page, with the virtual try-on as the moment that sells it."
+          },
+          {
+            "heading": "The cut",
+            "text": "Built as an AI video ad. The app interface does the explaining, the shopper does the feeling, and the price and the try-on button do the closing."
+          }
+        ],
+        "delivered": [
+          "AI video ad",
+          "Virtual try-on showcase",
+          "App-focused cut",
+          "30 second cut for the feed"
+        ]
+      }
+    },
+    {
+      "slug": "amazing-grace",
+      "title": "Amazing Grace Cleaning Service",
+      "descriptor": "Brand kit for a cleaning service",
+      "category": "Branding",
+      "internal_or_external": 0,
+      "link": null,
+      "images": [
+        {
+          "image": "/media/amazing-grace-cleaning-service-project-preview.webp",
+          "alt": "Amazing Grace Cleaning Service project visual"
+        },
+        {
+          "image": "/media/amazing-grace-1.webp",
+          "alt": "Amazing Grace Cleaning Service project visual"
+        },
+        {
+          "image": "/media/amazing-grace-2.webp",
+          "alt": "Amazing Grace Cleaning Service project visual"
+        },
+        {
+          "image": "/media/amazing-grace-3.webp",
+          "alt": "Amazing Grace Cleaning Service project visual"
+        },
+        {
+          "image": "/media/amazing-grace-4.webp",
+          "alt": "Amazing Grace Cleaning Service project visual"
+        },
+        {
+          "image": "/media/amazing-grace-5.webp",
+          "alt": "Amazing Grace Cleaning Service project visual"
+        }
+      ],
+      "videos": [],
+      "models": false,
+      "bg_color": "#e3ecf5",
+      "light_mode": true,
+      "tags": [
+        "Brand Identity",
+        "Cleaning Services"
+      ],
+      "services": [
+        "Brand Identity",
+        "Cleaning Services",
+        "Brand Kit"
+      ],
+      "client": "Amazing Grace Cleaning Service",
+      "sections": {
+        "hero_media": {
+          "type": "image",
+          "src": "/media/amazing-grace-cleaning-service-project-preview.webp",
+          "alt": "Amazing Grace Cleaning Service project visual"
+        },
+        "overview": "A full brand kit for a growing cleaning service business, from the logo and colour system through to uniforms, vehicle signage, social and print.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "Amazing Grace needed a brand that reads as trustworthy and established, not a template. The identity pairs a navy and sky-blue palette with a sparkle mark that shows up consistently everywhere a customer meets the business."
+          }
+        ],
+        "concept": {
+          "label": "Concept exploration",
+          "caption": "Directions explored for Amazing Grace Cleaning Service.",
+          "images": [
+            {
+              "src": "/media/amazing-grace-1.webp",
+              "alt": "Amazing Grace Cleaning Service concept 1"
+            },
+            {
+              "src": "/media/amazing-grace-2.webp",
+              "alt": "Amazing Grace Cleaning Service concept 2"
+            },
+            {
+              "src": "/media/amazing-grace-3.webp",
+              "alt": "Amazing Grace Cleaning Service concept 3"
+            },
+            {
+              "src": "/media/amazing-grace-4.webp",
+              "alt": "Amazing Grace Cleaning Service concept 4"
+            },
+            {
+              "src": "/media/amazing-grace-5.webp",
+              "alt": "Amazing Grace Cleaning Service concept 5"
+            }
+          ]
+        },
+        "brand": {
+          "heading": "Creating the brand",
+          "text": "The sparkle mark carries the whole system. It appears on the app icon, uniforms, vehicle signage, social profiles, posters and everyday merch, so the business looks the same at every touchpoint.",
+          "images": []
+        },
+        "delivered": [
+          "Logo, sparkle mark and colour system",
+          "Uniform and apparel mockups",
+          "Vehicle and signage concepts",
+          "Social media profile and post templates",
+          "Print poster and flyer design",
+          "Merch and packaging mockups"
+        ]
+      }
+    },
+    {
+      "slug": "nps-villas",
+      "title": "NPS Villas",
+      "descriptor": "Serviced accommodation walkthrough edit",
+      "category": "AI Video",
+      "internal_or_external": 0,
+      "link": null,
+      "images": [
+        {
+          "image": "/media/nps-villas-walkthrough-poster.jpg",
+          "alt": "NPS Villas project visual"
+        }
+      ],
+      "videos": [
+        {
+          "src": "/media/nps-villas-walkthrough.mp4",
+          "poster": "/media/nps-villas-walkthrough-poster.jpg"
+        }
+      ],
+      "models": false,
+      "bg_color": "#ece5d8",
+      "light_mode": true,
+      "tags": [
+        "Video Editing",
+        "Property Walkthrough"
+      ],
+      "services": [
+        "Video Editing",
+        "Property Walkthrough"
+      ],
+      "client": "NPS Villas",
+      "location": "Marston Green, near Birmingham, UK",
+      "sections": {
+        "hero_media": {
+          "type": "video",
+          "src": "/media/nps-villas-walkthrough.mp4",
+          "poster": "/media/nps-villas-walkthrough-poster.jpg",
+          "alt": "NPS Villas video"
+        },
+        "overview": "A walkthrough video for NPS Villas, a serviced accommodation stay near Birmingham, showing the space the way a guest would walk through it.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "A serviced stay needs to feel like a home before a guest ever arrives. The walkthrough moves through the villa the way a guest would, from the entrance to the rooms that matter most."
+          },
+          {
+            "heading": "The cut",
+            "text": "This is an edit of real footage. The pacing is unhurried, the colour is warm, and the cut keeps the focus on the space, so a future guest can picture themselves in it."
+          }
+        ],
+        "delivered": [
+          "Property walkthrough edit",
+          "Guest-first pacing",
+          "Ready for listings and social"
+        ]
+      }
+    },
+    {
+      "slug": "sentra",
+      "title": "Sentra",
+      "descriptor": "Social templates for an AI healthcare product",
+      "category": "Social Media",
+      "internal_or_external": 0,
+      "link": null,
+      "images": [
+        {
+          "image": "/media/sentra-project-preview.webp",
+          "alt": "Sentra project visual"
+        },
+        {
+          "image": "/media/sentra-1.webp",
+          "alt": "Sentra project visual"
+        }
+      ],
+      "videos": [],
+      "models": false,
+      "bg_color": "#dff0ea",
+      "light_mode": true,
+      "tags": [
+        "Social Media",
+        "Healthcare"
+      ],
+      "services": [
+        "Social Media",
+        "Healthcare",
+        "Template System"
+      ],
+      "client": "Sentra",
+      "sections": {
+        "hero_media": {
+          "type": "image",
+          "src": "/media/sentra-project-preview.webp",
+          "alt": "Sentra project visual"
+        },
+        "overview": "A social template set for an AI healthcare product, built so the same grid works for a practitioner profile, a stat, and an app feature.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "Healthcare social usually swings between cold and cluttered. Sentra sits between the two, using a single mint and deep teal pairing, rounded cards and one consistent type scale so a post is recognisable before the logo is read."
+          }
+        ],
+        "brand": {
+          "heading": "Creating the system",
+          "text": "Every tile in the set is a reusable template rather than a one-off. The team can post a practitioner profile, a milestone or a feature announcement and the grid still holds together.",
+          "images": [
+            {
+              "src": "/media/sentra-1.webp",
+              "alt": "Sentra brand visual"
+            }
+          ]
+        },
+        "delivered": [
+          "Social template system",
+          "Practitioner profile cards",
+          "Statistic and milestone tiles",
+          "App feature announcement layouts",
+          "Brand mark application across formats"
+        ]
+      }
+    },
+    {
+      "slug": "furniture-interior-design",
+      "title": "Furniture Interior Design",
+      "descriptor": "AI video ad for furniture and interiors",
+      "category": "AI Video",
+      "internal_or_external": 0,
+      "link": null,
+      "images": [
+        {
+          "image": "/media/furniture-interior-design-ad-poster.jpg",
+          "alt": "Furniture Interior Design project visual"
+        }
+      ],
+      "videos": [
+        {
+          "src": "/media/furniture-interior-design-ad.mp4",
+          "poster": "/media/furniture-interior-design-ad-poster.jpg"
+        }
+      ],
+      "models": false,
+      "bg_color": "#eee9df",
+      "light_mode": true,
+      "tags": [
+        "AI Video",
+        "Product Ad"
+      ],
+      "services": [
+        "AI Video",
+        "Product Ad"
+      ],
+      "client": "Concept piece",
+      "date": "December 2026",
+      "sections": {
+        "hero_media": {
+          "type": "video",
+          "src": "/media/furniture-interior-design-ad.mp4",
+          "poster": "/media/furniture-interior-design-ad-poster.jpg",
+          "alt": "Furniture Interior Design video",
+          "tall": true,
+          "aspect": "9:16"
+        },
+        "overview": "An AI video ad for furniture and interior design, where a plain cube unfolds into a finished room, piece by piece.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "An empty room and a single cube. The ad unfolds the cube into a furnished space, showing how furniture and interior design turn nothing into somewhere to live."
+          },
+          {
+            "heading": "The cut",
+            "text": "Built as an AI video. The transformation is the whole idea: one object becoming a room, in sixteen seconds, with no words needed."
+          }
+        ],
+        "delivered": [
+          "AI video ad",
+          "3D-style product animation",
+          "16 second cut for the feed"
+        ]
+      }
+    },
+    {
+      "slug": "linea-nova",
+      "title": "Linea Nova",
+      "descriptor": "Event branding and social media design",
+      "category": "Social Media",
+      "internal_or_external": 0,
+      "images": [
+        {
+          "image": "/media/linea-nova-event-branding-amp-social-media-design-cover.webp",
+          "alt": "Linea Nova project visual"
+        }
+      ],
+      "videos": [],
+      "models": false,
+      "bg_color": "#f6e3e3",
+      "light_mode": true,
+      "tags": [
+        "Event Branding",
+        "Social Media Design"
+      ],
+      "services": [
+        "Event Branding",
+        "Social Media Design"
+      ],
+      "client": "Linea Nova",
+      "location": "UAE",
+      "sections": {
+        "hero_media": {
+          "type": "image",
+          "src": "/media/linea-nova-event-branding-amp-social-media-design-cover.webp",
+          "alt": "Linea Nova project visual"
+        },
+        "overview": "Event branding and social media design for a UAE production house, built to carry a live event across every screen it touches.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "Linea Nova needed event branding that could live on stage, on screen and on the feed at the same time. The work covers the event identity and the social media design around it."
+          }
+        ],
+        "brand": {
+          "heading": "Creating the brand",
+          "text": "The identity was built to flex. One system across the event branding and the social templates, so the event reads as one thing no matter where the audience meets it.",
+          "images": []
+        },
+        "delivered": [
+          "Event branding",
+          "Social media design",
+          "Visual system for event and feed"
+        ],
+        "stack": [
+          {
+            "src": "/media/linea-nova-behance-01.webp",
+            "alt": "Linea Nova Behance presentation, image 1 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-02.webp",
+            "alt": "Linea Nova Behance presentation, image 2 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-03.webp",
+            "alt": "Linea Nova Behance presentation, image 3 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-04.webp",
+            "alt": "Linea Nova Behance presentation, image 4 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-05.webp",
+            "alt": "Linea Nova Behance presentation, image 5 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-06.webp",
+            "alt": "Linea Nova Behance presentation, image 6 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-07.webp",
+            "alt": "Linea Nova Behance presentation, image 7 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-08.webp",
+            "alt": "Linea Nova Behance presentation, image 8 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-09.webp",
+            "alt": "Linea Nova Behance presentation, image 9 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-10.webp",
+            "alt": "Linea Nova Behance presentation, image 10 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-11.webp",
+            "alt": "Linea Nova Behance presentation, image 11 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-12.webp",
+            "alt": "Linea Nova Behance presentation, image 12 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-13.webp",
+            "alt": "Linea Nova Behance presentation, image 13 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-14.webp",
+            "alt": "Linea Nova Behance presentation, image 14 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-15.webp",
+            "alt": "Linea Nova Behance presentation, image 15 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-16.webp",
+            "alt": "Linea Nova Behance presentation, image 16 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-17.webp",
+            "alt": "Linea Nova Behance presentation, image 17 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-18.webp",
+            "alt": "Linea Nova Behance presentation, image 18 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-19.webp",
+            "alt": "Linea Nova Behance presentation, image 19 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-20.webp",
+            "alt": "Linea Nova Behance presentation, image 20 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-21.webp",
+            "alt": "Linea Nova Behance presentation, image 21 of 21"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "lakshita",
+      "title": "Lakshita",
+      "descriptor": "Fashion video edit for a womenswear brand",
+      "category": "AI Video",
+      "internal_or_external": 0,
+      "link": null,
+      "images": [
+        {
+          "image": "/media/lakshita-fashion-ad-poster.jpg",
+          "alt": "Lakshita project visual"
+        }
+      ],
+      "videos": [
+        {
+          "src": "/media/lakshita-fashion-ad.mp4",
+          "poster": "/media/lakshita-fashion-ad-poster.jpg"
+        }
+      ],
+      "models": false,
+      "bg_color": "#f7e8e4",
+      "light_mode": true,
+      "tags": [
+        "Video Editing",
+        "Fashion Video"
+      ],
+      "services": [
+        "Video Editing",
+        "Fashion Video"
+      ],
+      "client": "Lakshita",
+      "location": "India",
+      "date": "December 2026",
+      "sections": {
+        "hero_media": {
+          "type": "video",
+          "src": "/media/lakshita-fashion-ad.mp4",
+          "poster": "/media/lakshita-fashion-ad-poster.jpg",
+          "alt": "Lakshita video",
+          "tall": true,
+          "aspect": "9:16"
+        },
+        "overview": "A fashion video edit for Lakshita, an Indian womenswear brand, cutting kurta and co-ord looks into a short ad that ends on many roles, one life.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "Kurtas and co-ord sets for everyday wear. The edit moves through the looks the way a lookbook does, with the product pages and the prices woven in."
+          },
+          {
+            "heading": "The cut",
+            "text": "This is an edit of fashion footage. Clean studio shots, quick look changes and on-screen text that carries the shopping message without getting in the way of the clothes."
+          }
+        ],
+        "delivered": [
+          "Fashion video edit",
+          "Lookbook-style cuts",
+          "26 second cut for the feed"
+        ]
+      }
+    },
+    {
+      "slug": "renue",
+      "title": "Renue",
+      "descriptor": "Brand guidelines and design system",
+      "category": "Branding",
+      "internal_or_external": 0,
+      "link": null,
+      "images": [
+        {
+          "image": "/media/renue-project-preview.webp",
+          "alt": "Renue project visual"
+        },
+        {
+          "image": "/media/renue-1.webp",
+          "alt": "Renue project visual"
+        }
+      ],
+      "videos": [],
+      "models": false,
+      "bg_color": "#e8efe4",
+      "light_mode": true,
+      "tags": [
+        "Brand Guidelines",
+        "Design System"
+      ],
+      "services": [
+        "Brand Guidelines",
+        "Design System",
+        "Documentation"
+      ],
+      "client": "Renue",
+      "sections": {
+        "hero_media": {
+          "type": "image",
+          "src": "/media/renue-project-preview.webp",
+          "alt": "Renue project visual"
+        },
+        "overview": "A full brand documentation set for a technology company, written so a team can apply the identity without a designer in the room.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "The work is the manual, not the logo. Logo variants for light and dark placements, a typographic scale, the gradient system and its construction rules, the core and accent palette with values, plus positioning and business document templates."
+          }
+        ],
+        "brand": {
+          "heading": "Creating the system",
+          "text": "Every page answers a question someone would otherwise have to ask. The documentation is the deliverable, built so the identity holds together in the hands of the whole team.",
+          "images": [
+            {
+              "src": "/media/renue-1.webp",
+              "alt": "Renue brand visual"
+            }
+          ]
+        },
+        "delivered": [
+          "Logo variants and clear-space rules",
+          "Typographic system and hierarchy",
+          "Gradient construction and usage",
+          "Core and accent colour palette with values",
+          "Brand positioning section",
+          "Business document and collateral templates"
+        ]
+      }
+    },
+    {
+      "slug": "ag1-athletic-greens",
+      "title": "AG1 Athletic Greens",
+      "descriptor": "Recreated spec ad edit for a greens drink",
+      "category": "AI Video",
+      "internal_or_external": 0,
+      "link": null,
+      "images": [
+        {
+          "image": "/media/ag1-athletic-greens-ad-poster.jpg",
+          "alt": "AG1 Athletic Greens project visual"
+        },
+        {
+          "image": "/media/ag1-gut-health-ad-poster.jpg",
+          "alt": "AG1 Athletic Greens project visual"
+        }
+      ],
+      "videos": [
+        {
+          "src": "/media/ag1-athletic-greens-ad.mp4",
+          "poster": "/media/ag1-athletic-greens-ad-poster.jpg"
+        },
+        {
+          "src": "/media/ag1-gut-health-ad.mp4",
+          "poster": "/media/ag1-athletic-greens-ad-poster.jpg"
+        }
+      ],
+      "models": false,
+      "bg_color": "#e6efe0",
+      "light_mode": true,
+      "tags": [
+        "Video Editing",
+        "DTC Ad"
+      ],
+      "services": [
+        "Video Editing",
+        "DTC Ad"
+      ],
+      "client": "AG1, spec ad recreated",
+      "date": "December 2026",
+      "sections": {
+        "hero_media": {
+          "type": "video",
+          "src": "/media/ag1-athletic-greens-ad.mp4",
+          "poster": "/media/ag1-athletic-greens-ad-poster.jpg",
+          "alt": "AG1 Athletic Greens video",
+          "tall": true,
+          "aspect": "9:16"
+        },
+        "overview": "A recreated spec ad for AG1 Athletic Greens, made to show how a greens drink brand can sell energy and gut health in thirty seconds. A personal recreation, not a commissioned project.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "A spec ad in the style of the AG1 commercials: the product, the routine and the benefit, cut fast for the feed. Made as a personal recreation to show the approach, not as a commissioned project for the brand."
+          },
+          {
+            "heading": "The cut",
+            "text": "This is an edit, not an AI video, and it is a spec piece. Real-style product and lifestyle shots, cut to the benefit lines, with the disclaimer kept on screen, the way the real ads do it. A second cut from the same series, with a gut health focus."
+          }
+        ],
+        "concept": {
+          "label": "Concept exploration",
+          "caption": "Directions explored for AG1 Athletic Greens.",
+          "images": [
+            {
+              "src": "/media/ag1-athletic-greens-ad-poster.jpg",
+              "alt": "AG1 Athletic Greens concept 1"
+            },
+            {
+              "src": "/media/ag1-gut-health-ad-poster.jpg",
+              "alt": "AG1 Athletic Greens concept 2"
+            }
+          ]
+        },
+        "stack": [
+          {
+            "type": "video",
+            "src": "/media/ag1-gut-health-ad.mp4",
+            "poster": "/media/ag1-gut-health-ad-poster.jpg",
+            "caption": "A second cut from the same series, with a gut health focus.",
+            "tall": true,
+            "aspect": "4:5"
+          }
+        ],
+        "delivered": [
+          "Recreated spec ad",
+          "30 second cut",
+          "Product and lifestyle shots"
+        ]
+      }
+    },
+    {
+      "slug": "investor-pitch-deck",
+      "title": "Investor Pitch Deck",
+      "descriptor": "Investor pitch deck design",
+      "category": "Presentations",
+      "internal_or_external": 0,
+      "link": null,
+      "images": [
+        {
+          "image": "/media/pitch-deck-project-preview-1.webp",
+          "alt": "Investor Pitch Deck project visual"
+        },
+        {
+          "image": "/media/investor-pitch-deck-mockup-laptop.webp",
+          "alt": "Investor pitch deck on a laptop screen"
+        },
+        {
+          "image": "/media/investor-pitch-deck-mockup-printed.webp",
+          "alt": "Printed investor pitch deck pages fanned out"
+        }
+      ],
+      "videos": [],
+      "models": false,
+      "bg_color": "#141433",
+      "light_mode": false,
+      "tags": [
+        "Pitch Deck",
+        "Presentation Design"
+      ],
+      "services": [
+        "Pitch Deck",
+        "Presentation Design"
+      ],
+      "client": "Upwork client",
+      "sections": {
+        "hero_media": {
+          "type": "image",
+          "src": "/media/pitch-deck-project-preview-1.webp",
+          "alt": "Investor Pitch Deck project visual"
+        },
+        "overview": "An investor pitch deck built to be understood in one read-through, with the story, the numbers and the ask in the right order.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "The deck had to do the convincing in the room. A clear story, clean data visualisation and a structure that puts traction and the ask where an investor looks first."
+          }
+        ],
+        "brand": {
+          "heading": "Creating the deck",
+          "text": "Each slide earns the next one. The design keeps the numbers readable at a glance and the narrative tight, so the pitch lands in a single read-through.",
+          "images": [
+            {
+              "src": "/media/investor-pitch-deck-mockup-laptop.webp",
+              "alt": "Investor pitch deck on a laptop screen",
+              "caption": "The deck on screen"
+            },
+            {
+              "src": "/media/investor-pitch-deck-mockup-printed.webp",
+              "alt": "Printed investor pitch deck pages fanned out",
+              "caption": "Printed pages"
+            }
+          ]
+        },
+        "delivered": [
+          "Investor pitch deck",
+          "Data visualisation",
+          "Presentation design"
+        ]
+      }
+    },
+    {
+      "slug": "podium-pump",
+      "title": "Podium Pump",
+      "descriptor": "Pre-workout ad edit",
+      "category": "AI Video",
+      "internal_or_external": 0,
+      "link": null,
+      "images": [
+        {
+          "image": "/media/podium-pump-ad-poster.jpg",
+          "alt": "Podium Pump project visual"
+        }
+      ],
+      "videos": [
+        {
+          "src": "/media/podium-pump-ad.mp4",
+          "poster": "/media/podium-pump-ad-poster.jpg"
+        }
+      ],
+      "models": false,
+      "bg_color": "#f2e3da",
+      "light_mode": true,
+      "tags": [
+        "Video Editing",
+        "Pre-Workout Ad"
+      ],
+      "services": [
+        "Video Editing",
+        "Pre-Workout Ad"
+      ],
+      "client": "Podium",
+      "date": "December 2026",
+      "sections": {
+        "hero_media": {
+          "type": "video",
+          "src": "/media/podium-pump-ad.mp4",
+          "poster": "/media/podium-pump-ad-poster.jpg",
+          "alt": "Podium Pump video",
+          "tall": true,
+          "aspect": "9:16"
+        },
+        "overview": "A pre-workout ad edit for Podium Pump, following one training session from the first scoop to the last rep.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "One scoop, one shaker, one session. The ad follows the product into the gym and lets the training do the persuading."
+          },
+          {
+            "heading": "The cut",
+            "text": "This is an edit of real training footage. The cut stays close to the product at the start, then opens up to the workout, with the pace matching the session."
+          }
+        ],
+        "delivered": [
+          "Pre-workout ad edit",
+          "18 second cut",
+          "Training footage cut to the track"
+        ]
+      }
+    },
+    {
+      "slug": "patent-profiler",
+      "title": "Patent Profiler",
+      "descriptor": "Company profile and brochure design",
+      "category": "Branding",
+      "internal_or_external": 0,
+      "link": null,
+      "images": [
+        {
+          "image": "/media/patent-profiler-portfolio-preview.webp",
+          "alt": "Patent Profiler project visual"
+        },
+        {
+          "image": "/media/patent-profiler-1.webp",
+          "alt": "Patent Profiler project visual"
+        },
+        {
+          "image": "/media/patent-profiler-2.webp",
+          "alt": "Patent Profiler project visual"
+        },
+        {
+          "image": "/media/patent-profiler-3.webp",
+          "alt": "Patent Profiler project visual"
+        }
+      ],
+      "videos": [],
+      "models": false,
+      "bg_color": "#e4e8f0",
+      "light_mode": true,
+      "tags": [
+        "Company Profile",
+        "Brochure Design"
+      ],
+      "services": [
+        "Company Profile",
+        "Brochure Design",
+        "Print"
+      ],
+      "client": "Patent Profiler",
+      "sections": {
+        "hero_media": {
+          "type": "image",
+          "src": "/media/patent-profiler-portfolio-preview.webp",
+          "alt": "Patent Profiler project visual"
+        },
+        "overview": "A founder-facing guide for a patent research company, turning a dense IP process into a brochure a non-lawyer founder can actually follow.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "Patent Profiler needed a document that could sit in front of a first-time founder and explain patents, trademarks, and portfolio strategy without sounding like a law firm memo."
+          }
+        ],
+        "concept": {
+          "label": "Concept exploration",
+          "caption": "Directions explored for Patent Profiler.",
+          "images": [
+            {
+              "src": "/media/patent-profiler-1.webp",
+              "alt": "Patent Profiler concept 1"
+            },
+            {
+              "src": "/media/patent-profiler-2.webp",
+              "alt": "Patent Profiler concept 2"
+            },
+            {
+              "src": "/media/patent-profiler-3.webp",
+              "alt": "Patent Profiler concept 3"
+            }
+          ]
+        },
+        "brand": {
+          "heading": "Creating the guide",
+          "text": "The guide opens with a cover built around the company's brand colours and mark, moves through a clear contents page, and uses an illustrated growth-timeline spread to walk the reader from startup idea through to a mature IP portfolio.",
+          "images": []
+        },
+        "delivered": [
+          "Branded cover design",
+          "Contents page layout",
+          "Illustrated portfolio growth timeline infographic",
+          "Consistent brand system across the guide",
+          "Print-ready brochure formatting"
+        ]
+      }
+    },
+    {
+      "slug": "presentation-design",
+      "title": "Presentation Design",
+      "descriptor": "Client presentation design",
+      "category": "Presentations",
+      "internal_or_external": 0,
+      "link": null,
+      "images": [
+        {
+          "image": "/media/pitch-deck-project-preview-2.webp",
+          "alt": "Presentation Design project visual"
+        },
+        {
+          "image": "/media/presentation-design-mockup-screen.webp",
+          "alt": "Judix AI deck on a conference room screen"
+        },
+        {
+          "image": "/media/presentation-design-mockup-tablet.webp",
+          "alt": "Judix AI deck on a tablet"
+        }
+      ],
+      "videos": [],
+      "models": false,
+      "bg_color": "#e8e6f0",
+      "light_mode": true,
+      "tags": [
+        "Presentation Design"
+      ],
+      "services": [
+        "Presentation Design"
+      ],
+      "client": "Upwork client",
+      "sections": {
+        "hero_media": {
+          "type": "image",
+          "src": "/media/pitch-deck-project-preview-2.webp",
+          "alt": "Presentation Design project visual"
+        },
+        "overview": "Presentation design for a client deck, structured so each slide earns the next one and the message lands in the room.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "The work was a presentation that needed to be understood fast. Clear hierarchy, honest spacing and slides that carry one idea each."
+          }
+        ],
+        "brand": {
+          "heading": "Creating the deck",
+          "text": "The deck was built around the message, not the decoration. Every slide has one job, and the design gets out of the way so the point lands.",
+          "images": [
+            {
+              "src": "/media/presentation-design-mockup-screen.webp",
+              "alt": "Judix AI deck on a conference room screen",
+              "caption": "The deck on the big screen"
+            },
+            {
+              "src": "/media/presentation-design-mockup-tablet.webp",
+              "alt": "Judix AI deck on a tablet",
+              "caption": "The deck on a tablet"
+            }
+          ]
+        },
+        "delivered": [
+          "Presentation design",
+          "Slide system",
+          "Client-ready deck"
+        ]
+      }
+    },
+    {
+      "slug": "discipline-consistency",
+      "title": "Discipline and Consistency",
+      "descriptor": "Kinetic typography fitness reel",
+      "category": "AI Video",
+      "internal_or_external": 0,
+      "link": null,
+      "images": [
+        {
+          "image": "/media/reel-discipline-poster.webp",
+          "alt": "Discipline and Consistency project visual"
+        }
+      ],
+      "videos": [
+        {
+          "src": "/media/reel-discipline-reel.mp4",
+          "poster": "/media/reel-discipline-poster.webp"
+        }
+      ],
+      "models": false,
+      "bg_color": "#ececec",
+      "light_mode": true,
+      "tags": [
+        "Video Editing",
+        "Kinetic Typography"
+      ],
+      "services": [
+        "Video Editing",
+        "Kinetic Typography",
+        "Short-form Reel"
+      ],
+      "client": "Personal project",
+      "sections": {
+        "hero_media": {
+          "type": "video",
+          "src": "/media/reel-discipline-reel.mp4",
+          "poster": "/media/reel-discipline-poster.webp",
+          "alt": "Discipline and Consistency video",
+          "tall": true,
+          "aspect": "9:16"
+        },
+        "overview": "A fitness Reel driven entirely by kinetic typography over desaturated footage, with no voiceover and no talking head.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "No voiceover, no talking head. The whole piece runs on type timing: a high-contrast serif in white and gold, animated line by line against black and white gym footage so the message reads in the first pass with sound off."
+          },
+          {
+            "heading": "The cut",
+            "text": "The edit is type first. Each line lands on the beat, the grade stays desaturated so the words carry the contrast, and the message is readable before the video is even heard."
+          }
+        ],
+        "delivered": [
+          "Kinetic typography animation",
+          "Footage grade and desaturation",
+          "Edit timing to track",
+          "Vertical format delivery"
+        ]
+      }
+    },
+    {
+      "slug": "medical-treatment-guide",
+      "title": "Medical Treatment Guide",
+      "descriptor": "Medical treatment guide layout",
+      "category": "Branding",
+      "internal_or_external": 0,
+      "link": null,
+      "images": [
+        {
+          "image": "/media/medical-treatment-guide-project-preview.webp",
+          "alt": "Medical Treatment Guide project visual"
+        },
+        {
+          "image": "/media/medguide-1.webp",
+          "alt": "Medical Treatment Guide project visual"
+        }
+      ],
+      "videos": [],
+      "models": false,
+      "bg_color": "#e9efe9",
+      "light_mode": true,
+      "tags": [
+        "Editorial Design",
+        "Brochure"
+      ],
+      "services": [
+        "Editorial Design",
+        "Brochure",
+        "Print"
+      ],
+      "sections": {
+        "hero_media": {
+          "type": "image",
+          "src": "/media/medical-treatment-guide-project-preview.webp",
+          "alt": "Medical Treatment Guide project visual"
+        },
+        "overview": "A multi-page medical treatment guide laid out so a reader can navigate it without a table of contents.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "Long-form clinical content is only useful if people can find their way through it. The guide uses a consistent grid, numbered section openers, and a restrained teal and navy palette to separate editorial from data."
+          }
+        ],
+        "brand": {
+          "heading": "Creating the guide",
+          "text": "Charts and award panels are treated as part of the layout rather than dropped in, so the document reads as one designed piece from cover to cover.",
+          "images": [
+            {
+              "src": "/media/medguide-1.webp",
+              "alt": "Medical Treatment Guide brand visual"
+            }
+          ]
+        },
+        "delivered": [
+          "Cover and section opener design",
+          "Editorial grid across the document",
+          "Contents and navigation system",
+          "Data and chart layouts",
+          "Credential and award panels"
+        ]
+      }
+    },
+    {
+      "slug": "hospital-italiano",
+      "title": "Hospital Italiano",
+      "descriptor": "Institutional brochure design",
+      "category": "Branding",
+      "internal_or_external": 0,
+      "link": null,
+      "images": [
+        {
+          "image": "/media/hospital-italiano-project-preview.webp",
+          "alt": "Hospital Italiano project visual"
+        },
+        {
+          "image": "/media/hospital-italiano-1.webp",
+          "alt": "Hospital Italiano project visual"
+        }
+      ],
+      "videos": [],
+      "models": false,
+      "bg_color": "#e6ecef",
+      "light_mode": true,
+      "tags": [
+        "Editorial Design",
+        "Brochure"
+      ],
+      "services": [
+        "Editorial Design",
+        "Brochure",
+        "Institutional"
+      ],
+      "client": "Hospital Italiano",
+      "sections": {
+        "hero_media": {
+          "type": "image",
+          "src": "/media/hospital-italiano-project-preview.webp",
+          "alt": "Hospital Italiano project visual"
+        },
+        "overview": "An institutional brochure spread that lets photography carry the weight and keeps the typography quiet.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "For a hospital, warmth matters as much as authority. The spread pairs a numbered section marker and a handwritten-style accent against a full-bleed photograph, with the body copy held in a narrow measure so it stays readable."
+          }
+        ],
+        "brand": {
+          "heading": "Creating the spread",
+          "text": "Restraint is the point. The photography does the talking, the typography stays quiet, and the layout lets a reader feel the care before reading a word.",
+          "images": [
+            {
+              "src": "/media/hospital-italiano-1.webp",
+              "alt": "Hospital Italiano brand visual"
+            }
+          ]
+        },
+        "delivered": [
+          "Brochure spread design",
+          "Section numbering and typographic accents",
+          "Photographic treatment and placement",
+          "Print-ready layout"
+        ]
+      }
+    },
+    {
+      "slug": "print-banner",
+      "title": "Print Banner Design",
+      "descriptor": "Large format print banner design",
+      "category": "Branding",
+      "internal_or_external": 0,
+      "link": null,
+      "images": [
+        {
+          "image": "/media/print-banner-design-project-preview.webp",
+          "alt": "Print Banner Design project visual"
+        },
+        {
+          "image": "/media/print-banner-mockup-rollup.webp",
+          "alt": "Scanova banner as a roll-up stand at an expo"
+        },
+        {
+          "image": "/media/print-banner-mockup-wall.webp",
+          "alt": "Scanova banner as a wall graphic in an office lobby"
+        }
+      ],
+      "videos": [],
+      "models": false,
+      "bg_color": "#f0ece2",
+      "light_mode": true,
+      "tags": [
+        "Print Design",
+        "Large Format"
+      ],
+      "services": [
+        "Print Design",
+        "Large Format",
+        "Visual Communication"
+      ],
+      "sections": {
+        "hero_media": {
+          "type": "image",
+          "src": "/media/print-banner-design-project-preview.webp",
+          "alt": "Print Banner Design project visual"
+        },
+        "overview": "Large-format print banner design and visual communication, built to read clearly at distance.",
+        "narrative": [
+          {
+            "heading": "The brief",
+            "text": "A large-format banner has one job: read clearly from far away. The design keeps the message big, the hierarchy simple and the visual communication direct."
+          }
+        ],
+        "brand": {
+          "heading": "Creating the banner",
+          "text": "The layout was built for distance first. Type, colour and image are arranged so the message lands in a single glance.",
+          "images": [
+            {
+              "src": "/media/print-banner-mockup-rollup.webp",
+              "alt": "Scanova banner as a roll-up stand at an expo",
+              "caption": "The banner as a roll-up stand"
+            },
+            {
+              "src": "/media/print-banner-mockup-wall.webp",
+              "alt": "Scanova banner as a wall graphic in an office lobby",
+              "caption": "The banner on the wall"
+            }
+          ]
+        },
+        "delivered": [
+          "Large-format banner design",
+          "Visual communication",
+          "Print-ready artwork"
+        ]
+      }
+    }
+  ]
+}
