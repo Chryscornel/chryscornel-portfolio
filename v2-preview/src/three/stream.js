@@ -12,7 +12,7 @@ import { RenderPass } from 'three/addons/postprocessing/RenderPass.js'
 import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js'
 import gsap from 'gsap'
 
-const PAPER = 0xf6f4ef
+const PAPER = 0x050509
 const AMBER = 0xffb703
 const CARD_W = 4.6
 const CARD_H = 2.42

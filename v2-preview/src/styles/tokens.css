@@ -14,6 +14,14 @@
   --ink-60: rgb(0 1 49 / 0.6);
   --ink-40: rgb(0 1 49 / 0.4);
   --ink-12: rgb(0 1 49 / 0.12);
+  /* Dark website background, used by the loader, the projects list,
+     the menu and the filter. Case studies keep their own bg_color. */
+  --bg-dark: #050509;
+  --bg-dark-soft: #10101c;
+  --text-light: #f6f4ef;
+  --text-light-60: rgb(246 244 239 / 0.65);
+  --text-light-40: rgb(246 244 239 / 0.4);
+  --text-light-12: rgb(246 244 239 / 0.12);
   --white: #ffffff;
   --white-80: rgb(255 255 255 / 0.8);
 

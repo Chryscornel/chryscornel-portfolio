@@ -22,8 +22,8 @@ html.lenis body {
 
 body {
   margin: 0;
-  background: var(--paper);
-  color: var(--ink);
+  background: var(--bg-dark);
+  color: var(--text-light);
   font-family: var(--font-body);
   font-size: var(--body-size);
   line-height: 1.6;
@@ -156,6 +156,7 @@ ol {
 }
 
 .pill-label {
+  position: relative;
   display: block;
   overflow: hidden;
   line-height: 1.2;
@@ -176,6 +177,14 @@ ol {
 
 .pill:hover .pill-label span:first-child,
 .pill:focus-visible .pill-label span:first-child {
+  transform: translateY(-100%);
+}
+
+/* The duplicate label sits just below the pill and rolls in as the first
+   label rolls out. Without this the label vanishes on hover and focus,
+   which left the Enter button as a blank amber pill. */
+.pill:hover .pill-label span + span,
+.pill:focus-visible .pill-label span + span {
   transform: translateY(-100%);
 }
 
@@ -200,8 +209,8 @@ ol {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--paper);
-  color: var(--navy);
+  background: var(--bg-dark);
+  color: var(--text-light);
   text-align: center;
   padding: 2rem;
 }
@@ -225,12 +234,27 @@ ol {
   margin: 0 auto 1.5rem;
 }
 
+/* The navy C is nearly invisible on the dark loader background, so the
+   mark sits on a light disc, like a badge, and keeps its exact colours. */
+.loader-mark::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 118%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: #f6f4ef;
+}
+
 .loader-mark img {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: contain;
+  z-index: 1;
 }
 
 .loader-mark-c {
@@ -274,13 +298,13 @@ ol {
 
 .loader-line {
   margin-top: 0.5rem;
-  color: var(--ink-60);
+  color: var(--text-light-60);
   font-size: 0.95rem;
 }
 
 .loader-progress {
   height: 2px;
-  background: var(--ink-12);
+  background: var(--text-light-12);
   border-radius: 2px;
   margin: 2rem auto 0.6rem;
   overflow: hidden;
@@ -296,7 +320,7 @@ ol {
 .loader-percent {
   font-size: 0.75rem;
   letter-spacing: 0.12em;
-  color: var(--ink-60);
+  color: var(--text-light-60);
   margin-bottom: 1.75rem;
 }
 
@@ -310,11 +334,11 @@ ol {
   font-size: 0.85rem;
   text-decoration: underline;
   text-underline-offset: 4px;
-  color: var(--ink-60);
+  color: var(--text-light-60);
 }
 
 .loader-quiet:hover {
-  color: var(--navy);
+  color: var(--text-light);
 }
 
 /* ---------- Page transition wipe ---------- */
@@ -445,6 +469,12 @@ body.dark-ui .menu-toggle {
   color: var(--paper);
 }
 
+/* On a light case study page the header sits on the project colour, so
+   the brand name needs the dark ink. On the dark list it stays light. */
+body[data-route="case-study"]:not(.dark-ui) .brand-name {
+  color: var(--navy);
+}
+
 body.dark-ui .menu-toggle {
   background: rgb(255 255 255 / 0.14);
 }
@@ -519,8 +549,8 @@ body.dark-ui .menu-toggle {
   position: fixed;
   inset: 0;
   z-index: 100;
-  background: var(--paper);
-  color: var(--navy);
+  background: var(--bg-dark);
+  color: var(--text-light);
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -546,7 +576,7 @@ body.dark-ui .menu-toggle {
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.1em;
-  color: var(--ink-40);
+  color: var(--text-light-40);
 }
 
 .menu-label {
@@ -579,7 +609,7 @@ body.dark-ui .menu-toggle {
 }
 
 .menu-item.is-current .menu-label {
-  color: var(--ink-40);
+  color: var(--text-light-40);
   text-decoration: underline;
   text-underline-offset: 0.35em;
   text-decoration-thickness: 2px;
@@ -596,7 +626,7 @@ body.dark-ui .menu-toggle {
   gap: 1.5rem 3rem;
   justify-content: space-between;
   font-size: 0.85rem;
-  border-top: 1px solid var(--ink-12);
+  border-top: 1px solid var(--text-light-12);
   padding-top: 1.25rem;
 }
 
@@ -695,6 +725,16 @@ body.dark-ui .card-label-rule {
   border-top-color: rgb(246 244 239 / 0.4);
 }
 
+/* The projects list sits on the dark website background, so its labels
+   and intro text use the light tints. */
+body[data-route="projects"] .card-label-desc {
+  color: var(--text-light-60);
+}
+
+body[data-route="projects"] .card-label-rule {
+  border-top-color: var(--text-light-40);
+}
+
 /* ---------- App mount ---------- */
 .app {
   position: relative;
@@ -706,29 +746,22 @@ body.dark-ui .card-label-rule {
   position: relative;
 }
 
-.stream-spacer {
-  height: 100vh;
+/* Pinned heading. Cards scroll under it and fold at its bottom edge,
+   which is the fixed fold line. */
+.grid-intro {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--bg-dark);
+  padding: 8.75rem var(--gutter) 0.9rem;
 }
 
-.projects-intro {
-  position: fixed;
-  inset: 0;
-  z-index: 4;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 0 var(--gutter);
-  pointer-events: none;
-}
-
-.projects-intro h1 {
+.grid-intro h1 {
   font-size: var(--h1-size);
   text-transform: uppercase;
 }
 
-.projects-intro h1 .serif-accent {
+.grid-intro h1 .serif-accent {
   font-family: var(--font-serif-accent);
   font-style: italic;
   font-weight: 400;
@@ -736,53 +769,11 @@ body.dark-ui .card-label-rule {
   letter-spacing: 0;
 }
 
-.projects-intro p {
-  margin-top: 0.9rem;
-  color: var(--ink-60);
-  font-size: var(--body-size-lg);
-}
-
-.projects-intro a {
-  pointer-events: auto;
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-
-.projects-scroll-hint {
-  position: fixed;
-  bottom: 1.25rem;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 4;
-  font-size: 0.72rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--ink-60);
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-.projects-scroll-hint::after {
-  content: '';
-  width: 1px;
-  height: 26px;
-  background: var(--ink-40);
-  animation: hint-drop 1.8s var(--ease-inout) infinite;
-  transform-origin: top;
-}
-
-@keyframes hint-drop {
-  0% { transform: scaleY(0); }
-  45% { transform: scaleY(1); }
-  100% { transform: scaleY(1); opacity: 0; }
-}
-
 .projects-footer {
   position: relative;
   z-index: 10;
-  background: var(--paper);
-  color: var(--navy);
+  background: var(--bg-dark);
+  color: var(--text-light);
   padding: 5rem var(--gutter) 2.5rem;
 }
 
@@ -801,12 +792,12 @@ body.dark-ui .card-label-rule {
 .projects-footer-about {
   max-width: 34rem;
   margin-top: 1rem;
-  color: var(--ink-60);
+  color: var(--text-light-60);
 }
 
 .projects-footer-contact {
   margin-top: 3rem;
-  border-top: 1px solid var(--ink-12);
+  border-top: 1px solid var(--text-light-12);
   padding-top: 2rem;
   display: flex;
   flex-wrap: wrap;
@@ -822,58 +813,97 @@ body.dark-ui .card-label-rule {
 .projects-footer-meta {
   margin-top: 3rem;
   font-size: 0.78rem;
-  color: var(--ink-60);
+  color: var(--text-light-60);
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem 2rem;
 }
 
-/* Fallback vertical list (low power, reduced motion, no WebGL) */
-.fallback-list {
+/* Two-column staggered grid. Wide gutters, large images, title
+   underneath in two lines with the disciplines below and a small arrow
+   at the right end of the title row. */
+.grid-list {
   position: relative;
   z-index: 10;
-  background: var(--paper);
-  padding: 7rem var(--gutter) 3rem;
+  background: var(--bg-dark);
+  padding: 0 var(--gutter) 2rem;
 }
 
-.fallback-list h1 {
-  font-size: var(--h1-size);
-  text-transform: uppercase;
-  margin-bottom: 0.5rem;
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 5vw;
+  row-gap: 3.5rem;
+  align-items: start;
 }
 
-.fallback-list-intro {
-  color: var(--ink-60);
-  margin-bottom: 2.5rem;
+/* Stagger: the right column sits lower, so pairings shift as you scroll. */
+.grid-card:nth-child(even) {
+  margin-top: 16vh;
 }
 
-.fallback-card {
-  margin-bottom: 3rem;
+.grid-card {
+  perspective: 1100px;
 }
 
-.fallback-card-media {
+.grid-card-media {
   position: relative;
   overflow: hidden;
-  background: var(--paper-warm);
+  border-radius: 18px;
+  background: var(--bg-dark-soft);
+  /* Hinge at the top edge: the image folds back over its top as it
+     passes the fold line, compressing toward the heading. */
+  transform-origin: top center;
+  will-change: transform, opacity;
 }
 
-.fallback-card-media img,
-.fallback-card-media video {
+.grid-card-media img,
+.grid-card-media video {
   width: 100%;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 4 / 3;
   object-fit: cover;
 }
 
-.fallback-card .card-label-title {
-  margin-top: 0.9rem;
+.grid-card-info {
+  padding-top: 0.85rem;
 }
 
-.fallback-card .card-label-desc {
-  margin-top: 0.2rem;
+.grid-card-title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: clamp(1.05rem, 3vw, 1.5rem);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
 }
 
-.fallback-card .card-label-rule {
+.grid-card-desc {
+  font-size: 0.88rem;
+  color: var(--text-light-60);
+  margin-top: 0.25rem;
+  line-height: 1.4;
+}
+
+.grid-card-rule {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
   margin-top: 0.6rem;
+  border-top: 1px solid var(--text-light-40);
+  padding-top: 0.5rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.grid-card-rule .arrow {
+  margin-left: auto;
+  font-size: 1rem;
+  transition: transform 0.4s var(--ease-primary);
+}
+
+.grid-card a:hover .arrow,
+.grid-card a:focus-visible .arrow {
+  transform: translate(3px, 3px);
 }
 
 /* ---------- Case study ---------- */
@@ -906,6 +936,36 @@ body.dark-ui .card-label-rule {
 
 .case-study.dark-ui .cs-label {
   color: rgb(246 244 239 / 0.6);
+}
+
+/* The dark case study needs the same light treatment for its muted text,
+   hairlines and media placeholder surfaces. */
+.case-study.dark-ui .cs-hero-kicker,
+.case-study.dark-ui .cs-meta-block h3,
+.case-study.dark-ui .cs-meta-block dt,
+.case-study.dark-ui .cs-stack figcaption,
+.case-study.dark-ui .cs-brand-gallery figcaption,
+.case-study.dark-ui .cs-slider-item figcaption,
+.case-study.dark-ui .cs-next-keep,
+.case-study.dark-ui .cs-brand > p,
+.case-study.dark-ui .cs-concept-head p {
+  color: rgb(246 244 239 / 0.6);
+}
+
+.case-study.dark-ui .cs-meta-block ul li,
+.case-study.dark-ui .cs-meta-block dl > div,
+.case-study.dark-ui .cs-recognition li {
+  border-top-color: rgb(246 244 239 / 0.12);
+}
+
+.case-study.dark-ui .cs-recognition li:last-child {
+  border-bottom-color: rgb(246 244 239 / 0.12);
+}
+
+.case-study.dark-ui .cs-hero-media figure,
+.case-study.dark-ui .cs-slider-item,
+.case-study.dark-ui .cs-collage-track figure {
+  background: #171724;
 }
 
 /* Hero */
@@ -1402,7 +1462,7 @@ body.dark-ui .card-label-rule {
   inset: 0;
   z-index: 149;
   pointer-events: none;
-  background: radial-gradient(ellipse at center, transparent 62%, rgb(0 1 49 / 0.1) 100%);
+  background: radial-gradient(ellipse at center, transparent 62%, rgb(0 0 0 / 0.4) 100%);
 }
 
 /* ---------- Custom cursor ---------- */
@@ -1425,11 +1485,11 @@ body.dark-ui .card-label-rule {
   width: 34px;
   height: 34px;
   margin: -17px 0 0 -17px;
-  border: 1.5px solid var(--navy);
+  border: 1.5px solid var(--amber);
   border-radius: 50%;
   display: grid;
   place-items: center;
-  color: var(--navy);
+  color: var(--amber);
   background: transparent;
   transition: width 0.35s var(--ease-primary), height 0.35s var(--ease-primary), margin 0.35s var(--ease-primary), background 0.35s, border-color 0.35s;
 }
@@ -1488,7 +1548,7 @@ body.dark-ui .card-label-rule {
   letter-spacing: 0.12em;
   text-transform: uppercase;
   white-space: nowrap;
-  color: var(--navy);
+  color: var(--amber);
 }
 
 /* ---------- Desktop ---------- */

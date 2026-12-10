@@ -6,7 +6,6 @@
       "descriptor": "Brand identity for an event app",
       "category": "Branding",
       "internal_or_external": 0,
-      "link": "https://www.behance.net/gallery/248611107/Koordi-Event-App-Branding-Product-Visual-System",
       "images": [
         {
           "image": "/media/koordi-event-app-branding-product-amp-visual-system-cover.webp",
@@ -32,11 +31,27 @@
           "src": "/media/koordi-event-app-branding-product-amp-visual-system-cover.webp",
           "alt": "Koordi project visual"
         },
-        "overview": "A full identity and product visual system for Koordi, an event-tech platform, built from the logo and colour system through to the design language used inside the app.",
+        "overview": "Koordi simplifies event planning by connecting users with trusted, verified vendors. A full identity and product visual system for the event-tech platform, built from the logo and colour system through to the design language used inside the app.",
         "narrative": [
           {
             "heading": "The brief",
             "text": "Koordi needed one identity that could carry an event app from the app store to the venue floor. The work covers the logo, the colour system and the visual language used inside the product."
+          },
+          {
+            "heading": "The problem",
+            "text": "Planning was scattered. Communication was spread out, vendors were unverified, and coordination was poor."
+          },
+          {
+            "heading": "The brand concept",
+            "text": "Connection and coordination. The K mark is made of touchpoints coming together, with a central orange node for coordination, and rounded geometry to keep it friendly and accessible."
+          },
+          {
+            "heading": "The visual direction",
+            "text": "A deep purple gradient with an orange accent, Sora typography, and minimal layered compositions inspired by the app interface."
+          },
+          {
+            "heading": "Tools used",
+            "text": "Adobe Illustrator, Adobe Photoshop and Canva."
           }
         ],
         "brand": {
@@ -48,6 +63,48 @@
           "Logo and colour system",
           "Product visual system",
           "In-app design language"
+        ],
+        "stack": [
+          {
+            "src": "/media/koordi-behance-01.webp",
+            "alt": "Koordi Behance presentation, image 1 of 10"
+          },
+          {
+            "src": "/media/koordi-behance-02.webp",
+            "alt": "Koordi Behance presentation, image 2 of 10"
+          },
+          {
+            "src": "/media/koordi-behance-03.webp",
+            "alt": "Koordi Behance presentation, image 3 of 10"
+          },
+          {
+            "src": "/media/koordi-behance-04.webp",
+            "alt": "Koordi Behance presentation, image 4 of 10"
+          },
+          {
+            "src": "/media/koordi-behance-05.webp",
+            "alt": "Koordi Behance presentation, image 5 of 10"
+          },
+          {
+            "src": "/media/koordi-behance-06.webp",
+            "alt": "Koordi Behance presentation, image 6 of 10"
+          },
+          {
+            "src": "/media/koordi-behance-07.webp",
+            "alt": "Koordi Behance presentation, image 7 of 10"
+          },
+          {
+            "src": "/media/koordi-behance-08.webp",
+            "alt": "Koordi Behance presentation, image 8 of 10"
+          },
+          {
+            "src": "/media/koordi-behance-09.webp",
+            "alt": "Koordi Behance presentation, image 9 of 10"
+          },
+          {
+            "src": "/media/koordi-behance-10.webp",
+            "alt": "Koordi Behance presentation, image 10 of 10"
+          }
         ]
       }
     },
@@ -706,7 +763,6 @@
       "descriptor": "Event branding and social media design",
       "category": "Social Media",
       "internal_or_external": 0,
-      "link": "https://www.behance.net/gallery/247267211/Linea-Nova-Event-Branding-Social-Media-Design",
       "images": [
         {
           "image": "/media/linea-nova-event-branding-amp-social-media-design-cover.webp",
@@ -749,6 +805,92 @@
           "Event branding",
           "Social media design",
           "Visual system for event and feed"
+        ],
+        "stack": [
+          {
+            "src": "/media/linea-nova-behance-01.webp",
+            "alt": "Linea Nova Behance presentation, image 1 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-02.webp",
+            "alt": "Linea Nova Behance presentation, image 2 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-03.webp",
+            "alt": "Linea Nova Behance presentation, image 3 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-04.webp",
+            "alt": "Linea Nova Behance presentation, image 4 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-05.webp",
+            "alt": "Linea Nova Behance presentation, image 5 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-06.webp",
+            "alt": "Linea Nova Behance presentation, image 6 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-07.webp",
+            "alt": "Linea Nova Behance presentation, image 7 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-08.webp",
+            "alt": "Linea Nova Behance presentation, image 8 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-09.webp",
+            "alt": "Linea Nova Behance presentation, image 9 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-10.webp",
+            "alt": "Linea Nova Behance presentation, image 10 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-11.webp",
+            "alt": "Linea Nova Behance presentation, image 11 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-12.webp",
+            "alt": "Linea Nova Behance presentation, image 12 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-13.webp",
+            "alt": "Linea Nova Behance presentation, image 13 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-14.webp",
+            "alt": "Linea Nova Behance presentation, image 14 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-15.webp",
+            "alt": "Linea Nova Behance presentation, image 15 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-16.webp",
+            "alt": "Linea Nova Behance presentation, image 16 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-17.webp",
+            "alt": "Linea Nova Behance presentation, image 17 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-18.webp",
+            "alt": "Linea Nova Behance presentation, image 18 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-19.webp",
+            "alt": "Linea Nova Behance presentation, image 19 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-20.webp",
+            "alt": "Linea Nova Behance presentation, image 20 of 21"
+          },
+          {
+            "src": "/media/linea-nova-behance-21.webp",
+            "alt": "Linea Nova Behance presentation, image 21 of 21"
+          }
         ]
       }
     },
