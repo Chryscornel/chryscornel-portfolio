@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>Karl Mifsud Content Engine Strategy · Chryscornel Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- design-decisions
+ROLE: A private strategy page sent with an Upwork proposal to Karl Mifsud Wealth, an Australian wealth strategy business that already has podcasts, interviews and cinematic footage and needs one person to turn it into social content.
+STANCE: The footage already exists. The job is editorial judgement: finding the moments, shaping them per platform, and keeping financial content educational. So the page shows the pipeline, not decoration.
+CLAIMS AND INTERACTIONS:
+1. One long episode holds many posts: a podcast timeline where tapping a moment shows what it becomes.
+2. Each platform needs its own shape: a platform switch with format, length and tone.
+3. Financial content stays educational: tap a risky line and see the education led rewrite.
+4. A trial proves it cheaply: a three step path for the paid trial.
+STING: Send the first episode and I will bring back the moments, the cuts and the posts.
+BRAND: The client website exposes no colours or fonts that I could read, so this page uses the designer's own brand. Navy = structure. Amber = the moment worth pulling out.
+TYPE: Montserrat.
+-->
+<style>
+:root{--navy:#000131;--amber:#ffb703;--amber-text:#8a5d00;--paper:#fff;--tint:#f5f4ef;--line:#e4e2da;--ink:#0c0c1f;--soft:#555570;--r:14px;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Montserrat,system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.12;font-weight:800}
+section{padding:72px 16px}
+.wrap{max-width:780px;margin:0 auto}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber-text);margin-bottom:12px}
+h2{font-size:clamp(26px,5vw,38px);margin-bottom:14px}
+.lede{color:var(--soft);font-size:16.5px;max-width:640px;margin-bottom:28px}
+.rule{width:44px;height:4px;background:var(--amber);border-radius:2px;margin-bottom:20px}
+.alt{background:var(--tint)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+.hero{background:var(--navy);color:#fff;padding:96px 16px 76px;position:relative}
+.hero::before,.close::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--amber)}
+.hero .tag{display:inline-block;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#d6d6ea;margin-bottom:26px}
+.hero h1{font-size:clamp(32px,6.6vw,58px);max-width:720px;margin-bottom:20px}
+.hero h1 em,.close h2 em{font-style:normal;color:var(--navy);background:var(--amber);padding:0 .16em;border-radius:6px}
+.hero p{color:#c9c9e3;font-size:17px;max-width:600px;margin-bottom:30px}
+.hero .by{border-top:1px solid rgba(255,255,255,.18);padding-top:16px;font-size:14px;color:#aeaed0;display:flex;flex-wrap:wrap;gap:8px 24px}
+.hero .by b{color:#fff}.hero a{color:var(--amber)}
+
+.tl{position:relative;height:56px;background:var(--paper);border:1px solid var(--line);border-radius:12px;margin-bottom:14px}
+.tl .bar{position:absolute;left:12px;right:12px;top:50%;height:6px;margin-top:-3px;background:var(--line);border-radius:3px}
+.tl button{position:absolute;top:50%;width:28px;height:28px;margin:-14px 0 0 -14px;border-radius:50%;border:2px solid var(--navy);background:var(--paper);cursor:pointer;font:inherit;font-size:12px;font-weight:800;transition:all .25s var(--ease)}
+.tl button[aria-pressed="true"]{background:var(--amber);transform:scale(1.25)}
+.tmin{display:flex;justify-content:space-between;font-size:12px;color:var(--soft);margin:-6px 12px 14px}
+.say{display:grid;gap:10px}
+@media(min-width:640px){.say{grid-template-columns:1fr 1fr}}
+.say .box{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--paper)}
+.say .box small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--amber-text);margin-bottom:6px}
+.say .box.hot{background:var(--navy);border-color:var(--navy);color:#fff}
+.say .box.hot small{color:var(--amber)}
+.say .box.wide{grid-column:1/-1}
+.say .q{font-size:19px;font-weight:700;line-height:1.3}
+
+.seg{display:grid;grid-template-columns:repeat(4,1fr);background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:4px;position:relative;margin-bottom:16px}
+.seg .pill{position:absolute;top:4px;bottom:4px;left:4px;width:calc(25% - 2px);background:var(--navy);border-radius:999px;transition:transform .35s var(--ease)}
+.seg button{position:relative;z-index:1;font:inherit;font-weight:600;font-size:13px;background:none;border:0;padding:10px 4px;cursor:pointer;color:var(--soft);transition:color .25s}
+.seg button[aria-pressed="true"]{color:#fff}
+.trk{display:grid;gap:8px}
+@media(min-width:640px){.trk{grid-template-columns:repeat(2,1fr)}}
+.trk div{border:1px solid var(--line);border-radius:10px;padding:12px;font-size:14px;color:var(--soft);background:var(--paper)}
+.trk b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber-text);margin-bottom:4px}
+
+.cl{display:grid;gap:8px}
+.cl button{font:inherit;text-align:left;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:14px 16px;cursor:pointer;display:grid;gap:4px;transition:all .3s var(--ease)}
+.cl button small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#a3262a}
+.cl button span{font-size:16px;font-weight:600}
+.cl button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy)}
+.cl button[aria-pressed="true"] small{color:var(--amber)}
+.cl button[aria-pressed="true"] span{color:#fff}
+.ready{margin-top:14px;border-radius:12px;padding:16px 18px;font-weight:700;background:var(--paper);border:1px solid var(--line);transition:all .4s var(--ease)}
+.ready.go{background:var(--amber);border-color:var(--amber);color:var(--navy)}
+
+.path{display:grid;gap:8px}
+@media(min-width:640px){.path{grid-template-columns:repeat(3,1fr)}}
+.path button{font:inherit;text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px;cursor:pointer;display:grid;gap:4px;transition:all .3s var(--ease)}
+.path button b{font-size:11px;letter-spacing:.12em;color:var(--amber-text)}
+.path button span{font-weight:700;font-size:15px}
+.path button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);transform:translateY(-3px)}
+.path button[aria-pressed="true"] span{color:#fff}.path button[aria-pressed="true"] b{color:var(--amber)}
+.pdet{margin-top:14px;border-left:4px solid var(--amber);padding:12px 16px;background:var(--paper);border-radius:0 10px 10px 0;min-height:76px}
+
+.close{background:var(--navy);color:#fff;padding:88px 16px;position:relative}
+.close h2{color:#fff;font-size:clamp(30px,6vw,46px);max-width:680px}
+.close p{color:#c9c9e3;max-width:560px;margin-bottom:28px}
+.sign{border-top:1px solid rgba(255,255,255,.18);padding-top:20px;font-size:14px;color:#aeaed0}
+.sign b{display:block;color:var(--amber);letter-spacing:.06em;font-size:15px;margin-bottom:2px}
+.sign a{color:#fff;margin-right:14px}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="tag">Prepared for Karl Mifsud Wealth</div>
+    <h1>You have the footage. Here is how it becomes <em>a content engine.</em></h1>
+    <p>How I would turn your podcasts, interviews and cinematic footage into a steady flow of Reels, Shorts, carousels and LinkedIn posts, with the judgement to find the moments and the care to keep financial content educational.</p>
+    <div class="by">
+      <span>By <b>Cornelius Chiemika</b>, Chryscornel Design</span>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">The moments</div>
+    <h2>One long episode holds a month of posts</h2>
+    <div class="rule"></div>
+    <p class="lede">You asked for someone who can watch a 40 minute podcast and find the best moments alone. Tap each marker on the timeline to see how one moment becomes content.</p>
+    <div class="tl" id="tl"><div class="bar"></div></div>
+    <div class="tmin"><span>0 min</span><span>40 min</span></div>
+    <div class="say" id="say" aria-live="polite"></div>
+    <p class="note">The moments and topics here are an illustration of my method, not real timestamps from your episodes. Your real picks come from your real footage.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">The platforms</div>
+    <h2>Four platforms, four shapes</h2>
+    <div class="rule"></div>
+    <p class="lede">The same moment is never posted the same way twice. Switch platform to see how I would shape it.</p>
+    <div class="seg" id="seg">
+      <div class="pill"></div>
+      <button aria-pressed="true" data-p="0">Instagram</button>
+      <button aria-pressed="false" data-p="1">Facebook</button>
+      <button aria-pressed="false" data-p="2">LinkedIn</button>
+      <button aria-pressed="false" data-p="3">YouTube</button>
+    </div>
+    <div class="trk" id="trk" aria-live="polite"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">The language</div>
+    <h2>Educational, not advice</h2>
+    <div class="rule"></div>
+    <p class="lede">In finance, one careless line can turn education into personal advice. The fix is almost always in the framing. Tap each line to see an education led version.</p>
+    <div class="cl" id="cl"></div>
+    <div class="ready" id="ready">0 of 4 reframed</div>
+    <p class="note">Final wording and disclaimers always follow your own compliance requirements.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">The trial</div>
+    <h2>Your paid creative trial, in three steps</h2>
+    <div class="rule"></div>
+    <p class="lede">A trial on your own footage is the fairest way to judge me. Tap a step to see how I would use it.</p>
+    <div class="path" id="path"></div>
+    <div class="pdet" id="pdet" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--amber)">Next step</div>
+    <h2>Send the first episode. I bring back <em>the moments, the cuts and the posts.</em></h2>
+    <p>You judge my taste, my editing and my instincts on your own content, before anything long term is decided.</p>
+    <div class="sign">
+      <b>CORNELIUS CHIEMIKA</b>
+      Brand and Content Designer, Chryscornel Design<br>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a><a href="https://www.behance.net/cornelichiemik" target="_blank" rel="noopener noreferrer">Behance portfolio</a>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var M=[
+    {m:"4:30",t:"Why capital growth alone is not an income plan",hook:"Your portfolio is growing. Is it paying you?",reel:"30 second Reel with the strongest spoken line as a captioned hook",post:"A LinkedIn post that opens with the question and ends with an invitation to the full episode"},
+    {m:"12:10",t:"What actually produces cash flow",hook:"Smart investors ask what produces income, not what they own.",reel:"A 45 second Short with a simple on screen contrast",post:"A 5 slide carousel that lists three questions to ask about any asset"},
+    {m:"21:45",t:"A story from an investor who looked wealthy on paper",hook:"They looked wealthy. They were stretched.",reel:"A 40 second story cut, built around the pause before the punchline",post:"A short thought leadership article drawn from the story"},
+    {m:"30:20",t:"The international question",hook:"Thinking about investing overseas? Start here.",reel:"A 35 second explainer with plain language captions",post:"A LinkedIn post that lists the questions to ask before any overseas decision"},
+    {m:"37:00",t:"The closing takeaway",hook:"If you remember one thing from this episode...",reel:"A 25 second recap using the final lines and music lift",post:"A quote graphic and a pinned comment that links the full episode"}
+  ];
+  var tl=document.getElementById('tl'),say=document.getElementById('say');
+  function showM(i){
+    Array.prototype.forEach.call(tl.querySelectorAll('button'),function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false')});
+    var d=M[i];
+    say.innerHTML='<div class="box wide"><small>Sample moment at '+d.m+'</small><div class="q">'+d.t+'</div></div>'+
+      '<div class="box hot"><small>The hook</small>'+d.hook+'</div>'+
+      '<div class="box"><small>Short form video</small>'+d.reel+'</div>'+
+      '<div class="box wide"><small>Written content</small>'+d.post+'</div>';
+  }
+  var pos=[11,30,54,76,92];
+  M.forEach(function(d,i){var b=document.createElement('button');b.textContent=i+1;b.style.left=pos[i]+'%';b.setAttribute('aria-label','Moment '+(i+1));b.addEventListener('click',function(){showM(i)});tl.appendChild(b)});
+  showM(0);
+
+  var PL=[
+    {f:"Reels and carousels, 9:16 and 4:5",l:"15 to 45 seconds for Reels",t:"Visual and fast. Hook in the first second, captions on, music chosen to lift the key line.",s:"Keep text and faces clear of the top and bottom edges, where the interface sits."},
+    {f:"Reels and longer clips, 9:16 and 16:9",l:"30 to 90 seconds",t:"Warmer and more explanatory for an audience that likes context and story.",s:"The same cut as Instagram, with a slightly longer setup and a clear call to watch more."},
+    {f:"Native video, square or 4:5, plus text posts and articles",l:"30 to 90 seconds, posts of 150 to 250 words",t:"Thoughtful and professional. Lead with the insight, then the evidence, then the question.",s:"Captions are essential because many people watch with sound off at work."},
+    {f:"Shorts at 9:16 and full episodes at 16:9",l:"Up to 60 seconds for Shorts",t:"Searchable and clear. Strong titles, strong thumbnails, and chapters on long episodes.",s:"Shorts feed the full episodes, so each ends with a reason to watch more."}
+  ];
+  var seg=document.getElementById('seg'),trk=document.getElementById('trk');
+  function showP(i){
+    var d=PL[i];
+    seg.querySelector('.pill').style.transform='translateX('+(i*100)+'%)';
+    Array.prototype.forEach.call(seg.querySelectorAll('button'),function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false')});
+    trk.innerHTML='<div><b>Format</b>'+d.f+'</div><div><b>Length</b>'+d.l+'</div><div><b>Tone</b>'+d.t+'</div><div><b>Safe zones and notes</b>'+d.s+'</div>';
+  }
+  Array.prototype.forEach.call(seg.querySelectorAll('button'),function(b,i){b.addEventListener('click',function(){showP(i)})});
+  showP(0);
+
+  var C=[
+    ["You should move your money into this strategy","Here is how this strategy works, and the questions to ask before any decision"],
+    ["This is the best investment you can make right now","Why some investors are looking at this, and what to weigh up"],
+    ["You will earn a reliable income from this","What this approach aims to do, and the risks that come with it"],
+    ["Do this and you will never worry about debt again","The principles behind reducing debt, explained step by step"]
+  ];
+  var cl=document.getElementById('cl'),rd=document.getElementById('ready');
+  function cU(){
+    var n=0;Array.prototype.forEach.call(cl.children,function(b){if(b.getAttribute('aria-pressed')==='true')n++});
+    rd.textContent=n===4?'All four reframed. Same energy, now educational.':n+' of 4 reframed';
+    rd.classList.toggle('go',n===4);
+  }
+  C.forEach(function(c){
+    var b=document.createElement('button');b.setAttribute('aria-pressed','false');
+    function draw(){var on=b.getAttribute('aria-pressed')==='true';b.innerHTML='<small>'+(on?'Education led version':'Reads like advice')+'</small><span>'+(on?c[1]:c[0])+'</span>'}
+    b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');draw();cU()});
+    draw();cl.appendChild(b);
+  });
+  cU();
+
+  var S=[
+    {n:"01",t:"Read the footage",d:"I watch the full source, mark the strongest moments, and note the hooks, pauses and lines worth keeping."},
+    {n:"02",t:"Cut and shape",d:"I turn the best moments into short videos with music, subtitles and typography, plus a carousel and a LinkedIn post, each shaped for its platform."},
+    {n:"03",t:"Explain my choices",d:"I send the pieces with a short note on why I picked each moment and what I would test next, so you see my judgement, not just my edits."}
+  ];
+  var pa=document.getElementById('path'),pd=document.getElementById('pdet');
+  function showS(i){
+    Array.prototype.forEach.call(pa.children,function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false')});
+    pd.innerHTML='<b>'+S[i].t+'.</b> '+S[i].d;
+  }
+  S.forEach(function(s,i){var b=document.createElement('button');b.innerHTML='<b>'+s.n+'</b><span>'+s.t+'</span>';b.addEventListener('click',function(){showS(i)});pa.appendChild(b)});
+  showS(0);
+})();
+</script>
+</body>
+</html>
