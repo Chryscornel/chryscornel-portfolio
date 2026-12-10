@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One look, everywhere you post. Cornelius Chiemika for Sayed Bilal Mohammadi</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0b1d33;--bg2:#10263f;--card:#122c47;--navy:#0b1d33;--gold:#d9a441;--gold2:#c9973b;--cream:#f7f3ec;--muted:#b9c4d0;--line:#24425f;--ink:#f7f3ec}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--gold)}
+header{position:sticky;top:0;z-index:20;background:rgba(11,29,51,.97);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+.brand{font-size:19px;font-weight:700;color:var(--cream);text-decoration:none}
+.brand span{color:var(--gold)}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--gold);color:#0b1d33!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{background:linear-gradient(135deg,#0b1d33,#0b1d33 55%,#1a3350);padding:64px 20px 52px;text-align:center}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--gold);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:820px;color:var(--cream)}
+h1 em{color:var(--gold);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700;color:var(--cream)}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--gold);color:#0b1d33;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left;color:var(--cream)}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--gold);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;color:var(--cream);margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--gold);background:transparent;color:var(--cream);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--gold);color:#0b1d33}
+.post-stage{background:var(--bg2);border:1px dashed var(--gold);border-radius:16px;padding:26px;text-align:center;min-height:260px;display:flex;align-items:center;justify-content:center}
+.mock-post{width:240px;height:240px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Arial,sans-serif;font-weight:700;text-align:center;padding:18px}
+.mock-post span.small{font-size:12px;font-weight:400;margin-top:10px;opacity:.85}
+.logo-stage{background:var(--bg2);border:1px dashed var(--gold);border-radius:16px;padding:26px;text-align:center;min-height:230px}
+.logo-stage svg{max-width:280px;width:100%;height:auto}
+.note{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:12px}
+.swatches{display:flex;gap:10px;flex-wrap:wrap}
+.swatch{flex:1;min-width:120px;border-radius:14px;padding:16px;color:#fff;font-family:Arial,sans-serif;cursor:pointer;border:2px solid transparent}
+.swatch small{display:block;opacity:.85}
+.apps{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-end;justify-content:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.mock{width:150px;height:190px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Arial,sans-serif;font-weight:700;text-align:center;padding:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;color:var(--cream);font-size:17px}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px;font-family:Arial,sans-serif}
+.check input{width:20px;height:20px;accent-color:var(--gold)}
+.counter{font-family:Arial,sans-serif;font-weight:800;color:var(--gold);margin:10px 0}
+.reply{background:linear-gradient(135deg,#10263f,#0b1d33);color:#fff;border-radius:20px;padding:28px;border:1px solid var(--line)}
+.reply h2{color:#fff}
+.reply-box{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:18px;margin:16px 0;font-size:18px}
+.reply button{background:var(--gold);border-color:var(--gold);color:#0b1d33}
+.reply a.wa{display:inline-block;background:#fff;color:#0b1d33;text-decoration:none;padding:11px 16px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700;margin-left:8px}
+footer{background:#060f1a;color:#b9c4d0;padding:36px 20px;text-align:center}
+footer a{color:var(--gold)}
+.fee{background:var(--card);border:2px solid var(--gold);border-radius:18px;padding:22px;text-align:center}
+.fee strong{font-size:34px;color:var(--gold)}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">Sayed Bilal <span>Mohammadi</span></a>
+<nav><a href="#posts">Post styles</a><a href="#logos">Logo directions</a><a href="#colour">Colour</a><a href="#print">Print</a><a href="#delivery">Delivery</a><a href="#reply">Reply</a><a class="approve" href="#reply">Approve</a></nav>
+</header>
+
+<div class="hero" id="top">
+<div class="eyebrow">A social media, logo and print design plan, made in Canva and Photoshop</div>
+<h1>One look, <em>everywhere you post.</em></h1>
+<p class="lead">I will build your social posts, logo, flyers, posters and branding as one system, so your feed, your flyers and your logo all look like the same brand, and people recognise you before they read a word.</p>
+<div class="facts"><span>Phase 1 fee $90</span><span>First set in 5 days</span><span>One free round of changes</span></div>
+<a class="scrollbtn" href="#posts">See the three post styles</a>
+<div class="letter"><p><strong>Dear Sayed Bilal,</strong></p><p>I read your brief for social media design, logos, flyers, posters and branding in Canva and Photoshop. No client website or brand assets were found for this work, so everything on this page is proposed, not taken from existing branding. The colours, marks and post styles here are directions drawn from your brief, so you can feel the look before you commit to it. Your final system will use your business name, your offers and your story.</p><p>Cornelius</p></div>
+</div>
+
+<section id="posts">
+<div class="num">01 THREE SOCIAL POST STYLES</div>
+<h2>Pick the feed your audience will stop for.</h2>
+<p class="sub">These three styles are sample concepts made for this plan, not client work and not your final posts yet. Tap a style to see it. Every style is built as a reusable Canva template, so each new post takes minutes, not hours.</p>
+<div class="picker">
+<button class="active" onclick="showPost(0,this)">Style 1, Bold Offer</button>
+<button onclick="showPost(1,this)">Style 2, Clean Editorial</button>
+<button onclick="showPost(2,this)">Style 3, Warm Story</button>
+</div>
+<div class="card"><div class="post-stage" id="postStage"></div>
+<p id="postText"></p>
+<p class="note">Sample concept made for this plan. Your final posts will use your business name, your offers and your photos.</p></div>
+</section>
+
+<section id="logos">
+<div class="num">02 THREE LOGO DIRECTIONS</div>
+<h2>Choose how the brand should feel.</h2>
+<p class="sub">These three marks are sample concepts made for this plan, not client work and not your final logo yet. Tap a direction to see it. Phase 1 includes one full logo direction, refined from the one you choose.</p>
+<div class="picker">
+<button class="active" onclick="showLogo(0,this)">Direction 1, The Monogram</button>
+<button onclick="showLogo(1,this)">Direction 2, The Rising Mark</button>
+<button onclick="showLogo(2,this)">Direction 3, The Frame</button>
+</div>
+<div class="card"><div class="logo-stage" id="logoStage"></div>
+<p id="logoText"></p>
+<p class="note">Sample concept made for this plan. Your final mark will use your business name and your story.</p></div>
+</section>
+
+<section id="colour">
+<div class="num">03 COLOUR, A PROPOSED PALETTE</div>
+<h2>Deep navy, warm gold, clean off white.</h2>
+<p class="sub">A proposed palette, clearly labelled as proposed, since no brand colours were given. Tap a colour to copy its hex code and see where it leads. Navy for trust and depth, gold for warmth and value, off white for clean, readable space.</p>
+<div class="swatches">
+<div class="swatch" style="background:#0b1d33;border:1px solid #24425f" onclick="pickColour('Deep Navy','Deep navy, steady and trusted. Use it for backgrounds, headers and the formal voice of the brand, on the feed, flyers and posters.')"><strong>Deep Navy</strong><small>#0B1D33, tap to copy</small></div>
+<div class="swatch" style="background:#d9a441;color:#0b1d33" onclick="pickColour('Warm Gold','Warm gold, the accent that sells. Use it sparingly, for headlines, prices, buttons and the details that reward a second look.')"><strong>Warm Gold</strong><small>#D9A441, tap to copy</small></div>
+<div class="swatch" style="background:#f7f3ec;color:#0b1d33;border:1px solid #24425f" onclick="pickColour('Off White','Off white, clean and warm. Use it for post backgrounds, flyer bodies and the quiet space that lets the message breathe.')"><strong>Off White</strong><small>#F7F3EC, tap to copy</small></div>
+</div>
+<p class="note" id="colourNote">Tap a colour above to copy its hex code.</p>
+</section>
+
+<section id="print">
+<div class="num">04 FLYERS, POSTERS AND PRINT</div>
+<h2>From the feed to the street, same brand.</h2>
+<p class="sub">Tap each item to see what it includes. Print uses the same palette, type and logo as the social posts, so a flyer in someone's hand matches the post they saw on their phone.</p>
+<details open><summary>1. Social post templates</summary><p>Reusable Canva templates in your chosen style, with set headline, body and call to action zones, so every post looks consistent and takes minutes to make. Built for feed posts, stories and square formats.</p></details>
+<details><summary>2. Flyers and posters</summary><p>Print ready flyers and posters in Photoshop, sized for A5 and A4, with the same headline style, colours and logo lockup as the social templates, plus bleed and margins set correctly.</p></details>
+<details><summary>3. Logo and branding basics</summary><p>Primary logo, a simplified mark for small sizes, colour and type rules, and clear do and do not guidance, so anyone who designs for you keeps the brand consistent.</p></details>
+<div class="apps">
+<div class="mock" style="background:#0b1d33;border:2px solid #d9a441;color:#f7f3ec"><span style="font-size:18px">YOUR<br>BRAND</span><span style="font-size:12px;color:#d9a441;margin-top:8px">Social tile</span></div>
+<div class="mock" style="background:#f7f3ec;color:#0b1d33"><span style="font-size:18px">NEW<br>OFFER</span><span style="font-size:12px;color:#c9973b;margin-top:8px">Flyer, A5</span></div>
+<div class="mock" style="background:#d9a441;color:#0b1d33"><span style="font-size:18px">BIG<br>ANNOUNCEMENT</span><span style="font-size:12px;margin-top:8px">Poster, A4</span></div>
+</div>
+<p class="note">Simple application concepts made for this plan, not finished products. They show how one system can hold a social tile, a flyer and a poster together.</p>
+</section>
+
+<section id="delivery">
+<div class="num">05 WHAT YOU GET, AND WHEN</div>
+<h2>Phase 1, in 5 days.</h2>
+<p class="sub">Tick each item as we agree it. The counter updates live.</p>
+<div class="counter" id="counter">0 of 5 agreed</div>
+<label class="check"><input type="checkbox" onchange="countChecks()"> First set of social posts, in your chosen style, as reusable Canva templates</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> One logo direction, refined from the direction you choose</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Proposed palette and type rules, navy, gold and off white</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> One flyer layout, print ready, matching the social style</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> One free round of changes on the Phase 1 set</label>
+<div class="card"><strong>Timeline:</strong> Day 1, style and logo direction chosen. Days 2 to 3, social posts and logo refinement. Day 4, flyer layout and palette rules. Day 5, review round and final files in Canva and Photoshop formats.</div>
+<div class="fee"><div>Phase 1 fee</div><strong>$90</strong><p>For the first set of social posts plus one logo direction. The full scope, flyers, posters and the complete branding set, is priced together on a call. If the first set is not right, you do not pay for the rest.</p></div>
+</section>
+
+<section>
+<div class="num">06 WHERE I STAND</div>
+<h2>Honest, and specific.</h2>
+<div class="card"><p>This is a direct match for my work. I have shipped complete social branding and identity systems for Linea Nova, Sentra, Koordi, Amazing Grace Cleaning and PLORA, covering social templates, logos, colour and type, so your posts, flyers and logo can all speak with one voice from day one.</p><p>I work in Canva and Photoshop every week, and I build templates your team can reuse, not one off images you cannot edit. The plan above is built on that same method: a style first, then a system that holds together across the feed and print.</p><p>One honest note on budget. The fee of $90 covers Phase 1 only, the first set of social posts plus one logo direction. It does not cover the full scope of flyers, posters and complete branding at that price. We agree the full scope and price on a call, after you have seen the first set and know the quality.</p></div>
+<p style="font-size:22px;color:var(--gold);text-align:center">One brand, one look, everywhere your customers find you.</p>
+</section>
+
+<section id="reply">
+<div class="reply">
+<div class="num" style="color:var(--gold)">APPROVE OR REPLY</div>
+<h2>Shall we start with your best post style?</h2>
+<p>Tap Copy my reply, then send it to me on WhatsApp, or open WhatsApp directly.</p>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like the Bold Offer style and The Monogram direction. Please send the first set of social posts, and let us meet online this week to choose the final route and agree the full scope and price. Sayed Bilal Mohammadi</div>
+<button onclick="copyReply()">Copy my reply</button><a class="wa" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20Bold%20Offer%20style%20and%20The%20Monogram%20direction.%20Please%20send%20the%20first%20set%20of%20social%20posts%2C%20and%20let%20us%20meet%20online%20this%20week%20to%20choose%20the%20final%20route%20and%20agree%20the%20full%20scope%20and%20price.%20Sayed%20Bilal%20Mohammadi" target="_blank" rel="noopener">Open WhatsApp</a>
+</div>
+</section>
+
+<footer><div style="font-size:22px;color:#fff">Sayed Bilal Mohammadi, Social Media, Logos and Branding</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p><p style="margin-top:12px">Thank you for reading this plan. I would love to build this brand with you.</p></footer>
+
+<script>
+var posts=[
+{html:'<div class="mock-post" style="background:#0b1d33;color:#f7f3ec;border:3px solid #d9a441"><span style="font-size:26px">NEW OFFER<br>STARTS TODAY</span><span class="small">Big headline, gold border, one clear call to action</span></div>',text:'Style 1, Bold Offer. Big headline, gold border, one clear call to action. Built for offers, launches and announcements that must stop the scroll.'},
+{html:'<div class="mock-post" style="background:#f7f3ec;color:#0b1d33"><span style="font-size:13px;letter-spacing:2px;color:#c9973b">YOUR BRAND</span><span style="font-size:26px;margin-top:12px">Quality, made<br>simple.</span><span class="small">Lots of clean space, one calm headline, room for your photo</span></div>',text:'Style 2, Clean Editorial. Lots of clean space, one calm headline, room for your photo. Built for brands that want to look premium and trustworthy.'},
+{html:'<div class="mock-post" style="background:linear-gradient(160deg,#d9a441,#c9973b);color:#0b1d33"><span style="font-size:26px">Our story,<br>your trust.</span><span class="small">Warm gold, friendly words, built for behind the scenes and customer stories</span></div>',text:'Style 3, Warm Story. Warm gold, friendly words, built for behind the scenes posts, customer stories and the human side of the brand.'}
+];
+function showPost(i,btn){document.getElementById('postStage').innerHTML=posts[i].html;document.getElementById('postText').textContent=posts[i].text;var b=document.querySelectorAll('#posts .picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+showPost(0,document.querySelector('#posts .picker button'));
+var logos=[
+{svg:'<svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg"><rect x="78" y="18" width="124" height="110" fill="none" stroke="#d9a441" stroke-width="6" rx="10"/><text x="140" y="98" text-anchor="middle" font-family="Georgia" font-size="58" fill="#f7f3ec">S</text><text x="140" y="152" text-anchor="middle" font-family="Georgia" font-size="22" fill="#f7f3ec">The Monogram</text></svg>',text:'Direction 1, The Monogram. Simple and confident, a single letter in a gold frame, easy to read at any size, from a profile picture to a poster.'},
+{svg:'<svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg"><path d="M50 120 L100 70 L140 95 L190 40 L230 60" fill="none" stroke="#d9a441" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="190" cy="40" r="10" fill="#f7f3ec"/><circle cx="100" cy="70" r="7" fill="#d9a441"/><text x="140" y="152" text-anchor="middle" font-family="Georgia" font-size="22" fill="#f7f3ec">The Rising Mark</text></svg>',text:'Direction 2, The Rising Mark. Warm and forward looking, a rising line that climbs like growth, for a brand on the move.'},
+{svg:'<svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg"><rect x="60" y="18" width="160" height="106" fill="none" stroke="#f7f3ec" stroke-width="4" rx="6"/><rect x="76" y="34" width="128" height="74" fill="none" stroke="#d9a441" stroke-width="4" rx="4"/><text x="140" y="152" text-anchor="middle" font-family="Georgia" font-size="22" fill="#f7f3ec">The Frame</text></svg>',text:'Direction 3, The Frame. Steady and flexible, a double frame that holds any name or image inside it, for a brand that will grow into new products and services.'}
+];
+function showLogo(i,btn){document.getElementById('logoStage').innerHTML=logos[i].svg;document.getElementById('logoText').textContent=logos[i].text;var b=document.querySelectorAll('#logos .picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+showLogo(0,document.querySelector('#logos .picker button'));
+var hexes={'Deep Navy':'#0B1D33','Warm Gold':'#D9A441','Off White':'#F7F3EC'};
+function pickColour(name,t){document.getElementById('colourNote').textContent=t+' Copied '+hexes[name]+'.';if(navigator.clipboard){navigator.clipboard.writeText(hexes[name])}}
+function countChecks(){var c=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=c+' of 5 agreed'}
+function copyReply(){var t=document.getElementById('replyBox').innerText;navigator.clipboard.writeText(t).then(function(){alert('Reply copied.')})}
+</script>
+</body>
+</html>

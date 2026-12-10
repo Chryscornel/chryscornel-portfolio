@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A logo that hits as hard as the music. Cornelius Chiemika for Operating Room</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0a0a0a;--bg2:#141414;--card:#181818;--red:#c1121f;--teal:#0e7c7b;--white:#f5f7f6;--muted:#b8bdbb;--line:#2a2a2a;--ink:#f5f7f6}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--red)}
+header{position:sticky;top:0;z-index:20;background:rgba(10,10,10,.96);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+.brand{font-size:19px;font-weight:700;color:var(--white);text-decoration:none}
+.brand span{color:var(--red)}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--red);color:#fff!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{background:linear-gradient(135deg,#1a0507,#0a0a0a 55%,#062a29);padding:64px 20px 52px;text-align:center}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--red);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:820px;color:var(--white)}
+h1 em{color:var(--red);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700;color:var(--white)}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--red);color:#fff;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left;color:var(--white)}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--red);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;color:var(--white);margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--red);background:transparent;color:var(--white);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--red);color:#fff}
+.logo-stage{background:var(--bg2);border:1px dashed var(--red);border-radius:16px;padding:26px;text-align:center;min-height:230px}
+.logo-stage svg{max-width:280px;width:100%;height:auto}
+.note{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:12px}
+.swatches{display:flex;gap:10px;flex-wrap:wrap}
+.swatch{flex:1;min-width:120px;border-radius:14px;padding:16px;color:#fff;font-family:Arial,sans-serif;cursor:pointer;border:2px solid transparent}
+.swatch small{display:block;opacity:.85}
+.apps{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-end;justify-content:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.mock{width:150px;height:150px;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Arial,sans-serif;font-weight:700;text-align:center;padding:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;color:var(--white);font-size:17px}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px;font-family:Arial,sans-serif}
+.check input{width:20px;height:20px;accent-color:var(--red)}
+.counter{font-family:Arial,sans-serif;font-weight:800;color:var(--red);margin:10px 0}
+.reply{background:linear-gradient(135deg,#1a0507,#062a29);color:#fff;border-radius:20px;padding:28px;border:1px solid var(--line)}
+.reply h2{color:#fff}
+.reply-box{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.35);border-radius:14px;padding:18px;margin:16px 0;font-size:18px}
+.reply button{background:var(--red);border-color:var(--red);color:#fff}
+.reply a.wa{display:inline-block;background:#fff;color:#0a0a0a;text-decoration:none;padding:11px 16px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700;margin-left:8px}
+footer{background:#040404;color:#b8bdbb;padding:36px 20px;text-align:center}
+footer a{color:var(--red)}
+.fee{background:var(--card);border:2px solid var(--red);border-radius:18px;padding:22px;text-align:center}
+.fee strong{font-size:34px;color:var(--red)}
+.toggle-row{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+.type-demo{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:24px}
+.type-demo h3{font-size:30px;color:var(--white)}
+.type-demo p{font-family:Arial,sans-serif;color:var(--muted)}
+.motion-stage{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:30px;text-align:center;min-height:180px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.motion-stage span{font-size:clamp(30px,6vw,52px);font-weight:800;letter-spacing:2px;color:var(--white)}
+.motion-stage span b{color:var(--red);font-weight:800}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.06);opacity:.85}}
+@keyframes flicker{0%,100%{opacity:1}10%{opacity:.2}20%{opacity:1}35%{opacity:.3}50%{opacity:1}}
+@keyframes glitch{0%{transform:translate(0);text-shadow:none}20%{transform:translate(-3px,2px);text-shadow:3px 0 var(--red)}40%{transform:translate(3px,-2px);text-shadow:-3px 0 var(--teal)}60%{transform:translate(0);text-shadow:none}100%{transform:translate(0);text-shadow:none}}
+@keyframes reveal{0%{opacity:0;transform:translateY(14px)}100%{opacity:1;transform:translateY(0)}}
+.motion-pulse{animation:pulse 1.6s ease-in-out infinite}
+.motion-flicker{animation:flicker 1.2s steps(1) infinite}
+.motion-glitch{animation:glitch 1.4s linear infinite}
+.motion-reveal{animation:reveal 1s ease-out both}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">Operating <span>Room</span></a>
+<nav><a href="#directions">Directions</a><a href="#colour">Colour</a><a href="#motion">Motion</a><a href="#delivery">Delivery</a><a href="#reply">Reply</a><a class="approve" href="#reply">Approve</a></nav>
+</header>
+
+<div class="hero" id="top">
+<div class="eyebrow">A band logo and motion graphics plan for a post hardcore band, made in Figma and Adobe Creative Suite</div>
+<h1>A logo that hits <em>as hard as the music.</em></h1>
+<p class="lead">I will build a versatile band logo that reads on a CD sleeve, a merch print, a stage screen and a flyer, plus an animated version that moves with the same energy as the songs, so the band looks as intense as it sounds.</p>
+<div class="facts"><span>Phase 1 fee $250, inside your band</span><span>First direction free</span><span>Delivery in 5 days</span></div>
+<a class="scrollbtn" href="#directions">See the three directions</a>
+<div class="letter"><p><strong>Dear Colin,</strong></p><p>I read your brief for an Operating Room themed post hardcore band logo, with an animated motion graphics version. No client website or existing brand assets were found for this band, so everything on this page is proposed, not taken from existing branding. The colours, marks and words here are directions drawn from your brief, surgical white, blood red, black and clinical teal, so you can feel the identity before you commit to it. Your final logo will use your band name, your sound and your story.</p><p>Cornelius</p></div>
+</div>
+
+<section id="directions">
+<div class="num">01 THREE LOGO DIRECTIONS</div>
+<h2>Choose how the band should feel.</h2>
+<p class="sub">These three marks are sample concepts made for this plan, not client work and not your final logo yet. Tap a direction to see it.</p>
+<div class="picker">
+<button class="active" onclick="showLogo(0,this)">Direction 1, The Scalpel</button>
+<button onclick="showLogo(1,this)">Direction 2, The Flatline</button>
+<button onclick="showLogo(2,this)">Direction 3, The Crosshair</button>
+</div>
+<div class="card"><div class="logo-stage" id="logoStage"></div>
+<p id="logoText"></p>
+<p class="note">Sample concept made for this plan. Your final mark will use your band name, your sound and your story.</p></div>
+</section>
+
+<section id="colour">
+<div class="num">02 COLOUR AND TYPE</div>
+<h2>Clinical, loud and impossible to ignore.</h2>
+<p class="sub">A proposed palette, clearly labelled as proposed. Tap a colour to copy its hex code and see where it leads. Surgical white for the clean operating room, blood red for the shock, black for the heavy sound, clinical teal for the cold light of the theatre.</p>
+<div class="swatches">
+<div class="swatch" style="background:#f5f7f6;color:#0a0a0a;border:1px solid #2a2a2a" onclick="pickColour('Surgical White','Surgical white, clean and stark. Use it for the logo on dark backgrounds, merch prints and the quiet space that makes the red hit harder.')"><strong>Surgical White</strong><small>#F5F7F6, tap to copy</small></div>
+<div class="swatch" style="background:#c1121f" onclick="pickColour('Blood Red','Blood red, the shock of the identity. Use it for the mark, the accent and the moments that must feel urgent, on screens, flyers and merch.')"><strong>Blood Red</strong><small>#C1121F, tap to copy</small></div>
+<div class="swatch" style="background:#0a0a0a;border:1px solid #2a2a2a" onclick="pickColour('Black','Black, heavy and direct. Use it for backgrounds, CD sleeves and the dark stage the logo cuts through.')"><strong>Black</strong><small>#0A0A0A, tap to copy</small></div>
+<div class="swatch" style="background:#0e7c7b" onclick="pickColour('Clinical Teal','Clinical teal, the cold light of the operating theatre. Use it sparingly, for details, secondary marks and the glow behind the logo on screen.')"><strong>Clinical Teal</strong><small>#0E7C7B, tap to copy</small></div>
+</div>
+<p class="note" id="colourNote">Tap a colour above to copy its hex code.</p>
+<div class="card"><h3 style="color:var(--red)">Type that reads like a warning label, and shouts like a chorus</h3>
+<div class="toggle-row">
+<button class="active" id="typeBtnA" onclick="showType('a',this)">Pairing A, Condensed Impact</button>
+<button id="typeBtnB" onclick="showType('b',this)">Pairing B, Sharp Serif</button>
+</div>
+<div class="type-demo" id="typeDemo"></div>
+<p class="note">Pairing A is the recommended route. A tall condensed headline face with a clean sans for everything else, legible on a flyer at arm's length and on a screen across the room. Pairing B adds a sharp serif headline for a more editorial, unsettling voice. Tap to compare.</p></div>
+<div class="apps">
+<div class="mock" style="background:#0a0a0a;border:2px solid #c1121f;color:#f5f7f6"><span style="font-size:20px">OPERATING<br>ROOM</span><span style="font-size:12px;color:#c1121f;margin-top:8px">CD sleeve</span></div>
+<div class="mock" style="background:#c1121f;color:#fff"><span style="font-size:20px">OPERATING<br>ROOM</span><span style="font-size:12px;margin-top:8px">Merch print</span></div>
+<div class="mock" style="background:#f5f7f6;color:#0a0a0a"><span style="font-size:20px">OPERATING<br>ROOM</span><span style="font-size:12px;color:#0e7c7b;margin-top:8px">Flyer</span></div>
+</div>
+<p class="note">Simple application concepts made for this plan, not finished products. They show how one logo can hold a CD sleeve, a merch print and a flyer together.</p>
+</section>
+
+<section id="motion">
+<div class="num">03 THE MOTION VERSION</div>
+<h2>How the logo moves on screen.</h2>
+<p class="sub">The animated version is built for stage screens and social clips. Tap a motion style to preview it live on the wordmark. The final animation will be delivered as a motion graphics file, timed to your music.</p>
+<div class="picker">
+<button class="active" onclick="showMotion('pulse',this)">Pulse, heartbeat</button>
+<button onclick="showMotion('flicker',this)">Flicker, theatre light</button>
+<button onclick="showMotion('glitch',this)">Glitch, signal break</button>
+<button onclick="showMotion('reveal',this)">Reveal, slow cut in</button>
+</div>
+<div class="motion-stage"><span id="motionWord">OPERATING <b>ROOM</b></span></div>
+<p class="note" id="motionNote">Pulse. The logo beats like a heart monitor, steady, then harder, timed to the kick drum.</p>
+</section>
+
+<section id="delivery">
+<div class="num">04 WHAT YOU GET, AND WHEN</div>
+<h2>Phase 1, in 5 days.</h2>
+<p class="sub">Tick each item as we agree it. The counter updates live.</p>
+<div class="counter" id="counter">0 of 6 agreed</div>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Primary logo, plus a mark only version and a one colour version for merch</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> First motion test, one animated direction to judge the feel</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Logo tested at CD, merch, screen and flyer sizes</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Colour and type rules, so the logo stays consistent everywhere</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> Final files in source and editable formats, plus the motion test file</label>
+<label class="check"><input type="checkbox" onchange="countChecks()"> One free round of changes on the Phase 1 logo and motion test</label>
+<div class="card"><strong>Timeline:</strong> Day 1, direction and sound. Days 2 to 3, three logo directions and refinement. Day 4, motion test and size checks across CD, merch, screen and flyer. Day 5, review round and final Phase 1 files. After Phase 1, the full logo system and the final animated version are priced on a call, once you have seen the work and we know exactly what the band needs.</div>
+<div class="fee"><div>Phase 1 fee, primary logo plus first motion test</div><strong>$250</strong><p>Inside your US$100 to US$250 band. First direction free, so you can judge the style before you pay for the rest. The full logo system and final animated version are priced on a call.</p></div>
+</section>
+
+<section>
+<div class="num">05 WHERE I STAND</div>
+<h2>Honest, and specific.</h2>
+<div class="card"><p>I have not done a post hardcore band logo yet, and I will not pretend I have. My logo and identity work is Koordi, Linea Nova, Amazing Grace Cleaning and PLORA, all built as complete systems, with colour, type and clear rules, and I have shipped motion work for brands and video projects.</p><p>What I bring to this job is the same method, a clear direction first, vector work in Figma and Adobe Creative Suite, a logo tested at every size you listed, and motion that is timed to the feel of the music, not added as an afterthought.</p><p>The gap is real, and the plan above is how I close it: three directions, a clear Phase 1 fee inside your band, the first direction free, and the full system priced only after you have seen the work.</p></div>
+<p style="font-size:22px;color:var(--red);text-align:center">A band this loud deserves a logo that never whispers.</p>
+</section>
+
+<section id="reply">
+<div class="reply">
+<div class="num" style="color:var(--red)">APPROVE OR REPLY</div>
+<h2>Shall we start with your best direction?</h2>
+<p>Tap Copy my reply, then send it to me on WhatsApp, or open WhatsApp directly.</p>
+<div class="reply-box" id="replyBox">Hi Cornelius, I like The Scalpel direction. Please send the first direction free, and let us meet online this week to pick the route and agree the next steps. Colin, Operating Room</div>
+<button onclick="copyReply()">Copy my reply</button><a class="wa" href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20The%20Scalpel%20direction.%20Please%20send%20the%20first%20direction%20free%2C%20and%20let%20us%20meet%20online%20this%20week%20to%20pick%20the%20route%20and%20agree%20the%20next%20steps.%20Colin%2C%20Operating%20Room" target="_blank" rel="noopener">Open WhatsApp</a>
+</div>
+</section>
+
+<footer><div style="font-size:22px;color:#fff">Operating Room, Post Hardcore Band Logo and Motion Graphics</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p><p style="margin-top:12px">Thank you for reading this plan. I would love to build this logo with you.</p></footer>
+
+<script>
+var logos=[
+{svg:'<svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg"><path d="M60 130 L150 30 L175 55 L85 145 Z" fill="#f5f7f6"/><path d="M150 30 L175 55 L200 30 L175 5 Z" fill="#c1121f"/><line x1="85" y1="145" x2="60" y2="160" stroke="#c1121f" stroke-width="6" stroke-linecap="round"/><text x="140" y="152" text-anchor="middle" font-family="Georgia" font-size="20" fill="#f5f7f6" transform="translate(0,8)">The Scalpel</text></svg>',text:'Direction 1, The Scalpel. Sharp, clean and surgical, a single blade cut through the mark, for a band that is precise even at full volume.'},
+{svg:'<svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg"><path d="M40 80 L90 80 L105 40 L125 115 L140 80 L240 80" fill="none" stroke="#c1121f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><circle cx="140" cy="80" r="5" fill="#0e7c7b"/><text x="140" y="152" text-anchor="middle" font-family="Georgia" font-size="20" fill="#f5f7f6" transform="translate(0,8)">The Flatline</text></svg>',text:'Direction 2, The Flatline. A heart monitor line that spikes and drops, then holds, for a band that lives between the breakdown and the silence.'},
+{svg:'<svg viewBox="0 0 280 160" xmlns="http://www.w3.org/2000/svg"><circle cx="140" cy="75" r="52" fill="none" stroke="#f5f7f6" stroke-width="5"/><circle cx="140" cy="75" r="14" fill="#c1121f"/><line x1="140" y1="10" x2="140" y2="35" stroke="#f5f7f6" stroke-width="5"/><line x1="140" y1="115" x2="140" y2="140" stroke="#f5f7f6" stroke-width="5"/><line x1="75" y1="75" x2="100" y2="75" stroke="#f5f7f6" stroke-width="5"/><line x1="180" y1="75" x2="205" y2="75" stroke="#f5f7f6" stroke-width="5"/><text x="140" y="152" text-anchor="middle" font-family="Georgia" font-size="20" fill="#f5f7f6" transform="translate(0,8)">The Crosshair</text></svg>',text:'Direction 3, The Crosshair. Locked on and unblinking, a surgical crosshair around a single red point, for a band that aims straight at the crowd.'}
+];
+function showLogo(i,btn){document.getElementById('logoStage').innerHTML=logos[i].svg;document.getElementById('logoText').textContent=logos[i].text;var b=document.querySelectorAll('.picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+showLogo(0,document.querySelector('.picker button'));
+var hexes={'Surgical White':'#F5F7F6','Blood Red':'#C1121F','Black':'#0A0A0A','Clinical Teal':'#0E7C7B'};
+function pickColour(name,t){document.getElementById('colourNote').textContent=t+' Copied '+hexes[name]+'.';if(navigator.clipboard){navigator.clipboard.writeText(hexes[name])}}
+var types={
+a:'<h3 style="font-family:Arial,sans-serif">OPERATING ROOM, LOUD IN EVERY LETTER.</h3><p style="font-family:Arial,sans-serif">Headlines in a tall condensed face, body copy in a clean modern sans. Tall, tight and legible on a flyer at arm\u2019s length and on a screen across the room.</p>',
+b:'<h3>Operating Room, loud in every letter.</h3><p style="font-family:Arial,sans-serif">Headlines in a sharp serif, body copy in a clean modern sans. Editorial and unsettling, for posters, lyric sheets and the quieter moments between songs.</p>'
+};
+function showType(k,btn){document.getElementById('typeDemo').innerHTML=types[k];var b=document.querySelectorAll('.toggle-row button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+showType('a',document.getElementById('typeBtnA'));
+var motions={
+pulse:'Pulse. The logo beats like a heart monitor, steady, then harder, timed to the kick drum.',
+flicker:'Flicker. The theatre light stutters and the logo cuts in and out, like a stage light finding the band.',
+glitch:'Glitch. The signal breaks and snaps back, red and teal splitting apart, then locking into place.',
+reveal:'Reveal. The logo cuts in slowly from the dark, like a curtain lifting on the first note.'
+};
+function showMotion(k,btn){var w=document.getElementById('motionWord');w.className='';void w.offsetWidth;w.className='motion-'+k;document.getElementById('motionNote').textContent=motions[k];var b=document.querySelectorAll('#motion .picker button');b.forEach(function(x){x.classList.remove('active')});btn.classList.add('active')}
+function countChecks(){var c=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=c+' of 6 agreed'}
+function copyReply(){var t=document.getElementById('replyBox').innerText;navigator.clipboard.writeText(t).then(function(){alert('Reply copied.')})}
+</script>
+</body>
+</html>
