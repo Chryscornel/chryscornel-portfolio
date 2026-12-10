@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The same TWI. Sharper. Cornelius Chiemika for Teamworking International</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--blue:#4564ad;--blue2:#35518f;--mag:#9e508e;--teal:#19adba;--amber:#f9b413;--ink:#303233;--grey:#f5f5f5;--muted:#5a5e60;--line:#dfe3e8;--white:#ffffff}
+body{font-family:Arial,Helvetica,sans-serif;background:var(--white);color:var(--ink);line-height:1.6}
+a{color:var(--blue)}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:10px 18px;gap:10px}
+header img{height:44px;width:auto}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-size:13px;color:var(--muted);text-decoration:none}
+.approve{background:var(--blue);color:#fff!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{background:linear-gradient(rgba(53,81,143,.82),rgba(53,81,143,.82)),url('https://team-working.com/wp-content/uploads/2024/04/TomICEQatar2.jpg') center/cover;padding:70px 20px 56px;text-align:center;color:#fff}
+.eyebrow{letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--amber);font-weight:700}
+h1{font-size:clamp(38px,7vw,62px);line-height:1.05;margin:16px auto 14px;max-width:820px}
+h1 em{color:var(--amber);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:#eef1f8}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.facts span{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700;color:#fff}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--amber);color:#303233;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.4);border-radius:16px;text-align:left;color:#fff}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+section.alt{background:var(--grey);max-width:none}
+section.alt .inner{max-width:980px;margin:0 auto}
+.num{color:var(--mag);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;color:var(--blue2);margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{cursor:pointer;border:1px solid var(--blue);background:transparent;color:var(--blue2);border-radius:999px;padding:10px 15px;font-weight:700;font-size:15px}
+button.active,button:hover{background:var(--blue);color:#fff}
+.mock{background:var(--blue);border-radius:18px;padding:30px 22px;text-align:center;color:#fff}
+.mock .tag{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--amber)}
+.mock h3{font-size:clamp(26px,5vw,38px);line-height:1.1;margin:12px 0 8px;color:#fff}
+.mock p{color:#dfe6f5;max-width:520px;margin:0 auto 18px}
+.mock .swatches{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.mock .swatches span{width:34px;height:34px;border-radius:50%;border:2px solid #fff}
+.logorow{display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.logorow img{height:64px;width:auto;background:#fff;border-radius:12px;padding:8px}
+.check label{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:10px;cursor:pointer}
+.check input{accent-color:var(--blue);width:20px;height:20px;margin-top:2px}
+.check b{color:var(--ink)}
+.check small{color:var(--muted);display:block}
+.counter{font-weight:800;color:var(--mag)}
+.plan{border:1px solid var(--line);border-radius:18px;padding:22px;background:#fff}
+.plan h3{font-size:22px;color:var(--blue2)}
+.plan .price{font-size:30px;font-weight:800;color:var(--mag);margin:6px 0}
+.plan ul{list-style:none;color:var(--muted);font-size:15px}
+.plan ul li{padding:5px 0;border-bottom:1px dashed var(--line)}
+.plan ul li:last-child{border-bottom:0}
+.plan p.note{font-size:13px;color:var(--muted);margin-top:10px}
+.acc{border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden;background:#fff}
+.acc button{width:100%;text-align:left;border:0;border-radius:0;padding:16px;font-size:16px;display:flex;justify-content:space-between;gap:10px;color:var(--ink)}
+.acc .body{display:none;padding:0 16px 16px;color:var(--muted)}
+.acc.open .body{display:block}
+.acc.open button{background:var(--grey)}
+.replybox{background:var(--blue2);border-radius:18px;padding:22px}
+.replybox textarea{width:100%;min-height:130px;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:14px;font-family:Arial,sans-serif;font-size:15px;line-height:1.6;resize:vertical}
+.replybox .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.replybox .row a,.replybox .row button{background:var(--amber);color:#303233;text-decoration:none;padding:11px 18px;border-radius:999px;font-weight:700;border:0;font-size:15px}
+.replybox .row button.ghost{background:transparent;color:#fff;border:1px solid var(--amber)}
+.where{background:#fdf3f8;border:1px solid #e3c2d8;border-radius:18px;padding:22px}
+.where h2{color:var(--mag)}
+.where p{color:#6b4a61}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.photos figure{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff}
+.photos img{width:100%;height:180px;object-fit:cover;display:block}
+.photos figcaption{padding:12px 14px;font-size:14px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:40px 20px;text-align:center;color:var(--muted);background:var(--grey)}
+footer .close{font-family:Georgia,serif;font-size:24px;color:var(--blue2);max-width:640px;margin:0 auto 14px}
+footer img{height:52px;width:auto;background:#fff;border-radius:10px;padding:6px;margin-bottom:10px}
+@media(max-width:640px){section{padding:44px 16px}.logorow img{height:52px}}
+</style>
+</head>
+<body>
+<header>
+<img src="https://team-working.com/wp-content/uploads/2018/02/twi-logo-and-strap.png" alt="TWI logo, neuroscience for business, training that transforms">
+<nav><a href="#see">What I see</a><a href="#direction">Direction</a><a href="#reply">Reply</a><a class="approve" href="#reply">Approve</a></nav>
+</header>
+<div class="hero" id="top">
+<p class="eyebrow">Logo refresh plan for Ilhaam Erasmus, Teamworking International</p>
+<h1>The same TWI. <em>Sharper.</em></h1>
+<p class="lead">An evolution, not a rebrand. The logo people already recognise, cleaned up and made to work harder, on a slide, on a book cover, on a phone screen.</p>
+<div class="facts"><span>Evolution, not a rebrand</span><span>Your palette, kept</span><span>Files for every use</span></div>
+<a class="scrollbtn" href="#see">See the plan</a>
+<div class="letter">
+<p><strong>Ilhaam,</strong> your brief is clear. Keep the TWI people know, the lowercase twi, the lightning bolt i, the magenta dot, and modernise it so it reads as sharply on a phone as it does on a training room wall. My plan below starts from your own logo and palette, shows three directions to choose from, and ends with the files and the written rationale you asked for. Everything on this page uses your brand blue, magenta, teal and amber, and your own photos from team-working.com.</p>
+</div>
+</div>
+
+<section id="see">
+<p class="num">01 / WHAT I SEE</p>
+<h2>Three ideas already in your logo</h2>
+<p class="sub">Your current mark is doing more work than it gets credit for. Tap each element to see what I would keep, and what I would refine.</p>
+<div class="logorow"><img src="https://team-working.com/wp-content/uploads/2018/02/twi-logo-and-strap.png" alt="Current TWI logo"></div>
+<div class="picker" id="logoPicker">
+<button class="active" data-k="bolt">The lightning bolt i</button>
+<button data-k="dot">The magenta dot</button>
+<button data-k="word">The lowercase twi</button>
+</div>
+<div class="card" id="logoCard">
+<h3 id="logoTitle">The lightning bolt i</h3>
+<p id="logoBody" style="color:var(--muted)">The bolt is the smartest part of the mark. It says energy, a spark, a brain rewiring itself, in one stroke. Keep it, but redraw it with cleaner geometry so it stays crisp at small sizes, on a favicon and on a lanyard, where the current zigzag starts to blur.</p>
+</div>
+<script>
+var logoNotes={bolt:{t:'The lightning bolt i',b:'The bolt is the smartest part of the mark. It says energy, a spark, a brain rewiring itself, in one stroke. Keep it, but redraw it with cleaner geometry so it stays crisp at small sizes, on a favicon and on a lanyard, where the current zigzag starts to blur.'},dot:{t:'The magenta dot',b:'The dot is the human part, a full stop that feels like a person, a head, a moment of realisation. Keep the magenta, it is the warmest colour in your palette and the one people remember. I would lift it slightly and give it more air, so the mark breathes instead of crowding.'},word:{t:'The lowercase twi',b:'Lowercase says approachable, not corporate and cold, which is exactly right for a training company that works on mindset. Keep the rounded sans feel, but tighten the letter spacing and even out the weights so the three letters read as one confident word, not three separate letters.'}};
+document.querySelectorAll('#logoPicker button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('#logoPicker button').forEach(function(x){x.classList.remove('active')});b.classList.add('active');var n=logoNotes[b.getAttribute('data-k')];document.getElementById('logoTitle').textContent=n.t;document.getElementById('logoBody').textContent=n.b;});});
+</script>
+<div class="photos">
+<figure><img src="https://team-working.com/wp-content/uploads/2024/04/TomICEQatar2.jpg" alt="Tom Flatau addressing a training room"><figcaption>Tom Flatau in the training room, the setting your logo has to work in.</figcaption></figure>
+<figure><img src="https://team-working.com/wp-content/uploads/2020/08/TomImg.jpg" alt="Tom Flatau portrait"><figcaption>Tom Flatau, the face behind the brand.</figcaption></figure>
+<figure><img src="https://team-working.com/wp-content/uploads/2025/06/CTI-Square-Tom-Flatau.jpeg" alt="Chasing the Insights podcast cover with Tom Flatau"><figcaption>Your podcast cover, already using the teal, amber and purple palette.</figcaption></figure>
+</div>
+</section>
+
+<section class="alt" id="direction"><div class="inner">
+<p class="num">02 / THE REFRESH DIRECTION</p>
+<h2>Three ways forward, one logo</h2>
+<p class="sub">Pick a direction and I build the first concept around it. All three keep your blue #4564ad, your magenta, and the strapline, neuroscience for business, training that transforms.</p>
+<div class="picker" id="dirPicker">
+<button class="active" data-d="a">A. Sharpen the bolt</button>
+<button data-d="b">B. Lift the dot</button>
+<button data-d="c">C. Tighten the wordmark</button>
+</div>
+<div class="mock">
+<p class="tag">Direction <span id="dirTag">A</span></p>
+<h3 id="dirTitle">Sharpen the bolt</h3>
+<p id="dirBody">The boldest move. Redraw the bolt as one clean, confident stroke, slightly larger, with the magenta dot sitting higher. The mark becomes readable from across a room, and it works as a standalone icon for social avatars and app tiles.</p>
+<div class="swatches"><span style="background:#4564ad"></span><span style="background:#9e508e"></span><span style="background:#19adba"></span><span style="background:#f9b413"></span></div>
+</div>
+<script>
+var dirs={a:{tag:'A',t:'Sharpen the bolt',b:'The boldest move. Redraw the bolt as one clean, confident stroke, slightly larger, with the magenta dot sitting higher. The mark becomes readable from across a room, and it works as a standalone icon for social avatars and app tiles.'},b:{tag:'B',t:'Lift the dot',b:'The gentlest move. Keep the bolt exactly as it is and give the magenta dot more air above it, with a slightly lighter blue wordmark. The logo feels calmer and more premium, which suits the corporate clients and the school leadership work.'},c:{tag:'C',t:'Tighten the wordmark',b:'The typographic move. Rebuild the lowercase twi with even spacing and a consistent weight, keep the bolt and dot untouched, and set the strapline in a cleaner hierarchy. The safest evolution, and the easiest to roll out across your existing deck and site.'}};
+document.querySelectorAll('#dirPicker button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('#dirPicker button').forEach(function(x){x.classList.remove('active')});b.classList.add('active');var d=dirs[b.getAttribute('data-d')];document.getElementById('dirTag').textContent=d.tag;document.getElementById('dirTitle').textContent=d.t;document.getElementById('dirBody').textContent=d.b;});});
+</script>
+</div></section>
+
+<section>
+<p class="num">03 / WHAT YOU GET</p>
+<h2>Everything in your brief, checked off</h2>
+<p class="sub">Tick each deliverable to see the full set. This is Phase 1, the refreshed logo itself.</p>
+<p class="counter"><span id="delCount">0</span> of 5 deliverables checked</p>
+<div class="check">
+<label><input type="checkbox" class="del"><span><b>Refreshed TWI logo</b><small>The chosen direction, redrawn cleanly in your blue and magenta, with the strapline set properly.</small></span></label>
+<label><input type="checkbox" class="del"><span><b>Logo files for digital and brand use</b><small>Full colour, single colour and reversed versions, in PNG and SVG, plus a favicon and social avatar cut.</small></span></label>
+<label><input type="checkbox" class="del"><span><b>Short written rationale</b><small>One page explaining each change and why, so your team can defend the refresh to anyone who asks.</small></span></label>
+<label><input type="checkbox" class="del"><span><b>Palette and usage note</b><small>Your exact blues, magenta, teal and amber, with clear rules for when each one leads.</small></span></label>
+<label><input type="checkbox" class="del"><span><b>One free round of changes</b><small>After you see the first concept, one full revision round is included before final files.</small></span></label>
+</div>
+<script>
+document.querySelectorAll('.del').forEach(function(c){c.addEventListener('change',function(){var n=document.querySelectorAll('.del:checked').length;document.getElementById('delCount').textContent=n;});});
+</script>
+</section>
+
+<section>
+<p class="num">04 / FEE AND TIMING</p>
+<h2>Phase 1, inside your band</h2>
+<p class="sub">Tap each question for a straight answer.</p>
+<div class="acc open"><button type="button">What does Phase 1 cost? <span>+</span></button><div class="body">90 dollars, inside your under 100 dollar band. That covers the refreshed logo, the files and the written rationale. The full brand set, deck refresh and templates, is a separate scope we agree on a call.</div></div>
+<div class="acc"><button type="button">How fast can you start? <span>+</span></button><div class="body">I can start this week. First concept in 3 days, final files in 5 days, with one free round of changes in between.</div></div>
+<div class="acc"><button type="button">What if I do not like the first concept? <span>+</span></button><div class="body">I show the first concept free. If the direction is not right, you do not proceed and you pay nothing for the rest. That is the risk reversal, plain and simple.</div></div>
+<div class="acc"><button type="button">Will it still look like TWI? <span>+</span></button><div class="body">Yes. This is an evolution, not a rebrand. The bolt, the dot, the lowercase twi and your palette all stay. Anyone who knows TWI will recognise it instantly.</div></div>
+<script>
+document.querySelectorAll('.acc button').forEach(function(b){b.addEventListener('click',function(){var a=b.parentElement;var was=a.classList.contains('open');document.querySelectorAll('.acc').forEach(function(x){x.classList.remove('open')});if(!was){a.classList.add('open');}});});
+</script>
+</section>
+
+<section>
+<div class="where">
+<p class="num">WHERE I STAND</p>
+<h2>Honest note</h2>
+<p>I have not refreshed a logo for a neuroscience or leadership training company before, and I want to be straight about that. What I bring is brand identity work that does the same job, evolving a mark without losing it. My branding for Koordi and Linea Nova, and my brand guidelines for Amazing Grace, show how I build clean identity systems with a clear rationale behind every change. I studied your site, your logo and your palette before writing this plan, and the directions above are built from your own brand, not a generic template. The first concept is shown free, so you can judge the work itself before you commit.</p>
+</div>
+</section>
+
+<section id="reply">
+<p class="num">YOUR REPLY</p>
+<h2>Ready when you are</h2>
+<p class="sub">Copy the reply below and send it on WhatsApp, or open WhatsApp with it ready to send.</p>
+<div class="replybox">
+<textarea id="replyText" readonly>Hi Cornelius, I like direction A, sharpen the bolt. Please show the first concept, and let us meet online this week to agree the fee and the files we need. Ilhaam</textarea>
+<div class="row">
+<button type="button" onclick="document.getElementById('replyText').select();document.execCommand('copy');this.textContent='Copied';">Copy my reply</button>
+<a href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20direction%20A%2C%20sharpen%20the%20bolt.%20Please%20show%20the%20first%20concept%2C%20and%20let%20us%20meet%20online%20this%20week%20to%20agree%20the%20fee%20and%20the%20files%20we%20need.%20Ilhaam">Open WhatsApp</a>
+<button type="button" class="ghost" onclick="document.getElementById('replyText').value='Hi Cornelius, I like direction A, sharpen the bolt. Please show the first concept, and let us meet online this week to agree the fee and the files we need. Ilhaam';">Reset reply</button>
+</div>
+</div>
+</section>
+
+<footer>
+<img src="https://team-working.com/wp-content/uploads/2018/02/twi-logo-and-strap.png" alt="TWI logo">
+<p class="close">The same TWI, sharper. Recognisable in a second, ready for the next twenty five years.</p>
+<p>Prepared by Cornelius Chiemika, CCD Concept</p>
+<p>Fee: 90 dollars for Phase 1, inside the under 100 dollar band. Delivery in 5 days, one free round of changes. First concept shown free.</p>
+<p><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p>
+</footer>
+</body>
+</html>
