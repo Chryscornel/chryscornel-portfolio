@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Healthy plants. Zero guesswork. Cornelius Chiemika for Plant Care</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0f1f16;--bg2:#142a1c;--card:#16281d;--leaf:#8fbf6f;--sage:#b7d3a5;--cream:#f2f0e6;--muted:#b9c4ae;--line:#2c4636;--terra:#d97d54;--ink:#f2f0e6}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--leaf)}
+header{position:sticky;top:0;z-index:20;background:rgba(15,31,22,.96);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+.brand{font-size:19px;font-weight:700;color:var(--cream);text-decoration:none}
+.brand span{color:var(--leaf)}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--leaf);color:#0f1f16!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{background:linear-gradient(135deg,#1d3a28,#0f1f16 55%,#16281d);padding:64px 20px 52px;text-align:center}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--leaf);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:820px;color:var(--cream)}
+h1 em{color:var(--leaf);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700;color:var(--cream)}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--leaf);color:#0f1f16;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left;color:var(--cream)}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--leaf);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;color:var(--cream);margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--leaf);background:transparent;color:var(--cream);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--leaf);color:#0f1f16}
+.mock{background:linear-gradient(160deg,#1d3a28,#0f1f16);border:1px solid var(--line);border-radius:18px;padding:28px 22px;text-align:center}
+.mock .tag{font-family:Arial,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--sage)}
+.mock h3{font-size:clamp(26px,5vw,38px);line-height:1.1;margin:12px 0 8px;color:var(--cream)}
+.mock p{color:var(--muted);max-width:520px;margin:0 auto 18px}
+.cta{display:inline-block;background:var(--terra);color:#fff;text-decoration:none;padding:12px 22px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.leafsvg{display:block;margin:0 auto 6px}
+.check{font-family:Arial,sans-serif}
+.check label{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:10px;cursor:pointer}
+.check input{accent-color:var(--leaf);width:20px;height:20px;margin-top:2px}
+.check b{color:var(--cream)}
+.check small{color:var(--muted);display:block}
+.counter{font-family:Arial,sans-serif;font-weight:800;color:var(--leaf)}
+.plan{border:1px solid var(--line);border-radius:18px;padding:22px;background:var(--card)}
+.plan h3{font-size:22px;color:var(--cream)}
+.plan .price{font-family:Arial,sans-serif;font-size:30px;font-weight:800;color:var(--leaf);margin:6px 0}
+.plan ul{list-style:none;color:var(--muted);font-family:Arial,sans-serif;font-size:15px}
+.plan ul li{padding:5px 0;border-bottom:1px dashed var(--line)}
+.plan ul li:last-child{border-bottom:0}
+.plan p.note{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);margin-top:10px}
+.acc{border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.acc button{width:100%;text-align:left;border:0;border-radius:0;padding:16px;font-size:16px;display:flex;justify-content:space-between;gap:10px}
+.acc .body{display:none;padding:0 16px 16px;color:var(--muted)}
+.acc.open .body{display:block}
+.replybox{background:#0a140d;border:1px solid var(--line);border-radius:18px;padding:22px}
+.replybox textarea{width:100%;min-height:130px;background:var(--card);color:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px;font-family:Arial,sans-serif;font-size:15px;line-height:1.6;resize:vertical}
+.replybox .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.replybox .row a,.replybox .row button{font-family:Arial,sans-serif;background:var(--leaf);color:#0f1f16;text-decoration:none;padding:11px 18px;border-radius:999px;font-weight:700;border:0}
+.replybox .row button.ghost{background:transparent;color:var(--cream);border:1px solid var(--leaf)}
+.where{background:#241a12;border:1px solid #4a3423;border-radius:18px;padding:22px}
+.where h2{color:#f5d9a8}
+.where p{color:#e8cfae}
+footer{border-top:1px solid var(--line);padding:40px 20px;text-align:center;color:var(--muted);font-family:Arial,sans-serif}
+footer .close{font-family:Georgia,serif;font-size:24px;color:var(--cream);max-width:640px;margin:0 auto 14px}
+@media(max-width:640px){.letter{padding:18px}section{padding:44px 16px}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">Plant <span>Care</span></a>
+<nav><a href="#plan">The plan</a><a href="#pricing">Pricing</a><a href="#reply">Reply</a><a class="approve" href="#reply">Approve</a></nav>
+</header>
+<div class="hero" id="top">
+<p class="eyebrow">Landing page plan for Wesley Parker</p>
+<h1>Healthy plants. <em>Zero guesswork.</em></h1>
+<p class="lead">One page that turns a plant lover into a booked consultation. A clear hero, three simple steps, honest monthly plans, and one button that is impossible to miss.</p>
+<div class="facts"><span>One page</span><span>Mobile first</span><span>Built to convert</span></div>
+<a class="scrollbtn" href="#plan">See the plan</a>
+<div class="letter">
+<p><strong>Wesley,</strong> your brief is clear. The page must sell the service in the first five seconds, then earn the booking. My plan below follows your exact structure, hero, how it works, services and pricing, benefits, book a consultation, and I have sketched the hero three ways so you can pick the direction before I build anything. The look on this page is a proposed fresh green palette, because no brand colours or logo were in the posting. It will be rebuilt in your true colours once you share them.</p>
+</div>
+</div>
+
+<section id="plan">
+<p class="num">01 / HERO</p>
+<h2>The hero sells it in five seconds</h2>
+<p class="sub">One healthy plant, one short headline, one clear Get Care Plan button. Tap a headline to preview it in the mockup.</p>
+<div class="picker" id="headlinePicker">
+<button class="active" data-h="Healthy plants. Zero guesswork." data-s="A care plan for every plant in your home, from one monthly visit.">Healthy plants. Zero guesswork.</button>
+<button data-h="Your plants, looked after." data-s="Monthly visits, honest advice, and plants that actually thrive.">Your plants, looked after.</button>
+<button data-h="Never lose a plant again." data-s="Book a consultation and get a care plan built for your home and your light.">Never lose a plant again.</button>
+</div>
+<div class="mock">
+<svg class="leafsvg" width="54" height="54" viewBox="0 0 54 54" fill="none"><path d="M27 4C14 14 10 28 14 44c4 4 16 4 24-4 8-9 9-24-11-36z" fill="#8fbf6f"/><path d="M27 10v34" stroke="#0f1f16" stroke-width="2"/></svg>
+<p class="tag">Plant Care</p>
+<h3 id="mockH">Healthy plants. Zero guesswork.</h3>
+<p id="mockS">A care plan for every plant in your home, from one monthly visit.</p>
+<a class="cta" href="#reply">Get Care Plan</a>
+</div>
+<script>
+document.querySelectorAll('#headlinePicker button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('#headlinePicker button').forEach(function(x){x.classList.remove('active')});b.classList.add('active');document.getElementById('mockH').textContent=b.getAttribute('data-h');document.getElementById('mockS').textContent=b.getAttribute('data-s');});});
+</script>
+</section>
+
+<section>
+<p class="num">02 / HOW IT WORKS</p>
+<h2>Three steps, no confusion</h2>
+<p class="sub">Visitors should understand the service before they scroll. Tick each step to see the journey a visitor takes.</p>
+<p class="counter"><span id="stepCount">0</span> of 3 steps checked</p>
+<div class="check">
+<label><input type="checkbox" class="step"><span><b>Step 1. Book a consultation</b><small>One short call or visit. You tell us about your plants, your light and your space.</small></span></label>
+<label><input type="checkbox" class="step"><span><b>Step 2. Get your care plan</b><small>Watering, feeding, pruning and repotting, written for your home, not a generic list.</small></span></label>
+<label><input type="checkbox" class="step"><span><b>Step 3. We keep them thriving</b><small>Monthly visits from a real plant person, with reminders between visits.</small></span></label>
+</div>
+<script>
+document.querySelectorAll('.step').forEach(function(c){c.addEventListener('change',function(){var n=document.querySelectorAll('.step:checked').length;document.getElementById('stepCount').textContent=n;});});
+</script>
+</section>
+
+<section id="pricing">
+<p class="num">03 / SERVICES AND PRICING</p>
+<h2>Monthly plans, priced in plain sight</h2>
+<p class="sub">No hidden costs. Pick a plan to see exactly what is included. Final prices are yours to set, these are the structure.</p>
+<div class="picker" id="planPicker">
+<button class="active" data-plan="starter">Starter</button>
+<button data-plan="family">Family</button>
+<button data-plan="collector">Collector</button>
+</div>
+<div class="plan" id="planCard">
+<h3 id="planName">Starter</h3>
+<p class="price" id="planPrice">From $29 / month</p>
+<ul id="planList">
+<li>Up to 5 plants</li>
+<li>One monthly visit</li>
+<li>Watering and feeding schedule</li>
+<li>Chat support between visits</li>
+</ul>
+<p class="note">Best for: a first plant parent with a small collection.</p>
+</div>
+<script>
+var plans={starter:{name:'Starter',price:'From $29 / month',items:['Up to 5 plants','One monthly visit','Watering and feeding schedule','Chat support between visits'],note:'Best for: a first plant parent with a small collection.'},family:{name:'Family',price:'From $59 / month',items:['Up to 15 plants','Two monthly visits','Pruning and repotting included','Seasonal feeding plan','Priority chat support'],note:'Best for: a home full of plants that needs regular care.'},collector:{name:'Collector',price:'From $99 / month',items:['Unlimited plants','Weekly visits','Full repotting and pest care','Rare plant advice','Direct line to your plant carer'],note:'Best for: collectors and homes with rare or large plants.'}};
+document.querySelectorAll('#planPicker button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('#planPicker button').forEach(function(x){x.classList.remove('active')});b.classList.add('active');var p=plans[b.getAttribute('data-plan')];document.getElementById('planName').textContent=p.name;document.getElementById('planPrice').textContent=p.price;document.getElementById('planList').innerHTML=p.items.map(function(i){return '<li>'+i+'</li>';}).join('');document.querySelector('#planCard .note').textContent=p.note;});});
+</script>
+</section>
+
+<section>
+<p class="num">04 / BENEFITS</p>
+<h2>Why visitors trust you</h2>
+<p class="sub">Tap each benefit to see how it reads on the page.</p>
+<div class="acc open"><button type="button">Real plant people, not a call centre <span>+</span></button><div class="body">Every visit is from someone who grows plants for a living. Visitors meet the person, not a script.</div></div>
+<div class="acc"><button type="button">A plan written for your home <span>+</span></button><div class="body">Light, humidity and space are different in every home. The plan is built around yours, so it actually works.</div></div>
+<div class="acc"><button type="button">No plant left behind <span>+</span></button><div class="body">Between visits you can send a photo and get honest advice fast, before a small problem becomes a dead plant.</div></div>
+<div class="acc"><button type="button">Cancel anytime <span>+</span></button><div class="body">Monthly plans with no lock in. Trust is earned every month, not forced by a contract.</div></div>
+<script>
+document.querySelectorAll('.acc button').forEach(function(b){b.addEventListener('click',function(){var a=b.parentElement;var was=a.classList.contains('open');document.querySelectorAll('.acc').forEach(function(x){x.classList.remove('open')});if(!was){a.classList.add('open');}});});
+</script>
+</section>
+
+<section>
+<p class="num">05 / BOOK A CONSULTATION</p>
+<h2>One button, one booking</h2>
+<p class="sub">The page ends where it started, with a booking. No forms that ask for a life story, just a name, a photo of the plants, and a time.</p>
+<div class="card"><p><strong>What the booking section asks for:</strong> your name, a photo of your plants, and your best time for a call. That is all. The consultation itself is free, and the care plan follows from it.</p></div>
+</section>
+
+<section>
+<div class="where">
+<p class="num">WHERE I STAND</p>
+<h2>Honest note</h2>
+<p>I have not designed a plant care landing page before, and no brand colours, logo or photos were in the posting, so the palette and the plant imagery on this page are proposed, not taken from your brand. What I bring is the work behind it. My branding for Koordi and my social design for Linea Nova and Sentra show how I build clean visual systems that sell, and my pitch deck and editorial work show I can lay out a page that guides a reader to one action. The page will be designed in Figma and finished in Illustrator and Photoshop, mobile first, and I will rebuild it in your true colours and photos the moment you share them.</p>
+</div>
+</section>
+
+<section id="reply">
+<p class="num">YOUR REPLY</p>
+<h2>Ready when you are</h2>
+<p class="sub">Copy the reply below and send it on WhatsApp, or open WhatsApp with it ready to send.</p>
+<div class="replybox">
+<textarea id="replyText" readonly>Hi Cornelius, I like the hero direction. Please design the first version, and let us meet online this week to choose the plan prices and share our brand colours and plant photos. Wesley</textarea>
+<div class="row">
+<button type="button" onclick="document.getElementById('replyText').select();document.execCommand('copy');this.textContent='Copied';">Copy my reply</button>
+<a href="https://wa.me/?text=Hi%20Cornelius%2C%20I%20like%20the%20hero%20direction.%20Please%20design%20the%20first%20version%2C%20and%20let%20us%20meet%20online%20this%20week%20to%20choose%20the%20plan%20prices%20and%20share%20our%20brand%20colours%20and%20plant%20photos.%20Wesley">Open WhatsApp</a>
+<button type="button" class="ghost" onclick="document.getElementById('replyText').value='Hi Cornelius, I like the hero direction. Please design the first version, and let us meet online this week to choose the plan prices and share our brand colours and plant photos. Wesley';">Reset reply</button>
+</div>
+</div>
+</section>
+
+<footer>
+<p class="close">A page that grows on people, the way good plants do.</p>
+<p>Prepared by Cornelius Chiemika, CCD Concept</p>
+<p>Fee: 1500 dollars, inside the 1000 to 2500 dollar band. Delivery in 5 days, one free round of changes. The hero direction is shown free first.</p>
+<p><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p>
+</footer>
+</body>
+</html>
