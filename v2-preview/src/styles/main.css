@@ -234,20 +234,6 @@ ol {
   margin: 0 auto 1.5rem;
 }
 
-/* The navy C is nearly invisible on the dark loader background, so the
-   mark sits on a light disc, like a badge, and keeps its exact colours. */
-.loader-mark::before {
-  content: '';
-  position: absolute;
-  left: 50%;
-  top: 50%;
-  width: 118%;
-  aspect-ratio: 1;
-  transform: translate(-50%, -50%);
-  border-radius: 50%;
-  background: #f6f4ef;
-}
-
 .loader-mark img {
   position: absolute;
   inset: 0;
@@ -405,23 +391,6 @@ ol {
   text-transform: uppercase;
 }
 
-.pill-filter {
-  grid-column: 2;
-  justify-self: center;
-  margin-top: 0.7rem;
-  box-shadow: 0 6px 24px rgb(0 1 49 / 0.12);
-}
-
-body:not([data-route="projects"]) .pill-filter {
-  display: none;
-}
-
-.filter-count {
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--amber);
-}
-
 .menu-toggle {
   grid-column: 3;
   grid-row: 1;
@@ -479,50 +448,39 @@ body.dark-ui .menu-toggle {
   background: rgb(255 255 255 / 0.14);
 }
 
-/* ---------- Filter dropdown ---------- */
-.filter-backdrop {
-  position: fixed;
-  inset: 0;
-  z-index: 110;
-  background: rgb(0 1 49 / 0.25);
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
+/* ---------- Filter bar ---------- */
+.filter-bar {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  display: flex;
+  justify-content: center;
+  margin-top: 0.7rem;
 }
 
-.filter-panel {
-  position: fixed;
-  top: 108px;
-  left: 50%;
-  transform: translateX(-50%);
-  z-index: 115;
-  width: min(92vw, 22rem);
-  background: var(--white);
-  color: var(--navy);
-  border-radius: var(--radius-card);
-  padding: 1.25rem;
-  box-shadow: 0 24px 60px rgb(0 1 49 / 0.25);
-}
-
-.filter-panel-title {
-  font-family: var(--font-heading);
-  font-weight: 700;
-  font-size: 0.8rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  margin-bottom: 0.9rem;
+body:not([data-route="projects"]) .filter-bar {
+  display: none;
 }
 
 .filter-chips {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 0.55rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  max-width: 100%;
+  padding-bottom: 0.2rem;
+}
+
+.filter-chips::-webkit-scrollbar {
+  display: none;
 }
 
 .filter-chip {
-  border: 1px solid var(--ink-12);
+  flex-shrink: 0;
+  border: 1px solid rgb(246 244 239 / 0.35);
   border-radius: var(--radius-pill);
-  background: var(--white);
-  color: var(--navy);
+  background: transparent;
+  color: var(--text-light);
   font-family: var(--font-heading);
   font-weight: 600;
   font-size: 0.9rem;
@@ -531,17 +489,21 @@ body.dark-ui .menu-toggle {
 }
 
 .filter-chip:hover {
-  border-color: var(--navy);
+  border-color: var(--text-light);
 }
 
 .filter-chip[aria-pressed="true"] {
-  background: var(--navy);
-  color: var(--paper);
-  border-color: var(--navy);
+  background: var(--amber);
+  color: var(--navy);
+  border-color: var(--amber);
+}
+
+.filter-chip sup {
+  color: var(--amber);
 }
 
 .filter-chip[aria-pressed="true"] sup {
-  color: var(--amber);
+  color: var(--navy);
 }
 
 /* ---------- Full screen menu ---------- */

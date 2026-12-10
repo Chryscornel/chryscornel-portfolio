@@ -50,22 +50,14 @@
       <img class="brand-logo" src="/media/logo.webp" alt="" width="40" height="40" />
       <span class="brand-name">Cornelius Chiemika</span>
     </a>
-    <button class="pill pill-filter" id="filterPill" type="button" aria-expanded="false" aria-controls="filterPanel">
-      <span class="pill-label"><span>Filter</span><span aria-hidden="true">Filter</span></span>
-      <span class="filter-count" id="filterCount"></span>
-    </button>
+    <div class="filter-bar" id="filterBar">
+      <div class="filter-chips" id="filterChips" role="group" aria-label="Project categories"></div>
+    </div>
     <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="menuOverlay" aria-label="Open menu">
       <span class="menu-toggle-dot"></span>
       <span class="menu-toggle-dot"></span>
     </button>
   </header>
-
-  <!-- Filter dropdown -->
-  <div class="filter-backdrop" id="filterBackdrop" hidden></div>
-  <section class="filter-panel" id="filterPanel" aria-label="Filter projects" hidden>
-    <p class="filter-panel-title">Filter projects</p>
-    <div class="filter-chips" id="filterChips" role="group" aria-label="Project categories"></div>
-  </section>
 
   <!-- Full screen menu -->
   <nav class="menu-overlay" id="menuOverlay" aria-label="Main menu" aria-hidden="true">

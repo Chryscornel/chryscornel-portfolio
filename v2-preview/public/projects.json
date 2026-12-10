@@ -184,7 +184,9 @@
             "type": "video",
             "src": "/media/ai-product-ad-demo.mp4",
             "poster": "/media/ai-product-ad-demo-poster.jpg",
-            "caption": "Also in the series: the AI Product Ad Demo, a seventeen second unbranded spot showing the product and the result."
+            "caption": "Also in the series: the AI Product Ad Demo, a seventeen second unbranded spot showing the product and the result.",
+            "tall": true,
+            "aspect": "9:16"
           }
         ],
         "delivered": [
@@ -336,7 +338,9 @@
           "type": "video",
           "src": "/media/calle-villalar-walkthrough.mp4",
           "poster": "/media/calle-villalar-walkthrough-poster.jpg",
-          "alt": "Calle Villalar video"
+          "alt": "Calle Villalar video",
+          "tall": true,
+          "aspect": "9:16"
         },
         "overview": "A 48 second walkthrough of a luxury apartment on Calle Villalar in Madrid, cut to let the rooms and the light carry the viewing.",
         "narrative": [
@@ -458,7 +462,9 @@
           "type": "video",
           "src": "/media/dealistan-fashion-ad.mp4",
           "poster": "/media/dealistan-fashion-ad-poster.jpg",
-          "alt": "Dealistan video"
+          "alt": "Dealistan video",
+          "tall": true,
+          "aspect": "9:16"
         },
         "overview": "An AI video ad for Dealistan, a Pakistani fashion e-commerce app, showing virtual try-on and the path from browsing to buying.",
         "narrative": [
@@ -737,7 +743,9 @@
           "type": "video",
           "src": "/media/furniture-interior-design-ad.mp4",
           "poster": "/media/furniture-interior-design-ad-poster.jpg",
-          "alt": "Furniture Interior Design video"
+          "alt": "Furniture Interior Design video",
+          "tall": true,
+          "aspect": "9:16"
         },
         "overview": "An AI video ad for furniture and interior design, where a plain cube unfolds into a finished room, piece by piece.",
         "narrative": [
@@ -932,7 +940,9 @@
           "type": "video",
           "src": "/media/lakshita-fashion-ad.mp4",
           "poster": "/media/lakshita-fashion-ad-poster.jpg",
-          "alt": "Lakshita video"
+          "alt": "Lakshita video",
+          "tall": true,
+          "aspect": "9:16"
         },
         "overview": "A fashion video edit for Lakshita, an Indian womenswear brand, cutting kurta and co-ord looks into a short ad that ends on many roles, one life.",
         "narrative": [
@@ -1061,7 +1071,9 @@
           "type": "video",
           "src": "/media/ag1-athletic-greens-ad.mp4",
           "poster": "/media/ag1-athletic-greens-ad-poster.jpg",
-          "alt": "AG1 Athletic Greens video"
+          "alt": "AG1 Athletic Greens video",
+          "tall": true,
+          "aspect": "9:16"
         },
         "overview": "A recreated spec ad for AG1 Athletic Greens, made to show how a greens drink brand can sell energy and gut health in thirty seconds. A personal recreation, not a commissioned project.",
         "narrative": [
@@ -1093,7 +1105,9 @@
             "type": "video",
             "src": "/media/ag1-gut-health-ad.mp4",
             "poster": "/media/ag1-gut-health-ad-poster.jpg",
-            "caption": "A second cut from the same series, with a gut health focus."
+            "caption": "A second cut from the same series, with a gut health focus.",
+            "tall": true,
+            "aspect": "4:5"
           }
         ],
         "delivered": [
@@ -1191,7 +1205,9 @@
           "type": "video",
           "src": "/media/podium-pump-ad.mp4",
           "poster": "/media/podium-pump-ad-poster.jpg",
-          "alt": "Podium Pump video"
+          "alt": "Podium Pump video",
+          "tall": true,
+          "aspect": "9:16"
         },
         "overview": "A pre-workout ad edit for Podium Pump, following one training session from the first scoop to the last rep.",
         "narrative": [
@@ -1381,7 +1397,9 @@
           "type": "video",
           "src": "/media/reel-discipline-reel.mp4",
           "poster": "/media/reel-discipline-poster.webp",
-          "alt": "Discipline and Consistency video"
+          "alt": "Discipline and Consistency video",
+          "tall": true,
+          "aspect": "9:16"
         },
         "overview": "A fitness Reel driven entirely by kinetic typography over desaturated footage, with no voiceover and no talking head.",
         "narrative": [

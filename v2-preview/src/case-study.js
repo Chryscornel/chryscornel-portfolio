@@ -23,10 +23,21 @@ function escapeHtml(text) {
 
 function mediaFigure(item, { lazy = true } = {}) {
   if (item.type === 'video') {
-    return `<figure>
+    const first = `<figure>
       <video src="${item.src}" ${item.poster ? `poster="${item.poster}"` : ''} muted loop playsinline preload="none" aria-label="${escapeHtml(item.alt || 'Project video')}"></video>
       ${item.caption ? `<figcaption>${escapeHtml(item.caption)}</figcaption>` : ''}
     </figure>`
+    /* Tall social videos play twice: the frame as designed, then the full
+       video at its true portrait aspect ratio, never cropped or reframed. */
+    if (item.tall) {
+      const ratio = item.aspect === '4:5' ? '4 / 5' : '9 / 16'
+      const second = `<figure class="cs-full-frame">
+        <video src="${item.src}" ${item.poster ? `poster="${item.poster}"` : ''} muted loop playsinline preload="none" style="aspect-ratio: ${ratio}; object-fit: contain" aria-label="${escapeHtml((item.alt || 'Project video') + ', full frame')}"></video>
+        <figcaption>Full frame</figcaption>
+      </figure>`
+      return first + second
+    }
+    return first
   }
   return `<figure>
     <img src="${item.src}" alt="${escapeHtml(item.alt || 'Project visual')}" ${lazy ? 'loading="lazy"' : ''} />
