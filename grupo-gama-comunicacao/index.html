@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uma identidade para todos os veículos, Cornelius Chiemika para o Grupo Gama Comunicação</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--ink:#14213d;--accent:#e63946;--gold:#ffb703;--paper:#fdf9f0;--text:#232838;--muted:#6b6f7d;--card:#ffffff;--line:#e6ddcb}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--text);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+  a{color:#a3202c}
+  header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px}
+  .brand{font-family:Georgia,serif;font-weight:700;font-size:19px;color:var(--ink);text-decoration:none;letter-spacing:.02em}
+  .brand span{color:var(--accent)}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;color:var(--text);text-decoration:none;padding:7px 10px;border-radius:999px}
+  nav a.active{background:var(--ink);color:#fff}
+  .approve-pill{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;background:var(--ink);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{background:linear-gradient(180deg,#14213d,#1d3557 70%,#14213d);color:#fdf3ee;padding:52px 20px 0;text-align:center}
+  .eyebrow{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+  .hero h1{font-size:44px;line-height:1.1;margin:16px auto 14px;max-width:760px}
+  .hero h1 em{color:var(--gold);font-style:normal}
+  .hero .lede{font-size:18px;color:#dbe4f0;max-width:680px;margin:0 auto}
+  .hero .lede strong{color:#fff}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+  .facts span{font-family:system-ui,sans-serif;font-size:13px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px}
+  .gold-btn{display:inline-block;font-family:system-ui,sans-serif;font-weight:700;background:var(--gold);color:#14213d;text-decoration:none;border-radius:999px;padding:12px 22px;margin-bottom:30px}
+  .hero-feed{max-width:760px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding-bottom:34px}
+  .tile{border-radius:14px;padding:18px 14px;text-align:left;min-height:150px;display:flex;flex-direction:column;justify-content:space-between}
+  .tile .tag{font-family:system-ui,sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+  .tile h3{font-size:19px;line-height:1.25}
+  .tile p{font-family:system-ui,sans-serif;font-size:12px;opacity:.9}
+  .tile.t1{background:linear-gradient(135deg,#e63946,#8f1d27);color:#fff}
+  .tile.t2{background:#fff;color:#14213d}
+  .tile.t3{background:linear-gradient(135deg,#ffb703,#f48c06);color:#14213d}
+  .hero-note{font-family:system-ui,sans-serif;font-size:12px;color:#b9c6dc;padding:0 0 22px;max-width:640px;margin:0 auto}
+  .wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+  .letter{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+  .letter p{font-size:17px}
+  .letter .sign{font-style:italic;margin-top:10px}
+  section{margin-top:52px}
+  .num{font-size:52px;line-height:1;color:#d7dee9;font-weight:700}
+  .sec-label{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.2em;color:#a3202c;text-transform:uppercase}
+  h2{font-size:28px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  button{font-family:system-ui,sans-serif;cursor:pointer}
+  .tabs{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+  .tabs button{flex:1;background:#f6efe3;color:var(--text);border:1px solid #d9c8a8;border-radius:10px;padding:11px 12px;font-size:14px;font-weight:700;min-width:90px}
+  .tabs button.active{background:var(--accent);border-color:var(--gold);color:#fff}
+  .plat-body h3{font-size:19px;margin-bottom:6px}
+  .plat-body p{font-size:15px}
+  .plat-body .spec{font-family:system-ui,sans-serif;font-size:13px;color:#a3202c;letter-spacing:.06em;text-transform:uppercase;margin-top:10px}
+  .plat-body ul{margin:8px 0 0 18px;font-size:15px}
+  .swatches{display:flex;gap:10px;margin-bottom:14px}
+  .swatches button{flex:1;border-radius:12px;padding:14px 6px;font-size:14px;border:2px solid transparent;color:#14213d;font-weight:700}
+  .swatches button.active{border-color:#241a10}
+  .sw-news{background:linear-gradient(135deg,#e63946,#14213d);color:#fff}
+  .sw-green{background:linear-gradient(135deg,#2a9d8f,#1d3557);color:#fff}
+  .sw-amber{background:linear-gradient(135deg,#ffb703,#f48c06)}
+  .mock{border-radius:14px;padding:22px;text-align:center;transition:background .3s}
+  .mock.news{background:linear-gradient(135deg,#1d3557,#14213d);border:3px solid #e63946;color:#fdf3ee}
+  .mock.green{background:linear-gradient(135deg,#1d3557,#0f2a24);border:3px solid #2a9d8f;color:#f2f7f0}
+  .mock.amber{background:linear-gradient(135deg,#14213d,#0a1128);border:3px solid #ffb703;color:#fdf3ee}
+  .mock .star{font-size:40px;line-height:1}
+  .mock h3{font-size:25px;margin:8px 0 4px;letter-spacing:.03em}
+  .mock p{font-size:15px;opacity:.9}
+  .mock .cta{font-family:system-ui,sans-serif;font-size:13px;font-weight:800;margin-top:12px;letter-spacing:.08em;text-transform:uppercase}
+  .ba{position:relative;border-radius:14px;overflow:hidden;border:1px solid #d9c8a8;height:250px;background:#241708;color:#fdf3dc}
+  .ba .side{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:22px}
+  .ba .before{background:#e8e2d8;color:#5a5245}
+  .ba .after{background:linear-gradient(135deg,#e63946,#14213d 60%,#0a1128);clip-path:inset(0 0 0 50%)}
+  .ba h3{font-size:22px;margin-bottom:8px;color:#fff}
+  .ba .before h3{color:#3d3627}
+  .ba p{font-size:15px;color:#f3e3c2;max-width:300px}
+  .ba .before p{color:#6f6656}
+  .ba .tag{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .ba .before .tag{color:#8a7f68}
+  .ba input{position:absolute;left:0;right:0;bottom:14px;width:92%;margin:0 4%;accent-color:var(--gold)}
+  .hint{text-align:center;font-family:system-ui,sans-serif;font-size:12px;color:var(--muted);margin-top:10px}
+  .steps{display:flex;flex-direction:column}
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+  .step:last-child{border-bottom:0}
+  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
+  .step h3{font-size:17px}
+  .step p{font-size:14px;color:var(--muted);display:none}
+  .step.open p{display:block}
+  .check{list-style:none}
+  .check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+  .check li:last-child{border-bottom:0}
+  .check input{margin-top:4px;accent-color:var(--accent);width:18px;height:18px}
+  .counter{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;color:#a3202c}
+  .acc{border-top:1px solid var(--line)}
+  .acc-item{border-bottom:1px solid var(--line)}
+  .acc-item button{width:100%;text-align:left;background:none;border:0;padding:14px 0;font-size:16px;font-family:Georgia,serif;color:var(--text);display:flex;justify-content:space-between;gap:12px}
+  .acc-item .ans{display:none;font-size:15px;color:var(--muted);padding:0 0 14px}
+  .acc-item.open .ans{display:block}
+  .stand{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:20px}
+  .stand li{font-size:15px;margin:8px 0 8px 18px}
+  .role{background:linear-gradient(135deg,#14213d,#0a1128);border:1px solid var(--gold);border-radius:14px;padding:22px;color:#fdf3ee}
+  .role .big{font-size:26px;font-weight:700}
+  .role p{font-size:15px;color:#fdf3ee}
+  .role ul{list-style:none;margin-top:10px}
+  .role li{font-size:15px;padding:5px 0}
+  .approval{background:var(--ink);color:#fdf3ee;border-radius:16px;padding:24px;margin-top:52px}
+  .approval h2{color:#fff}
+  .approval p{font-size:15px;color:#dbe4f0}
+  .choice-group{margin:16px 0}
+  .choice-group p{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .choice-group button{background:rgba(255,255,255,.12);color:#fdf3ee;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+  .choice-group button.active{background:var(--gold);color:#14213d;border-color:var(--gold)}
+  .reply-box{background:#fff;color:var(--text);border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+  .approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+  .approval .actions button,.approval .actions a{font-family:system-ui,sans-serif;font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+  .copy-btn{background:var(--gold);color:#14213d;border:0}
+  .wa-btn{background:transparent;color:#fdf3ee;border:1px solid #fdf3ee}
+  .closing{margin-top:52px;text-align:center}
+  .closing h2{font-size:30px}
+  .closing p{color:var(--muted)}
+  footer{margin-top:40px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:var(--muted);line-height:1.8;border-top:1px solid var(--line);padding-top:24px}
+  footer .foot-logo{font-family:Georgia,serif;font-size:20px;font-weight:700;color:var(--ink)}
+  @media (max-width:640px){.hero h1{font-size:32px}nav a{display:none}.num{font-size:40px}.hero-feed{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top">Grupo <span>Gama</span></a>
+  <nav id="mainNav">
+    <a href="#sistema">O sistema</a>
+    <a href="#logotipo">O logótipo</a>
+    <a href="#cores">As cores</a>
+    <a href="#trabalho">Como trabalhamos</a>
+    <a href="#preciso">O que preciso</a>
+  </nav>
+  <a class="approve-pill" href="#aprovar">Aprovar</a>
+</header>
+
+<div class="hero" id="top">
+  <p class="eyebrow">Um plano para Felipe Gama, Grupo Gama Comunicação</p>
+  <h1>Uma identidade para <em>todos os veículos,</em> sem apagar nenhum deles.</h1>
+  <p class="lede">O Grupo Gama reúne publicidade, jornalismo, marketing e produção de conteúdo sob uma só identidade institucional. Esta página é o meu plano para a primeira fase: <strong>um logótipo forte e um sistema base que cada veículo reconhece como seu.</strong></p>
+  <div class="facts"><span>Remoto, Freelance</span><span>Menos de US$100, Fase 1</span><span>Publicidade, jornalismo, marketing e conteúdo</span></div>
+  <a class="gold-btn" href="#sistema">Ler o plano</a>
+  <div class="hero-feed">
+    <div class="tile t1"><span class="tag">Publicidade</span><h3>Uma marca que vende a ideia</h3><p>Logótipo e aplicações institucionais</p></div>
+    <div class="tile t2"><span class="tag">Jornalismo</span><h3>Confiança à primeira vista</h3><p>Um sistema sério e legível</p></div>
+    <div class="tile t3"><span class="tag">Conteúdo</span><h3>Reconhecível em qualquer ecrã</h3><p>Do cartão ao vídeo</p></div>
+  </div>
+  <p class="hero-note">Os três cartões acima são exemplos deste plano, não a vossa marca atual. Não foram fornecidos logótipo, cores nem fotos com o briefing, por isso as paletas desta página são direções propostas para escolherem, não a vossa identidade existente.</p>
+</div>
+
+<div class="wrap">
+  <div class="letter">
+    <p><strong>Caro Felipe,</strong></p>
+    <p>Li o vosso briefing para a identidade visual do Grupo Gama, e construí esta página à volta dele: um logótipo e um sistema base que unem os vossos veículos, com três direções de paleta para escolherem e três propostas de logótipo grátis para julgarem o estilo antes de decidirem. O meu trabalho de identidade inclui a Koordi, a Linea Nova e a Amazing Grace Cleaning, sempre construído como sistema, não como um só logótipo.</p>
+    <p class="sign">Cornelius</p>
+  </div>
+
+  <section id="sistema">
+    <p class="num">01</p>
+    <p class="sec-label">O sistema</p>
+    <h2>Um grupo, quatro vozes, uma identidade</h2>
+    <p class="sub">Toque num veículo. Cada um mantém a sua voz dentro do mesmo sistema.</p>
+    <div class="card">
+      <div class="tabs" id="platBtns">
+        <button class="active" data-p="0">Publicidade</button>
+        <button data-p="1">Jornalismo</button>
+        <button data-p="2">Marketing</button>
+        <button data-p="3">Conteúdo</button>
+      </div>
+      <div class="plat-body" id="platBody"></div>
+    </div>
+  </section>
+
+  <section id="logotipo">
+    <p class="num">02</p>
+    <p class="sec-label">O logótipo</p>
+    <h2>Três propostas, uma direção</h2>
+    <p class="sub">Toque numa direção para ver como o logótipo se comporta. As três primeiras propostas são grátis.</p>
+    <div class="card">
+      <div class="tabs" id="typeBtns">
+        <button class="active" data-t="0">O sinal</button>
+        <button data-t="1">A palavra</button>
+        <button data-t="2">O monograma</button>
+      </div>
+      <div class="plat-body" id="typeBody"></div>
+    </div>
+  </section>
+
+  <section id="cores">
+    <p class="num">03</p>
+    <p class="sec-label">As cores</p>
+    <h2>Três paletas, propostas, à vossa escolha</h2>
+    <p class="sub">Não foram fornecidas cores com o briefing, por isso estas são direções propostas, não a vossa marca atual. Toque numa para a pré-visualizar.</p>
+    <div class="card">
+      <div class="swatches" id="swatchesBtns">
+        <button class="sw-news active" data-s="news">Azul Notícia</button>
+        <button class="sw-green" data-s="green">Verde Editorial</button>
+        <button class="sw-amber" data-s="amber">Âmbar Sinal</button>
+      </div>
+      <div class="mock news" id="mock">
+        <div class="star">&#9670;</div>
+        <h3>GRUPO GAMA COMUNICAÇÃO</h3>
+        <p>Publicidade, jornalismo, marketing e conteúdo. Uma identidade.</p>
+        <div class="cta">Uma marca, quatro vozes</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">04</p>
+    <p class="sec-label">Sem identidade, com identidade</p>
+    <h2>A diferença não é um logótipo solto</h2>
+    <p class="sub">Arraste o cursor. À esquerda, veículos sem nada em comum. À direita, um grupo que se reconhece.</p>
+    <div class="ba" id="ba">
+      <div class="side before">
+        <p class="tag">Antes, sem sistema</p>
+        <h3>Cada veículo por si</h3>
+        <p>Quatro nomes, quatro aspetos, nenhuma memória comum.</p>
+      </div>
+      <div class="side after" id="afterSide">
+        <p class="tag">Depois, o sistema</p>
+        <h3>Um grupo, reconhecível</h3>
+        <p>Um logótipo, uma paleta, uma família de tipos, e cada veículo continua a ser ele próprio.</p>
+      </div>
+      <input type="range" min="0" max="100" value="50" id="baRange" aria-label="Comparar antes e depois">
+    </div>
+    <p class="hint">O mesmo trabalho que trago às identidades de marca: Koordi, Linea Nova, Amazing Grace Cleaning e PLORA.</p>
+  </section>
+
+  <section id="trabalho">
+    <p class="num">05</p>
+    <p class="sec-label">Como trabalharíamos</p>
+    <h2>Do briefing ao sistema base</h2>
+    <p class="sub">Toque num passo para o abrir.</p>
+    <div class="card steps" id="steps">
+      <div class="step open"><div class="dot">1</div><div><h3>Três propostas de logótipo grátis</h3><p>Construo três direções de logótipo e envio antes de se comprometerem. Julgam o estilo na vossa própria marca, não numa promessa.</p></div></div>
+      <div class="step"><div class="dot">2</div><div><h3>O sistema, acordado</h3><p>Uma paleta, uma família de tipos, regras claras de uso do logótipo, para que cada veículo leia como parte do mesmo grupo.</p></div></div>
+      <div class="step"><div class="dot">3</div><div><h3>A Fase 1, entregue</h3><p>Logótipo final, variações, cores e tipos, e as aplicações institucionais de base, em ficheiros editáveis e exportações prontas a usar.</p></div></div>
+      <div class="step"><div class="dot">4</div><div><h3>Uma ronda de revisão</h3><p>Ajustamos o que destoar e entregamos um guia curto, para que nada se perca entre veículos. O resto do sistema, aplicações por veículo, combina-se numa chamada.</p></div></div>
+    </div>
+  </section>
+
+  <section id="preciso">
+    <p class="num">06</p>
+    <p class="sec-label">O que preciso de vocês</p>
+    <h2>Cinco coisas, e começamos</h2>
+    <p class="sub"><span class="counter" id="counter">0 de 5 prontos</span></p>
+    <div class="card">
+      <ul class="check" id="checklist">
+        <li><input type="checkbox"><span>Aprovar o conceito desta página</span></li>
+        <li><input type="checkbox"><span>Enviar o nome e a lista dos veículos e serviços do grupo</span></li>
+        <li><input type="checkbox"><span>Partilhar qualquer logótipo, cor ou material atual, se existir</span></li>
+        <li><input type="checkbox"><span>Confirmar a paleta: Azul Notícia, Verde Editorial ou Âmbar Sinal</span></li>
+        <li><input type="checkbox"><span>Confirmar onde a identidade aparece primeiro: cartão, redes sociais ou papel timbrado</span></li>
+      </ul>
+      <div class="acc">
+        <div class="acc-item"><button type="button">A Fase 1 cobre todo o sistema do grupo? <span>+</span></button><p class="ans">Não. A Fase 1 cobre o logótipo e o sistema base, cores, tipos e aplicações institucionais. As aplicações de cada veículo, modelos e peças por canal, combinam-se numa chamada, com preço à parte, depois de verem a Fase 1.</p></div>
+        <div class="acc-item"><button type="button">Os ficheiros editáveis vêm com a entrega? <span>+</span></button><p class="ans">Sim. O logótipo e o sistema base chegam em ficheiros editáveis, além de exportações PNG, JPG e PDF prontas a usar, para a vossa equipa reutilizar e adaptar.</p></div>
+        <div class="acc-item"><button type="button">E se o estilo não servir o grupo? <span>+</span></button><p class="ans">É por isso que as três primeiras propostas de logótipo são grátis: se o estilo não servir o grupo, descobrem antes de pagar a Fase 1.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <p class="num">07</p>
+    <p class="sec-label">Onde estou</p>
+    <h2>Honesto, antes de começarmos</h2>
+    <div class="stand">
+      <ul>
+        <li>Nunca desenhei para o Grupo Gama, e não foram fornecidos logótipo, cores nem fotos com o briefing. As paletas desta página são direções propostas para escolherem, não a vossa marca atual.</li>
+        <li>Não falo português. O texto desta página foi preparado para vocês em português, e todo o texto final em português será confirmado por vocês antes da entrega.</li>
+        <li>A minha prova de identidade é trabalho real de marca: Koordi, Linea Nova, Amazing Grace Cleaning e PLORA. Não vou vestir um palpite de experiência, e é por isso que as três primeiras propostas de logótipo são grátis.</li>
+        <li>Trabalho remotamente a partir de Lagos, Nigéria, e trabalho nas vossas horas para as revisões.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="role">
+      <p class="sec-label" style="color:#ffb703">O trabalho, como publicado</p>
+      <p class="big">Menos de US$100, Freelance, Remoto</p>
+      <p>Sistema de identidade visual para o Grupo Gama Comunicação, logótipo e aplicações visuais institucionais, a unificar os veículos de comunicação e serviços do grupo.</p>
+      <ul>
+        <li>✓ A minha proposta: $95 pela Fase 1, logótipo e sistema base, dentro do valor publicado</li>
+        <li>✓ Três propostas de logótipo grátis, enviadas em 3 dias após o briefing</li>
+        <li>✓ Fase 1 em cerca de uma semana, com uma ronda de revisão incluída</li>
+        <li>✓ O resto do sistema combina-se numa chamada, com preço à parte</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="approval" id="aprovar">
+    <p class="sec-label">Pronto quando vocês estiverem</p>
+    <h2>Aprovem o plano, e envio as três propostas de logótipo</h2>
+    <p>Toquem nas vossas escolhas abaixo. A vossa resposta fica escrita, pronta a copiar.</p>
+    <div class="choice-group" data-key="concept">
+      <p>O conceito</p>
+      <button class="active" data-v="Aprovado">Aprovado</button>
+      <button data-v="Algumas alterações, por favor">Algumas alterações, por favor</button>
+    </div>
+    <div class="choice-group" data-key="palette">
+      <p>A paleta</p>
+      <button class="active" data-v="Azul Notícia">Azul Notícia</button>
+      <button data-v="Verde Editorial">Verde Editorial</button>
+      <button data-v="Âmbar Sinal">Âmbar Sinal</button>
+    </div>
+    <div class="choice-group" data-key="call">
+      <p>Uma chamada curta</p>
+      <button class="active" data-v="esta semana">Esta semana</button>
+      <button data-v="na próxima semana">Na próxima semana</button>
+    </div>
+    <div class="reply-box" id="replyBox"></div>
+    <div class="actions">
+      <button class="copy-btn" id="copyBtn" type="button">Copiar a minha resposta</button>
+      <a class="wa-btn" href="https://www.behance.net/joblist?sort=recent&freelanceJobId=586435">Responder no Behance</a>
+    </div>
+  </div>
+
+  <div class="closing">
+    <p class="sec-label">Uma última linha</p>
+    <h2>Quatro veículos, uma só memória. Que este plano seja o que os une.</h2>
+    <p>Respondam no Behance e envio as três propostas de logótipo, grátis, para as verem na vossa própria marca.</p>
+  </div>
+
+  <footer>
+    <p>Nada se faz até aprovarem. Obrigado, Felipe.</p>
+    <p class="foot-logo">Grupo Gama Comunicação, identidade visual</p>
+    <p>Preparado para Felipe Gama por Cornelius Chiemika, CCD Concept<br>
+    <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a> · <a href="https://chryscorneldesign.site">chryscorneldesign.site</a><br>
+    Preparado a 10 de dezembro de 2026. Lagos, Nigéria, a trabalhar remotamente.</p>
+  </footer>
+</div>
+
+<script>
+var plats=[
+ {h:"Publicidade, a ideia em primeiro lugar",d:"A publicidade precisa de impacto imediato. O logótipo e o sistema dão-lhe uma base forte, para que cada campanha comece reconhecível e termine memorável.",spec:"Logótipo, aplicações e modelos de campanha",items:["Logótipo principal e versões para campanha","Modelos de anúncio na mesma grelha","Cores e tipos que aguentam repetição"]},
+ {h:"Jornalismo, a confiança em primeiro lugar",d:"O jornalismo precisa de seriedade e legibilidade. A mesma identidade, aplicada com mais calma: tipos limpos, espaço generoso e um selo editorial claro.",spec:"Selo editorial, tipos e grelha de leitura",items:["Selo editorial para notícias e artigos","Tipos legíveis em ecrã e em papel","A mesma paleta, num registo mais calmo"]},
+ {h:"Marketing, a consistência em primeiro lugar",d:"O marketing vive de peças repetidas: redes sociais, email e apresentações. O sistema garante que cada peça, em qualquer canal, lê como Grupo Gama.",spec:"Modelos para redes sociais, email e apresentações",items:["Modelos de redes sociais no sistema","Cabeçalhos de email e apresentações","Regras de uso do logótipo por canal"]},
+ {h:"Conteúdo, a flexibilidade em primeiro lugar",d:"A produção de conteúdo muda de formato todos os dias. O sistema dá-lhe peças flexíveis, capas, vinhetas e molduras, que mudam sem perder a marca.",spec:"Capas, vinhetas e molduras de vídeo",items:["Capas de vídeo e miniaturas","Vinheta de abertura e fecho","Molduras que se adaptam a cada formato"]}
+];
+var platBody=document.getElementById('platBody');
+function showPlat(i){
+  document.querySelectorAll('#platBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  var p=plats[i], html='<h3>'+p.h+'</h3><p>'+p.d+'</p><p class="spec">'+p.spec+'</p><ul>';
+  p.items.forEach(function(it){html+='<li>'+it+'</li>'});
+  html+='</ul>';
+  platBody.innerHTML=html;
+}
+document.querySelectorAll('#platBtns button').forEach(function(b){b.addEventListener('click',function(){showPlat(+b.dataset.p)})});
+showPlat(0);
+var types=[
+ {h:"O sinal, um símbolo que fala sozinho",d:"Um sinal simples, construído a partir do G de Gama, que funciona sozinho no canto de um vídeo, num selo ou num ícone de aplicação, e continua a ser o grupo.",items:["Funciona pequeno, em selo e em ícone","Reconhecível sem a palavra ao lado","Uma marca, quatro veículos por baixo"]},
+ {h:"A palavra, o nome em grande",d:"O nome Grupo Gama composto com peso e carácter, sem símbolo. Direto, editorial, e difícil de confundir com outro grupo de comunicação.",items:["O nome como marca, sem símbolo","Composição editorial, fácil de ler","Variações para capa, rodapé e assinatura"]},
+ {h:"O monograma, as iniciais que unem",d:"Um monograma GG que liga os veículos como um selo. Formal o suficiente para papel timbrado, flexível o suficiente para redes sociais.",items:["Selo GG para uso institucional","Formal em papel, leve no ecrã","Uma assinatura para todo o grupo"]}
+];
+var typeBody=document.getElementById('typeBody');
+function showType(i){
+  document.querySelectorAll('#typeBtns button').forEach(function(b,j){b.classList.toggle('active',j===i)});
+  var t=types[i], html='<h3>'+t.h+'</h3><p>'+t.d+'</p><ul>';
+  t.items.forEach(function(it){html+='<li>'+it+'</li>'});
+  html+='</ul>';
+  typeBody.innerHTML=html;
+}
+document.querySelectorAll('#typeBtns button').forEach(function(b){b.addEventListener('click',function(){showType(+b.dataset.t)})});
+showType(0);
+var mock=document.getElementById('mock');
+document.querySelectorAll('#swatchesBtns button').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('#swatchesBtns button').forEach(function(x){x.classList.remove('active')});
+  b.classList.add('active');
+  mock.className='mock '+b.dataset.s;
+})});
+var range=document.getElementById('baRange'), after=document.getElementById('afterSide');
+if(range){range.addEventListener('input',function(){after.style.clipPath='inset(0 0 0 '+range.value+'%)'})}
+document.querySelectorAll('.step').forEach(function(s){s.addEventListener('click',function(){
+  document.querySelectorAll('.step').forEach(function(x){x.classList.remove('open')});
+  s.classList.add('open');
+})});
+document.querySelectorAll('.acc-item button').forEach(function(b){b.addEventListener('click',function(){b.parentElement.classList.toggle('open')})});
+var boxes=document.querySelectorAll('#checklist input'), counter=document.getElementById('counter');
+function updateCounter(){var n=0;boxes.forEach(function(c){if(c.checked)n++});counter.textContent=n+' de 5 prontos'}
+boxes.forEach(function(c){c.addEventListener('change',updateCounter)});
+var choices={concept:'Aprovado',palette:'Azul Notícia',call:'esta semana'};
+function renderReply(){
+  var c=choices.concept==='Aprovado' ? 'Aprovado! Por favor, enviem as três propostas de logótipo.' : 'Gostaria de algumas alterações primeiro. Por favor, digam-me o próximo passo.';
+  document.getElementById('replyBox').textContent='Olá Cornelius, '+c+' Paleta: '+choices.palette+'. Uma chamada curta '+choices.call+' serve para percorrer o plano. Felipe';
+}
+document.querySelectorAll('.choice-group button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var g=b.parentElement; g.querySelectorAll('button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active'); choices[g.dataset.key]=b.dataset.v; renderReply();
+  });
+});
+renderReply();
+document.getElementById('copyBtn').addEventListener('click',function(){
+  var t=document.getElementById('replyBox').textContent;
+  if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){document.getElementById('copyBtn').textContent='Copiado'});}
+});
+var navLinks=document.querySelectorAll('#mainNav a'), sections=['sistema','logotipo','cores','trabalho','preciso'];
+window.addEventListener('scroll',function(){
+  var pos=window.scrollY+140, current=sections[0];
+  sections.forEach(function(id){var el=document.getElementById(id); if(el && el.offsetTop<=pos) current=id;});
+  navLinks.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+current)});
+},{passive:true});
+</script>
+</body>
+</html>
