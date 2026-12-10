@@ -70,6 +70,7 @@ function makeParticleSprite() {
 
 export function createStream({ canvas, onFrame }) {
   let frameHandler = onFrame || null
+  let renderer = null
   let composer = null
   let scene = null
   let camera = null
