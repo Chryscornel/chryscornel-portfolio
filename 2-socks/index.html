@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Short cuts that sell the story. A video editing plan for 2-Socks</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#000b40;--bg2:#060f3b;--card:#0a1445;--violet:#9b33ff;--pink:#ff8a8a;--ink:#ffffff;--muted:#c3c9e8;--line:#22306e}
+body{font-family:'Noto Sans',Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--violet)}
+header{position:sticky;top:0;z-index:20;background:rgba(0,11,64,.97);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:10px 18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand .logo-chip{background:#fff;border-radius:10px;padding:4px 8px;display:inline-flex;align-items:center}
+.brand .logo-chip img{height:30px;width:auto;display:block}
+.wordmark-head{font-family:Gabarito,Arial,sans-serif;font-size:22px;font-weight:700;letter-spacing:.5px}
+.wordmark-head em{color:var(--violet);font-style:normal}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-size:13px;color:var(--muted);text-decoration:none}
+.approve{background:var(--violet);color:#fff!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{padding:0 0 52px;text-align:center}
+.hero img{width:100%;max-height:420px;object-fit:cover;display:block}
+.hero-inner{padding:52px 20px 0}
+.eyebrow{letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--pink);font-weight:700}
+h1{font-family:Gabarito,Arial,sans-serif;font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:840px}
+h1 em{color:var(--violet);font-style:normal}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--violet);color:#fff;text-decoration:none;padding:12px 20px;border-radius:999px;font-weight:700}
+.letter{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left}
+.letter p{margin-bottom:12px}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{color:var(--pink);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-family:Gabarito,Arial,sans-serif;font-size:clamp(30px,5vw,44px);line-height:1.15;margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.card p{margin-bottom:10px}
+.card h3{color:var(--pink);margin-bottom:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:'Noto Sans',Arial,sans-serif;cursor:pointer;border:1px solid var(--violet);background:transparent;color:var(--ink);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--violet);color:#fff}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer;font-size:17px}
+summary .fee-tag{float:right;color:var(--pink);font-size:15px}
+details p{margin-top:10px;color:var(--muted)}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:10px;cursor:pointer}
+.counter{font-weight:800;color:var(--pink);margin-bottom:14px}
+.fee{background:var(--violet);color:#fff;border-radius:18px;padding:24px;margin-top:18px}
+.fee strong{font-size:26px}
+.fee table{width:100%;font-size:15px;margin:14px 0;border-collapse:collapse}
+.fee td{padding:6px 0;border-bottom:1px solid rgba(255,255,255,.25)}
+.fee td:last-child{text-align:right;font-weight:700}
+.reply{background:#060f3b;border:1px solid var(--line);border-radius:20px;padding:28px}
+.reply-box{background:#fff;color:#22303c;border-radius:14px;padding:18px;margin:16px 0}
+.reply button{background:#fff;color:#000b40;border:none}
+footer{text-align:center;padding:44px 20px;color:var(--muted)}
+footer .logo-chip{background:#fff;border-radius:12px;padding:6px 12px;display:inline-flex;align-items:center;margin-bottom:14px}
+footer .logo-chip img{height:44px;width:auto;display:block}
+footer .wordmark-foot{font-family:Gabarito,Arial,sans-serif;font-size:clamp(30px,6vw,52px);font-weight:800;color:var(--ink);letter-spacing:.5px}
+footer .wordmark-foot em{color:var(--violet);font-style:normal}
+.beat{border-radius:16px;padding:28px 12px;text-align:center;background:var(--bg2);margin-bottom:14px;border:1px solid var(--line)}
+.beat .mark{font-size:64px;line-height:1}
+.beat small{display:block;font-size:15px;font-weight:400;color:var(--muted);margin-top:8px}
+.sample{cursor:pointer}
+.sample .reveal{display:none;margin-top:10px;color:var(--muted)}
+.sample.open .reveal{display:block}
+.sample .tap{color:var(--pink);font-size:13px;font-weight:700}
+@media(max-width:640px){nav a{display:none}.approve{display:inline-block}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top"><span class="logo-chip"><img src="https://2-socks.com/logo.svg" alt="2-Socks logo"></span><span class="wordmark-head">2-<em>Socks</em></span></a>
+<nav><a href="#concept">Concept</a><a href="#proof">Proof</a><a href="#process">Process</a><a href="#fee">Fee</a><a href="#reply">Reply</a><a class="approve" href="#reply">Approve</a></nav>
+</header>
+
+<div class="hero" id="top">
+<img src="https://2-socks.com/images/flowsection.webp" alt="2-Socks flow, from 2-socks.com">
+<div class="hero-inner">
+<div class="eyebrow">Video editing plan for 2-Socks</div>
+<h1>Short cuts that <em>sell the story.</em></h1>
+<p class="lead">2-Socks launches in February as a home for video creators, with zero commission and the creator keeping the full price. Your clients need short form cuts, UGC style ads and explainers that land in seconds, and that is the work I do every week.</p>
+<div class="facts"><span>Phase 1 fee $200</span><span>First edit in 5 days</span><span>One free revision round</span><span>Remote, freelance</span></div>
+<a class="scrollbtn" href="#concept">See the concept</a>
+<div class="letter"><p><strong>Dear Stephen,</strong></p><p>I read your brief for video editors to work with your clients when 2-Socks launches in February, across short form social cuts, UGC style video ads, paid ad variations, business showcase reels, motion graphics and explainers. This plan is built on that brief and on your own site, 2-socks.com, including your promise that creators keep 100 percent of their negotiated price.</p><p>Two honest flags first. Podcast repurposing is on your list, and it is not my ground, so I am not offering it. Long form edits over 30 minutes are not offered either. What is proven is short form, UGC ads, explainers and motion graphics, including AI video ads for Avilo, Crocs and Podium Pump, and character led video in my own stickman series, which is adjacent to your character animated videos rather than proven for a client yet. That is why Phase 1 is one edit, priced inside your band, so you judge the cut before anything more is agreed.</p><p>Cornelius</p></div>
+</div>
+</div>
+
+<section id="concept">
+<div class="num">01 THE CONCEPT</div>
+<h2>One idea per cut, no wasted second.</h2>
+<p class="sub">Tap a format to see how the cut is built. Every format follows the same rule: the hook in the first two seconds, the proof in the middle, the call to action at the end.</p>
+<div class="picker">
+<button class="active" onclick="showFormat(0,this)">Talking head reel</button>
+<button onclick="showFormat(1,this)">UGC style ad</button>
+<button onclick="showFormat(2,this)">Explainer</button>
+<button onclick="showFormat(3,this)">Showcase reel</button>
+</div>
+<div class="beat" id="beatBox"><div class="mark">&#9679;</div><small id="beatNote">Talking head reel. Seconds 0 to 2, the speaker states the one claim in plain words, with the name and role on screen. Seconds 2 to 20, the claim is proved with cutaways, captions and one motion graphic. Seconds 20 to 30, the call to action, spoken and on screen, so it works with the sound off.</small></div>
+<div class="card"><h3>What every cut carries</h3><p>Captions throughout, because most short form is watched muted. One idea per video, so the viewer remembers one thing. Your client's brand colours and type, so the cut feels like their feed, not a template. And a paid variation set, so one winning cut becomes three tested versions, not one guess.</p></div>
+</section>
+
+<section id="proof">
+<div class="num">02 THE PROOF</div>
+<h2>Work that already does this job.</h2>
+<p class="sub">Tap a sample to see what it proves. Each link opens the folder it lives in, so you can watch the work, not a description of it.</p>
+<div class="grid">
+<div class="card sample" onclick="this.classList.toggle('open')"><h3>UGC product ads</h3><p>Crocs commercial edit and three UGC clips, made to feel like a real customer, not an advert.</p><p><a href="https://drive.google.com/drive/folders/1j-LIlqqfjqJnaN_5CjV5UV0ltH4mdlZB" target="_blank" rel="noopener">Watch the UGC folder</a></p><p class="tap">Tap for the note</p><p class="reveal">This is the closest proof to your UGC style ads and paid variations: short, native feeling product video with a clear call to action. The Crocs cut is an edit, labelled honestly as editing, not AI video.</p></div>
+<div class="card sample" onclick="this.classList.toggle('open')"><h3>Explainers</h3><p>Avilo, Niyo Group and more, short explainers that turn a product into a story in under a minute.</p><p><a href="https://drive.google.com/drive/folders/1Zhe4vpLUAdxE5RJe0ltL22luv0awZLkL" target="_blank" rel="noopener">Watch the explainer folder</a></p><p class="tap">Tap for the note</p><p class="reveal">This is the proof for your explainer and motion graphics work: a complex idea made simple, with on screen text doing the talking. Avilo is a full AI video case study on my Behance profile.</p></div>
+<div class="card sample" onclick="this.classList.toggle('open')"><h3>Wellness product ads</h3><p>Bloom, Lakme and La Roche videos plus four static ads, product ads for brands that sell on feeling first.</p><p><a href="https://drive.google.com/drive/folders/1SA4RVWcbtUdBFb6ORQSOhgfzZUe1E40C" target="_blank" rel="noopener">Watch the wellness folder</a></p><p class="tap">Tap for the note</p><p class="reveal">This is the proof for your business showcase reels and branded product videos. One honest note: the Bloom ad is a spec concept, not a commissioned Bloom Nutrition project, and it is labelled that way.</p></div>
+</div>
+<p class="note">Your site is a single Beta landing page, so this page uses your navy, your violet accent, your Gabarito and Noto Sans type, your logo and your one site image. If you share more brand images, they go straight into the next version.</p>
+</section>
+
+<section id="process">
+<div class="num">03 THE PROCESS</div>
+<h2>Five days from brief to first cut.</h2>
+<p class="sub">Tap each day to check it off. The first edit is the proof, so the process is built to get you something watchable fast, then refine it with you.</p>
+<div id="steps"></div>
+<p class="counter" id="stepCount">0 of 5 days checked</p>
+</section>
+
+<section id="fee">
+<div class="num">04 THE FEE</div>
+<h2>Phase 1 first, then we agree the rest.</h2>
+<p class="sub">The listing budget is 100 to 250 dollars with no per video split stated, so Phase 1 is priced inside that band for one edit. Full scope and price for further videos are agreed on a call, once you have seen the first cut.</p>
+<div class="fee"><strong>Phase 1, $200</strong><table><tr><td>First short form edit, up to 60 seconds</td><td>$200</td></tr><tr><td>Captions, on screen text and motion graphics</td><td>Included</td></tr><tr><td>One paid variation of the same cut</td><td>Included</td></tr><tr><td>One free revision round</td><td>Included</td></tr><tr><td>Further videos, per video price</td><td>Agreed on call</td></tr></table><p style="font-size:15px">If the first cut is not right, we fix it before you pay for more. That is the risk reversal, and it is why Phase 1 stays small.</p></div>
+<details><summary>What Phase 1 includes <span class="fee-tag">$200</span></summary><p>One short form edit up to 60 seconds, in any of the four formats above: talking head reel, UGC style ad, explainer or showcase reel. Delivered as a high quality MP4, captioned, with on screen text and motion graphics in your client's brand system, plus one paid variation.</p></details>
+<details><summary>What is not in Phase 1 <span class="fee-tag">Be clear</span></summary><p>Podcast repurposing is not offered, and neither are edits over 30 minutes. Short character animated videos are quoted separately once we agree the style, because my character animation so far is my own stickman series, not client work yet.</p></details>
+<details><summary>How we work after Phase 1 <span class="fee-tag">On call</span></summary><p>Once the first cut is approved, we agree a per video price for the roster work, and a simple weekly rhythm: brief on Monday, first cut by Friday, revisions inside one week. You keep 100 percent of your negotiated price on 2-Socks, and my price to you stays the price we agree, no commission on top.</p></details>
+</section>
+
+<section id="reply">
+<div class="reply">
+<div class="num">05 REPLY</div>
+<h2>Two socks, one pair. Let us make the first cut the proof.</h2>
+<p class="sub">The proposal below is the message I will send with this plan. Reply here or on Behance, and we can walk through it on a short call this week.</p>
+<div class="reply-box" id="proposalBox">Hi Stephen, 2-Socks launches in February as a home for video creators, with zero commission and the creator keeping the full price, and that is exactly the kind of platform I want my work on. I cut short form social video, UGC style ads and explainers every week, including AI video ads for Avilo, Crocs and Podium Pump, where the product, the promise and the call to action land in seconds. My plan for your launch roster is here: https://plans.chryscorneldesign.site/2-socks, it shows the cut for each format you listed, from talking head reels to paid ad variations, plus proof, process and a Phase 1 fee of 200 dollars for the first edit, inside your band, with one free revision round. If the first cut is not right, we fix it before you pay for more. Shall we walk through the plan on a short call this week? Cornelius</div>
+<button onclick="copyProposal()">Copy the proposal</button>
+<p class="note" id="copyNote">Cornelius Chiemika, CCD Concept, Owerri, Nigeria. Behance: behance.net/cornelichiemik. Website: chryscorneldesign.site.</p>
+</div>
+</section>
+
+<footer>
+<span class="logo-chip"><img src="https://2-socks.com/logo.svg" alt="2-Socks logo"></span>
+<div class="wordmark-foot">2-<em>Socks</em></div>
+<p>An ecosystem for creative video. Plan prepared by Cornelius Chiemika, CCD Concept, for Stephen Phillips, 10 December 2026.</p>
+</footer>
+
+<script>
+var formats=[
+"Talking head reel. Seconds 0 to 2, the speaker states the one claim in plain words, with the name and role on screen. Seconds 2 to 20, the claim is proved with cutaways, captions and one motion graphic. Seconds 20 to 30, the call to action, spoken and on screen, so it works with the sound off.",
+"UGC style ad. Seconds 0 to 2, the hook is a real moment, a hand, a face, a problem, not a logo. Seconds 2 to 25, the product earns its place in the story, shot like a customer would shoot it. Seconds 25 to 30, the offer and the call to action, with a paid variation ready to test against it.",
+"Explainer. Seconds 0 to 3, the problem your client solves, stated in one line. Seconds 3 to 40, the answer in three beats, each with one motion graphic and one line of on screen text. Seconds 40 to 60, the outcome and the next step, so the viewer knows exactly what to do.",
+"Showcase reel. Seconds 0 to 3, the best shot first, full screen, no preamble. Seconds 3 to 25, the business in motion, product, people, place, cut to music with captions carrying the facts. Seconds 25 to 30, the name, the place and the call to action, held long enough to read."
+];
+function showFormat(i,btn){document.querySelectorAll('#concept .picker button').forEach(function(b){b.classList.remove('active')});btn.classList.add('active');document.getElementById('beatNote').textContent=formats[i];}
+var steps=["Day 1, the brief. You send the raw footage, the one message and the brand assets. I confirm the format, the hook and the length the same day.","Day 2, the assembly. First assembly with the hook, the proof beats and the call to action in place, captions drafted.","Day 3, the polish. Motion graphics, on screen text and colour in your client's brand system, plus the paid variation.","Day 4, your review. You watch the cut, mark what to change, and I revise inside the free revision round.","Day 5, delivery. Final MP4 and the paid variation delivered, and we agree the per video price for the next videos on a short call."];
+var stepsEl=document.getElementById('steps');
+steps.forEach(function(s,i){var d=document.createElement('div');d.className='check';d.innerHTML='<span style="color:var(--pink);font-weight:800">'+(i+1)+'</span><span>'+s+'</span>';d.onclick=function(){d.style.opacity=d.style.opacity==='0.55'?'1':'0.55';updateCount();};stepsEl.appendChild(d);});
+function updateCount(){var n=0;stepsEl.querySelectorAll('.check').forEach(function(c){if(c.style.opacity==='0.55')n++;});document.getElementById('stepCount').textContent=n+' of 5 days checked';}
+function copyProposal(){var t=document.getElementById('proposalBox').innerText;if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){document.getElementById('copyNote').textContent='Proposal copied.';});}else{document.getElementById('copyNote').textContent='Select the text above to copy it.';}}
+</script>
+</body>
+</html>
