@@ -211,50 +211,57 @@ ol {
   width: 100%;
 }
 
-.loader-monogram {
+@property --sweep {
+  syntax: '<angle>';
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.loader-mark {
   position: relative;
-  width: 84px;
-  height: 84px;
+  width: 160px;
+  max-width: 52vw;
+  aspect-ratio: 705 / 626;
   margin: 0 auto 1.5rem;
-  display: grid;
-  place-items: center;
 }
 
-.loader-monogram-letter {
-  font-family: var(--font-heading);
-  font-weight: 800;
-  font-size: 2.6rem;
-  line-height: 1;
-  animation: monogram-pulse 2.4s var(--ease-inout) infinite;
-}
-
-.loader-monogram-ring {
+.loader-mark img {
   position: absolute;
   inset: 0;
-  border: 1px solid var(--ink-40);
-  border-radius: 50%;
-  animation: monogram-spin 6s linear infinite;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
-.loader-monogram-ring::after {
-  content: '';
-  position: absolute;
-  top: -4px;
-  left: 50%;
-  width: 8px;
-  height: 8px;
-  margin-left: -4px;
-  background: var(--amber);
-  border-radius: 50%;
+.loader-mark-c {
+  animation: mark-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-@keyframes monogram-spin {
-  to { transform: rotate(360deg); }
+.loader-mark-arc {
+  opacity: 0;
+  animation: arc-fade 0.9s ease 0.6s both;
 }
 
-@keyframes monogram-pulse {
-  0%, 100% { transform: scale(1); }
-  50% { transform: scale(1.06); }
+.loader-mark.has-sweep .loader-mark-arc {
+  animation: arc-form 1.2s var(--ease-inout) 0.6s both;
+  -webkit-mask: conic-gradient(#000 var(--sweep), transparent var(--sweep));
+  mask: conic-gradient(#000 var(--sweep), transparent var(--sweep));
+}
+
+@keyframes mark-in {
+  from { opacity: 0; transform: scale(0.92); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes arc-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes arc-form {
+  from { --sweep: 0deg; opacity: 0; }
+  12% { opacity: 1; }
+  to { --sweep: 360deg; opacity: 1; }
 }
 
 .loader-name {

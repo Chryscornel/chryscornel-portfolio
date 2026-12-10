@@ -10,6 +10,11 @@ const EASE = 'expo.out'
 
 export function createLoader({ onEnter }) {
   const loader = document.getElementById('loader')
+  /* The amber arc draws itself around the C when the browser can animate
+     a registered custom property; otherwise it simply fades in. */
+  if (window.CSS && CSS.registerProperty) {
+    loader.querySelector('.loader-mark')?.classList.add('has-sweep')
+  }
   const fill = document.getElementById('loaderProgressFill')
   const percent = document.getElementById('loaderPercent')
   const enterBtn = document.getElementById('loaderEnter')
