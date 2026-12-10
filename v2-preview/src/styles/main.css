@@ -944,6 +944,7 @@ body[data-route="projects"] .card-label-rule {
 .case-study.dark-ui .cs-meta-block h3,
 .case-study.dark-ui .cs-meta-block dt,
 .case-study.dark-ui .cs-stack figcaption,
+.case-study.dark-ui .cs-hero-media figcaption,
 .case-study.dark-ui .cs-brand-gallery figcaption,
 .case-study.dark-ui .cs-slider-item figcaption,
 .case-study.dark-ui .cs-next-keep,
@@ -971,7 +972,7 @@ body[data-route="projects"] .card-label-rule {
 /* Hero */
 .cs-hero {
   position: relative;
-  text-align: center;
+  text-align: left;
   overflow: hidden;
   padding-top: 9rem;
   padding-bottom: 12vh;
@@ -980,8 +981,9 @@ body[data-route="projects"] .card-label-rule {
 .cs-hero-visual {
   position: absolute;
   inset: 0;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
   opacity: 0.28;
   pointer-events: none;
 }
@@ -1025,7 +1027,7 @@ body[data-route="projects"] .card-label-rule {
 .cs-hero-tags {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 0.5rem 1.5rem;
   margin-top: 1.5rem;
   position: relative;
@@ -1264,6 +1266,32 @@ body[data-route="projects"] .card-label-rule {
   margin-top: 0.7rem;
   font-size: 0.82rem;
   color: var(--ink-60);
+}
+
+/* Second frame for tall social videos: the full video at its true
+   portrait aspect ratio, tall and centred, never cropped or reframed. */
+.cs-full-frame {
+  max-width: 26rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cs-hero-media .cs-full-frame {
+  margin-top: 2.5rem;
+}
+
+.cs-full-frame video {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.cs-full-frame figcaption {
+  margin-top: 0.7rem;
+  font-size: 0.82rem;
+  color: var(--ink-60);
+  text-align: center;
 }
 
 /* Angled collage */
