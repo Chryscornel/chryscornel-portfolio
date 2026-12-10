@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Be-Four Baby and Kids Skincare | Brand Identity Plan by Cornelius Chiemika, CCD Concept</title>
+<style>
+  :root{
+    --bg:#12100f; --bg2:#1c1917; --card:#221e1c; --line:#3a332f;
+    --ink:#f7f1ea; --muted:#c9bdb2; --peach:#f4b89a; --sage:#a8c3a0;
+    --sky:#a9c8d8; --cream:#f6ead9; --gold:#e8b04b; --rose:#e8a2a2;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+  a{color:var(--peach)}
+  header{position:sticky;top:0;z-index:20;background:rgba(18,16,15,.95);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:12px 18px}
+  .logo{font-size:22px;letter-spacing:.14em;font-weight:700}
+  .logo span{color:var(--peach)}
+  .pill{font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:.08em;background:var(--peach);color:#241a12;padding:6px 12px;border-radius:999px;text-decoration:none;font-weight:700}
+  main{max-width:760px;margin:0 auto;padding:0 18px 40px}
+  .hero{padding:44px 0 28px;text-align:center}
+  .kicker{font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--sage)}
+  h1{font-size:clamp(34px,8vw,54px);line-height:1.12;margin:14px 0 14px}
+  h1 em{color:var(--peach);font-style:italic}
+  .hero p{color:var(--muted);max-width:560px;margin:0 auto}
+  .facts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+  .fact{font-family:Arial,Helvetica,sans-serif;font-size:13px;border:1px solid var(--line);border-radius:999px;padding:7px 14px;color:var(--cream)}
+  section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 22px;margin-top:22px}
+  .num{font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:.2em;color:var(--gold)}
+  h2{font-size:26px;line-height:1.25;margin:8px 0 10px}
+  section p{color:var(--muted)}
+  section p strong{color:var(--ink)}
+  .tabs{display:flex;gap:8px;margin:16px 0;flex-wrap:wrap}
+  .tab{font-family:Arial,Helvetica,sans-serif;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:9px 16px;cursor:pointer;font-size:14px}
+  .tab.active{background:var(--peach);color:#241a12;border-color:var(--peach);font-weight:700}
+  .panel{display:none;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .panel.active{display:block}
+  .mark{font-size:44px;letter-spacing:.06em;text-align:center;padding:10px 0 4px}
+  .panel p{text-align:center}
+  .swatches{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px}
+  .sw{border-radius:12px;padding:16px 14px;cursor:pointer;border:1px solid rgba(255,255,255,.15);text-align:left;font-family:Arial,Helvetica,sans-serif}
+  .sw b{display:block;font-size:15px}
+  .sw span{font-size:12px;opacity:.85}
+  .sw small{display:block;margin-top:6px;font-size:12px;opacity:.9}
+  .typebox{margin-top:14px;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:16px}
+  .typebox .t1{font-size:28px}
+  .typebox .t2{font-family:Arial,Helvetica,sans-serif;font-size:15px;color:var(--muted)}
+  .compare{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+  .col{border-radius:14px;padding:18px 16px;font-family:Arial,Helvetica,sans-serif}
+  .col.baby{background:#f6ead9;color:#3a2c22}
+  .col.kids{background:#a9c8d8;color:#1d2f3a}
+  .col h3{font-family:Georgia,serif;font-size:20px;margin-bottom:8px}
+  .col ul{list-style:none;font-size:14px;line-height:1.9}
+  .vs{text-align:center;font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:.2em;color:var(--gold);margin-top:14px}
+  .check{list-style:none;margin-top:14px;font-family:Arial,Helvetica,sans-serif}
+  .check li{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px;cursor:pointer;font-size:15px}
+  .check li.done{border-color:var(--sage);color:var(--sage);text-decoration:line-through}
+  .counter{font-family:Arial,Helvetica,sans-serif;font-size:14px;color:var(--gold);margin-top:6px}
+  .acc{margin-top:14px}
+  .acc button{width:100%;text-align:left;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:13px 15px;font-size:15px;font-family:Georgia,serif;cursor:pointer;margin-bottom:8px}
+  .acc .body{display:none;padding:0 15px 14px;color:var(--muted);font-size:15px}
+  .acc .body.open{display:block}
+  .note{background:#2a2118;border:1px solid var(--gold);border-radius:14px;padding:20px;margin-top:22px}
+  .note h2{font-size:22px}
+  .note p{color:var(--muted);margin-top:6px}
+  .closing{text-align:center;padding:38px 10px 10px}
+  .closing p{font-size:clamp(24px,6vw,32px);line-height:1.3}
+  .closing p em{color:var(--peach)}
+  .cta{display:inline-block;margin-top:18px;background:var(--peach);color:#241a12;font-family:Arial,Helvetica,sans-serif;font-weight:700;text-decoration:none;padding:13px 26px;border-radius:999px}
+  footer{border-top:1px solid var(--line);text-align:center;padding:26px 18px 34px;color:var(--muted);font-size:14px}
+  footer .flogo{font-size:20px;letter-spacing:.14em;color:var(--ink);font-weight:700;margin-bottom:8px}
+  footer .flogo span{color:var(--peach)}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">BE<span>-</span>FOUR</div>
+  <a class="pill" href="#plan">See the plan</a>
+</header>
+<main>
+  <div class="hero">
+    <div class="kicker">Brand Identity Proposal &middot; Phase 1</div>
+    <h1>Gentle enough for a newborn. <em>Bold enough to launch worldwide.</em></h1>
+    <p>Be-Four is a new baby and kids skincare brand starting from zero. This plan builds a complete identity parents can trust at first sight, in every market you enter.</p>
+    <div class="facts">
+      <span class="fact">Remote, worldwide</span>
+      <span class="fact">Phase 1 fee: $450</span>
+      <span class="fact">PDF guide plus Figma files</span>
+      <span class="fact">Two sub-identities: Baby and Kids</span>
+    </div>
+  </div>
+
+  <section id="plan">
+    <div class="num">01</div>
+    <h2>The mark: one family, two voices</h2>
+    <p>One master logo holds the family together. <strong>Baby</strong> softens it. <strong>Kids</strong> brightens it. Tap each one to see how the same mark changes its voice without losing the brand.</p>
+    <div class="tabs">
+      <button class="tab active" onclick="showTab(event,'master')">Master</button>
+      <button class="tab" onclick="showTab(event,'baby')">Baby</button>
+      <button class="tab" onclick="showTab(event,'kids')">Kids</button>
+    </div>
+    <div class="panel active" id="master">
+      <div class="mark">Be&#8209;Four</div>
+      <p>Rounded, calm letterforms with the number 4 as a gentle badge. Clear at favicon size, warm on a shelf, trusted on a clinic leaflet.</p>
+    </div>
+    <div class="panel" id="baby">
+      <div class="mark" style="color:var(--peach)">Be&#8209;Four Baby</div>
+      <p>Soft peach and cream, wider spacing, a small moon and drop motif. Quiet, safe, and made for the first months of life.</p>
+    </div>
+    <div class="panel" id="kids">
+      <div class="mark" style="color:var(--sky)">Be&#8209;Four Kids</div>
+      <p>Sky blue and sage with a playful dot pattern. The same mark, now full of energy for children who choose their own favourites.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="num">02</div>
+    <h2>Colour and type you can feel</h2>
+    <p>Tap any colour to see where it works. The palette is soft by design, because parents buy calm, not noise. Type pairs a warm serif for the brand voice with a clean sans for labels and instructions.</p>
+    <div class="swatches">
+      <button class="sw" style="background:#f4b89a;color:#3a2418" onclick="pick(this,'Soft Peach: the warm heart of the brand. Use it for the logo, headlines, and pack fronts.')"><b>Soft Peach</b><span>#F4B89A</span><small>Tap to see its role</small></button>
+      <button class="sw" style="background:#a8c3a0;color:#22301f" onclick="pick(this,'Sage: the natural, gentle signal. Use it for ingredient stories and care claims.')"><b>Sage</b><span>#A8C3A0</span><small>Tap to see its role</small></button>
+      <button class="sw" style="background:#a9c8d8;color:#1d2f3a" onclick="pick(this,'Sky: the Kids voice. Use it for the Kids range, play, and bath time moments.')"><b>Sky</b><span>#A9C8D8</span><small>Tap to see its role</small></button>
+      <button class="sw" style="background:#f6ead9;color:#3a2c22" onclick="pick(this,'Warm Cream: the quiet background. Use it for the guide, the website, and pack backs.')"><b>Warm Cream</b><span>#F6EAD9</span><small>Tap to see its role</small></button>
+    </div>
+    <p id="swatchNote" style="margin-top:12px;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:var(--gold)">Tap a colour above to see its role.</p>
+    <div class="typebox">
+      <div class="t1">Gentle care, made for little skin.</div>
+      <div class="t2">Headlines in a warm serif. Labels, ingredients, and instructions in a clean sans, readable in any language and at small print sizes.</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="num">03</div>
+    <h2>Baby and Kids, side by side</h2>
+    <p>Two sub-identities, one system. The structure never changes, so a parent who trusts Baby will recognise Kids instantly on the same shelf.</p>
+    <div class="compare">
+      <div class="col baby">
+        <h3>Be-Four Baby</h3>
+        <ul>
+          <li>0 to 24 months</li>
+          <li>Peach and cream</li>
+          <li>Soft moon and drop motif</li>
+          <li>Calm, quiet, clinical trust</li>
+        </ul>
+      </div>
+      <div class="col kids">
+        <h3>Be-Four Kids</h3>
+        <ul>
+          <li>2 years and up</li>
+          <li>Sky and sage</li>
+          <li>Playful dot pattern</li>
+          <li>Bright, fun, full of energy</li>
+        </ul>
+      </div>
+    </div>
+    <p class="vs">SAME LOGO &middot; SAME RULES &middot; DIFFERENT FEELING</p>
+  </section>
+
+  <section>
+    <div class="num">04</div>
+    <h2>What you receive in Phase 1</h2>
+    <p>Tap each item as we agree it, and watch the list fill. Everything is delivered as a PDF brand guide plus editable source files, preferably in Figma, as requested.</p>
+    <ul class="check" id="checklist">
+      <li onclick="toggleCheck(this)">Logo, plus clear usage rules</li>
+      <li onclick="toggleCheck(this)">Colour system for print and digital</li>
+      <li onclick="toggleCheck(this)">Typography system, two fonts</li>
+      <li onclick="toggleCheck(this)">Brand pattern and graphic element</li>
+      <li onclick="toggleCheck(this)">Baby sub-identity</li>
+      <li onclick="toggleCheck(this)">Kids sub-identity</li>
+      <li onclick="toggleCheck(this)">PDF brand guide</li>
+      <li onclick="toggleCheck(this)">Editable source files in Figma</li>
+    </ul>
+    <p class="counter" id="counter">0 of 8 agreed</p>
+  </section>
+
+  <section>
+    <div class="num">05</div>
+    <h2>How we work, step by step</h2>
+    <p>Open each step to see what happens, and when. Phase 2 begins only after packaging is finalised, under a separate agreement, as your brief states.</p>
+    <div class="acc">
+      <button onclick="toggleAcc(this)">Step 1: NDA, then the detailed brief &#9662;</button>
+      <div class="body">We sign the NDA first. Then you share the detailed brief, and I build from your exact words, not from guesses.</div>
+      <button onclick="toggleAcc(this)">Step 2: Three logo directions &#9662;</button>
+      <div class="body">Three distinct directions, each shown on a pack mockup, so you judge the identity where it will actually live.</div>
+      <button onclick="toggleAcc(this)">Step 3: One direction, built out &#9662;</button>
+      <div class="body">The chosen direction becomes the full system: colours, type, pattern, and both sub-identities, with one free round of changes.</div>
+      <button onclick="toggleAcc(this)">Step 4: The guide and the files &#9662;</button>
+      <div class="body">You receive the PDF brand guide and the editable Figma source files, ready for your packaging team and for Phase 2.</div>
+    </div>
+  </section>
+
+  <div class="note">
+    <h2>Where I stand, honestly</h2>
+    <p><strong>A note on the direction above.</strong> I searched for Be-Four online and found no public website, logo, or brand assets, so the colours, mark, and pattern on this page are a proposed direction, built for gentle baby care. They are a starting point to react to, not a claim about work that already exists.</p>
+    <p><strong>On the brief.</strong> Your posting is written in Turkish. I work in English, and I do not claim Turkish fluency. The detailed brief after the NDA will set the exact direction, and I will confirm every detail with you in English before design begins.</p>
+    <p><strong>On my experience.</strong> My branding work includes Koordi, Origin Biotics, PLORA, Amazing Grace Cleaning, and Linea Nova, all built as complete identity systems. I have not yet built a baby skincare identity, and I will not pretend otherwise. What I bring is a proven system for building one from scratch, and care with the details parents notice first.</p>
+  </div>
+
+  <div class="closing">
+    <p>A brand a parent trusts <em>before reading a single word.</em></p>
+    <a class="cta" href="https://www.behance.net/joblist?sort=recent&amp;freelanceJobId=586631">Reply on Behance</a>
+  </div>
+</main>
+<footer>
+  <div class="flogo">BE<span>-</span>FOUR</div>
+  <p>Prepared by Cornelius Chiemika, CCD Concept</p>
+  <p><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p>
+</footer>
+<script>
+function showTab(e,id){
+  document.querySelectorAll('.tab').forEach(function(t){t.classList.remove('active')});
+  e.target.classList.add('active');
+  document.querySelectorAll('.panel').forEach(function(p){p.classList.remove('active')});
+  document.getElementById(id).classList.add('active');
+}
+function pick(el,msg){ document.getElementById('swatchNote').textContent = msg; }
+function toggleCheck(el){
+  el.classList.toggle('done');
+  var n = document.querySelectorAll('#checklist li.done').length;
+  document.getElementById('counter').textContent = n + ' of 8 agreed';
+}
+function toggleAcc(btn){
+  var b = btn.nextElementSibling;
+  b.classList.toggle('open');
+}
+</script>
+</body>
+</html>

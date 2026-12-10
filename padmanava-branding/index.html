@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Padmanava Branding Plan | Cornelius Chiemika, CCD Concept</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --ink: #0B0E14;
+    --surface: #141824;
+    --surface2: #1B2133;
+    --paper: #F6F4EF;
+    --muted: #9AA3B2;
+    --amber: #FFB703;
+    --teal: #2A9D8F;
+    --line: rgba(246, 244, 239, 0.12);
+  }
+  body { background: var(--ink); color: var(--paper); font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; }
+  a { color: var(--amber); }
+  header { position: sticky; top: 0; z-index: 20; background: rgba(11, 14, 20, 0.94); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .head-in { max-width: 880px; margin: 0 auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .brand { font-size: 15px; font-weight: 800; letter-spacing: 0.22em; text-transform: uppercase; }
+  .brand span { color: var(--amber); }
+  .pill { background: var(--amber); color: #0B0E14; font-weight: 700; font-size: 13px; padding: 7px 16px; border-radius: 999px; text-decoration: none; white-space: nowrap; }
+  main { max-width: 880px; margin: 0 auto; padding: 0 20px 40px; }
+  .hero { padding: 56px 0 28px; }
+  .kicker { color: var(--amber); font-size: 13px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(38px, 8vw, 64px); line-height: 1.05; margin: 14px 0 16px; font-weight: 700; }
+  h1 em { color: var(--amber); font-style: italic; }
+  .lede { font-size: 18px; color: #D8DCE4; max-width: 620px; }
+  .facts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+  .fact { border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; font-size: 14px; background: var(--surface); }
+  .fact b { color: var(--amber); }
+  .notice { margin-top: 28px; background: var(--surface2); border: 1px solid var(--amber); border-left-width: 5px; border-radius: 12px; padding: 16px 18px; font-size: 15px; }
+  .notice b { color: var(--amber); }
+  section { padding: 36px 0 8px; border-top: 1px solid var(--line); margin-top: 36px; }
+  .num { color: var(--amber); font-weight: 800; font-size: 13px; letter-spacing: 0.18em; }
+  h2 { font-family: Georgia, serif; font-size: clamp(26px, 5vw, 34px); line-height: 1.2; margin: 8px 0 10px; }
+  .sec-intro { color: var(--muted); max-width: 620px; margin-bottom: 20px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+  .tab { background: var(--surface); color: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 9px 16px; font-size: 14px; font-weight: 600; cursor: pointer; }
+  .tab.active { background: var(--amber); color: #0B0E14; border-color: var(--amber); }
+  .stage { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 28px 20px; min-height: 240px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 12px; }
+  .stage .mark { font-size: 64px; line-height: 1; }
+  .stage h3 { font-family: Georgia, serif; font-size: 26px; }
+  .stage p { color: var(--muted); max-width: 480px; font-size: 15px; }
+  .wordmark { font-size: clamp(28px, 7vw, 44px); font-weight: 800; letter-spacing: 0.3em; }
+  .wordmark span { color: var(--amber); }
+  .emblem { width: 92px; height: 92px; border: 3px solid var(--amber); transform: rotate(45deg); display: flex; align-items: center; justify-content: center; }
+  .emblem span { transform: rotate(-45deg); font-size: 44px; font-weight: 800; color: var(--amber); }
+  .mono { width: 96px; height: 96px; border-radius: 50%; background: var(--amber); color: #0B0E14; display: flex; align-items: center; justify-content: center; font-size: 52px; font-weight: 800; font-family: Georgia, serif; }
+  .mock { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 22px; }
+  .mock .tag { font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--amber); font-weight: 700; }
+  .mock h3 { font-family: Georgia, serif; font-size: 26px; margin: 8px 0; line-height: 1.25; }
+  .mock p { color: var(--muted); font-size: 15px; }
+  .mock .cta { display: inline-block; margin-top: 14px; background: var(--amber); color: #0B0E14; font-weight: 700; font-size: 14px; padding: 9px 18px; border-radius: 999px; }
+  .mock.banner { text-align: left; }
+  .mock.story { max-width: 340px; margin: 0 auto; min-height: 300px; display: flex; flex-direction: column; justify-content: flex-end; }
+  .swatches { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .swatch { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; cursor: pointer; background: var(--surface); text-align: left; color: var(--paper); font-family: inherit; padding: 0; }
+  .swatch .chip { height: 84px; }
+  .swatch .meta { padding: 12px 14px; }
+  .swatch .meta b { display: block; font-size: 15px; }
+  .swatch .meta span { color: var(--muted); font-size: 13px; }
+  .swatch.picked { outline: 2px solid var(--amber); }
+  #swatchNote { margin-top: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; font-size: 15px; }
+  .type-row { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 16px; }
+  .type-tile { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px; }
+  .type-tile .label { font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--amber); font-weight: 700; }
+  .type-tile .sample-serif { font-family: Georgia, serif; font-size: 30px; margin-top: 6px; }
+  .type-tile .sample-sans { font-size: 22px; margin-top: 6px; font-weight: 600; }
+  .counter { font-weight: 800; color: var(--amber); }
+  .check-list { list-style: none; margin-top: 16px; display: grid; gap: 10px; }
+  .check-list li { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start; cursor: pointer; }
+  .check-list input { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--amber); flex-shrink: 0; }
+  .check-list li.done { opacity: 0.65; }
+  .check-list li.done .item-title { text-decoration: line-through; }
+  .item-title { font-weight: 700; }
+  .item-sub { color: var(--muted); font-size: 14px; }
+  details { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin-bottom: 10px; }
+  summary { font-weight: 700; cursor: pointer; font-size: 16px; }
+  details p { color: var(--muted); margin-top: 10px; font-size: 15px; }
+  .proof { display: grid; gap: 10px; margin-top: 16px; }
+  .proof-card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+  .proof-card b { color: var(--amber); }
+  .proof-card p { color: var(--muted); font-size: 15px; margin-top: 4px; }
+  .stand { background: var(--surface2); border: 1px solid var(--line); border-radius: 14px; padding: 20px; margin-top: 36px; }
+  .stand h2 { font-size: 24px; }
+  .stand p { color: #D8DCE4; margin-top: 8px; font-size: 15px; }
+  .closing { text-align: center; padding: 48px 0 8px; }
+  .closing h2 { font-family: Georgia, serif; font-size: clamp(28px, 6vw, 40px); }
+  .closing p { color: var(--muted); margin-top: 10px; }
+  .closing .pill { display: inline-block; margin-top: 20px; padding: 12px 26px; font-size: 15px; }
+  footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 28px 0 12px; text-align: center; color: var(--muted); font-size: 14px; }
+  footer .fbrand { font-weight: 800; letter-spacing: 0.22em; color: var(--paper); text-transform: uppercase; font-size: 13px; }
+  @media (min-width: 640px) {
+    .swatches { grid-template-columns: repeat(4, 1fr); }
+    .type-row { grid-template-columns: 1fr 1fr; }
+    .proof { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="head-in">
+    <div class="brand">Padmanava<span>.</span></div>
+    <a class="pill" href="#plan">Approve the plan</a>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="kicker">Branding and social media design</div>
+    <h1>One brand.<br><em>Everywhere it shows up.</em></h1>
+    <p class="lede">A logo, a palette and a social system built as one thing, so your business is recognised in a feed, on a banner and on a business card before a single word is read.</p>
+    <div class="facts">
+      <div class="fact"><b>Remote</b> worldwide, USA hours friendly</div>
+      <div class="fact"><b>Phase 1</b> logo plus first social set</div>
+      <div class="fact"><b>Files</b> Photoshop, Illustrator and Canva</div>
+    </div>
+    <div class="notice"><b>A note on branding:</b> no public logo, brand colours or website for Padmanava were found, so every direction on this page is proposed, not taken from existing brand assets. On our first call we lock the real direction together, using your business, your audience and your taste as the brief.</div>
+  </div>
+
+  <section id="plan">
+    <div class="num">01</div>
+    <h2>Three logo directions, one winner</h2>
+    <p class="sec-intro">Tap a direction to preview it. Each one is built to survive small, in a profile picture, on a banner, and in print.</p>
+    <div class="tabs" role="tablist">
+      <button class="tab active" onclick="showLogo(0, this)">A. Monogram</button>
+      <button class="tab" onclick="showLogo(1, this)">B. Wordmark</button>
+      <button class="tab" onclick="showLogo(2, this)">C. Emblem</button>
+    </div>
+    <div class="stage" id="logoStage">
+      <div class="mono">P</div>
+      <h3>The Monogram</h3>
+      <p>One strong letter, one warm colour. Instantly readable at any size, and easy to pair with any name or tagline underneath.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="num">02</div>
+    <h2>Social that looks like the brand</h2>
+    <p class="sec-intro">The logo is only the start. Here is how the same identity behaves as a feed post, a banner and a story, so nothing looks improvised.</p>
+    <div class="tabs">
+      <button class="tab active" onclick="showMock(0, this)">Feed post</button>
+      <button class="tab" onclick="showMock(1, this)">Banner</button>
+      <button class="tab" onclick="showMock(2, this)">Story</button>
+    </div>
+    <div id="mockStage">
+      <div class="mock">
+        <div class="tag">Padmanava</div>
+        <h3>New look. Same promise.</h3>
+        <p>Clean type, one accent colour, plenty of space. Your posts stop scrolling thumbs and start building memory.</p>
+        <span class="cta">Follow for more</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="num">03</div>
+    <h2>Colour and type, chosen on purpose</h2>
+    <p class="sec-intro">Tap a colour to see what it does. The palette is proposed, warm and modern, with a dark base that keeps the brand feeling premium on every screen.</p>
+    <div class="swatches">
+      <button class="swatch picked" onclick="pickSwatch(this, 'Ink', '#0B0E14', 'The dark base. Backgrounds, banners and anything that needs to feel calm and premium.')">
+        <span class="chip" style="display:block;background:#0B0E14;border-bottom:1px solid rgba(246,244,239,.12)"></span>
+        <span class="meta"><b>Ink</b><span>#0B0E14</span></span>
+      </button>
+      <button class="swatch" onclick="pickSwatch(this, 'Amber', '#FFB703', 'The accent. Used sparingly, for the mark, the call to action and the one word that matters.')">
+        <span class="chip" style="display:block;background:#FFB703"></span>
+        <span class="meta"><b>Amber</b><span>#FFB703</span></span>
+      </button>
+      <button class="swatch" onclick="pickSwatch(this, 'Teal', '#2A9D8F', 'The support colour. A calm second voice for highlights, icons and category labels.')">
+        <span class="chip" style="display:block;background:#2A9D8F"></span>
+        <span class="meta"><b>Teal</b><span>#2A9D8F</span></span>
+      </button>
+      <button class="swatch" onclick="pickSwatch(this, 'Paper', '#F6F4EF', 'The light surface. Text, cards and print, so the brand breathes on light backgrounds too.')">
+        <span class="chip" style="display:block;background:#F6F4EF"></span>
+        <span class="meta"><b>Paper</b><span>#F6F4EF</span></span>
+      </button>
+    </div>
+    <div id="swatchNote"><b>Ink #0B0E14.</b> The dark base. Backgrounds, banners and anything that needs to feel calm and premium.</div>
+    <div class="type-row">
+      <div class="type-tile">
+        <div class="label">Display type</div>
+        <div class="sample-serif">Made to be remembered.</div>
+        <p style="color:var(--muted);font-size:14px;margin-top:6px">A warm serif for headlines, so the brand feels considered, not templated.</p>
+      </div>
+      <div class="type-tile">
+        <div class="label">Body type</div>
+        <div class="sample-sans">Clear, honest, easy to read.</div>
+        <p style="color:var(--muted);font-size:14px;margin-top:6px">A clean sans for everything else, from captions to price lists to banners.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="num">04</div>
+    <h2>Phase 1, ticked off together</h2>
+    <p class="sec-intro"><span class="counter" id="countLabel">0 of 7 done.</span> Tap each item as we finish it, so you always know exactly where the work stands.</p>
+    <ul class="check-list" id="checkList">
+      <li onclick="toggleCheck(this)"><input type="checkbox" tabindex="-1"><span><span class="item-title">Three logo directions</span><br><span class="item-sub">Monogram, wordmark and emblem, presented for your pick.</span></span></li>
+      <li onclick="toggleCheck(this)"><input type="checkbox" tabindex="-1"><span><span class="item-title">Chosen logo refined</span><br><span class="item-sub">One direction polished, with light and dark versions.</span></span></li>
+      <li onclick="toggleCheck(this)"><input type="checkbox" tabindex="-1"><span><span class="item-title">Colour palette</span><br><span class="item-sub">Four colours with hex codes and rules for using them.</span></span></li>
+      <li onclick="toggleCheck(this)"><input type="checkbox" tabindex="-1"><span><span class="item-title">Typography pairing</span><br><span class="item-sub">Display and body type, with sizes for posts and banners.</span></span></li>
+      <li onclick="toggleCheck(this)"><input type="checkbox" tabindex="-1"><span><span class="item-title">Three social post designs</span><br><span class="item-sub">Feed ready, in the brand system, not one off templates.</span></span></li>
+      <li onclick="toggleCheck(this)"><input type="checkbox" tabindex="-1"><span><span class="item-title">One banner design</span><br><span class="item-sub">Sized for your main profile, desktop and mobile checked.</span></span></li>
+      <li onclick="toggleCheck(this)"><input type="checkbox" tabindex="-1"><span><span class="item-title">Editable files delivered</span><br><span class="item-sub">Photoshop, Illustrator and Canva files, so you can edit later.</span></span></li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="num">05</div>
+    <h2>How this works, in plain terms</h2>
+    <p class="sec-intro">No jargon, no surprises. Tap each question for a straight answer.</p>
+    <details open>
+      <summary>How do we start?</summary>
+      <p>One short call. You tell me what the business does, who it is for, and what you like and dislike. I then build the three logo directions in this plan, and we pick a winner together.</p>
+    </details>
+    <details>
+      <summary>What do you receive?</summary>
+      <p>The final logo in colour, black and white, the palette and type rules, three social posts, one banner, and the editable Photoshop, Illustrator and Canva files. Everything is yours to keep and reuse.</p>
+    </details>
+    <details>
+      <summary>What does Phase 1 cost, and what comes after?</summary>
+      <p>The under $100 band covers Phase 1 only, the logo plus the first social set. Once Phase 1 is approved, we agree the full scope and price for the rest, such as more posts, templates and print, on a call. Nothing is locked in before you have seen the work.</p>
+    </details>
+    <details>
+      <summary>What if the first direction is not right?</summary>
+      <p>Then we fix it before anything else is built. If the first logo direction is not right, you do not pay for the rest. That is the risk reversal, and it is in the proposal too.</p>
+    </details>
+  </section>
+
+  <section style="border-top:1px solid var(--line)">
+    <div class="num">Proof</div>
+    <h2>Work in the same lane</h2>
+    <p class="sec-intro">Real branding and social work from my portfolio, on my website. Tap through when we talk, and ask me anything about how each one was built.</p>
+    <div class="proof">
+      <div class="proof-card"><b>Koordi</b><p>Brand identity, clean system, built to scale across touchpoints.</p></div>
+      <div class="proof-card"><b>PLORA</b><p>Brand identity with a clear visual language and confident type.</p></div>
+      <div class="proof-card"><b>Origin Biotics</b><p>Brand identity for a wellness brand, palette and type led.</p></div>
+      <div class="proof-card"><b>Amazing Grace Cleaning</b><p>Brand identity and guidelines, friendly and instantly recognisable.</p></div>
+      <div class="proof-card"><b>Linea Nova</b><p>Branding and social, one system across identity and feed.</p></div>
+      <div class="proof-card"><b>Sentra</b><p>Social media design, posts built to hold a feed together.</p></div>
+    </div>
+  </section>
+
+  <div class="stand">
+    <div class="num">Where I stand</div>
+    <h2>Honest, before we start</h2>
+    <p>Branding and social design is my core work, and the projects above show it. Two honest notes. First, there were no public Padmanava brand assets to build from, so this plan proposes a direction rather than extending one, and the first call matters more than usual. Second, this package does not include product photography, so if you need photos, we plan that separately. What I will not do is guess at your brand in silence and hand you finished files you never shaped.</p>
+  </div>
+
+  <div class="closing">
+    <h2>Your brand should be recognised before it is read.</h2>
+    <p>Let us build the version of Padmanava people remember.</p>
+    <a class="pill" href="https://chryscorneldesign.site">See my work at chryscorneldesign.site</a>
+  </div>
+</main>
+
+<footer>
+  <div class="fbrand">Padmanava</div>
+  <p style="margin-top:10px">Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p>
+</footer>
+
+<script>
+  var logos = [
+    { html: '<div class="mono">P</div><h3>The Monogram</h3><p>One strong letter, one warm colour. Instantly readable at any size, and easy to pair with any name or tagline underneath.</p>' },
+    { html: '<div class="wordmark">PADMANAVA<span>.</span></div><h3>The Wordmark</h3><p>Your name, set with space and confidence. Clean, modern, and built to sit beside the monogram on social profiles.</p>' },
+    { html: '<div class="emblem"><span>P</span></div><h3>The Emblem</h3><p>A mark with structure, a diamond frame around the letter. Formal enough for print, sharp enough for a profile picture.</p>' }
+  ];
+  function showLogo(i, btn) {
+    document.getElementById('logoStage').innerHTML = logos[i].html;
+    var tabs = btn.parentElement.querySelectorAll('.tab');
+    tabs.forEach(function(t){ t.classList.remove('active'); });
+    btn.classList.add('active');
+  }
+  var mocks = [
+    '<div class="mock"><div class="tag">Padmanava</div><h3>New look. Same promise.</h3><p>Clean type, one accent colour, plenty of space. Your posts stop scrolling thumbs and start building memory.</p><span class="cta">Follow for more</span></div>',
+    '<div class="mock banner"><div class="tag">Padmanava</div><h3>One brand, everywhere you meet it.</h3><p>A wide banner that carries the logo, the palette and one clear line, so the first thing people see is the brand, not the noise.</p><span class="cta">Learn more</span></div>',
+    '<div class="mock story"><div class="tag">Padmanava</div><h3>Built to be remembered.</h3><p>Full screen, one idea, one tap. Stories made for the way people actually read them, fast and vertical.</p><span class="cta">Swipe up</span></div>'
+  ];
+  function showMock(i, btn) {
+    document.getElementById('mockStage').innerHTML = mocks[i];
+    var tabs = btn.parentElement.querySelectorAll('.tab');
+    tabs.forEach(function(t){ t.classList.remove('active'); });
+    btn.classList.add('active');
+  }
+  function pickSwatch(btn, name, hex, use) {
+    document.getElementById('swatchNote').innerHTML = '<b>' + name + ' ' + hex + '.</b> ' + use;
+    document.querySelectorAll('.swatch').forEach(function(s){ s.classList.remove('picked'); });
+    btn.classList.add('picked');
+  }
+  function toggleCheck(li) {
+    var box = li.querySelector('input');
+    box.checked = !box.checked;
+    li.classList.toggle('done', box.checked);
+    var total = document.querySelectorAll('#checkList li').length;
+    var done = document.querySelectorAll('#checkList li.done').length;
+    document.getElementById('countLabel').textContent = done + ' of ' + total + ' done.';
+  }
+</script>
+</body>
+</html>

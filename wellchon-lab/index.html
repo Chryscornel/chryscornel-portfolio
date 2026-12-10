@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WELLCHON LAB, Social Media Design Plan, Cornelius Chiemika, CCD Concept</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  :root{
+    --bg:#07121a; --bg2:#0b1c27; --card:#0f2431; --line:#1d3a4a;
+    --ink:#eaf4f6; --muted:#9db8c2; --teal:#2dd4bf; --teal-dark:#0d9488;
+    --white:#ffffff; --soft:#cfe8ec; --amber:#f5b942;
+  }
+  body{background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px}
+  header{position:sticky;top:0;z-index:50;background:rgba(7,18,26,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .head-in{max-width:720px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .brand{display:flex;align-items:center;gap:10px}
+  .mark{width:34px;height:34px;border-radius:9px;background:var(--teal);color:#04222a;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px}
+  .brand b{font-size:15px;letter-spacing:.14em}
+  .brand small{display:block;font-size:11px;color:var(--muted);letter-spacing:.08em}
+  .pill{background:var(--teal);color:#04222a;font-weight:700;font-size:12px;padding:7px 14px;border-radius:999px;text-decoration:none;white-space:nowrap}
+  .hero{padding:52px 0 34px;background:linear-gradient(180deg,#0b1c27 0%,#07121a 100%)}
+  .kicker{color:var(--teal);font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+  h1{font-size:clamp(32px,8vw,52px);line-height:1.08;margin:14px 0 16px;letter-spacing:-.01em}
+  h1 span{color:var(--teal)}
+  .lede{color:var(--soft);font-size:17px;max-width:560px}
+  .facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .fact{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:12px 14px;font-size:13px}
+  .fact b{display:block;color:var(--teal);font-size:20px;line-height:1.1}
+  section{padding:40px 0;border-top:1px solid var(--line)}
+  .num{color:var(--teal);font-weight:800;font-size:13px;letter-spacing:.18em}
+  h2{font-size:26px;line-height:1.2;margin:8px 0 10px}
+  .sub{color:var(--muted);font-size:15px;margin-bottom:22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+  .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+  .tab{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600;cursor:pointer}
+  .tab.active{background:var(--teal);color:#04222a;border-color:var(--teal)}
+  .post{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .post-top{padding:18px}
+  .post-tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+  .post h3{font-size:21px;line-height:1.25}
+  .post p{color:var(--muted);font-size:14px;margin-top:8px}
+  .post-foot{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+  .post-foot b{color:var(--teal)}
+  .swatches{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .sw{border-radius:14px;padding:16px;min-height:110px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid var(--line)}
+  .sw b{font-size:15px}
+  .sw span{font-size:12px;opacity:.85}
+  .sw.deep{background:#07121a;color:#eaf4f6}
+  .sw.teal{background:#2dd4bf;color:#04222a}
+  .sw.clean{background:#f4f8f8;color:#0b1c27}
+  .sw.amber{background:#f5b942;color:#231a02}
+  .type-row{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap}
+  .type-chip{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:13px}
+  .type-chip b{display:block;font-size:15px}
+  label{display:block;font-size:13px;font-weight:700;color:var(--muted);margin:14px 0 6px}
+  select{width:100%;background:var(--bg2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:12px;font-size:15px}
+  .caption-out{background:var(--bg2);border:1px dashed var(--teal-dark);border-radius:12px;padding:16px;margin-top:16px;font-size:15px;white-space:pre-line}
+  .btn{display:inline-block;background:var(--teal);color:#04222a;font-weight:700;border:none;border-radius:999px;padding:12px 22px;font-size:15px;cursor:pointer;margin-top:14px}
+  .btn.ghost{background:transparent;color:var(--teal);border:1px solid var(--teal)}
+  .check{display:flex;gap:12px;align-items:flex-start;padding:13px 0;border-bottom:1px solid var(--line);cursor:pointer}
+  .check:last-child{border-bottom:none}
+  .check input{width:20px;height:20px;accent-color:var(--teal);margin-top:3px;flex-shrink:0}
+  .check b{display:block;font-size:15px}
+  .check span{color:var(--muted);font-size:13px}
+  .counter{font-size:14px;font-weight:700;color:var(--teal);margin-bottom:6px}
+  .bar{height:8px;background:var(--bg2);border-radius:99px;overflow:hidden;margin-bottom:18px}
+  .bar i{display:block;height:100%;background:var(--teal);width:0%;transition:width .3s}
+  .acc{border:1px solid var(--line);border-radius:12px;margin-bottom:10px;overflow:hidden}
+  .acc-h{width:100%;background:var(--card);color:var(--ink);border:none;text-align:left;padding:16px;font-size:15px;font-weight:700;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+  .acc-h span{color:var(--teal)}
+  .acc-b{display:none;padding:0 16px 16px;color:var(--muted);font-size:14px;background:var(--card)}
+  .acc.open .acc-b{display:block}
+  .stand{background:#12232e;border-left:4px solid var(--amber);border-radius:12px;padding:20px}
+  .stand h2{margin-top:0}
+  .stand p{color:var(--soft);font-size:15px}
+  .stand p+p{margin-top:10px}
+  .close{text-align:center;padding:48px 0 20px}
+  .close h2{font-size:30px}
+  .close p{color:var(--muted);margin-top:10px}
+  .reply{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:24px;text-align:left}
+  .reply p{font-size:15px;color:var(--soft)}
+  .reply .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+  footer{border-top:1px solid var(--line);padding:28px 0 40px;text-align:center;color:var(--muted);font-size:13px}
+  footer a{color:var(--teal);text-decoration:none}
+  .proof{font-size:13px;color:var(--muted);margin-top:14px}
+  .proof b{color:var(--soft)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="head-in">
+    <div class="brand">
+      <div class="mark">W</div>
+      <div><b>WELLCHON LAB</b><small>PHARMACEUTICALS, INDIA</small></div>
+    </div>
+    <a class="pill" href="#reply">Approve</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="kicker">Social media design, pharmaceutical niche</div>
+    <h1>Clear design for medicine people can <span>trust at a glance.</span></h1>
+    <p class="lede">Pharma social posts fail when they shout. They work when they are calm, accurate and instantly readable. This plan builds WELLCHON LAB a post system that does exactly that, one clean template set at a time.</p>
+    <div class="facts">
+      <div class="fact"><b>3</b> post families, one system</div>
+      <div class="fact"><b>100%</b> editable files included</div>
+      <div class="fact"><b>Phase 1</b> first set, then scale</div>
+    </div>
+    <p class="proof">Relevant work: <b>Origin Biotics</b> (health brand design), <b>Sentra</b> and <b>Linea Nova</b> (social media systems). Full case studies on my Behance profile.</p>
+  </div>
+</div>
+
+<div class="wrap">
+
+<section>
+  <div class="num">01, THE TEMPLATES</div>
+  <h2>One system, three kinds of post</h2>
+  <p class="sub">Tap a family to preview it. Every post follows the same grid, the same type scale and the same calm colour rules, so your feed looks like one brand, not a pile of one offs.</p>
+  <div class="tabs" id="tabs">
+    <button class="tab active" data-t="launch">Product launch</button>
+    <button class="tab" data-t="edu">Health education</button>
+    <button class="tab" data-t="trust">Trust and credibility</button>
+  </div>
+  <div class="post">
+    <div class="post-top">
+      <div class="post-tag" id="postTag">Product launch</div>
+      <h3 id="postTitle">Meet Mincold L, allergy care made simple.</h3>
+      <p id="postBody">A clean product card: pack visual, one plain language benefit, dosage form, and a clear "ask your pharmacist" line. No hype, no medical claims beyond the label.</p>
+    </div>
+    <div class="post-foot"><span>Format: 1080 x 1080, plus story cut</span><b id="postUse">For new listings</b></div>
+  </div>
+</section>
+
+<section>
+  <div class="num">02, THE LOOK</div>
+  <h2>A clinical look, proposed for you</h2>
+  <p class="sub">No official brand guide or logo was publicly available for WELLCHON LAB, so this palette is proposed, not taken from your files. It is built to feel clinical and trustworthy: deep navy, clean white, one teal accent, and a warm amber used sparingly for calls to action.</p>
+  <div class="swatches">
+    <div class="sw deep"><b>Deep Navy</b><span>#07121A, backgrounds</span></div>
+    <div class="sw teal"><b>Clinical Teal</b><span>#2DD4BF, accent</span></div>
+    <div class="sw clean"><b>Clean White</b><span>#F4F8F8, cards</span></div>
+    <div class="sw amber"><b>Warm Amber</b><span>#F5B942, highlights only</span></div>
+  </div>
+  <div class="type-row">
+    <div class="type-chip"><b>Headlines</b>Bold, short, one idea</div>
+    <div class="type-chip"><b>Body</b>Plain language, 14 to 16pt</div>
+    <div class="type-chip"><b>Labels</b>Small caps, teal</div>
+  </div>
+</section>
+
+<section>
+  <div class="num">03, THE WORDS</div>
+  <h2>Captions that stay professional</h2>
+  <p class="sub">Pick a product family and a tone, and the composer drafts a caption in the voice your posts will use. Every caption is checked against the product label before it ships, never written from memory.</p>
+  <label for="prod">Product family</label>
+  <select id="prod">
+    <option value="allergy">Allergy care, e.g. Mincold L, Vellcet M</option>
+    <option value="antibiotic">Antibiotics, e.g. Vandox, Gemspore LB</option>
+    <option value="pain">Pain and muscle relief, e.g. Dufen MR</option>
+    <option value="general">General range update</option>
+  </select>
+  <label for="tone">Tone</label>
+  <select id="tone">
+    <option value="plain">Plain and reassuring</option>
+    <option value="pro">For pharmacists and doctors</option>
+    <option value="short">Short and punchy</option>
+  </select>
+  <button class="btn" onclick="compose()">Draft my caption</button>
+  <div class="caption-out" id="capOut">Your caption draft will appear here. Tap "Draft my caption" to try it.</div>
+  <p class="proof">Note: captions describe the product in general terms only. Specific claims, dosages and warnings always come from your approved label text.</p>
+</section>
+
+<section>
+  <div class="num">04, THE CHECKLIST</div>
+  <h2>Before any post goes live</h2>
+  <p class="sub">Pharma content has no room for sloppy posts. This is the exact checklist I run on every design before delivery.</p>
+  <div class="counter" id="counter">0 of 6 checks done</div>
+  <div class="bar"><i id="barFill"></i></div>
+  <div id="checks">
+    <label class="check"><input type="checkbox" onchange="count()"><span><b>Label text verified</b><span>Every claim matches your approved product information.</span></span></label>
+    <label class="check"><input type="checkbox" onchange="count()"><span><b>Disclaimer in place</b><span>Prescription note and "ask your pharmacist" line where needed.</span></span></label>
+    <label class="check"><input type="checkbox" onchange="count()"><span><b>Readable at thumb size</b><span>Headline legible on a phone, no tiny text.</span></span></label>
+    <label class="check"><input type="checkbox" onchange="count()"><span><b>Brand rules followed</b><span>Colours, logo space and type scale match the system.</span></span></label>
+    <label class="check"><input type="checkbox" onchange="count()"><span><b>Editable files attached</b><span>You get the source files, not just flat images.</span></span></label>
+    <label class="check"><input type="checkbox" onchange="count()"><span><b>Formats complete</b><span>Feed square, story vertical, and a version for WhatsApp.</span></span></label>
+  </div>
+</section>
+
+<section>
+  <div class="num">05, HOW IT WORKS</div>
+  <h2>Simple process, no surprises</h2>
+  <p class="sub">Tap a question to open it.</p>
+  <div class="acc">
+    <button class="acc-h" onclick="toggleAcc(this)">What do I get in Phase 1? <span>+</span></button>
+    <div class="acc-b">A first set of social posts for your priority products, designed in the system above, delivered as finished graphics plus editable source files you can reuse and adapt.</div>
+  </div>
+  <div class="acc">
+    <button class="acc-h" onclick="toggleAcc(this)">How do you handle medical accuracy? <span>+</span></button>
+    <div class="acc-b">I design from text you approve. I never invent claims, dosages or benefits. You review label wording before anything is published, and I flag anything that looks uncertain instead of guessing.</div>
+  </div>
+  <div class="acc">
+    <button class="acc-h" onclick="toggleAcc(this)">What happens after Phase 1? <span>+</span></button>
+    <div class="acc-b">If the first set feels right, we agree the full scope and price on a call: more products, a monthly posting rhythm, and templates your team can run with.</div>
+  </div>
+  <div class="acc">
+    <button class="acc-h" onclick="toggleAcc(this)">How fast is delivery? <span>+</span></button>
+    <div class="acc-b">The first post set is delivered within 5 days of receiving your product list and logo files, with one free round of changes on every design.</div>
+  </div>
+</section>
+
+<section>
+  <div class="stand">
+    <div class="num">WHERE I STAND</div>
+    <h2>Honest note</h2>
+    <p>I have designed social systems for health and wellness brands, including Origin Biotics, and social campaigns for Sentra and Linea Nova. I have not designed for a prescription pharmaceutical manufacturer before, so I will not pretend otherwise. What I bring is a careful, label first way of working, and I will check every claim with you before it ships.</p>
+    <p>One gap to name plainly: no official WELLCHON LAB logo or brand guide was publicly available, so the palette and layouts here are proposed. Once you share your logo and any brand files, the system is rebuilt in your exact colours at no extra design cost in Phase 1.</p>
+  </div>
+</section>
+
+<div class="close">
+  <div class="num">THE CLOSE</div>
+  <h2>Good design should make medicine feel safe, not loud.</h2>
+  <p>Let us start with your best selling product, and make the first post one you are proud to share.</p>
+  <div class="reply" id="reply">
+    <p><b>Your reply, ready to send:</b><br>"Hi Cornelius, let us start with our best selling product. Here is our logo and product list."</p>
+    <div class="btns">
+      <button class="btn" onclick="copyReply()">Copy my reply</button>
+      <a class="btn ghost" href="https://www.behance.net/joblist?sort=recent&freelanceJobId=586617">Open the job post</a>
+    </div>
+  </div>
+</div>
+
+</div>
+
+<footer>
+  Prepared by Cornelius Chiemika, CCD Concept<br>
+  <a href="https://chryscorneldesign.site">chryscorneldesign.site</a> &middot; Behance: behance.net/cornelichiemik
+</footer>
+
+<script>
+var posts = {
+  launch: {tag:"Product launch", title:"Meet Mincold L, allergy care made simple.", body:"A clean product card: pack visual, one plain language benefit, dosage form, and a clear \"ask your pharmacist\" line. No hype, no medical claims beyond the label.", use:"For new listings"},
+  edu: {tag:"Health education", title:"Allergy season? Know the signs, ask your pharmacist.", body:"A calm explainer carousel: symptoms in plain words, when to seek care, and where the product fits, always with a professional disclaimer.", use:"For trust and reach"},
+  trust: {tag:"Trust and credibility", title:"Made by WELLCHON LAB, checked at every step.", body:"A credibility post: your range, your standards, and the people behind the products, designed to reassure pharmacists and distributors.", use:"For partners and trade"}
+};
+document.querySelectorAll("#tabs .tab").forEach(function(btn){
+  btn.addEventListener("click", function(){
+    document.querySelectorAll("#tabs .tab").forEach(function(b){b.classList.remove("active")});
+    btn.classList.add("active");
+    var p = posts[btn.dataset.t];
+    document.getElementById("postTag").textContent = p.tag;
+    document.getElementById("postTitle").textContent = p.title;
+    document.getElementById("postBody").textContent = p.body;
+    document.getElementById("postUse").textContent = p.use;
+  });
+});
+function count(){
+  var boxes = document.querySelectorAll("#checks input");
+  var done = 0;
+  boxes.forEach(function(b){ if(b.checked) done++; });
+  document.getElementById("counter").textContent = done + " of 6 checks done";
+  document.getElementById("barFill").style.width = (done/6*100) + "%";
+}
+function toggleAcc(btn){
+  var acc = btn.parentElement;
+  var open = acc.classList.contains("open");
+  document.querySelectorAll(".acc").forEach(function(a){a.classList.remove("open")});
+  if(!open) acc.classList.add("open");
+  btn.querySelector("span").textContent = open ? "+" : "-";
+}
+function compose(){
+  var prod = document.getElementById("prod").value;
+  var tone = document.getElementById("tone").value;
+  var lines = {
+    allergy: "Allergy care, made simple.",
+    antibiotic: "Trusted care, from a name you can rely on.",
+    pain: "Relief that lets the day carry on.",
+    general: "Quality care, from our lab to your shelf."
+  };
+  var openers = {
+    plain: "When symptoms show up, clear information helps. ",
+    pro: "For our pharmacy partners: ",
+    short: "Simple. Clear. Trusted. "
+  };
+  var closers = {
+    plain: "Ask your pharmacist if it is right for you.",
+    pro: "Full product information available on request.",
+    short: "Ask your pharmacist."
+  };
+  var out = lines[prod] + "\n\n" + openers[tone] + "WELLCHON LAB brings you dependable pharmaceutical care, designed around the people who use it. " + closers[tone] + "\n\n#WELLCHONLAB #PharmaCare #HealthFirst";
+  document.getElementById("capOut").textContent = out;
+}
+function copyReply(){
+  var txt = "Hi Cornelius, let us start with our best selling product. Here is our logo and product list.";
+  if(navigator.clipboard){ navigator.clipboard.writeText(txt); }
+  alert("Reply copied. Paste it into your Behance message to Cornelius.");
+}
+</script>
+</body>
+</html>

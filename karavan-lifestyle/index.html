@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The hands behind the home, Cornelius Chiemika for Karavan Lifestyle</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--bg:#1d130c;--surface:#2a1c11;--surface2:#332416;--cream:#f7ead9;--muted:#cbb49b;--accent:#e8a33d;--terra:#c96f3f;--rose:#d97b8f;--line:#4a3423}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--cream);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+  a{color:var(--accent)}
+  header{position:sticky;top:0;z-index:50;background:#241710;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--cream)}
+  .brand img{width:38px;height:38px;border-radius:50%;object-fit:cover;border:1px solid var(--line)}
+  .brand b{font-size:18px;letter-spacing:.02em}
+  .brand small{display:block;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+  .approve{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;background:var(--accent);color:#241710;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{padding:46px 20px 0;text-align:center}
+  .eyebrow{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
+  .hero h1{font-size:42px;line-height:1.12;margin:16px auto 14px;max-width:720px}
+  .hero h1 em{color:var(--accent);font-style:normal}
+  .hero .lede{font-size:18px;color:var(--muted);max-width:640px;margin:0 auto}
+  .hero .lede strong{color:var(--cream)}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+  .facts span{font-family:system-ui,sans-serif;font-size:13px;background:rgba(232,163,61,.12);border:1px solid var(--line);border-radius:999px;padding:8px 14px}
+  .hero img.hero-photo{width:100%;max-width:760px;border-radius:16px;display:block;margin:0 auto 10px}
+  .caption{font-family:system-ui,sans-serif;font-size:12px;color:var(--muted);padding-bottom:28px}
+  section{padding:44px 20px;max-width:760px;margin:0 auto}
+  section:nth-of-type(even){background:var(--surface)}
+  .num{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--terra)}
+  h2{font-size:30px;line-height:1.2;margin:10px 0 12px}
+  h2 em{color:var(--accent);font-style:normal}
+  p{margin-bottom:14px;color:#e9d9c4}
+  .card{background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:20px;margin-top:18px}
+  .btn{font-family:system-ui,sans-serif;font-weight:700;background:var(--accent);color:#241710;border:0;border-radius:999px;padding:11px 20px;cursor:pointer;font-size:14px}
+  .btn.ghost{background:transparent;color:var(--cream);border:1px solid var(--line)}
+  .beats{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+  .beats button{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;background:transparent;color:var(--cream);border:1px solid var(--line);border-radius:999px;padding:9px 14px;cursor:pointer}
+  .beats button.on{background:var(--accent);color:#241710;border-color:var(--accent)}
+  .beat-box{min-height:150px}
+  .beat-box .time{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+  .beat-box h3{font-size:22px;margin:8px 0}
+  .beat-box p{font-size:15px}
+  .check-list{list-style:none;margin-top:16px}
+  .check-list li{display:flex;gap:12px;align-items:flex-start;background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:13px 15px;margin-bottom:10px;cursor:pointer;font-family:system-ui,sans-serif;font-size:14px}
+  .check-list li input{accent-color:var(--accent);width:18px;height:18px;margin-top:2px;flex:none;cursor:pointer}
+  .check-list li.done{opacity:.55;text-decoration:line-through}
+  .check-list li b{display:block;font-size:14px}
+  .check-list li span{color:var(--muted);font-size:13px}
+  .counter{font-family:system-ui,sans-serif;font-size:14px;color:var(--accent);margin-top:6px}
+  .bar{height:8px;background:#1d130c;border-radius:99px;margin-top:10px;overflow:hidden}
+  .bar i{display:block;height:100%;background:var(--accent);width:0;border-radius:99px;transition:width .3s}
+  .tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+  .tile{border-radius:14px;padding:18px 14px;min-height:170px;cursor:pointer;text-align:left;border:1px solid var(--line)}
+  .tile .tag{font-family:system-ui,sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+  .tile h3{font-size:19px;line-height:1.25;margin:8px 0}
+  .tile p{font-family:system-ui,sans-serif;font-size:13px;opacity:.95}
+  .tile.a{background:linear-gradient(135deg,#3a2a1a,#241710);color:var(--muted)}
+  .tile.b{background:linear-gradient(135deg,var(--terra),#8a4a28);color:#fff}
+  .tile.c{background:linear-gradient(135deg,var(--accent),#c97f22);color:#241710}
+  .tile.d{background:linear-gradient(135deg,var(--rose),#9c4a5e);color:#fff}
+  .tile small{font-family:system-ui,sans-serif;font-size:11px;opacity:.8}
+  .tile .flipped{display:none}
+  .tile.flipped .flipped{display:block}
+  .tile.flipped .plain{display:none}
+  .composer label{font-family:system-ui,sans-serif;font-size:13px;color:var(--muted);display:block;margin:12px 0 6px}
+  .composer select{width:100%;font-family:system-ui,sans-serif;font-size:15px;background:#1d130c;color:var(--cream);border:1px solid var(--line);border-radius:10px;padding:11px}
+  .caption-out{white-space:pre-wrap;background:#1d130c;border:1px solid var(--line);border-radius:12px;padding:16px;margin-top:16px;font-family:system-ui,sans-serif;font-size:14px;line-height:1.6}
+  .photo-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+  .photo-row img{width:100%;border-radius:12px;display:block;aspect-ratio:1/1;object-fit:cover}
+  .photo-row figure{font-family:system-ui,sans-serif;font-size:12px;color:var(--muted)}
+  .photo-row figcaption{margin-top:6px}
+  details{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:10px}
+  details summary{font-family:system-ui,sans-serif;font-weight:700;font-size:15px;cursor:pointer}
+  details p{font-size:15px;margin-top:10px}
+  .stand{background:#241710;border-left:4px solid var(--accent);border-radius:0 12px 12px 0;padding:18px;margin-top:18px}
+  .stand h3{font-size:20px;margin-bottom:8px}
+  .stand p{font-size:15px}
+  .closing{text-align:center;padding:52px 20px 40px}
+  .closing h2{font-size:34px;max-width:640px;margin:0 auto 14px}
+  .closing p{color:var(--muted);max-width:560px;margin:0 auto 22px}
+  .reply{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:24px;max-width:640px;margin:0 auto;text-align:left}
+  .reply h3{font-size:20px;margin-bottom:10px}
+  .reply p{font-family:system-ui,sans-serif;font-size:14px}
+  footer{border-top:1px solid var(--line);padding:28px 20px;text-align:center;font-family:system-ui,sans-serif;font-size:13px;color:var(--muted)}
+  footer img{width:44px;height:44px;border-radius:50%;object-fit:cover;margin-bottom:10px;border:1px solid var(--line)}
+  footer a{color:var(--accent)}
+  @media (max-width:520px){.hero h1{font-size:34px}.tiles,.photo-row{grid-template-columns:1fr 1fr}.brand small{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top">
+    <img src="https://mir-s3-cdn-cf.behance.net/683ddfa720740bae1f202d041bcafda6/af46c906-88c4-4493-af36-95613dcca69a_acc_180x180.png" alt="Karavan Lifestyle logo">
+    <span><b>Karavan Lifestyle</b><small>Handmade homeware</small></span>
+  </a>
+  <a class="approve" href="#reply">Approve this plan</a>
+</header>
+
+<div class="hero" id="top">
+  <p class="eyebrow">A social plan for Karavan Lifestyle</p>
+  <h1>The hands behind the home <em>are the content.</em></h1>
+  <p class="lede">Your pieces are made slowly, by hand, from vintage saris and natural fibres. Most feeds show the finished product. <strong>This plan shows the making of it</strong>, so people stop, watch, and then shop.</p>
+  <div class="facts"><span>Hook in the first 2 seconds</span><span>Reels, feed and Stories</span><span>One month, planned ahead</span></div>
+  <img class="hero-photo" src="https://phulwari.co.uk/cdn/shop/files/017_2026.jpg?v=1791654678&amp;width=3543" alt="Colourful handmade pieces from the Karavan Lifestyle collection">
+  <p class="caption">Photos on this page are from phulwari.co.uk, the shop linked from your Behance listing. Colours and type here are proposed, to be matched to your brand kit.</p>
+</div>
+
+<section>
+  <p class="num">01, The hook</p>
+  <h2>Win the first <em>two seconds</em></h2>
+  <p>Every Reel opens on the most human moment in your footage, hands at work, thread pulling through cloth, colour blooming on silk. No slow logo, no quiet wide shot. The hook is a question or a surprise, then the making carries the middle, then a soft nudge to shop. Tap each beat to read the script for your artisan footage.</p>
+  <div class="card">
+    <div class="beats">
+      <button class="on" data-beat="0">0 to 2 sec</button>
+      <button data-beat="1">3 to 10 sec</button>
+      <button data-beat="2">10 to 20 sec</button>
+      <button data-beat="3">Close</button>
+    </div>
+    <div class="beat-box" id="beatBox">
+      <p class="time">0 to 2 seconds, the hook</p>
+      <h3>&ldquo;This sari was worn for twenty years. Watch what it becomes.&rdquo;</h3>
+      <p>Close on hands unfolding the vintage silk. Trending audio low under the voice. Text overlay repeats the line, so it lands with sound off too.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <p class="num">02, The month, planned</p>
+  <h2>One calendar, <em>no blank days</em></h2>
+  <p>We plan the month with you at the start, then the feed, Reels and Stories all pull from the same shoot days. Twelve posts in the first batch, four Reels, six feed posts, two Story sets. Tick the pieces off as we plan them together and watch the month fill up.</p>
+  <div class="card">
+    <p class="counter" id="calCounter">0 of 12 planned</p>
+    <div class="bar"><i id="calBar"></i></div>
+    <ul class="check-list" id="calList">
+      <li><input type="checkbox"><span><b>Reel 1, The sari&rsquo;s second life</b><span>Unfolding vintage silk into a lampshade, hook first</span></span></li>
+      <li><input type="checkbox"><span><b>Feed 1, Colour looks good on you</b><span>New arrivals carousel, Peach Blossom and Rangoli</span></span></li>
+      <li><input type="checkbox"><span><b>Reel 2, The stitch is the pattern</b><span>Kantha close ups, hands only, no talking needed</span></span></li>
+      <li><input type="checkbox"><span><b>Feed 2, Our materials</b><span>Cotton, linen and silk, why each one ages well</span></span></li>
+      <li><input type="checkbox"><span><b>Stories, Behind the bench</b><span>A day with the artisan, polls and questions</span></span></li>
+      <li><input type="checkbox"><span><b>Reel 3, Before and after</b><span>Flat fabric to finished kantha bedcover in 20 seconds</span></span></li>
+      <li><input type="checkbox"><span><b>Feed 3, Made slowly, by hand</b><span>Small differences are part of the story</span></span></li>
+      <li><input type="checkbox"><span><b>Feed 4, Shop the look</b><span>Bedroom linen styled on a real bed, soft light</span></span></li>
+      <li><input type="checkbox"><span><b>Reel 4, The weave</b><span>Hand weave rhythm cut to trending audio</span></span></li>
+      <li><input type="checkbox"><span><b>Feed 5, Vintage saris upcycled</b><span>No two pieces alike, and why that matters</span></span></li>
+      <li><input type="checkbox"><span><b>Stories, Ask us anything</b><span>Care, shipping and returns, answered in your voice</span></span></li>
+      <li><input type="checkbox"><span><b>Feed 6, Customer homes</b><span>Your pieces in real rooms, tagged and thanked</span></span></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <p class="num">03, The feed</p>
+  <h2>A feed people <em>stop for</em></h2>
+  <p>Your current product shots are honest, but they sit flat. The fix is small and specific, warmer light, a hand or a room in frame, one clear colour per post, so the grid reads like a story instead of a catalogue. Tap any tile to see the before and the after.</p>
+  <div class="tiles">
+    <div class="tile a" onclick="this.classList.toggle('flipped')">
+      <div class="plain"><p class="tag">Before</p><h3>Product on white</h3><p>Clean, but easy to scroll past. Nothing says handmade.</p><small>Tap to see the after</small></div>
+      <div class="flipped"><p class="tag">After</p><h3>Product in a lived room</h3><p>Same piece, soft daylight, a hand smoothing the fabric. The story is visible.</p><small>Tap to go back</small></div>
+    </div>
+    <div class="tile b" onclick="this.classList.toggle('flipped')">
+      <div class="plain"><p class="tag">Before</p><h3>Caption lists features</h3><p>&ldquo;Cotton, 12x20, zip.&rdquo; True, and forgettable.</p><small>Tap to see the after</small></div>
+      <div class="flipped"><p class="tag">After</p><h3>Caption tells one story</h3><p>One line about the hands that made it, then the details. People save stories.</p><small>Tap to go back</small></div>
+    </div>
+    <div class="tile c" onclick="this.classList.toggle('flipped')">
+      <div class="plain"><p class="tag">Before</p><h3>Random posting</h3><p>Great pieces, no rhythm. Followers never know what comes next.</p><small>Tap to see the after</small></div>
+      <div class="flipped"><p class="tag">After</p><h3>A weekly rhythm</h3><p>Making Monday, Colour Wednesday, Home Friday. Followers start expecting it.</p><small>Tap to go back</small></div>
+    </div>
+    <div class="tile d" onclick="this.classList.toggle('flipped')">
+      <div class="plain"><p class="tag">Before</p><h3>Reels cut like slideshows</h3><p>Slow fades, long stills, the viewer leaves by second three.</p><small>Tap to see the after</small></div>
+      <div class="flipped"><p class="tag">After</p><h3>Reels cut to the beat</h3><p>Hook, cut, cut, cut, payoff. Smooth cuts, text on screen, captions on.</p><small>Tap to go back</small></div>
+    </div>
+  </div>
+  <div class="photo-row">
+    <figure><img src="https://phulwari.co.uk/cdn/shop/files/Hands_1500x1500_px.jpg?v=1795209088&amp;width=2048" alt="Artisan hands at work"><figcaption>Hands at work, the strongest image you already own.</figcaption></figure>
+    <figure><img src="https://phulwari.co.uk/cdn/shop/files/Hand_weave.jpg?v=1793659104&amp;width=1024" alt="Hand weaving in progress"><figcaption>The weave, cut to the beat, is a Reel waiting to happen.</figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <p class="num">04, Captions that sell</p>
+  <h2>Words in <em>your voice</em></h2>
+  <p>Captions stay warm, honest and short, one story, one detail, one gentle nudge. Pick a piece and a tone below and the composer drafts a caption in your voice, with hashtags that fit the piece instead of generic ones. Every caption is written with you, never posted without your say so.</p>
+  <div class="card composer">
+    <label for="piece">Pick a piece</label>
+    <select id="piece">
+      <option value="kantha">Kantha bedcover, upcycled vintage sari silk</option>
+      <option value="cushion">Hand block printed cushion, Kantha stitch</option>
+      <option value="lampshade">Silk lampshade, made from a vintage sari</option>
+    </select>
+    <label for="tone">Pick a tone</label>
+    <select id="tone">
+      <option value="warm">Warm and honest</option>
+      <option value="story">Maker story</option>
+      <option value="colour">Colour first</option>
+    </select>
+    <button class="btn" style="margin-top:16px" onclick="composeCaption()">Write my caption</button>
+    <div class="caption-out" id="captionOut">Your caption will appear here. Try the Kantha bedcover in the maker story tone first, it is the strongest combination.</div>
+    <button class="btn ghost" style="margin-top:12px" onclick="copyCaption()">Copy caption</button>
+  </div>
+  <div class="photo-row">
+    <figure><img src="https://phulwari.co.uk/cdn/shop/files/Kantha_Bedspread_5_500x500_b59e1e56-6003-4ad0-bc16-85a16b6dde01.jpg?v=1793657424&amp;width=1024" alt="Kantha bedspread in soft colours"><figcaption>Kantha bedspread, the hero piece for the first Reel.</figcaption></figure>
+    <figure><img src="https://phulwari.co.uk/cdn/shop/files/044_2026.jpg?v=1791749452&amp;width=1687" alt="Sunlit Garden headband in warm colours"><figcaption>Small pieces, big colour. Perfect for Stories and gifting posts.</figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <p class="num">05, Where I stand</p>
+  <h2>Honest about <em>what I do best</em></h2>
+  <p>Open each one. No hiding, no padding.</p>
+  <details open>
+    <summary>Where I stand</summary>
+    <p>Social design and short-form Reels are my strength. I have designed feeds and cut short video for brands like Sentra and Linea Nova, and for video case studies Avilo, Crocs and Habitat Noosa on my Behance profile. Ongoing account management and audience growth are not my core offer. What I do offer is the content system itself, the calendar, the Reels, the captions, built so you can keep it running with me.</p>
+  </details>
+  <details>
+    <summary>Phase 1, and what it costs</summary>
+    <p>The posted band covers Phase 1 only, the first content batch and the first month calendar, so you can see the work before we agree the full monthly scope and price. The full scope, how many Reels and posts a month, and the monthly price, we agree on a call once Phase 1 is underway.</p>
+  </details>
+  <details>
+    <summary>How we start</summary>
+    <p>Week one, we plan the month together and you send the raw footage you already have, product shots, behind the scenes, making of clips. Week two, the first Reel and first posts go live. If the first Reel does not feel right, we change it, no fuss, before we carry on.</p>
+  </details>
+  <div class="stand">
+    <h3>One honest note</h3>
+    <p>I could not verify a separate Karavan logo, colour set or font from your own site, so the colours and type on this page are proposed to suit your warm, handmade pieces, and the photos are from phulwari.co.uk, the shop linked from your Behance listing. Send me your brand kit and I will rebuild this page in your exact branding before we start.</p>
+  </div>
+</section>
+
+<div class="closing">
+  <h2>Handmade deserves to be <em>watched</em>, not just listed.</h2>
+  <p>Your pieces carry twenty years of life in every stitch. Let the feed carry that story too.</p>
+  <div class="reply" id="reply">
+    <h3>Your reply, ready to send</h3>
+    <p>Hi Cornelius, this feels like us. Shall we start with the Kantha bedcover Reel first? Let us have a quick call this week.</p>
+    <p style="margin-top:14px"><button class="btn" onclick="copyReply()">Copy my reply</button> <a class="btn ghost" style="text-decoration:none;display:inline-block" href="https://www.behance.net/cornelichiemik" target="_blank" rel="noopener">See my Behance profile</a></p>
+  </div>
+</div>
+
+<footer>
+  <img src="https://mir-s3-cdn-cf.behance.net/683ddfa720740bae1f202d041bcafda6/af46c906-88c4-4493-af36-95613dcca69a_acc_180x180.png" alt="Karavan Lifestyle logo">
+  <p>Prepared by Cornelius Chiemika, CCD Concept</p>
+  <p><a href="https://chryscorneldesign.site" target="_blank" rel="noopener">chryscorneldesign.site</a> &middot; <a href="https://www.behance.net/cornelichiemik" target="_blank" rel="noopener">Behance</a></p>
+  <p style="margin-top:8px">Photos: phulwari.co.uk &middot; Job 586673, Behance</p>
+</footer>
+
+<script>
+var beats=[
+ {t:"0 to 2 seconds, the hook",h:"\u201cThis sari was worn for twenty years. Watch what it becomes.\u201d",p:"Close on hands unfolding the vintage silk. Trending audio low under the voice. Text overlay repeats the line, so it lands with sound off too."},
+ {t:"3 to 10 seconds, the making",h:"The stitch, the colour, the hands.",p:"Quick cuts, one detail per cut. Kantha stitch close up, then the border, then the full cloth. No talking, the hands do the talking."},
+ {t:"10 to 20 seconds, the reveal",h:"From loved sari to loved bedcover.",p:"The finished piece styled on a real bed, soft daylight. One slow, satisfying shot so the viewer can imagine it at home."},
+ {t:"The close, soft and clear",h:"\u201cNo two alike. This one is ready now.\u201d",p:"Text on screen, shop link in bio, caption carries the story. The ask is gentle, the piece does the selling."}
+];
+var beatBtns=document.querySelectorAll('.beats button');
+beatBtns.forEach(function(b){
+  b.addEventListener('click',function(){
+    beatBtns.forEach(function(x){x.classList.remove('on')});
+    b.classList.add('on');
+    var d=beats[parseInt(b.dataset.beat,10)];
+    document.getElementById('beatBox').innerHTML='<p class="time">'+d.t+'</p><h3>'+d.h+'</h3><p>'+d.p+'</p>';
+  });
+});
+var list=document.getElementById('calList');
+function updateCal(){
+  var boxes=list.querySelectorAll('input');
+  var done=0;
+  boxes.forEach(function(b){if(b.checked){done++;b.closest('li').classList.add('done')}else{b.closest('li').classList.remove('done')}});
+  document.getElementById('calCounter').textContent=done+' of 12 planned';
+  document.getElementById('calBar').style.width=(done/12*100)+'%';
+}
+list.querySelectorAll('input').forEach(function(b){b.addEventListener('change',updateCal)});
+list.querySelectorAll('li').forEach(function(li){li.addEventListener('click',function(e){if(e.target.tagName!=='INPUT'){var cb=li.querySelector('input');cb.checked=!cb.checked;updateCal()}})});
+var captions={
+ kantha:{warm:"Some pieces carry a past life in every stitch.\n\nThis Kantha bedcover began as a vintage sari, worn, loved and kept for years. Now it is ready for a new home, and no two will ever be alike.\n\nMade slowly, by hand. Shop the link in bio.\n\n#Kantha #HandmadeHome #UpcycledSilk #SlowLiving #ArtisanMade",
+ story:"Twenty years ago, this silk was a sari.\n\nIt was worn to weddings, folded away, kept with care. Then our artisans gave it a second life, stitch by stitch, into a Kantha bedcover.\n\nEvery stitch is a hand at work. Every piece is one of one.\n\n#MakerStory #Kantha #VintageSari #HandmadeHome #SlowMade",
+ colour:"Colour looks good on you, and on your bed too.\n\nSoft, sun warmed tones from a vintage sari, reworked by hand into a Kantha bedcover that makes the whole room feel calmer.\n\nOne of one, ready now. Link in bio.\n\n#Kantha #ColourfulHome #HandmadeDecor #Upcycled #SlowLiving"},
+ cushion:{warm:"Small piece, big warmth.\n\nHand block printed, Kantha stitched, finished with a contrast cord. The kind of cushion that makes a chair feel like yours.\n\nMade slowly, by hand. Shop the link in bio.\n\n#HandBlockPrint #Kantha #HandmadeHome #ArtisanMade #SlowLiving",
+ story:"First the block, then the print, then the stitch.\n\nEach cushion is block printed by hand and finished with Kantha embroidery, so no two are ever quite the same. That is the point.\n\n#MakerStory #HandBlockPrint #Kantha #HandmadeHome #SlowMade",
+ colour:"A little colour goes a long way.\n\nHand block printed in warm, earthy tones, with Kantha stitching that catches the light. One cushion, a whole new mood.\n\n#ColourfulHome #HandBlockPrint #Kantha #HandmadeDecor #ArtisanMade"},
+ lampshade:{warm:"Light, filtered through a story.\n\nThis silk lampshade began as a vintage sari. Now it softens every evening in the room it lives in.\n\nMade slowly, by hand. Shop the link in bio.\n\n#SilkLampshade #UpcycledSilk #HandmadeHome #WarmLight #SlowLiving",
+ story:"This sari lit up weddings for twenty years.\n\nNow it lights up a living room. Our artisans rework vintage silk into lampshades, one by one, so each one carries its own history.\n\n#MakerStory #VintageSari #UpcycledSilk #HandmadeHome #SlowMade",
+ colour:"Colour looks good on you, and on your lamplight too.\n\nVintage sari silk, reworked by hand into a lampshade that turns plain light into warm, golden evenings.\n\n#ColourfulHome #SilkLampshade #Upcycled #HandmadeDecor #ArtisanMade"}
+};
+function composeCaption(){
+  var p=document.getElementById('piece').value;
+  var t=document.getElementById('tone').value;
+  document.getElementById('captionOut').textContent=captions[p][t];
+}
+function copyCaption(){
+  var txt=document.getElementById('captionOut').textContent;
+  if(navigator.clipboard){navigator.clipboard.writeText(txt)}
+}
+function copyReply(){
+  var txt="Hi Cornelius, this feels like us. Shall we start with the Kantha bedcover Reel first? Let us have a quick call this week.";
+  if(navigator.clipboard){navigator.clipboard.writeText(txt)}
+}
+</script>
+</body>
+</html>
