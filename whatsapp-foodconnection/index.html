@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Short AI video ads for FoodConnection. Cornelius Chiemika for Irina Shtern</title>
+<meta property="og:image" content="https://www.foodconnection.life/assets/img/about.jpeg">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--ink:#24352B;--accent:#3E6B4F;--cream:#F5F3EC;--muted:#666666;--card:#ffffff;--line:#E0DAD0;--soft:#EFE9DC;--gold:#C9A227}
+  html{scroll-behavior:smooth}
+  body{background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+  a{color:var(--accent)}
+  header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 20px}
+  .brand{font-family:Georgia,serif;font-weight:700;font-size:18px;color:var(--ink);text-decoration:none;letter-spacing:.04em;display:flex;align-items:center;gap:10px}
+  .brand .logo-badge{display:inline-flex;align-items:center;justify-content:center;background:#222222;border-radius:8px;padding:4px 8px;height:34px}
+  .brand .logo-badge img{height:24px;max-width:130px;object-fit:contain;display:block}
+  .brand span{color:var(--accent)}
+  nav{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  nav a{font-family:system-ui,-apple-system,Segoe UI,sans-serif;font-size:13px;color:var(--ink);text-decoration:none;padding:7px 10px;border-radius:999px}
+  nav a.active{background:var(--ink);color:#fff}
+  .approve-pill{font-family:system-ui,sans-serif;font-size:13px;font-weight:700;background:var(--accent);color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;white-space:nowrap}
+  .hero{background:linear-gradient(180deg,rgba(10,14,18,.82),rgba(10,14,18,.78) 60%,rgba(10,14,18,.88)),url('https://www.foodconnection.life/assets/img/about.jpeg') center/cover no-repeat;color:#fdf8ee;padding:56px 20px 44px;text-align:center}
+  .hero.no-photo{background:linear-gradient(135deg,#24352B,#3E6B4F)}
+  .eyebrow{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+  .hero h1{font-size:44px;line-height:1.1;margin:16px auto 14px;max-width:760px}
+  .hero h1 em{color:var(--gold);font-style:normal}
+  .hero .lede{font-size:18px;color:#f3e8d2;max-width:680px;margin:0 auto}
+  .hero .lede strong{color:#fff}
+  .facts{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0}
+  .facts span{font-family:system-ui,sans-serif;font-size:13px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 14px}
+  .gold-btn{display:inline-block;font-family:system-ui,sans-serif;font-weight:700;background:var(--gold);color:#24352B;text-decoration:none;border-radius:999px;padding:12px 22px}
+  .wrap{max-width:760px;margin:0 auto;padding:36px 20px 64px}
+  .letter{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:8px}
+  .letter p{font-size:17px}
+  .letter .sign{font-style:italic;margin-top:10px}
+  section{margin-top:52px}
+  .num{font-size:52px;line-height:1;color:var(--gold);font-weight:700}
+  .sec-label{font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.2em;color:var(--accent);text-transform:uppercase}
+  h2{font-size:28px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:var(--muted);font-size:16px;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  button{font-family:system-ui,sans-serif;cursor:pointer}
+  .hint{text-align:center;font-family:system-ui,sans-serif;font-size:12px;color:var(--muted);margin-top:10px}
+  .photo-strip{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin:18px 0 4px}
+  .photo-strip figure{margin:0}
+  .photo-strip img{width:100%;height:150px;object-fit:cover;border-radius:12px;display:block}
+  .photo-strip figcaption{font-family:system-ui,sans-serif;font-size:12px;color:var(--muted);margin-top:6px}
+  .section-photo{width:100%;height:260px;object-fit:cover;border-radius:14px;display:block;margin:14px 0}
+  .beats{display:grid;grid-template-columns:1fr 1fr 1fr 1fr 1fr;gap:8px;margin-bottom:14px}
+  .beats button{background:var(--soft);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px 6px;font-size:13px}
+  .beats button b{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:2px}
+  .beats button.active{background:var(--accent);border-color:var(--gold);color:#fff}
+  .beats button.active b{color:#fff}
+  .beat-show{background:var(--ink);border-radius:12px;padding:24px 20px;color:#fdf8ee}
+  .beat-show .bt{font-size:20px;font-weight:700}
+  .beat-show p{font-size:15px;color:#f3e8d2;margin-top:8px}
+  .packs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+  .packs button{background:var(--soft);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:14px 10px;font-size:15px;text-align:left}
+  .packs button b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+  .packs button.active{background:var(--accent);border-color:var(--gold);color:#fff}
+  .packs button.active b{color:#fff}
+  .pack-show{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px}
+  .pack-show .price{font-size:30px;font-weight:700}
+  .pack-show ul{list-style:none;margin-top:10px}
+  .pack-show li{font-size:15px;padding:5px 0 5px 22px;position:relative}
+  .pack-show li:before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:700}
+  .steps{display:flex;flex-direction:column}
+  .step{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);cursor:pointer}
+  .step:last-child{border-bottom:0}
+  .dot{flex:0 0 34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-family:system-ui,sans-serif;font-weight:700}
+  .step h3{font-size:17px}
+  .step p{font-size:14px;color:var(--muted);display:none}
+  .step.open p{display:block}
+  .proof-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+  .proof{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
+  .proof h3{font-size:16px}
+  .proof p{font-size:14px;color:var(--muted);margin-top:6px}
+  .drive-box{margin-top:14px;background:var(--ink);color:#fdf8ee;border-radius:12px;padding:20px}
+  .drive-box p{font-size:15px;color:#f3e8d2}
+  .drive-box a{color:var(--gold);font-weight:700}
+  .stand{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:14px;padding:20px}
+  .stand li{font-size:15px;margin:8px 0 8px 18px}
+  .role{background:linear-gradient(135deg,var(--accent),#24352B);border:1px solid var(--gold);border-radius:14px;padding:22px;color:#fdf8ee}
+  .role .big{font-size:26px;font-weight:700}
+  .role p{font-size:15px;color:#fdf8ee}
+  .role ul{list-style:none;margin-top:10px}
+  .role li{font-size:15px;padding:5px 0}
+  .approval{background:var(--ink);color:#fdf8ee;border-radius:16px;padding:24px;margin-top:52px}
+  .approval h2{color:#fff}
+  .approval p{font-size:15px;color:#f3e8d2}
+  .choice-group{margin:16px 0}
+  .choice-group p{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .choice-group button{background:rgba(255,255,255,.12);color:#fdf8ee;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:9px 14px;font-size:14px;margin:0 6px 6px 0}
+  .choice-group button.active{background:var(--gold);color:#24352B;border-color:var(--gold)}
+  .reply-box{background:#fff;color:var(--ink);border-radius:12px;padding:16px;font-size:15px;white-space:pre-wrap}
+  .approval .actions{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+  .approval .actions button,.approval .actions a{font-family:system-ui,sans-serif;font-weight:700;border-radius:999px;padding:11px 18px;font-size:14px;text-decoration:none}
+  .copy-btn{background:var(--gold);color:#24352B;border:0}
+  .wa-btn{background:transparent;color:#fdf8ee;border:1px solid #fdf8ee}
+  .closing{margin-top:52px;text-align:center}
+  .closing h2{font-size:30px}
+  .closing p{color:var(--muted)}
+  footer{margin-top:52px;border-top:1px solid var(--line);padding:22px 0;text-align:center;font-size:14px;color:var(--muted)}
+  footer img{height:40px;max-width:200px;object-fit:contain;display:block;margin:0 auto 10px}
+  footer a{color:var(--accent)}
+  @media(max-width:560px){.hero h1{font-size:32px}.packs{grid-template-columns:1fr}.beats{grid-template-columns:1fr 1fr}.proof-grid{grid-template-columns:1fr}.photo-strip{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#top">FoodConnection <span>&times; CCD Concept</span></a>
+  <nav>
+    <a href="#idea">The idea</a>
+    <a href="#packages">Packages</a>
+    <a href="#plan">Plan</a>
+    <a href="#proof">Proof</a>
+  </nav>
+  <a class="approve-pill" href="#reply">Approve</a>
+</header>
+
+<div class="hero" id="top">
+  <p class="eyebrow">Festive short AI video ads &middot; London, UK</p>
+  <h1>Personal nutrition, <em>explained by Irina herself.</em></h1>
+  <p class="lede">FoodConnection is the London nutritional therapy practice of founder <strong>Irina Shtern</strong>, a nutritional therapist and qualified yoga teacher who spent ten years in banking and finance before changing her own health through diet, lifestyle and supplements. She publishes daily, most recently on reverse T3, IBS elimination, and menopause and insulin resistance, and sells a twelve week personalised support programme for £250. Short video ads can turn that daily writing into faces and voices people remember.</p>
+  <div class="facts">
+    <span>Delivered within 5 days</span>
+    <span>One free round of changes</span>
+    <span>First video not right, you do not pay for the rest</span>
+  </div>
+  <a class="gold-btn" href="#idea">See the plan</a>
+</div>
+
+<div class="wrap">
+  <div class="letter">
+    <p>Hi Irina, thank you for the daily publishing and the honest, programme based way you work, twelve weeks of support rather than one off advice, and a complimentary fifteen minute chat before anyone commits. I looked at FoodConnection and put this page together for you, with the festive offer, the plan, and proof from similar health brands. No generic stock footage, just your work, shown clearly, ready to post while people plan a healthier new year.</p>
+    <p class="sign">Cornelius Chiemika, CCD Concept</p>
+  </div>
+
+  <section id="idea">
+    <div class="num">01</div>
+    <p class="sec-label">The idea</p>
+    <h2>One short ad, shot by shot</h2>
+    <p class="sub">Each ad follows the same five beats, so a reader feels understood before they book. Tap a beat to see what it shows.</p>
+    <div class="beats">
+      <button class="active" onclick="setBeat(0,this)"><b>Hook</b>First seconds</button>
+      <button onclick="setBeat(1,this)"><b>Problem</b>The pain</button>
+      <button onclick="setBeat(2,this)"><b>Product</b>It working</button>
+      <button onclick="setBeat(3,this)"><b>Proof</b>Why trust it</button>
+      <button onclick="setBeat(4,this)"><b>Close</b>Festive call</button>
+    </div>
+    <div class="beat-show">
+      <div class="bt" id="beatTitle">The result they cannot read</div>
+      <p id="beatText">A blood test result, a gut that will not settle, a menopause symptom with no clear next step.</p>
+    </div>
+    <p class="hint">Made from your own photos, product shots and brand assets, plus your logo at the close.</p>
+    <div class="photo-strip"><figure><img src="https://www.foodconnection.life/assets/img/about.jpeg" alt="Irina Shtern, founder of FoodConnection" loading="lazy"><figcaption>Irina Shtern, founder of FoodConnection</figcaption></figure><figure><img src="https://www.foodconnection.life/assets/img/blog/blog-reverse-t3-high.jpg" alt="FoodConnection article, reverse T3" loading="lazy"><figcaption>FoodConnection article, reverse T3</figcaption></figure><figure><img src="https://www.foodconnection.life/assets/img/blog/blog-menopause-insulin-resistance.jpg" alt="FoodConnection article, menopause and insulin resistance" loading="lazy"><figcaption>FoodConnection article, menopause and insulin resistance</figcaption></figure></div>
+  </section>
+
+  <section id="packages">
+    <div class="num">02</div>
+    <p class="sec-label">Packages</p>
+    <h2>Two festive packages, one promise</h2>
+    <p class="sub">Tap a package to see what it includes. Both come with one free round of changes on every video and delivery within 5 days.</p>
+    <div class="packs">
+      <button class="active" onclick="setPack('starter',this)"><b>Starter</b>$280, 3 videos</button>
+      <button onclick="setPack('full',this)"><b>Full Season</b>$500, 5 videos</button>
+    </div>
+    <div class="pack-show">
+      <div class="price" id="packPrice">$280, Starter</div>
+      <ul id="packList">
+        <li>3 short AI video ads</li>
+        <li>2 festive post designs free</li>
+        <li>One free round of changes on every video</li>
+        <li>Delivery within 5 days</li>
+        <li>If the first video is not right, you do not pay for the rest</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="plan">
+    <div class="num">03</div>
+    <p class="sec-label">The plan</p>
+    <h2>Five days, from assets to posted</h2>
+    <p class="sub">Tap a day to open it. You send the assets, I build the ads, and they go live while festive attention is at its peak.</p>
+    <div class="steps">
+      <div class="step open" onclick="this.classList.toggle('open')">
+        <div class="dot">1</div>
+        <div><h3>Day 1: you send the assets</h3><p>Your best product photos, your logo, and the product or page link you want the ads to push. Tell me which product to start with.</p></div>
+      </div>
+      <div class="step" onclick="this.classList.toggle('open')">
+        <div class="dot">2</div>
+        <div><h3>Day 2: first ad cut</h3><p>I build the first short AI video ad, script, music and festive touches, from your own assets.</p></div>
+      </div>
+      <div class="step" onclick="this.classList.toggle('open')">
+        <div class="dot">3</div>
+        <div><h3>Day 3: you review the first ad</h3><p>You watch the first ad and ask for changes if anything misses. One free round of changes on every video.</p></div>
+      </div>
+      <div class="step" onclick="this.classList.toggle('open')">
+        <div class="dot">4</div>
+        <div><h3>Day 4: the rest, plus festive posts</h3><p>The remaining ads, plus the festive post designs, 2 free with Starter, 3 free with Full Season.</p></div>
+      </div>
+      <div class="step" onclick="this.classList.toggle('open')">
+        <div class="dot">5</div>
+        <div><h3>Day 5: delivery, ready to post</h3><p>Final files delivered, sized for your site, Instagram, and WhatsApp, ready to post the same day.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="proof">
+    <div class="num">04</div>
+    <p class="sec-label">Proof</p>
+    <h2>Short AI video ads I have made for similar brands</h2>
+    <p class="sub">Closest to your work: an AI video for Avilo Health, and short health explainer clips.</p>
+    <div class="proof-grid">
+      <div class="proof"><h3>Avilo Health</h3><p>An AI video made for Avilo Health, a real client project in health tech.</p></div><div class="proof"><h3>Metabolism explainers</h3><p>A set of short health explainer clips, built from product facts, not hype.</p></div><div class="proof"><h3>Habitat Noosa</h3><p>A walkthrough video for Habitat Noosa Everglades Eco Camp in Queensland, Australia.</p></div>
+    </div>
+    <div class="drive-box">
+      <p><strong>Watch a product ad made for a similar wellness brand.</strong><br>A short product ad made for a similar wellness brand.<br><a href="https://drive.google.com/drive/folders/1SA4RVWcbtUdBFb6ORQSOhgfzZUe1E40C" target="_blank" rel="noopener">Open the video folder</a></p>
+    </div>
+    <p class="hint">The folder holds wellness product ads. Your ads are made the same way, from your own photos and assets.</p>
+  </section>
+
+  <section>
+    <div class="stand">
+      <p class="sec-label">Where I stand</p>
+      <h2>Honest notes, before you decide</h2>
+      <ul>
+        <li>WhatsApp note: your own about page invites people to reach out to you for a complimentary telephone, WhatsApp or video chat, and lists your number with a WhatsApp chat link, which is why this message is addressed to you personally.</li><li>Branding gap, stated plainly: no logo image file or exact brand hex values could be read from your site, so this page uses a text wordmark and a plain green treatment, not your official branding. Send your logo and brand colours and I will rebuild it in your style.</li><li>Team size note, stated plainly: your site presents FoodConnection as your founder led practice, with no larger team page found, so exact headcount is not independently verified.</li><li>I have made health video ads and explainers, but I have not made one for FoodConnection yet. The first ad is the test. If it is not right, you do not pay for the rest.</li><li>I do not promise more bookings. What the ads do is show your thinking clearly, while your daily articles are live.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="role">
+      <div class="big">$280 Starter, or $500 Full Season</div>
+      <p>Festive short AI video ads, delivered within 5 days, with festive post designs free.</p>
+      <ul>
+        <li>Starter: 3 short AI video ads, plus 2 festive post designs free</li>
+        <li>Full Season: 5 short AI video ads, plus 3 festive post designs free</li>
+        <li>One free round of changes on every video, risk reversal on the first video</li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="approval" id="reply">
+    <h2>Your reply, ready to send</h2>
+    <p>Choose how you would like to answer, then copy the reply or open WhatsApp.</p>
+    <div class="choice-group">
+      <p>Your answer</p>
+      <button class="active" onclick="setReply('starter',this)">Yes, Starter, $280</button>
+      <button onclick="setReply('full',this)">Yes, Full Season, $500</button>
+      <button onclick="setReply('call',this)">Let us talk first</button>
+    </div>
+    <div class="reply-box" id="replyBox">Hi Cornelius, yes, let us start with the Starter package, 3 short AI video ads for $280. I will send my product shots, logo, and the product link I want the ads to push. Please confirm the 5 day delivery.</div>
+    <div class="actions">
+      <button class="copy-btn" onclick="copyReply()">Copy my reply</button>
+      <a class="wa-btn" id="waBtn" href="https://wa.me/?text=Hi%20Cornelius%2C%20yes%2C%20let%20us%20start%20with%20the%20Starter%20package%2C%203%20short%20AI%20video%20ads%20for%20%24280.%20I%20will%20send%20my%20product%20shots%2C%20logo%2C%20and%20the%20product%20link%20I%20want%20the%20ads%20to%20push.%20Please%20confirm%20the%205%20day%20delivery." target="_blank" rel="noopener">Open WhatsApp</a>
+    </div>
+  </div>
+
+  <div class="closing">
+    <h2>Daily writing, personal support. Let people hear you.</h2>
+    <p>Festive short AI video ads, delivered within 5 days, ready while people plan a healthier new year.</p>
+  </div>
+
+  <footer>
+    
+    <p>Prepared by Cornelius Chiemika, CCD Concept, for FoodConnection.</p>
+    <p><a href="https://chryscorneldesign.site" target="_blank" rel="noopener">chryscorneldesign.site</a> &middot; <a href="https://www.foodconnection.life/about.html" target="_blank" rel="noopener">FoodConnection</a></p>
+  </footer>
+</div>
+
+<script>
+  const beats = [
+    {t: 'The result they cannot read', x: 'A blood test result, a gut that will not settle, a menopause symptom with no clear next step.'},
+    {t: 'The overwhelm', x: 'Supplements in the cupboard, advice from every direction, and no personal plan.'},
+    {t: 'Irina explaining', x: 'One topic from your daily writing, explained plainly, in your own voice.'},
+    {t: 'The proof', x: 'Daily articles this week, a £150 initial consultation with written recommendations, and twelve weeks of dedicated support for £250.'},
+    {t: 'The festive close', x: 'A warm festive frame, your name, and the complimentary chat link. The reader has heard you, now they know where to start.'}
+  ];
+  function setBeat(i, btn){
+    document.querySelectorAll('.beats button').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('beatTitle').textContent = beats[i].t;
+    document.getElementById('beatText').textContent = beats[i].x;
+  }
+  const packs = {
+    starter: {price: '$280, Starter', items: ['3 short AI video ads','2 festive post designs free','One free round of changes on every video','Delivery within 5 days','If the first video is not right, you do not pay for the rest']},
+    full: {price: '$500, Full Season', items: ['5 short AI video ads','3 festive post designs free','One free round of changes on every video','Delivery within 5 days','If the first video is not right, you do not pay for the rest']}
+  };
+  function setPack(key, btn){
+    document.querySelectorAll('.packs button').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const p = packs[key];
+    document.getElementById('packPrice').textContent = p.price;
+    document.getElementById('packList').innerHTML = p.items.map(i=>'<li>'+i+'</li>').join('');
+  }
+  const replies = {
+    starter: 'Hi Cornelius, yes, let us start with the Starter package, 3 short AI video ads for $280. I will send my product shots, logo, and the product link I want the ads to push. Please confirm the 5 day delivery.',
+    full: 'Hi Cornelius, yes, let us go with the Full Season package, 5 short AI video ads for $500. I will send my product shots, logo, and the product link I want the ads to push. Please confirm the 5 day delivery.',
+    call: 'Hi Cornelius, I would like a short call first to talk through the video ads and the festive posts. Please send a time that works this week.'
+  };
+  function setReply(key, btn){
+    document.querySelectorAll('.choice-group button').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('replyBox').textContent = replies[key];
+    document.getElementById('waBtn').href = 'https://wa.me/?text=' + encodeURIComponent(replies[key]);
+  }
+  function copyReply(){
+    const t = document.getElementById('replyBox').textContent;
+    if (navigator.clipboard) { navigator.clipboard.writeText(t); }
+  }
+  document.querySelectorAll('nav a').forEach(a=>{
+    a.addEventListener('click', ()=>{
+      document.querySelectorAll('nav a').forEach(x=>x.classList.remove('active'));
+      a.classList.add('active');
+    });
+  });
+</script>
+</body>
+</html>
