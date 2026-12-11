@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Faceless YouTube Exposé Videos, a plan for your channel</title>
+<style>
+  :root{
+    --bg:#0b0b0f; --panel:#14141c; --panel2:#1b1b26; --ink:#f2efe9; --muted:#a7a3b8;
+    --red:#e63946; --amber:#ffb703; --line:#262633; --green:#2ec4b6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+  .sans{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif}
+  header{position:sticky;top:0;z-index:10;background:rgba(11,11,15,.92);backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:12px 20px}
+  .brand{font-family:-apple-system,'Segoe UI',Roboto,sans-serif;font-weight:800;letter-spacing:.14em;font-size:13px}
+  .brand span{color:var(--red)}
+  .approve{background:var(--red);color:#fff;text-decoration:none;font-family:-apple-system,'Segoe UI',Roboto,sans-serif;
+    font-weight:700;font-size:13px;padding:8px 16px;border-radius:999px}
+  main{max-width:760px;margin:0 auto;padding:0 20px 60px}
+  .hero{padding:56px 0 36px;border-bottom:1px solid var(--line)}
+  .kicker{font-family:-apple-system,'Segoe UI',Roboto,sans-serif;letter-spacing:.22em;font-size:11px;color:var(--red);
+    font-weight:800;text-transform:uppercase;margin-bottom:16px}
+  h1{font-size:clamp(32px,7vw,52px);line-height:1.12;font-weight:700}
+  h1 em{color:var(--amber);font-style:italic}
+  .promise{margin-top:18px;font-size:18px;color:var(--muted);max-width:34em}
+  .facts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .fact{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;flex:1;min-width:150px}
+  .fact b{display:block;font-size:20px;color:var(--amber)}
+  .fact small{font-family:-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--muted);font-size:12px;letter-spacing:.04em}
+  section{padding:40px 0 8px}
+  .num{font-family:-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--red);font-weight:800;font-size:13px;letter-spacing:.2em}
+  h2{font-size:clamp(24px,5vw,32px);margin:8px 0 12px;line-height:1.2}
+  p{color:#d8d4e6;margin-bottom:14px}
+  .muted{color:var(--muted)}
+  /* timeline */
+  .steps{display:grid;gap:10px;margin-top:18px}
+  .step{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;cursor:pointer;transition:border-color .2s}
+  .step:hover,.step.open{border-color:var(--red)}
+  .step h3{font-family:-apple-system,'Segoe UI',Roboto,sans-serif;font-size:15px;display:flex;justify-content:space-between}
+  .step h3 span{color:var(--amber)}
+  .step .body{display:none;margin-top:10px;color:var(--muted);font-size:15px}
+  .step.open .body{display:block}
+  /* player mock */
+  .player{background:#000;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:18px}
+  .screen{aspect-ratio:16/9;background:radial-gradient(120% 120% at 20% 10%,#2a0e14 0%,#0b0b0f 60%);
+    display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px;position:relative}
+  .screen .tag{font-family:-apple-system,'Segoe UI',Roboto,sans-serif;font-size:11px;letter-spacing:.24em;color:var(--red);font-weight:800}
+  .screen .line{font-size:clamp(20px,5vw,30px);font-weight:700;margin-top:12px;max-width:22em}
+  .screen .sub{color:var(--muted);font-family:-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;margin-top:10px}
+  .controls{display:flex;gap:8px;padding:14px;flex-wrap:wrap;background:var(--panel)}
+  .controls button{background:var(--panel2);color:var(--ink);border:1px solid var(--line);border-radius:999px;
+    padding:8px 14px;font-family:-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;cursor:pointer}
+  .controls button.active{background:var(--red);border-color:var(--red);color:#fff;font-weight:700}
+  /* checklist */
+  .check{display:grid;gap:10px;margin-top:18px}
+  .check label{display:flex;gap:12px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);
+    border-radius:12px;padding:14px 16px;cursor:pointer;font-family:-apple-system,'Segoe UI',Roboto,sans-serif;font-size:15px}
+  .check input{width:20px;height:20px;accent-color:var(--red);margin-top:2px;flex:none}
+  .check small{display:block;color:var(--muted);font-size:13px}
+  .counter{margin-top:14px;font-family:-apple-system,'Segoe UI',Roboto,sans-serif;font-size:14px;color:var(--amber);font-weight:700}
+  /* honesty */
+  .honest{background:var(--panel);border-left:4px solid var(--amber);border-radius:0 12px 12px 0;padding:20px 22px;margin-top:18px}
+  .honest li{margin:0 0 10px 18px;color:#d8d4e6}
+  /* reply panel */
+  .reply{background:#101018;border:1px solid var(--line);border-radius:16px;padding:24px;margin-top:18px}
+  .reply textarea{width:100%;min-height:150px;background:var(--panel);color:var(--ink);border:1px solid var(--line);
+    border-radius:12px;padding:14px;font-family:-apple-system,'Segoe UI',Roboto,sans-serif;font-size:15px;line-height:1.55;resize:vertical}
+  .reply .row{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+  .btn{background:var(--red);color:#fff;border:none;border-radius:999px;padding:12px 22px;font-weight:700;
+    font-family:-apple-system,'Segoe UI',Roboto,sans-serif;font-size:14px;cursor:pointer;text-decoration:none;display:inline-block}
+  .btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
+  .price{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+  .price .card{flex:1;min-width:200px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .price .card.hot{border-color:var(--red)}
+  .price b{font-size:30px;color:var(--amber)}
+  .price h3{font-family:-apple-system,'Segoe UI',Roboto,sans-serif;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+  .price li{margin:0 0 8px 18px;color:#d8d4e6;font-size:15px}
+  .closing{font-size:clamp(22px,5vw,30px);font-style:italic;text-align:center;padding:44px 10px 8px;line-height:1.35}
+  .closing span{color:var(--amber)}
+  footer{border-top:1px solid var(--line);margin-top:44px;padding:26px 20px;text-align:center;
+    font-family:-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--muted);font-size:13px}
+  footer a{color:var(--amber);text-decoration:none}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">FACELESS <span>EXPOSÉ</span></div>
+  <a class="approve" href="#reply">Approve the plan</a>
+</header>
+<main>
+  <div class="hero">
+    <div class="kicker">A plan for your channel</div>
+    <h1>The story carries the video. <em>No face required.</em></h1>
+    <p class="promise">You asked for faceless exposé videos that present the topic clearly, with no on-camera host. This page shows exactly how I would build your first one, what it costs, and how you stay in control before you pay for the full video.</p>
+    <div class="facts">
+      <div class="fact"><b>$350</b><small>First video, inside your stated budget</small></div>
+      <div class="fact"><b>60 sec</b><small>Opening preview before full payment</small></div>
+      <div class="fact"><b>1 round</b><small>Of changes included on the edit</small></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="num">01</div>
+    <h2>How one episode gets built</h2>
+    <p>Tap each stage. This is the same pipeline I use on my own faceless channel, tightened for exposé storytelling where every claim needs a source on screen.</p>
+    <div class="steps" id="steps">
+      <div class="step open"><h3>The hook <span>0:00 to 0:30</span></h3><div class="body">The first thirty seconds state the accusation, the stakes, and the one question the video will answer. No slow intro, no logo animation. Viewers decide here, so the strongest documented fact goes first.</div></div>
+      <div class="step"><h3>The evidence <span>documents on screen</span></h3><div class="body">Screenshots, documents, timelines and headlines appear as the narration mentions them, highlighted so the viewer can read along. Nothing is asserted without something visible behind it.</div></div>
+      <div class="step"><h3>The voice <span>calm, not shouting</span></h3><div class="body">A clear AI voiceover paced for retention, with pauses before each reveal. You choose the voice from two samples before I edit a single frame.</div></div>
+      <div class="step"><h3>The visuals <span>motion, not slides</span></h3><div class="body">AI generated scenes, maps, charts and archive style footage cut every few seconds so the screen never sits still. Captions burned in for silent viewers.</div></div>
+      <div class="step"><h3>The landing <span>final 60 seconds</span></h3><div class="body">A clean summary of what was proven, what is still unanswered, and a pinned comment prompt that turns viewers into commenters. Delivered ready to upload, with title and thumbnail text suggestions.</div></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="num">02</div>
+    <h2>What it feels like on screen</h2>
+    <p>Press each beat to see how the opening minute is structured. Your topic drops into this frame.</p>
+    <div class="player">
+      <div class="screen">
+        <div class="tag" id="beatTag">BEAT 1 · THE HOOK</div>
+        <div class="line" id="beatLine">"For three years, nobody asked where the money went."</div>
+        <div class="sub" id="beatSub">Bold claim over a dark establishing scene. Retention starts here.</div>
+      </div>
+      <div class="controls" id="beatBtns">
+        <button class="active" data-i="0">Hook</button>
+        <button data-i="1">Evidence</button>
+        <button data-i="2">Timeline</button>
+        <button data-i="3">Reveal</button>
+        <button data-i="4">Landing</button>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="num">03</div>
+    <h2>What I need from you</h2>
+    <p>Tick what you already have. Anything unticked, I help you shape on a short call before production starts.</p>
+    <div class="check" id="checklist">
+      <label><input type="checkbox"><span>The topic and the angle<small>Who or what the exposé is about, and the one thing viewers must walk away knowing.</small></span></label>
+      <label><input type="checkbox"><span>Your sources<small>Links, documents, screenshots or notes behind the claims. I only put on screen what can be sourced.</small></span></label>
+      <label><input type="checkbox"><span>A script, or bullet points<small>Either works. With bullet points I draft the narration and you approve it before voiceover.</small></span></label>
+      <label><input type="checkbox"><span>Target length<small>Eight minutes and fifteen minutes are different builds. We agree the length before I start.</small></span></label>
+      <label><input type="checkbox"><span>Voice preference<small>Male or female, accent, tone. I send two samples to choose from.</small></span></label>
+    </div>
+    <div class="counter" id="counter">0 of 5 ready. No problem, we start with the topic.</div>
+  </section>
+
+  <section>
+    <div class="num">04</div>
+    <h2>Where I stand, honestly</h2>
+    <div class="honest">
+      <ul>
+        <li>I run my own faceless YouTube channel and produce AI video ads and explainer videos for clients, so the format, pacing and upload ready delivery are my daily work.</li>
+        <li>I have not published an exposé documentary under a client's name yet. That is exactly why the opening sixty seconds come first, so you judge the real thing, not my promises.</li>
+        <li>I will not invent claims or fake documents. If a point cannot be sourced, we soften it or cut it. That protects your channel.</li>
+        <li>Your budget of around $350 covers the first video. If we continue as a series, we agree a per video rate on a call once you have seen episode one perform.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="num">05</div>
+    <h2>The offer</h2>
+    <div class="price">
+      <div class="card hot">
+        <h3>First video</h3>
+        <b>$350</b>
+        <ul>
+          <li>One faceless exposé video, ready to publish</li>
+          <li>Opening 60 seconds previewed before full payment</li>
+          <li>Voiceover, captions, motion visuals, sound design</li>
+          <li>One round of changes included</li>
+          <li>Title and thumbnail text suggestions</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Then, if it works</h3>
+        <b>Series rate</b>
+        <ul>
+          <li>Agreed together after episode one</li>
+          <li>Same pipeline, faster turnaround</li>
+          <li>Consistent look across episodes</li>
+        </ul>
+      </div>
+    </div>
+    <p class="muted" style="margin-top:16px">If the opening minute is not right, you do not pay for the rest. That is the deal.</p>
+  </section>
+
+  <section id="reply">
+    <div class="num">06</div>
+    <h2>Reply in one tap</h2>
+    <p>Edit this message however you like, then copy it into our Behance thread.</p>
+    <div class="reply">
+      <textarea id="replyText">Hi Cornelius, I have read the plan. Let us start with the first video at $350. I will send the topic and my sources, and I would like to see the opening 60 seconds before paying for the full video. When can we begin?</textarea>
+      <div class="row">
+        <button class="btn" id="copyBtn">Copy my reply</button>
+        <a class="btn ghost" href="https://www.behance.net/cornelichiemik" target="_blank" rel="noopener">See my Behance</a>
+      </div>
+    </div>
+  </section>
+
+  <p class="closing">Give me the topic and the sources. <span>I will give you a story people finish watching.</span></p>
+</main>
+<footer>
+  Prepared by Cornelius Chiemika, CCD Concept · <a href="https://chryscorneldesign.site">chryscorneldesign.site</a>
+</footer>
+<script>
+  document.querySelectorAll('#steps .step').forEach(function(s){
+    s.addEventListener('click',function(){
+      document.querySelectorAll('#steps .step').forEach(function(x){x.classList.remove('open')});
+      s.classList.add('open');
+    });
+  });
+  var beats=[
+    ["BEAT 1 · THE HOOK",'"For three years, nobody asked where the money went."',"Bold claim over a dark establishing scene. Retention starts here."],
+    ["BEAT 2 · THE EVIDENCE",'"Then this document surfaced."',"The source appears on screen, highlighted, as the narration names it."],
+    ["BEAT 3 · THE TIMELINE",'"Here is the order it happened in."',"Dates build on screen one by one. Confusion is where viewers leave, so we remove it."],
+    ["BEAT 4 · THE REVEAL",'"And this is the part they hoped you would miss."',"Music drops, pause, then the strongest fact lands with proof beside it."],
+    ["BEAT 5 · THE LANDING",'"So the question is no longer if. It is who knew."',"Summary, open question, comment prompt. The next video sells itself."]
+  ];
+  var tag=document.getElementById('beatTag'),line=document.getElementById('beatLine'),sub=document.getElementById('beatSub');
+  document.querySelectorAll('#beatBtns button').forEach(function(b){
+    b.addEventListener('click',function(){
+      document.querySelectorAll('#beatBtns button').forEach(function(x){x.classList.remove('active')});
+      b.classList.add('active');
+      var d=beats[+b.dataset.i];tag.textContent=d[0];line.textContent=d[1];sub.textContent=d[2];
+    });
+  });
+  var boxes=document.querySelectorAll('#checklist input'),counter=document.getElementById('counter');
+  function upd(){
+    var n=0;boxes.forEach(function(b){if(b.checked)n++});
+    counter.textContent = n===5 ? "5 of 5 ready. We can start production today."
+      : n+" of 5 ready. "+(n===0?"No problem, we start with the topic.":"Good, we shape the rest together.");
+  }
+  boxes.forEach(function(b){b.addEventListener('change',upd)});upd();
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var t=document.getElementById('replyText');t.select();
+    navigator.clipboard.writeText(t.value).then(function(){
+      document.getElementById('copyBtn').textContent="Copied. Paste it in Behance.";
+    });
+  });
+</script>
+</body>
+</html>
