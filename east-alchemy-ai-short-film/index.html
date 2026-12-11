@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinema, made with AI. Cornelius Chiemika for East Alchemy</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#0a0a0c;--bg2:#111114;--card:#16161a;--gold:#d4a017;--amber:#ffb703;--cream:#f6f4ef;--muted:#b9b4a8;--line:#2a2a2e;--ink:#f6f4ef}
+body{font-family:Georgia,serif;background:var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--amber)}
+header{position:sticky;top:0;z-index:20;background:rgba(10,10,12,.97);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:14px 18px}
+.brand{font-size:19px;font-weight:700;color:var(--cream);text-decoration:none}
+.brand span{color:var(--amber)}
+nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+nav a{font-family:Arial,sans-serif;font-size:13px;color:var(--muted);text-decoration:none}
+.approve{font-family:Arial,sans-serif;background:var(--amber);color:#0a0a0c!important;padding:8px 14px;border-radius:999px;font-weight:700}
+.hero{background:linear-gradient(180deg,#141410 0%,#0a0a0c 70%),radial-gradient(ellipse at 50% 0%,rgba(212,160,23,.22),transparent 60%);padding:68px 20px 54px;text-align:center}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--amber);font-weight:700}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px auto 14px;max-width:840px;color:var(--cream)}
+h1 em{color:var(--amber);font-style:italic}
+.hero p.lead{font-size:19px;max-width:680px;margin:0 auto 22px;color:var(--muted)}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}
+.facts span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:700;color:var(--cream)}
+.scrollbtn{display:inline-block;margin-top:26px;background:var(--amber);color:#0a0a0c;text-decoration:none;padding:12px 20px;border-radius:999px;font-family:Arial,sans-serif;font-weight:700}
+.note{max-width:760px;margin:34px auto 0;padding:22px;background:var(--card);border:1px solid var(--line);border-radius:16px;text-align:left;color:var(--cream)}
+.note b{color:var(--amber)}
+section{padding:56px 20px;max-width:980px;margin:0 auto}
+.num{font-family:Arial,sans-serif;color:var(--amber);font-weight:800;letter-spacing:2px;font-size:13px}
+h2{font-size:clamp(30px,5vw,44px);line-height:1.15;color:var(--cream);margin:8px 0 12px}
+.sub{color:var(--muted);max-width:720px;margin-bottom:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.picker{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+button{font-family:Arial,sans-serif;cursor:pointer;border:1px solid var(--amber);background:transparent;color:var(--cream);border-radius:999px;padding:10px 15px;font-weight:700}
+button.active,button:hover{background:var(--amber);color:#0a0a0c}
+.scene{min-height:150px}
+.scene h3{color:var(--amber);margin-bottom:8px;font-size:22px}
+.scene p{color:var(--muted)}
+.check{list-style:none}
+.check li{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);font-family:Arial,sans-serif;cursor:pointer}
+.check li:last-child{border-bottom:0}
+.check input{accent-color:var(--amber);width:18px;height:18px;margin-top:3px;flex:none}
+.counter{font-family:Arial,sans-serif;font-weight:700;color:var(--amber);margin-bottom:8px}
+.acc{border:1px solid var(--line);border-radius:14px;margin-bottom:10px;overflow:hidden}
+.acc summary{cursor:pointer;padding:16px 18px;font-family:Arial,sans-serif;font-weight:700;color:var(--cream);background:var(--card)}
+.acc p{padding:0 18px 16px;color:var(--muted)}
+.player{background:#000;border:1px solid var(--line);border-radius:18px;padding:26px;text-align:center}
+.player .screen{font-size:clamp(20px,4vw,28px);min-height:96px;display:flex;align-items:center;justify-content:center;color:var(--cream);font-style:italic}
+.player .beat{font-family:Arial,sans-serif;color:var(--amber);font-size:13px;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px}
+.player .controls{display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap}
+.reply{background:#000;border:1px solid var(--gold);border-radius:18px;padding:22px}
+.reply textarea{width:100%;min-height:110px;background:var(--card);color:var(--cream);border:1px solid var(--line);border-radius:12px;padding:14px;font-family:Arial,sans-serif;font-size:15px;line-height:1.5;resize:vertical}
+.reply .row{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+.price{font-size:clamp(34px,6vw,52px);color:var(--amber);font-weight:700}
+.small{font-size:14px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:40px 20px;text-align:center;color:var(--muted)}
+footer .sign{font-size:22px;color:var(--cream);font-style:italic;margin-bottom:8px}
+footer a{color:var(--amber)}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#top">EAST <span>ALCHEMY</span></a>
+<nav><a href="#film">The film</a><a href="#process">Process</a><a href="#proof">Proof</a><a href="#price">Fee</a><a class="approve" href="#reply">Approve</a></nav>
+</header>
+
+<div class="hero" id="top">
+<p class="eyebrow">Cinematic AI short film &middot; Prepared for Kaung Set LIn</p>
+<h1>Cinema, <em>made with AI.</em></h1>
+<p class="lead">A short film that feels shot on a set, built frame by frame with AI, then cut, graded and scored like a real film. That is the film I want to make for East Alchemy.</p>
+<div class="facts"><span>AI generated scenes</span><span>Polished cinematic edit</span><span>First scene free</span></div>
+<br><a class="scrollbtn" href="#film">See how the film works</a>
+<div class="note"><b>A note on branding.</b> Your Behance profile is new and shows no projects or website yet, so I could not find a logo, colours or photos to build this page in your branding. This page uses a cinematic treatment instead. Send me your logo and brand colours and I will re-skin it in your own style before we start.</div>
+</div>
+
+<section id="film">
+<p class="num">01 &middot; THE FILM</p>
+<h2>Three scenes. One story. Tap through them.</h2>
+<p class="sub">Your brief asks for cinematic AI short films, edited to a polished final cut. Here is how the first film opens, scene by scene. The story below is a sample opening, written to show the tone. Your real story is shaped with you first.</p>
+<div class="picker" id="scenePicker">
+<button class="active" data-scene="0">Scene 1 &middot; The arrival</button>
+<button data-scene="1">Scene 2 &middot; The turning point</button>
+<button data-scene="2">Scene 3 &middot; The reveal</button>
+</div>
+<div class="card scene" id="sceneBox">
+<h3 id="sceneTitle">Scene 1 &middot; The arrival</h3>
+<p id="sceneText">Dusk. A lone figure crosses an empty street as the city lights come on one by one. Slow push in, warm gold against deep shadow. No dialogue, just footsteps and a low score. The audience leans in because something is about to change.</p>
+</div>
+</section>
+
+<section id="process">
+<p class="num">02 &middot; HOW IT IS MADE</p>
+<h2>Storyboard first. Spectacle second.</h2>
+<p class="sub">AI can make beautiful frames. What makes a film is the order they arrive in. Every film follows the same five steps, and you approve each one before the next begins.</p>
+<div class="acc"><details open><summary>1. Story and storyboard</summary><p>We agree the story, the length and the number of films, then I draw the film as a shot by shot board. You approve the story before a single frame is generated.</p></details></div>
+<div class="acc"><details><summary>2. AI scene generation</summary><p>Each shot is generated with consistent characters, light and camera language, so the film holds together like it was shot in one place, on one day.</p></details></div>
+<div class="acc"><details><summary>3. Edit, grade and sound</summary><p>The cut is built for pace, the colour is graded for a cinematic look, and music and sound design carry the emotion between scenes.</p></details></div>
+<div class="acc"><details><summary>4. Your review round</summary><p>You watch a full cut and mark every change. One free round of changes is included on every film, so the final cut is the one you signed off.</p></details></div>
+<div class="acc"><details><summary>5. Final delivery</summary><p>Final files delivered ready to view or publish, in the formats you need, with a clean master kept for future cuts.</p></details></div>
+</section>
+
+<section>
+<p class="num">03 &middot; BEFORE WE START</p>
+<h2>Your approval checklist</h2>
+<p class="sub">Tick what you have already decided. Anything unticked becomes our first conversation, not a delay.</p>
+<p class="counter" id="counter">0 of 5 decided</p>
+<ul class="check" id="checklist">
+<li><input type="checkbox"><span>The story or theme of the first film</span></li>
+<li><input type="checkbox"><span>How long the film should run</span></li>
+<li><input type="checkbox"><span>How many films in total</span></li>
+<li><input type="checkbox"><span>Your deadline</span></li>
+<li><input type="checkbox"><span>Your logo and brand colours, so the page and film match your brand</span></li>
+</ul>
+</section>
+
+<section id="proof">
+<p class="num">04 &middot; WHERE I STAND</p>
+<h2>Honest proof, and one honest gap</h2>
+<p class="sub">My AI video work so far is short form, and I will not pretend otherwise. Here is what I have actually made, and where this film asks me to grow.</p>
+<div class="grid">
+<div class="card"><h3 style="color:var(--amber)">Avilo</h3><p class="small">AI explainer video. A health brand story told in clear, moving scenes, built to hold attention to the last frame.</p></div>
+<div class="card"><h3 style="color:var(--amber)">Crocs</h3><p class="small">UGC style product ad. Fast, playful, made to stop the scroll and sell the product in seconds.</p></div>
+<div class="card"><h3 style="color:var(--amber)">Habitat Noosa</h3><p class="small">Walkthrough film for an eco camp in Queensland, Australia. Slow, cinematic, built to make a place feel worth visiting.</p></div>
+</div>
+<div class="card" style="margin-top:14px"><b style="color:var(--amber)">Where I stand.</b> <span class="small">My AI films so far are short form ads and explainers, not full short films. A longer cinematic short film is new ground for me, so I prove it before you pay the rest: the first scene is free. If it does not feel like cinema, you walk away and owe nothing more.</span></div>
+<div class="player" style="margin-top:16px">
+<p class="beat" id="beatLabel">Opening beat &middot; 1 of 4</p>
+<div class="screen" id="beatText">&ldquo;Every great film starts with a question the audience needs answered.&rdquo;</div>
+<div class="controls"><button id="prevBeat">&larr; Back</button><button id="nextBeat">Next beat &rarr;</button></div>
+</div>
+</section>
+
+<section id="price">
+<p class="num">05 &middot; FEE AND NEXT STEP</p>
+<h2>One film first. Then we decide the rest.</h2>
+<p class="sub">Your budget band is US$2,500 to US$5,000. I propose we start with a single film inside that band, prove the quality, then agree the price for the remaining films together.</p>
+<div class="card" style="text-align:center">
+<p class="price">$3,000</p>
+<p>for the first cinematic short film</p>
+<p class="small" style="margin-top:10px">Storyboard and story approval &middot; AI scene generation &middot; Cinematic edit, grade and sound &middot; One free round of changes &middot; First scene free before you pay the rest</p>
+</div>
+</section>
+
+<section id="reply">
+<p class="num">YOUR REPLY</p>
+<h2>One line is enough.</h2>
+<p class="sub">Copy the reply below, edit it however you like, and send it back to me on Behance.</p>
+<div class="reply">
+<textarea id="replyText">Hi Cornelius, I like the approach. Let us talk this week about the story, the length, how many films, and the deadline. Here is my logo and brand colours: [attach].</textarea>
+<div class="row"><button id="copyReply">Copy my reply</button><span class="small" id="copiedMsg"></span></div>
+</div>
+</section>
+
+<footer>
+<p class="sign">Made to feel like cinema, not like a demo.</p>
+<p>Prepared by Cornelius Chiemika, CCD Concept &middot; Owerri, Nigeria &middot; <a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p>
+<p class="small">East Alchemy &middot; Cinematic AI Short Film Creation and Editing &middot; Behance job 586859</p>
+</footer>
+
+<script>
+var scenes=[
+{t:"Scene 1 \u00b7 The arrival",x:"Dusk. A lone figure crosses an empty street as the city lights come on one by one. Slow push in, warm gold against deep shadow. No dialogue, just footsteps and a low score. The audience leans in because something is about to change."},
+{t:"Scene 2 \u00b7 The turning point",x:"A door opens where no door should be. The score drops to silence, then a single note. The camera holds on the face, not the room. Whatever is inside, the audience feels it before they see it."},
+{t:"Scene 3 \u00b7 The reveal",x:"Light floods the frame and the story clicks into place. Wide shot, slow pull back, the music lifts. The film ends on an image the audience will remember tomorrow."}
+];
+document.querySelectorAll("#scenePicker button").forEach(function(b){
+b.addEventListener("click",function(){
+document.querySelectorAll("#scenePicker button").forEach(function(x){x.classList.remove("active")});
+b.classList.add("active");
+var s=scenes[+b.dataset.scene];
+document.getElementById("sceneTitle").textContent=s.t;
+document.getElementById("sceneText").textContent=s.x;
+});
+});
+var boxes=document.querySelectorAll("#checklist input");
+function updateCounter(){
+var n=0;boxes.forEach(function(b){if(b.checked)n++});
+document.getElementById("counter").textContent=n+" of 5 decided";
+}
+boxes.forEach(function(b){b.addEventListener("change",updateCounter)});
+var beats=[
+"Every great film starts with a question the audience needs answered.",
+"A good scene earns its beauty. Nothing is pretty for its own sake.",
+"The cut is where the story is written. Pace is a decision, not an accident.",
+"When the last frame lands, the audience should feel something, not just see something."
+];
+var bi=0;
+function showBeat(){
+document.getElementById("beatLabel").textContent="Opening beat \u00b7 "+(bi+1)+" of 4";
+document.getElementById("beatText").textContent="\u201c"+beats[bi]+"\u201d";
+}
+document.getElementById("nextBeat").addEventListener("click",function(){bi=(bi+1)%beats.length;showBeat()});
+document.getElementById("prevBeat").addEventListener("click",function(){bi=(bi-1+beats.length)%beats.length;showBeat()});
+document.getElementById("copyReply").addEventListener("click",function(){
+var t=document.getElementById("replyText");
+t.select();
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t.value)}
+else{document.execCommand("copy")}
+document.getElementById("copiedMsg").textContent="Copied. Paste it into your Behance reply.";
+});
+</script>
+</body>
+</html>
