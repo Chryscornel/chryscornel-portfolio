@@ -208,6 +208,8 @@
   <link rel="modulepreload" crossorigin href="/assets/gsap-Y_E3kEJN.js">
   <link rel="modulepreload" crossorigin href="/assets/three-XjaRqj9x.js">
   <link rel="stylesheet" crossorigin href="/assets/index-CGso0-IC.css">
+<script>try{if(sessionStorage.getItem('ccdEntered')==='1')document.documentElement.classList.add('ccd-entered');}catch(e){}</script>
+<style>html.ccd-entered #loader{display:none !important;}</style>
 </head>
 <body data-route="projects" data-light-mode="false">
   <a class="skip-link" href="#app">Skip to content</a>
@@ -256,7 +258,7 @@
         <a href="/"><span class="menu-num">01</span><span class="menu-label" data-text="Home">Home</span></a>
       </li>
       <li class="menu-item" data-menu-route="/projects" data-menu-anchor="">
-        <a href="/projects" data-nav><span class="menu-num">02</span><span class="menu-label" data-text="Projects">Projects</span></a>
+        <a href="/#work"><span class="menu-num">02</span><span class="menu-label" data-text="Projects">Projects</span></a>
       </li>
       <li class="menu-item" data-menu-route="/" data-menu-anchor="about">
         <a href="/#about"><span class="menu-num">03</span><span class="menu-label" data-text="About">About</span></a>
@@ -304,5 +306,13 @@
     <p style="padding: 2rem; font-family: sans-serif;">This portfolio needs JavaScript to show the site. Please enable JavaScript and reload.</p>
   </noscript>
 
+<script>
+(function(){
+  function mark(){ try{ sessionStorage.setItem('ccdEntered','1'); }catch(e){} }
+  var a=document.getElementById('loaderEnter'), b=document.getElementById('loaderEnterQuiet');
+  if(a) a.addEventListener('click',mark);
+  if(b) b.addEventListener('click',mark);
+})();
+</script>
 </body>
 </html>

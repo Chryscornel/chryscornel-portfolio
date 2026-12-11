@@ -22,7 +22,7 @@
 
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&amp;family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&amp;family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&amp;family=Instrument+Serif:ital@1&amp;display=swap" rel="stylesheet"/>
 <!-- Brand heading font: Mont (licensed, not on Google Fonts). Drop Mont-*.woff2 files
      next to this HTML file and uncomment the @font-face block at the top of <style> below
      to have every heading render in true Mont. Poppins is the fallback until then. -->
@@ -2253,8 +2253,114 @@ html{scroll-padding-top:104px;}
 .beyond-card::before{z-index:1;}
 .beyond-card .content{z-index:2;}
 </style>
+<style id="ccd-structure">
+/* ===== CCD structure correction 2026-12-11: loader gate + work list in scroll ===== */
+html.ccd-gate-open, html.ccd-gate-open body{overflow:hidden;}
+html.ccd-entered #ccdGate{display:none !important;}
+#ccdGate{position:fixed;inset:0;z-index:999;background:#050509;color:#F5F5F8;display:flex;align-items:center;justify-content:center;text-align:center;padding:2rem;transition:opacity .7s ease, transform .7s ease;}
+#ccdGate.ccd-gate-leaving{opacity:0;transform:translateY(-4vh);pointer-events:none;}
+.ccd-gate-inner{display:flex;flex-direction:column;align-items:center;max-width:420px;}
+.ccd-gate-logo{width:250px;height:auto;object-fit:contain;animation:ccdGatePulse 2.6s ease-in-out infinite;}
+@keyframes ccdGatePulse{0%,100%{transform:scale(1);opacity:.92}50%{transform:scale(1.05);opacity:1}}
+.ccd-gate-name{font-family:var(--display);font-weight:700;font-size:1.6rem;letter-spacing:.02em;margin:22px 0 8px;}
+.ccd-gate-line{color:var(--grey);line-height:1.6;font-size:.95rem;margin:0 0 26px;}
+.ccd-gate-bar{width:180px;height:2px;background:rgba(245,245,248,.14);border-radius:2px;overflow:hidden;margin-bottom:30px;}
+.ccd-gate-bar span{display:block;height:100%;width:40%;background:#ffb703;border-radius:2px;animation:ccdGateBar 1.6s ease-in-out infinite;}
+@keyframes ccdGateBar{0%{transform:translateX(-110%)}100%{transform:translateX(280%)}}
+#ccdGateEnter{cursor:pointer;}
+@media (prefers-reduced-motion: reduce){.ccd-gate-logo,.ccd-gate-bar span{animation:none;}}
+
+.ccd-work-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px;}
+.ccd-work-head .section-head .ccd-serif{font-family:'Instrument Serif',Georgia,serif;font-style:italic;font-weight:400;letter-spacing:0;}
+.ccd-filters{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 38px;}
+.ccd-filter{appearance:none;border:1px solid var(--line-soft);background:transparent;color:var(--grey);font-family:var(--body);font-size:.85rem;font-weight:600;padding:9px 18px;border-radius:999px;cursor:pointer;transition:all .25s ease;white-space:nowrap;}
+.ccd-filter:hover{color:var(--white);border-color:var(--gold);}
+.ccd-filter.ccd-active{background:#ffb703;border-color:#ffb703;color:#050509;}
+.ccd-filter .ccd-count{opacity:.65;font-weight:500;margin-left:6px;font-size:.78rem;}
+.ccd-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px 36px;perspective:1200px;}
+.ccd-card-wrap{perspective:1100px;}
+.ccd-card{display:block;text-decoration:none;color:var(--white);transform-origin:50% 50%;will-change:transform;transform-style:preserve-3d;}
+.ccd-card-media{position:relative;border-radius:18px;overflow:hidden;background:#101018;aspect-ratio:4/3.1;border:1px solid var(--line-soft);}
+.ccd-card-media img,.ccd-card-media video{width:100%;height:100%;object-fit:cover;display:block;}
+.ccd-card-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,5,9,.55),rgba(5,5,9,0) 55%);opacity:0;pointer-events:none;}
+.ccd-card-badge{display:inline-block;margin-top:10px;background:rgba(255,183,3,.1);color:#ffb703;font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:5px 11px;border-radius:999px;border:1px solid rgba(255,183,3,.4);}
+#ccdGl{position:fixed;inset:0;width:100%;height:100%;z-index:4;pointer-events:none;}
+.ccd-card-media.ccd-gl-on img,.ccd-card-media.ccd-gl-on video{opacity:0;}
+.ccd-card-meta{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding:16px 4px 0;}
+.ccd-card-title{font-family:var(--display);font-weight:700;font-size:1.25rem;line-height:1.2;margin:0;}
+.ccd-card-desc{color:var(--grey);font-size:.9rem;line-height:1.55;margin:6px 0 0;}
+.ccd-card-cat{color:#ffb703;font-size:.7rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;white-space:nowrap;padding-top:6px;}
+.ccd-card:hover .ccd-card-title{color:#ffb703;}
+.ccd-grid-loading{color:var(--grey);padding:30px 0;}
+@media (max-width:640px){
+  .ccd-grid{gap:30px 16px;}
+  .ccd-card-media{aspect-ratio:3/3.4;border-radius:14px;}
+  .ccd-card-title{font-size:1rem;}
+  .ccd-card-desc{font-size:.8rem;}
+  .ccd-card-cat{display:none;}
+  .ccd-filters{gap:8px;}
+  .ccd-filter{padding:8px 13px;font-size:.78rem;}
+  .ccd-gate-logo{width:200px;}
+}
+</style>
 </head>
 <body>
+<!-- CCD loader gate: first thing on entry, Enter opens the site at the hero -->
+<div id="ccdGate" role="dialog" aria-modal="true" aria-label="Welcome to CCD Concept">
+  <div class="ccd-gate-inner">
+    <img class="ccd-gate-logo" src="/media/logo.webp" alt="CCD Concept logo">
+    <p class="ccd-gate-name">CCD Concept</p>
+    <p class="ccd-gate-line">Social Media Branding and AI Video Ads Expert.</p>
+    <div class="ccd-gate-bar" aria-hidden="true"><span></span></div>
+    <button class="btn btn-solid" id="ccdGateEnter" type="button">Enter</button>
+  </div>
+</div>
+<noscript><style>#ccdGate{display:none !important;}</style></noscript>
+<script>
+(function(){
+  var gate = document.getElementById('ccdGate');
+  var entered = false;
+  try { entered = sessionStorage.getItem('ccdEntered') === '1'; } catch(e) {}
+  if (entered) {
+    document.documentElement.classList.add('ccd-entered');
+    if (gate) gate.remove();
+    if (location.hash) {
+      document.documentElement.style.scrollBehavior = 'auto';
+      var jump = function(){
+        var t = document.querySelector(location.hash);
+        if (t) t.scrollIntoView();
+        setTimeout(function(){ document.documentElement.style.scrollBehavior = ''; }, 60);
+      };
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', jump);
+      else jump();
+      window.addEventListener('load', jump);
+    }
+    return;
+  }
+  document.documentElement.classList.add('ccd-gate-open');
+  window.scrollTo(0, 0);
+  var btn = document.getElementById('ccdGateEnter');
+  function enter(){
+    try { sessionStorage.setItem('ccdEntered', '1'); } catch(e) {}
+    document.documentElement.classList.remove('ccd-gate-open');
+    document.documentElement.classList.add('ccd-entered');
+    if (gate) {
+      gate.classList.add('ccd-gate-leaving');
+      setTimeout(function(){ gate.remove(); }, 750);
+    }
+    if (location.hash) {
+      var t = document.querySelector(location.hash);
+      if (t) { t.scrollIntoView(); return; }
+    }
+    window.scrollTo(0, 0);
+  }
+  if (btn) { btn.addEventListener('click', enter); btn.focus(); }
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Enter' && document.getElementById('ccdGate')) enter();
+  });
+})();
+</script>
+
 <header id="siteHeader">
 <div class="wrap">
 <nav>
@@ -2264,14 +2370,14 @@ html{scroll-padding-top:104px;}
 <ul class="nav-links">
 <li><a href="#about">About</a></li>
 <li><a href="#skills">Expertise</a></li>
-<li><a href="/projects/">Work</a></li>
+<li><a href="#work">Work</a></li>
 <li><a href="#process">Process</a></li>
 <li><a href="#certifications">Certifications</a></li>
 <li><a href="#testimonials">Reviews</a></li>
 <li><a href="#contact">Contact</a></li>
 </ul>
 <div class="nav-cta">
-<a class="btn btn-outline" href="/projects/" rel="noopener" target="_blank">View Portfolio</a>
+<a class="btn btn-outline" href="#work">View Portfolio</a>
 <a class="btn btn-solid" href="https://calendar.app.google/2vxEoYp4PdDsuFoR6" rel="noopener" target="_blank">Book a Call</a>
 <button class="burger" id="navBurger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
 <span></span><span></span><span></span>
@@ -2282,12 +2388,12 @@ html{scroll-padding-top:104px;}
 <div class="mobile-menu" id="mobileMenu" hidden="">
 <a href="#about">About</a>
 <a href="#skills">Expertise</a>
-<a href="/projects/">Work</a>
+<a href="#work">Work</a>
 <a href="#process">Process</a>
 <a href="#certifications">Certifications</a>
 <a href="#testimonials">Testimonials</a>
 <a href="#contact">Contact</a>
-<a class="mm-cta" href="/projects/" rel="noopener" target="_blank">View Portfolio</a>
+<a class="mm-cta" href="#work">View Portfolio</a>
 </div>
 </header>
 <!-- ============ HERO ============ -->
@@ -2320,7 +2426,7 @@ html{scroll-padding-top:104px;}
 </div>
 </div>
 <div class="hero-btns hero-btns-row">
-<a class="btn btn-outline" href="/projects/">View Portfolio</a>
+<a class="btn btn-outline" href="#work">View Portfolio</a>
 <a class="btn btn-solid" href="https://calendar.app.google/2vxEoYp4PdDsuFoR6" rel="noopener" target="_blank">Book a Call</a>
 </div>
 <!-- Trusted industries marquee: lives inside the hero, directly above Scroll Down -->
@@ -2423,10 +2529,16 @@ html{scroll-padding-top:104px;}
 <!-- ============ PORTFOLIO ============ -->
 <section id="work">
 <div class="wrap">
+<div class="ccd-work-head">
+<div>
 <div class="eyebrow reveal">Portfolio</div>
-<h2 class="section-head reveal">Featured Work.</h2>
-<p class="reveal" style="max-width:640px;margin:18px 0 28px;color:var(--grey);line-height:1.7;">Selected projects across branding, social media, AI video and presentations. Open the portfolio page to filter the work and read each case study.</p>
-<p class="reveal"><a class="btn btn-solid" href="/projects/">View Portfolio</a></p>
+<h2 class="section-head reveal"><span class="ccd-serif">Selected</span> Projects</h2>
+</div>
+<p class="reveal" style="max-width:420px;color:var(--grey);line-height:1.7;margin:0;">Selected projects across branding, social media, AI video and presentations. Filter the work, then open any project to read its case study.</p>
+</div>
+<div class="ccd-filters" id="ccdFilters" role="group" aria-label="Project categories"></div>
+<div class="ccd-grid" id="ccdGrid"><p class="ccd-grid-loading">Loading projects.</p></div>
+<noscript><p style="color:var(--grey);">Enable JavaScript to browse the projects here, or open the <a href="/projects/" style="color:#ffb703;">portfolio page</a>.</p></noscript>
 </div>
 </section>
 <!-- ============ PROCESS ============ -->
@@ -3207,5 +3319,375 @@ var WHATSAPP_TEXT   = "Hi Cornelius, I found your portfolio and I'd like to disc
   });
 })();
 </script>
+
+<script>
+/* CCD work list inside the home scroll, 2026-12-11 structure correction.
+   Native grid, no iframe, page scroll stays smooth. The project frames
+   bend and ripple like water while scrolling, in the spirit of the
+   reference projects page motion: a WebGL plane per visible frame with
+   a scroll velocity driven bend, wave distortion and slight chromatic
+   shift, springing back as the scroll settles. DOM fallback keeps the
+   same wobble transform if WebGL is unavailable. This animation lives
+   only in this Work section. */
+(function(){
+  var grid = document.getElementById('ccdGrid');
+  var filtersEl = document.getElementById('ccdFilters');
+  if (!grid || !filtersEl) return;
+  var CATS = ['All', 'Branding', 'Social Media', 'AI Video', 'Presentations'];
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var cards = [];
+
+  function esc(s){ return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+  function badge(p){
+    if (/recreated spec/i.test(p.descriptor || '')) return 'Recreated spec ad edit';
+    if ((p.tags || []).indexOf('Video Editing') !== -1) return 'Video edit';
+    return '';
+  }
+  function mediaHtml(p){
+    if (p.videos && p.videos.length) {
+      var v = p.videos[0];
+      return '<div class="ccd-card-media"><video muted loop playsinline preload="metadata" crossorigin="anonymous" poster="' + esc(v.poster || '') + '" data-src="' + esc(v.src) + '" aria-label="' + esc(p.title) + ' video"></video></div>';
+    }
+    var img = (p.images && p.images[0]) ? p.images[0] : {image:'', alt:p.title};
+    return '<div class="ccd-card-media"><img loading="lazy" crossorigin="anonymous" src="' + esc(img.image) + '" alt="' + esc(img.alt || p.title) + '"></div>';
+  }
+
+  /* ---- scroll velocity, spring decay ---- */
+  var lastY = window.scrollY || 0;
+  var vel = 0;        /* smoothed px per frame */
+  var wobble = 0;     /* spring value driven by velocity */
+  var wobbleVel = 0;
+  var running = false;
+  var startTime = performance.now();
+
+  function clamp(v, a, b){ return Math.max(a, Math.min(b, v)); }
+
+  /* ---- WebGL bend layer ---- */
+  var gl = null, glProg = null, glCanvas = null, glReady = false;
+  var uRect, uBend, uTime, uAmp, uTex, uCover, uRadius, uRes;
+  function initGL(){
+    if (reduce) return;
+    try {
+      glCanvas = document.createElement('canvas');
+      glCanvas.id = 'ccdGl';
+      glCanvas.setAttribute('aria-hidden', 'true');
+      document.body.appendChild(glCanvas);
+      gl = glCanvas.getContext('webgl', {alpha:true, antialias:true, premultipliedAlpha:false});
+      if (!gl) return;
+      var vs = [
+        'precision mediump float;',
+        'attribute vec2 aPos;',
+        'uniform vec4 uRect;',      /* x, y, w, h in CSS px, y from top */
+        'uniform vec2 uRes;',
+        'uniform float uBend;',     /* signed bend strength */
+        'uniform float uAmp;',
+        'uniform float uTime;',
+        'varying vec2 vUv;',
+        'varying vec2 vLocal;',
+        'void main(){',
+        '  vUv = aPos;',
+        '  vec2 px = uRect.xy + aPos * uRect.zw;',
+        '  vec2 c = aPos - 0.5;',
+        '  float bendAmt = uBend;',
+        '  /* frame bends like a flexible sheet in water: edges lag, middle leads */',
+        '  px.y += sin(aPos.x * 3.14159) * bendAmt * uRect.w * 0.42;',
+        '  px.x += sin(aPos.y * 3.14159) * bendAmt * uRect.z * 0.16;',
+        '  /* travelling ripple across the frame */',
+        '  px.x += sin(aPos.y * 9.0 - uTime * 7.0) * uAmp * 7.0 * sin(aPos.x * 3.14159);',
+        '  px.y += cos(aPos.x * 7.0 - uTime * 6.0) * uAmp * 5.0 * sin(aPos.y * 3.14159);',
+        '  /* bulge toward viewer at centre while bending */',
+        '  float bulge = 1.0 + abs(bendAmt) * 0.55 * (1.0 - dot(c, c) * 2.4);',
+        '  vec2 centre = uRect.xy + uRect.zw * 0.5;',
+        '  px = centre + (px - centre) * bulge;',
+        '  vLocal = px - uRect.xy;',
+        '  vec2 clip = vec2(px.x / uRes.x * 2.0 - 1.0, 1.0 - px.y / uRes.y * 2.0);',
+        '  gl_Position = vec4(clip, 0.0, 1.0);',
+        '}'
+      ].join('\n');
+      var fs = [
+        'precision mediump float;',
+        'uniform sampler2D uTex;',
+        'uniform vec4 uCover;',   /* uv offset xy, uv scale zw for cover fit */
+        'uniform vec2 uRectSize;',
+        'uniform float uRadius;',
+        'uniform float uAmp;',
+        'uniform float uTime;',
+        'varying vec2 vUv;',
+        'varying vec2 vLocal;',
+        'float roundedBox(vec2 p, vec2 b, float r){',
+        '  vec2 q = abs(p) - b + r;',
+        '  return length(max(q, 0.0)) + min(max(q.x, q.y), 0.0) - r;',
+        '}',
+        'void main(){',
+        '  vec2 uv = vUv;',
+        '  /* water refraction inside the frame */',
+        '  uv.x += sin(vUv.y * 16.0 - uTime * 8.0) * uAmp * 0.012;',
+        '  uv.y += cos(vUv.x * 13.0 - uTime * 7.0) * uAmp * 0.010;',
+        '  vec2 tuv = uCover.xy + uv * uCover.zw;',
+        '  float shift = uAmp * 0.004;',
+        '  vec4 col;',
+        '  col.r = texture2D(uTex, tuv + vec2(shift, 0.0)).r;',
+        '  col.g = texture2D(uTex, tuv).g;',
+        '  col.b = texture2D(uTex, tuv - vec2(shift, 0.0)).b;',
+        '  col.a = 1.0;',
+        '  vec2 p = vLocal - uRectSize * 0.5;',
+        '  float d = roundedBox(p, uRectSize * 0.5, uRadius);',
+        '  float alpha = 1.0 - smoothstep(-1.0, 1.0, d);',
+        '  if (alpha <= 0.001) discard;',
+        '  gl_FragColor = vec4(col.rgb, alpha);',
+        '}'
+      ].join('\n');
+      function shader(type, src){
+        var sh = gl.createShader(type);
+        gl.shaderSource(sh, src); gl.compileShader(sh);
+        if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(sh));
+        return sh;
+      }
+      glProg = gl.createProgram();
+      gl.attachShader(glProg, shader(gl.VERTEX_SHADER, vs));
+      gl.attachShader(glProg, shader(gl.FRAGMENT_SHADER, fs));
+      gl.linkProgram(glProg);
+      if (!gl.getProgramParameter(glProg, gl.LINK_STATUS)) throw new Error('link: ' + gl.getProgramInfoLog(glProg));
+      gl.useProgram(glProg);
+      /* subdivided plane 28 x 20 */
+      var SEGX = 28, SEGY = 20, verts = [], idx = [];
+      for (var y = 0; y <= SEGY; y++) for (var x = 0; x <= SEGX; x++) verts.push(x / SEGX, y / SEGY);
+      for (var j = 0; j < SEGY; j++) for (var i = 0; i < SEGX; i++) {
+        var a = j * (SEGX + 1) + i, b = a + 1, c2 = a + SEGX + 1, d2 = c2 + 1;
+        idx.push(a, c2, b, b, c2, d2);
+      }
+      var vb = gl.createBuffer();
+      gl.bindBuffer(gl.ARRAY_BUFFER, vb);
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(verts), gl.STATIC_DRAW);
+      var ib = gl.createBuffer();
+      gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, ib);
+      gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array(idx), gl.STATIC_DRAW);
+      var loc = gl.getAttribLocation(glProg, 'aPos');
+      gl.enableVertexAttribArray(loc);
+      gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+      gl.enable(gl.BLEND);
+      gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+      uRect = gl.getUniformLocation(glProg, 'uRect');
+      uBend = gl.getUniformLocation(glProg, 'uBend');
+      uTime = gl.getUniformLocation(glProg, 'uTime');
+      uAmp = gl.getUniformLocation(glProg, 'uAmp');
+      uTex = gl.getUniformLocation(glProg, 'uTex');
+      uCover = gl.getUniformLocation(glProg, 'uCover');
+      uRadius = gl.getUniformLocation(glProg, 'uRadius');
+      uRes = gl.getUniformLocation(glProg, 'uRes');
+      gl.uniform1i(uTex, 0);
+      glReady = true;
+      sizeGL();
+      window.addEventListener('resize', sizeGL);
+    } catch(e) {
+      glReady = false;
+      if (window.console) console.warn('CCD GL bend unavailable, DOM wobble fallback:', e && e.message);
+      if (glCanvas) glCanvas.remove();
+    }
+  }
+  function sizeGL(){
+    if (!glCanvas || !gl) return;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    glCanvas.width = Math.round(window.innerWidth * dpr);
+    glCanvas.height = Math.round(window.innerHeight * dpr);
+    gl.viewport(0, 0, glCanvas.width, glCanvas.height);
+  }
+  function makeTexture(){
+    var t = gl.createTexture();
+    gl.bindTexture(gl.TEXTURE_2D, t);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array([16,16,24,255]));
+    return t;
+  }
+  function coverUv(texW, texH, rectW, rectH){
+    if (!texW || !texH) return [0, 0, 1, 1];
+    var texAspect = texW / texH, rectAspect = rectW / rectH;
+    if (texAspect > rectAspect) {
+      var sx = rectAspect / texAspect;
+      return [(1 - sx) / 2, 0, sx, 1];
+    }
+    var sy = texAspect / rectAspect;
+    return [0, (1 - sy) / 2, 1, sy];
+  }
+
+  function drawGL(time){
+    if (!glReady) return;
+    gl.clearColor(0, 0, 0, 0);
+    gl.clear(gl.COLOR_BUFFER_BIT);
+    var vw = window.innerWidth, vh = window.innerHeight;
+    gl.uniform2f(uRes, vw, vh);
+    gl.uniform1f(uTime, time);
+    var bend = clamp(wobble, -0.11, 0.11);
+    var amp = clamp(Math.abs(wobble) * 6, 0, 1);
+    gl.uniform1f(uBend, bend);
+    gl.uniform1f(uAmp, amp);
+    for (var i = 0; i < cards.length; i++) {
+      var c = cards[i];
+      if (c.wrap.style.display === 'none' || !c.texReady) continue;
+      var r = c.media.getBoundingClientRect();
+      if (r.bottom < -60 || r.top > vh + 60 || r.right < 0 || r.left > vw) continue;
+      gl.bindTexture(gl.TEXTURE_2D, c.tex);
+      if (c.video && c.video.readyState >= 2 && !c.video.paused) {
+        try { gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, c.video); } catch(e) {}
+        c.texW = c.video.videoWidth; c.texH = c.video.videoHeight;
+      }
+      var cov = coverUv(c.texW, c.texH, r.width, r.height);
+      gl.uniform4f(uRect, r.left, r.top, r.width, r.height);
+      gl.uniform4f(uCover, cov[0], cov[1], cov[2], cov[3]);
+      gl.uniform2f(gl.getUniformLocation(glProg, 'uRectSize'), r.width, r.height);
+      gl.uniform1f(uRadius, window.innerWidth <= 640 ? 14 : 18);
+      gl.drawElements(gl.TRIANGLES, 28 * 20 * 6, gl.UNSIGNED_SHORT, 0);
+    }
+  }
+
+  function frame(){
+    var y = window.scrollY || 0;
+    var dy = y - lastY;
+    lastY = y;
+    vel += (dy - vel) * 0.35;
+    /* spring toward velocity target, overshoots for the shaky settle */
+    var target = clamp(vel * 0.0038, -0.11, 0.11);
+    wobbleVel += (target - wobble) * 0.16;
+    wobbleVel *= 0.78;
+    wobble += wobbleVel;
+    var time = (performance.now() - startTime) / 1000;
+    /* DOM wobble: title moves with the frame, pairs share the same motion */
+    var skew = clamp(wobble * 26, -4.5, 4.5);
+    var rot = clamp(wobble * 12, -2, 2);
+    var lag = clamp(wobble * 130, -22, 22);
+    var squash = 1 - Math.abs(wobble) * 0.22;
+    var vh = window.innerHeight || 800;
+    for (var i = 0; i < cards.length; i++) {
+      var c = cards[i];
+      if (c.wrap.style.display === 'none') continue;
+      var r = c.wrap.getBoundingClientRect();
+      if (r.bottom < -120 || r.top > vh + 120) continue;
+      c.card.style.transform = 'translateY(' + lag.toFixed(2) + 'px) rotate(' + rot.toFixed(3) + 'deg) skewY(' + skew.toFixed(3) + 'deg) scaleY(' + squash.toFixed(4) + ')';
+    }
+    drawGL(time);
+    var active = Math.abs(vel) > 0.05 || Math.abs(wobble) > 0.0006 || Math.abs(wobbleVel) > 0.0006;
+    if (active || workNear()) {
+      requestAnimationFrame(frame);
+    } else {
+      running = false;
+      cards.forEach(function(c){ c.card.style.transform = ''; });
+      drawGL(time);
+    }
+  }
+  function workNear(){
+    var r = grid.getBoundingClientRect();
+    return r.bottom > -200 && r.top < (window.innerHeight || 800) + 200;
+  }
+  function kick(){
+    if (reduce || running) return;
+    running = true;
+    lastY = window.scrollY || 0;
+    requestAnimationFrame(frame);
+  }
+  window.addEventListener('scroll', kick, {passive:true});
+  window.addEventListener('resize', kick);
+  /* verification hook: inject a wobble impulse */
+  window.__ccdWobble = function(v){ wobbleVel += (v || 0.05); kick(); };
+
+  var videoObserver = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      var v = en.target;
+      if (en.isIntersecting) {
+        if (!v.src && v.dataset.src) v.src = v.dataset.src;
+        var pr = v.play(); if (pr && pr.catch) pr.catch(function(){});
+      } else {
+        v.pause();
+      }
+    });
+  }, {threshold: 0.25}) : null;
+
+  function render(projects){
+    var counts = {All: projects.length};
+    CATS.slice(1).forEach(function(c){ counts[c] = projects.filter(function(p){ return p.category === c; }).length; });
+    filtersEl.innerHTML = CATS.map(function(c, i){
+      return '<button type="button" class="ccd-filter' + (i === 0 ? ' ccd-active' : '') + '" data-cat="' + esc(c) + '">' + esc(c) + '<span class="ccd-count">' + counts[c] + '</span></button>';
+    }).join('');
+    grid.innerHTML = projects.map(function(p){
+      var b = badge(p);
+      return '<div class="ccd-card-wrap" data-cat="' + esc(p.category) + '">' +
+        '<a class="ccd-card" href="/projects/' + esc(p.slug) + '" aria-label="' + esc(p.title) + ', ' + esc(p.descriptor) + ', view case study">' +
+        mediaHtml(p) +
+        '<div class="ccd-card-meta"><div><h3 class="ccd-card-title">' + esc(p.title) + '</h3>' +
+        '<p class="ccd-card-desc">' + esc(p.descriptor) + '</p>' +
+        (b ? '<span class="ccd-card-badge">' + esc(b) + '</span>' : '') +
+        '</div><span class="ccd-card-cat">' + esc(p.category) + '</span></div>' +
+        '</a></div>';
+    }).join('');
+    initGL();
+    cards = Array.prototype.map.call(grid.querySelectorAll('.ccd-card-wrap'), function(wrap){
+      var media = wrap.querySelector('.ccd-card-media');
+      var img = media.querySelector('img');
+      var video = media.querySelector('video');
+      var c = {wrap: wrap, card: wrap.querySelector('.ccd-card'), media: media, img: img, video: video, tex: null, texReady: false, texW: 0, texH: 0};
+      if (glReady) {
+        c.tex = makeTexture();
+        var srcEl = video || img;
+        var loadTex = function(){
+          try {
+            gl.bindTexture(gl.TEXTURE_2D, c.tex);
+            gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, srcEl);
+            c.texW = video ? (video.videoWidth || 640) : img.naturalWidth;
+            c.texH = video ? (video.videoHeight || 360) : img.naturalHeight;
+            c.texReady = true;
+            media.classList.add('ccd-gl-on');
+            kick();
+          } catch(e) { c.texReady = false; }
+        };
+        if (video) {
+          /* poster texture first so the frame is never blank */
+          var poster = new Image();
+          poster.crossOrigin = 'anonymous';
+          poster.onload = function(){
+            try {
+              gl.bindTexture(gl.TEXTURE_2D, c.tex);
+              gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, poster);
+              c.texW = poster.naturalWidth; c.texH = poster.naturalHeight;
+              c.texReady = true;
+              media.classList.add('ccd-gl-on');
+              kick();
+            } catch(e) {}
+          };
+          if (video.getAttribute('poster')) poster.src = video.getAttribute('poster');
+          video.addEventListener('loadeddata', loadTex);
+        } else if (img) {
+          if (img.complete && img.naturalWidth) loadTex();
+          else img.addEventListener('load', loadTex);
+        }
+      }
+      return c;
+    });
+    if (videoObserver) grid.querySelectorAll('video').forEach(function(v){ videoObserver.observe(v); });
+    filtersEl.addEventListener('click', function(e){
+      var btn = e.target.closest('.ccd-filter');
+      if (!btn) return;
+      filtersEl.querySelectorAll('.ccd-filter').forEach(function(b){ b.classList.toggle('ccd-active', b === btn); });
+      var cat = btn.dataset.cat;
+      cards.forEach(function(c){
+        c.wrap.style.display = (cat === 'All' || c.wrap.dataset.cat === cat) ? '' : 'none';
+      });
+      kick();
+    });
+    kick();
+  }
+
+  fetch('/projects.json').then(function(r){
+    if (!r.ok) throw new Error('projects.json ' + r.status);
+    return r.json();
+  }).then(function(d){
+    render(Array.isArray(d.projects) ? d.projects : []);
+  }).catch(function(){
+    grid.innerHTML = '<p class="ccd-grid-loading">The projects could not load here. Open the <a href="/projects/" style="color:#ffb703;">portfolio page</a> instead.</p>';
+  });
+})();
+</script>
+
 </body>
 </html>
