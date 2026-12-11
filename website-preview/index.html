@@ -2281,11 +2281,10 @@ html.ccd-entered #ccdGate{display:none !important;}
 .ccd-card-wrap{perspective:1100px;}
 .ccd-card{display:block;text-decoration:none;color:var(--white);transform-origin:50% 50%;will-change:transform;transform-style:preserve-3d;}
 .ccd-card-media{position:relative;border-radius:18px;overflow:hidden;background:#101018;aspect-ratio:4/3.1;border:1px solid var(--line-soft);}
-.ccd-card-media img,.ccd-card-media video{width:100%;height:100%;object-fit:cover;display:block;}
+.ccd-card-media img,.ccd-card-media video{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.19,1,.22,1);}
+.ccd-card:hover .ccd-card-media img,.ccd-card:hover .ccd-card-media video{transform:scale(1.04);}
 .ccd-card-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,5,9,.55),rgba(5,5,9,0) 55%);opacity:0;pointer-events:none;}
 .ccd-card-badge{display:inline-block;margin-top:10px;background:rgba(255,183,3,.1);color:#ffb703;font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:5px 11px;border-radius:999px;border:1px solid rgba(255,183,3,.4);}
-#ccdGl{position:fixed;inset:0;width:100%;height:100%;z-index:4;pointer-events:none;}
-.ccd-card-media.ccd-gl-on img,.ccd-card-media.ccd-gl-on video{opacity:0;}
 .ccd-card-meta{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding:16px 4px 0;}
 .ccd-card-title{font-family:var(--display);font-weight:700;font-size:1.25rem;line-height:1.2;margin:0;}
 .ccd-card-desc{color:var(--grey);font-size:.9rem;line-height:1.55;margin:6px 0 0;}
@@ -2749,7 +2748,7 @@ html.ccd-entered #ccdGate{display:none !important;}
 <p class="form-note" style="margin-top:18px;">Behance: <a href="https://www.behance.net/cornelichiemik" rel="noopener" target="_blank">behance.net/cornelichiemik</a><br/>Instagram and TikTok: @chryscorneldesign</p>
 </div>
 </div>
-<form action="https://formsubmit.co/chryscorneldesign@gmail.com" class="contact-form reveal" method="POST">
+<form action="https://formsubmit.co/c3f82aa7cd5d5e0b0d1ba401f1cf062a" class="contact-form reveal" method="POST">
 <input name="_subject" type="hidden" value="New enquiry from Chryscornel Design site"/>
 <input name="_captcha" type="hidden" value="false"/>
 <input name="_template" type="hidden" value="table"/>
@@ -3290,30 +3289,41 @@ var WHATSAPP_TEXT   = "Hi Cornelius, I found your portfolio and I'd like to disc
     if(btn){ btn.disabled = true; btn.textContent = 'Sending...'; }
     say('Sending your message...', 'busy');
 
-    fetch('https://formsubmit.co/ajax/' + EMAIL, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({
-        name: name, email: email, message: message,
-        _subject: 'New enquiry from Chryscornel Design site',
-        _template: 'table', _captcha: 'false'
+    /* FormSubmit endpoint activated 2026-12-11 for chryscorneldesign@gmail.com.
+       The alias string replaces the naked email address, as FormSubmit
+       recommends, so the address is not exposed to scrapers. One automatic
+       retry covers a transient form service hiccup before the mailto
+       fallback, which now only fires on genuine failure. */
+    var ENDPOINT = 'https://formsubmit.co/ajax/c3f82aa7cd5d5e0b0d1ba401f1cf062a';
+    function attempt(triesLeft){
+      return fetch(ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          name: name, email: email, message: message,
+          _subject: 'New enquiry from Chryscornel Design site',
+          _template: 'table', _captcha: 'false'
+        })
       })
-    })
-    .then(function(r){ return r.json().catch(function(){ return {}; }); })
-    .then(function(res){
-      if(res && (res.success === 'true' || res.success === true)){
+      .then(function(r){ return r.json().catch(function(){ return {}; }); })
+      .then(function(res){
+        if(res && (res.success === 'true' || res.success === true)) return true;
+        if(triesLeft > 0) return new Promise(function(done){ setTimeout(done, 1500); }).then(function(){ return attempt(triesLeft - 1); });
+        return false;
+      })
+      .catch(function(){
+        if(triesLeft > 0) return new Promise(function(done){ setTimeout(done, 1500); }).then(function(){ return attempt(triesLeft - 1); });
+        return false;
+      });
+    }
+    attempt(1).then(function(ok){
+      if(ok){
         say('Thanks, your message is on its way. I usually reply within one working day.', 'ok');
         form.reset();
       } else {
         say('That did not go through. Opening your email app instead.', 'bad');
         mailtoFallback(name, email, message);
       }
-    })
-    .catch(function(){
-      say('Could not reach the form service. Opening your email app instead.', 'bad');
-      mailtoFallback(name, email, message);
-    })
-    .finally(function(){
       if(btn){ btn.disabled = false; btn.textContent = label; }
     });
   });
@@ -3323,11 +3333,11 @@ var WHATSAPP_TEXT   = "Hi Cornelius, I found your portfolio and I'd like to disc
 <script>
 /* CCD work list inside the home scroll, 2026-12-11 structure correction.
    Native grid, no iframe, page scroll stays smooth. The project frames
-   bend and ripple like water while scrolling, in the spirit of the
-   reference projects page motion: a WebGL plane per visible frame with
-   a scroll velocity driven bend, wave distortion and slight chromatic
-   shift, springing back as the scroll settles. DOM fallback keeps the
-   same wobble transform if WebGL is unavailable. This animation lives
+   fold on a clean curve while scrolling, matched to a fresh study of
+   the reference projects page: position based fold around the
+   horizontal axis, flat at viewport centre, folding back toward the
+   top and bottom edges, with a small velocity fold that eases away.
+   No water, ripple or wave distortion anywhere. This animation lives
    only in this Work section. */
 (function(){
   var grid = document.getElementById('ccdGrid');
@@ -3352,229 +3362,55 @@ var WHATSAPP_TEXT   = "Hi Cornelius, I found your portfolio and I'd like to disc
     return '<div class="ccd-card-media"><img loading="lazy" crossorigin="anonymous" src="' + esc(img.image) + '" alt="' + esc(img.alt || p.title) + '"></div>';
   }
 
-  /* ---- scroll velocity, spring decay ---- */
+  /* ---- clean curved fold, matched to the reference study ----
+     Position based, not velocity based: the grid behaves like one
+     gently curved surface. A card near the vertical centre of the
+     viewport sits flat and sharp. As it moves toward the top it
+     folds back around its horizontal axis, foreshortening smoothly.
+     Toward the bottom it folds the other way. Scroll velocity adds
+     only a small extra fold that eases away as the scroll settles.
+     No ripple, no wave, no skew, no chromatic shift. The whole
+     card, media and title together, takes the transform. */
   var lastY = window.scrollY || 0;
   var vel = 0;        /* smoothed px per frame */
-  var wobble = 0;     /* spring value driven by velocity */
-  var wobbleVel = 0;
+  var foldBoost = 0;  /* small velocity fold, eased */
   var running = false;
-  var startTime = performance.now();
 
   function clamp(v, a, b){ return Math.max(a, Math.min(b, v)); }
-
-  /* ---- WebGL bend layer ---- */
-  var gl = null, glProg = null, glCanvas = null, glReady = false;
-  var uRect, uBend, uTime, uAmp, uTex, uCover, uRadius, uRes;
-  function initGL(){
-    if (reduce) return;
-    try {
-      glCanvas = document.createElement('canvas');
-      glCanvas.id = 'ccdGl';
-      glCanvas.setAttribute('aria-hidden', 'true');
-      document.body.appendChild(glCanvas);
-      gl = glCanvas.getContext('webgl', {alpha:true, antialias:true, premultipliedAlpha:false});
-      if (!gl) return;
-      var vs = [
-        'precision mediump float;',
-        'attribute vec2 aPos;',
-        'uniform vec4 uRect;',      /* x, y, w, h in CSS px, y from top */
-        'uniform vec2 uRes;',
-        'uniform float uBend;',     /* signed bend strength */
-        'uniform float uAmp;',
-        'uniform float uTime;',
-        'varying vec2 vUv;',
-        'varying vec2 vLocal;',
-        'void main(){',
-        '  vUv = aPos;',
-        '  vec2 px = uRect.xy + aPos * uRect.zw;',
-        '  vec2 c = aPos - 0.5;',
-        '  float bendAmt = uBend;',
-        '  /* frame bends like a flexible sheet in water: edges lag, middle leads */',
-        '  px.y += sin(aPos.x * 3.14159) * bendAmt * uRect.w * 0.42;',
-        '  px.x += sin(aPos.y * 3.14159) * bendAmt * uRect.z * 0.16;',
-        '  /* travelling ripple across the frame */',
-        '  px.x += sin(aPos.y * 9.0 - uTime * 7.0) * uAmp * 7.0 * sin(aPos.x * 3.14159);',
-        '  px.y += cos(aPos.x * 7.0 - uTime * 6.0) * uAmp * 5.0 * sin(aPos.y * 3.14159);',
-        '  /* bulge toward viewer at centre while bending */',
-        '  float bulge = 1.0 + abs(bendAmt) * 0.55 * (1.0 - dot(c, c) * 2.4);',
-        '  vec2 centre = uRect.xy + uRect.zw * 0.5;',
-        '  px = centre + (px - centre) * bulge;',
-        '  vLocal = px - uRect.xy;',
-        '  vec2 clip = vec2(px.x / uRes.x * 2.0 - 1.0, 1.0 - px.y / uRes.y * 2.0);',
-        '  gl_Position = vec4(clip, 0.0, 1.0);',
-        '}'
-      ].join('\n');
-      var fs = [
-        'precision mediump float;',
-        'uniform sampler2D uTex;',
-        'uniform vec4 uCover;',   /* uv offset xy, uv scale zw for cover fit */
-        'uniform vec2 uRectSize;',
-        'uniform float uRadius;',
-        'uniform float uAmp;',
-        'uniform float uTime;',
-        'varying vec2 vUv;',
-        'varying vec2 vLocal;',
-        'float roundedBox(vec2 p, vec2 b, float r){',
-        '  vec2 q = abs(p) - b + r;',
-        '  return length(max(q, 0.0)) + min(max(q.x, q.y), 0.0) - r;',
-        '}',
-        'void main(){',
-        '  vec2 uv = vUv;',
-        '  /* water refraction inside the frame */',
-        '  uv.x += sin(vUv.y * 16.0 - uTime * 8.0) * uAmp * 0.012;',
-        '  uv.y += cos(vUv.x * 13.0 - uTime * 7.0) * uAmp * 0.010;',
-        '  vec2 tuv = uCover.xy + uv * uCover.zw;',
-        '  float shift = uAmp * 0.004;',
-        '  vec4 col;',
-        '  col.r = texture2D(uTex, tuv + vec2(shift, 0.0)).r;',
-        '  col.g = texture2D(uTex, tuv).g;',
-        '  col.b = texture2D(uTex, tuv - vec2(shift, 0.0)).b;',
-        '  col.a = 1.0;',
-        '  vec2 p = vLocal - uRectSize * 0.5;',
-        '  float d = roundedBox(p, uRectSize * 0.5, uRadius);',
-        '  float alpha = 1.0 - smoothstep(-1.0, 1.0, d);',
-        '  if (alpha <= 0.001) discard;',
-        '  gl_FragColor = vec4(col.rgb, alpha);',
-        '}'
-      ].join('\n');
-      function shader(type, src){
-        var sh = gl.createShader(type);
-        gl.shaderSource(sh, src); gl.compileShader(sh);
-        if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(sh));
-        return sh;
-      }
-      glProg = gl.createProgram();
-      gl.attachShader(glProg, shader(gl.VERTEX_SHADER, vs));
-      gl.attachShader(glProg, shader(gl.FRAGMENT_SHADER, fs));
-      gl.linkProgram(glProg);
-      if (!gl.getProgramParameter(glProg, gl.LINK_STATUS)) throw new Error('link: ' + gl.getProgramInfoLog(glProg));
-      gl.useProgram(glProg);
-      /* subdivided plane 28 x 20 */
-      var SEGX = 28, SEGY = 20, verts = [], idx = [];
-      for (var y = 0; y <= SEGY; y++) for (var x = 0; x <= SEGX; x++) verts.push(x / SEGX, y / SEGY);
-      for (var j = 0; j < SEGY; j++) for (var i = 0; i < SEGX; i++) {
-        var a = j * (SEGX + 1) + i, b = a + 1, c2 = a + SEGX + 1, d2 = c2 + 1;
-        idx.push(a, c2, b, b, c2, d2);
-      }
-      var vb = gl.createBuffer();
-      gl.bindBuffer(gl.ARRAY_BUFFER, vb);
-      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(verts), gl.STATIC_DRAW);
-      var ib = gl.createBuffer();
-      gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, ib);
-      gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array(idx), gl.STATIC_DRAW);
-      var loc = gl.getAttribLocation(glProg, 'aPos');
-      gl.enableVertexAttribArray(loc);
-      gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
-      gl.enable(gl.BLEND);
-      gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
-      uRect = gl.getUniformLocation(glProg, 'uRect');
-      uBend = gl.getUniformLocation(glProg, 'uBend');
-      uTime = gl.getUniformLocation(glProg, 'uTime');
-      uAmp = gl.getUniformLocation(glProg, 'uAmp');
-      uTex = gl.getUniformLocation(glProg, 'uTex');
-      uCover = gl.getUniformLocation(glProg, 'uCover');
-      uRadius = gl.getUniformLocation(glProg, 'uRadius');
-      uRes = gl.getUniformLocation(glProg, 'uRes');
-      gl.uniform1i(uTex, 0);
-      glReady = true;
-      sizeGL();
-      window.addEventListener('resize', sizeGL);
-    } catch(e) {
-      glReady = false;
-      if (window.console) console.warn('CCD GL bend unavailable, DOM wobble fallback:', e && e.message);
-      if (glCanvas) glCanvas.remove();
-    }
-  }
-  function sizeGL(){
-    if (!glCanvas || !gl) return;
-    var dpr = Math.min(window.devicePixelRatio || 1, 2);
-    glCanvas.width = Math.round(window.innerWidth * dpr);
-    glCanvas.height = Math.round(window.innerHeight * dpr);
-    gl.viewport(0, 0, glCanvas.width, glCanvas.height);
-  }
-  function makeTexture(){
-    var t = gl.createTexture();
-    gl.bindTexture(gl.TEXTURE_2D, t);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
-    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
-    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array([16,16,24,255]));
-    return t;
-  }
-  function coverUv(texW, texH, rectW, rectH){
-    if (!texW || !texH) return [0, 0, 1, 1];
-    var texAspect = texW / texH, rectAspect = rectW / rectH;
-    if (texAspect > rectAspect) {
-      var sx = rectAspect / texAspect;
-      return [(1 - sx) / 2, 0, sx, 1];
-    }
-    var sy = texAspect / rectAspect;
-    return [0, (1 - sy) / 2, 1, sy];
-  }
-
-  function drawGL(time){
-    if (!glReady) return;
-    gl.clearColor(0, 0, 0, 0);
-    gl.clear(gl.COLOR_BUFFER_BIT);
-    var vw = window.innerWidth, vh = window.innerHeight;
-    gl.uniform2f(uRes, vw, vh);
-    gl.uniform1f(uTime, time);
-    var bend = clamp(wobble, -0.11, 0.11);
-    var amp = clamp(Math.abs(wobble) * 6, 0, 1);
-    gl.uniform1f(uBend, bend);
-    gl.uniform1f(uAmp, amp);
-    for (var i = 0; i < cards.length; i++) {
-      var c = cards[i];
-      if (c.wrap.style.display === 'none' || !c.texReady) continue;
-      var r = c.media.getBoundingClientRect();
-      if (r.bottom < -60 || r.top > vh + 60 || r.right < 0 || r.left > vw) continue;
-      gl.bindTexture(gl.TEXTURE_2D, c.tex);
-      if (c.video && c.video.readyState >= 2 && !c.video.paused) {
-        try { gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, c.video); } catch(e) {}
-        c.texW = c.video.videoWidth; c.texH = c.video.videoHeight;
-      }
-      var cov = coverUv(c.texW, c.texH, r.width, r.height);
-      gl.uniform4f(uRect, r.left, r.top, r.width, r.height);
-      gl.uniform4f(uCover, cov[0], cov[1], cov[2], cov[3]);
-      gl.uniform2f(gl.getUniformLocation(glProg, 'uRectSize'), r.width, r.height);
-      gl.uniform1f(uRadius, window.innerWidth <= 640 ? 14 : 18);
-      gl.drawElements(gl.TRIANGLES, 28 * 20 * 6, gl.UNSIGNED_SHORT, 0);
-    }
-  }
 
   function frame(){
     var y = window.scrollY || 0;
     var dy = y - lastY;
     lastY = y;
-    vel += (dy - vel) * 0.35;
-    /* spring toward velocity target, overshoots for the shaky settle */
-    var target = clamp(vel * 0.0038, -0.11, 0.11);
-    wobbleVel += (target - wobble) * 0.16;
-    wobbleVel *= 0.78;
-    wobble += wobbleVel;
-    var time = (performance.now() - startTime) / 1000;
-    /* DOM wobble: title moves with the frame, pairs share the same motion */
-    var skew = clamp(wobble * 26, -4.5, 4.5);
-    var rot = clamp(wobble * 12, -2, 2);
-    var lag = clamp(wobble * 130, -22, 22);
-    var squash = 1 - Math.abs(wobble) * 0.22;
+    vel += (dy - vel) * 0.18;
+    var boostTarget = clamp(vel * 0.055, -7, 7);
+    foldBoost += (boostTarget - foldBoost) * 0.08;
     var vh = window.innerHeight || 800;
+    var centre = vh * 0.52;
+    var maxAngle = window.innerWidth <= 640 ? 30 : 26;
     for (var i = 0; i < cards.length; i++) {
       var c = cards[i];
       if (c.wrap.style.display === 'none') continue;
       var r = c.wrap.getBoundingClientRect();
-      if (r.bottom < -120 || r.top > vh + 120) continue;
-      c.card.style.transform = 'translateY(' + lag.toFixed(2) + 'px) rotate(' + rot.toFixed(3) + 'deg) skewY(' + skew.toFixed(3) + 'deg) scaleY(' + squash.toFixed(4) + ')';
+      if (r.bottom < -160 || r.top > vh + 160) {
+        if (c.angle) { c.angle = 0; c.card.style.transform = ''; c.card.style.opacity = ''; }
+        continue;
+      }
+      var offset = ((r.top + r.height / 2) - centre) / vh; /* -0.5 top .. 0.5 bottom */
+      var eased = Math.sign(offset) * Math.pow(Math.min(Math.abs(offset) * 2, 1), 1.35);
+      var target = clamp(-eased * maxAngle - foldBoost, -38, 38);
+      if (c.angle == null) c.angle = target;
+      c.angle += (target - c.angle) * 0.14;
+      var depth = -Math.abs(eased) * 90;
+      var fade = 1 - Math.abs(eased) * 0.14;
+      c.card.style.transform = 'rotateX(' + c.angle.toFixed(2) + 'deg) translateZ(' + depth.toFixed(1) + 'px)';
+      c.card.style.opacity = fade.toFixed(3);
     }
-    drawGL(time);
-    var active = Math.abs(vel) > 0.05 || Math.abs(wobble) > 0.0006 || Math.abs(wobbleVel) > 0.0006;
-    if (active || workNear()) {
+    var active = Math.abs(vel) > 0.05 || Math.abs(foldBoost) > 0.02 || workNear();
+    if (active) {
       requestAnimationFrame(frame);
     } else {
       running = false;
-      cards.forEach(function(c){ c.card.style.transform = ''; });
-      drawGL(time);
     }
   }
   function workNear(){
@@ -3589,8 +3425,8 @@ var WHATSAPP_TEXT   = "Hi Cornelius, I found your portfolio and I'd like to disc
   }
   window.addEventListener('scroll', kick, {passive:true});
   window.addEventListener('resize', kick);
-  /* verification hook: inject a wobble impulse */
-  window.__ccdWobble = function(v){ wobbleVel += (v || 0.05); kick(); };
+  /* verification hook: read the current fold angles */
+  window.__ccdFold = function(){ return cards.map(function(c){ return Math.round((c.angle || 0) * 10) / 10; }); };
 
   var videoObserver = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
     entries.forEach(function(en){
@@ -3621,47 +3457,11 @@ var WHATSAPP_TEXT   = "Hi Cornelius, I found your portfolio and I'd like to disc
         '</div><span class="ccd-card-cat">' + esc(p.category) + '</span></div>' +
         '</a></div>';
     }).join('');
-    initGL();
     cards = Array.prototype.map.call(grid.querySelectorAll('.ccd-card-wrap'), function(wrap){
       var media = wrap.querySelector('.ccd-card-media');
       var img = media.querySelector('img');
       var video = media.querySelector('video');
-      var c = {wrap: wrap, card: wrap.querySelector('.ccd-card'), media: media, img: img, video: video, tex: null, texReady: false, texW: 0, texH: 0};
-      if (glReady) {
-        c.tex = makeTexture();
-        var srcEl = video || img;
-        var loadTex = function(){
-          try {
-            gl.bindTexture(gl.TEXTURE_2D, c.tex);
-            gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, srcEl);
-            c.texW = video ? (video.videoWidth || 640) : img.naturalWidth;
-            c.texH = video ? (video.videoHeight || 360) : img.naturalHeight;
-            c.texReady = true;
-            media.classList.add('ccd-gl-on');
-            kick();
-          } catch(e) { c.texReady = false; }
-        };
-        if (video) {
-          /* poster texture first so the frame is never blank */
-          var poster = new Image();
-          poster.crossOrigin = 'anonymous';
-          poster.onload = function(){
-            try {
-              gl.bindTexture(gl.TEXTURE_2D, c.tex);
-              gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, poster);
-              c.texW = poster.naturalWidth; c.texH = poster.naturalHeight;
-              c.texReady = true;
-              media.classList.add('ccd-gl-on');
-              kick();
-            } catch(e) {}
-          };
-          if (video.getAttribute('poster')) poster.src = video.getAttribute('poster');
-          video.addEventListener('loadeddata', loadTex);
-        } else if (img) {
-          if (img.complete && img.naturalWidth) loadTex();
-          else img.addEventListener('load', loadTex);
-        }
-      }
+      var c = {wrap: wrap, card: wrap.querySelector('.ccd-card'), media: media, img: img, video: video, angle: null};
       return c;
     });
     if (videoObserver) grid.querySelectorAll('video').forEach(function(v){ videoObserver.observe(v); });
