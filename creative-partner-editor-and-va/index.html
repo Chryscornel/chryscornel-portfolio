@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>One Creative Partner, Editing and Support · Chryscornel Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- design-decisions
+ROLE: A private strategy page for a creator and agency owner who posted two jobs, a video editor and a virtual assistant. It proposes one creative partner covering both.
+STANCE: Two hires means two onboardings, two handoffs and two people to manage. One partner who already knows the content can edit it and also keep the support work moving. The page sells fewer moving parts and more of his time back.
+CLAIMS AND INTERACTIONS:
+1. Two people or one: a switch comparing the two setups.
+2. One week, two lanes: a lane switch showing the content lane and the support lane.
+3. The mix is yours to set: a slider for the split between editing and support, with what that looks like.
+4. Risk sits with me: a 24 hour guarantee.
+STING: One partner, one thread, one invoice.
+HONESTY: The support tasks are examples to choose together, not a fixed list. The page does not promise tasks the client has not asked for.
+BRAND: Client brand not supplied, so the designer's own brand. Navy = structure. Amber = the time given back.
+TYPE: Montserrat.
+-->
+<style>
+:root{--navy:#000131;--amber:#ffb703;--amber-text:#8a5d00;--paper:#fff;--tint:#f5f4ef;--line:#e4e2da;--ink:#0c0c1f;--soft:#555570;--r:14px;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Montserrat,system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2{letter-spacing:-.02em;line-height:1.12;font-weight:800}
+section{padding:72px 16px}
+.wrap{max-width:780px;margin:0 auto}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber-text);margin-bottom:12px}
+h2{font-size:clamp(26px,5vw,38px);margin-bottom:14px}
+.lede{color:var(--soft);font-size:16.5px;max-width:640px;margin-bottom:28px}
+.rule{width:44px;height:4px;background:var(--amber);border-radius:2px;margin-bottom:20px}
+.alt{background:var(--tint)}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+.hero{background:var(--navy);color:#fff;padding:96px 16px 76px;position:relative}
+.hero::before,.close::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--amber)}
+.hero .tag{display:inline-block;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#d6d6ea;margin-bottom:26px}
+.hero h1{font-size:clamp(32px,6.6vw,58px);max-width:720px;margin-bottom:20px}
+.hero h1 em,.close h2 em{font-style:normal;color:var(--navy);background:var(--amber);padding:0 .16em;border-radius:6px}
+.hero p{color:#c9c9e3;font-size:17px;max-width:600px;margin-bottom:30px}
+.hero .by{border-top:1px solid rgba(255,255,255,.18);padding-top:16px;font-size:14px;color:#aeaed0;display:flex;flex-wrap:wrap;gap:8px 24px}
+.hero .by b{color:#fff}.hero a{color:var(--amber)}
+
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:4px;background:var(--paper);margin-bottom:16px}
+.seg button{font:inherit;font-weight:700;font-size:14px;border:0;background:transparent;border-radius:999px;padding:10px 20px;cursor:pointer;color:var(--soft);transition:all .25s var(--ease)}
+.seg button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.box{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--paper)}
+.box small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--amber-text);margin-bottom:6px}
+.grid{display:grid;gap:10px}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+.box.hot{background:var(--navy);border-color:var(--navy);color:#fff}
+.box.hot small{color:var(--amber)}
+.box.wide{grid-column:1/-1}
+.q{font-size:19px;font-weight:700;line-height:1.3}
+ul.tick{list-style:none;display:grid;gap:8px}
+ul.tick li{padding-left:22px;position:relative;font-size:15px}
+ul.tick li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--amber)}
+
+.mix{display:grid;grid-template-columns:var(--a,70fr) var(--b,30fr);height:48px;border-radius:10px;overflow:hidden;border:1px solid var(--line);margin:8px 0 14px}
+.mix div{display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;overflow:hidden;white-space:nowrap;transition:all .2s var(--ease)}
+.mix .e{background:var(--navy);color:#fff}.mix .s{background:var(--amber);color:var(--navy)}
+input[type=range]{width:100%;accent-color:var(--navy);height:32px}
+.what{border-left:4px solid var(--amber);padding:14px 16px;background:var(--paper);border-radius:0 10px 10px 0;min-height:88px;margin-top:14px}
+.what b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber-text);margin-bottom:4px}
+
+.guar{margin-top:18px;background:var(--amber);color:var(--navy);border-radius:var(--r);padding:20px}
+.guar b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.guar p{font-weight:700;font-size:18px;line-height:1.4}
+
+.close{background:var(--navy);color:#fff;padding:88px 16px;position:relative}
+.close h2{color:#fff;font-size:clamp(30px,6vw,46px);max-width:680px}
+.close p{color:#c9c9e3;max-width:560px;margin-bottom:28px}
+.sign{border-top:1px solid rgba(255,255,255,.18);padding-top:20px;font-size:14px;color:#aeaed0}
+.sign b{display:block;color:var(--amber);letter-spacing:.06em;font-size:15px;margin-bottom:2px}
+.sign a{color:#fff;margin-right:14px}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="tag">Strategy for one creative partner</div>
+    <h1>One partner. <em>Editing and support</em>, one thread.</h1>
+    <p>You posted two roles. I can cover both: cut your YouTube, Reels and Shorts, and keep the support work around your content moving, so you onboard once and manage one person.</p>
+    <div class="by">
+      <span>By <b>Cornelius Chiemika</b>, Chryscornel Design</span>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Two hires or one</div>
+    <h2>Fewer moving parts means more of your time back</h2>
+    <div class="rule"></div>
+    <p class="lede">Tap each setup to compare what it costs you in attention, not just in dollars.</p>
+    <div class="seg" role="group" aria-label="Setup">
+      <button id="s0" aria-pressed="true">Two people</button>
+      <button id="s1" aria-pressed="false">One partner</button>
+    </div>
+    <div class="grid" id="cmp" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">One week, two lanes</div>
+    <h2>Content on one side, support on the other</h2>
+    <div class="rule"></div>
+    <p class="lede">Both lanes run from the same folder and the same weekly rhythm. Switch lanes to see what each one holds.</p>
+    <div class="seg" role="group" aria-label="Lane">
+      <button id="l0" aria-pressed="true">Content lane</button>
+      <button id="l1" aria-pressed="false">Support lane</button>
+    </div>
+    <div class="box" id="lane" aria-live="polite"></div>
+    <p class="note">The support lane holds examples. We choose the real list together, and I only take on what I can do well.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Your mix</div>
+    <h2>You set the split between editing and support</h2>
+    <div class="rule"></div>
+    <p class="lede">Drag to show roughly how my time would be shared. It can change from month to month.</p>
+    <div class="mix" id="mix"><div class="e" id="me">Editing 70%</div><div class="s" id="ms">Support 30%</div></div>
+    <input type="range" id="rg" min="0" max="100" step="10" value="70" aria-label="Share of time on editing">
+    <div class="what" id="what" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">Zero risk start</div>
+    <h2>If the first delivery is not right, you do not pay for it</h2>
+    <div class="rule"></div>
+    <p class="lede">Let me earn the ongoing work with the first edit.</p>
+    <div class="guar"><b>The guarantee</b><p>If my first delivery is not what you hoped for, tell me within 24 hours of submission and I refund it in full.</p></div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--amber)">Next step</div>
+    <h2>Tell me the first task. <em>One thread</em> from there.</h2>
+    <p>Send one raw video or one support task, and let us see how it feels to have both handled by the same person.</p>
+    <div class="sign">
+      <b>CORNELIUS CHIEMIKA</b>
+      Video Editor and Creative Partner, Chryscornel Design<br>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a><a href="https://www.behance.net/cornelichiemik" target="_blank" rel="noopener noreferrer">Behance portfolio</a>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var C=[
+    {n:"Two people",a:"Two onboardings, two sets of passwords and two people who each know half of your content.",b:"Notes and context get passed between them, and you are the one carrying the message."},
+    {n:"One partner",a:"One onboarding, one folder and one thread, with a single person who knows your content and your style.",b:"The editor already knows the video, so captions, titles and posting notes come from the same understanding."}
+  ];
+  var cm=document.getElementById('cmp'),s0=document.getElementById('s0'),s1=document.getElementById('s1');
+  function showC(i){
+    s0.setAttribute('aria-pressed',i===0?'true':'false');s1.setAttribute('aria-pressed',i===1?'true':'false');
+    cm.innerHTML='<div class="box wide"><small>Setup</small><div class="q">'+C[i].n+'</div></div><div class="box"><small>Setup effort</small>'+C[i].a+'</div><div class="box'+(i?' hot':'')+'"><small>Day to day</small>'+C[i].b+'</div>';
+  }
+  s0.addEventListener('click',function(){showC(0)});s1.addEventListener('click',function(){showC(1)});showC(1);
+
+  var L=[
+    ["Content lane",["Cut long form YouTube videos and Reels and Shorts","Captions, music, sound effects, B roll and hooks","Platform ready files for YouTube, Instagram, TikTok and Meta","Keep a simple tracker of what is in edit, in review and done"]],
+    ["Support lane",["Example: schedule and post finished videos with titles and descriptions","Example: prepare thumbnails, captions and post copy","Example: organise the footage folder and keep the content calendar current","Example: research, outreach lists or inbox tasks, whatever you choose to hand over"]]
+  ];
+  var ln=document.getElementById('lane'),l0=document.getElementById('l0'),l1=document.getElementById('l1');
+  function showL(i){
+    l0.setAttribute('aria-pressed',i===0?'true':'false');l1.setAttribute('aria-pressed',i===1?'true':'false');
+    ln.innerHTML='<small>'+L[i][0]+'</small><ul class="tick">'+L[i][1].map(function(t){return '<li>'+t+'</li>'}).join('')+'</ul>';
+  }
+  l0.addEventListener('click',function(){showL(0)});l1.addEventListener('click',function(){showL(1)});showL(0);
+
+  var rg=document.getElementById('rg'),mx=document.getElementById('mix'),me=document.getElementById('me'),ms=document.getElementById('ms'),wh=document.getElementById('what');
+  function showM(){
+    var e=+rg.value,s=100-e;
+    mx.style.setProperty('--a',Math.max(e,0.001)+'fr');mx.style.setProperty('--b',Math.max(s,0.001)+'fr');
+    me.textContent=e>=20?'Editing '+e+'%':'';ms.textContent=s>=20?'Support '+s+'%':'';
+    var t=e>=90?"Almost all editing. I protect the cutting time so your content ships on schedule, with support only as light as needed.":
+      e>=60?"Mostly editing with support around it. A good start while we learn what you want handed over first.":
+      e>=40?"An even split. Videos still ship on schedule, and a real share of your support work leaves your plate.":
+      "Support leads. Editing stays steady in the background, and the focus is clearing the work that keeps pulling you away from creating.";
+    wh.innerHTML='<b>What this looks like</b>'+t;
+  }
+  rg.addEventListener('input',showM);showM();
+})();
+</script>
+</body>
+</html>
