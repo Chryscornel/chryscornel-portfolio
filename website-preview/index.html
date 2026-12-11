@@ -2277,9 +2277,8 @@ html.ccd-entered #ccdGate{display:none !important;}
 .ccd-filter:hover{color:var(--white);border-color:var(--gold);}
 .ccd-filter.ccd-active{background:#ffb703;border-color:#ffb703;color:#050509;}
 .ccd-filter .ccd-count{opacity:.65;font-weight:500;margin-left:6px;font-size:.78rem;}
-.ccd-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px 36px;perspective:1200px;}
-.ccd-card-wrap{perspective:850px;}
-.ccd-card{display:block;text-decoration:none;color:var(--white);transform-origin:50% 50%;will-change:transform;transform-style:preserve-3d;}
+.ccd-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px 36px;}
+.ccd-card{display:block;text-decoration:none;color:var(--white);}
 .ccd-card-media{position:relative;border-radius:18px;overflow:hidden;background:#101018;aspect-ratio:4/3.1;border:1px solid var(--line-soft);}
 .ccd-card-media img,.ccd-card-media video{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.19,1,.22,1);}
 .ccd-card:hover .ccd-card-media img,.ccd-card:hover .ccd-card-media video{transform:scale(1.04);}
@@ -2301,6 +2300,12 @@ html.ccd-entered #ccdGate{display:none !important;}
   .ccd-filter{padding:8px 13px;font-size:.78rem;}
   .ccd-gate-logo{width:200px;}
 }
+
+/* WebGL curved surface, Work section only */
+#ccdCurve{position:fixed;inset:0;z-index:60;pointer-events:none;}
+.ccd-work-head,.ccd-filters{position:relative;z-index:70;}
+.ccd-grid.ccd-gl-on .ccd-card{opacity:0;}
+.ccd-grid.ccd-gl-on .ccd-card:focus-visible{opacity:1;outline:2px solid #ffb703;outline-offset:6px;border-radius:18px;}
 </style>
 </head>
 <body>
@@ -3331,14 +3336,21 @@ var WHATSAPP_TEXT   = "Hi Cornelius, I found your portfolio and I'd like to disc
 </script>
 
 <script>
-/* CCD work list inside the home scroll, 2026-12-11 structure correction.
-   Native grid, no iframe, page scroll stays smooth. The project frames
-   fold on a clean curve while scrolling, matched to a fresh study of
-   the reference projects page: position based fold around the
-   horizontal axis, flat at viewport centre, folding back toward the
-   top and bottom edges, with a small velocity fold that eases away.
-   No water, ripple or wave distortion anywhere. This animation lives
-   only in this Work section. */
+/* CCD work list inside the home scroll.
+   Motion rebuilt 2026-12-11 evening, option one approved by
+   Chryscornel: the grid is rendered as one continuous curved WebGL
+   surface, cloned from observed reference behaviour. Every card,
+   media and title together, is a subdivided plane displaced by one
+   global cylinder function of viewport position, so neighbouring
+   cards align on the same surface with no seams. Flat and sharp at
+   viewport centre, folding back toward the top, folding the other
+   way toward the bottom, reversing exactly on scroll up. A smoothed
+   scroll lag gives inertia settle with no oscillation, and scroll
+   velocity briefly deepens the curvature before easing away.
+   No water, ripple, swimming or internal distortion anywhere.
+   DOM cards stay in place as the accessible, clickable layer and as
+   the flat fallback for no WebGL, keyboard focus and reduced
+   motion. This animation lives only in this Work section. */
 (function(){
   var grid = document.getElementById('ccdGrid');
   var filtersEl = document.getElementById('ccdFilters');
@@ -3359,74 +3371,8 @@ var WHATSAPP_TEXT   = "Hi Cornelius, I found your portfolio and I'd like to disc
       return '<div class="ccd-card-media"><video muted loop playsinline preload="metadata" crossorigin="anonymous" poster="' + esc(v.poster || '') + '" data-src="' + esc(v.src) + '" aria-label="' + esc(p.title) + ' video"></video></div>';
     }
     var img = (p.images && p.images[0]) ? p.images[0] : {image:'', alt:p.title};
-    return '<div class="ccd-card-media"><img loading="lazy" crossorigin="anonymous" src="' + esc(img.image) + '" alt="' + esc(img.alt || p.title) + '"></div>';
+    return '<div class="ccd-card-media"><img loading="eager" crossorigin="anonymous" src="' + esc(img.image) + '" alt="' + esc(img.alt || p.title) + '"></div>';
   }
-
-  /* ---- clean curved fold, matched to the reference study ----
-     Position based, not velocity based: the grid behaves like one
-     gently curved surface. A card near the vertical centre of the
-     viewport sits flat and sharp. As it moves toward the top it
-     folds back around its horizontal axis, foreshortening smoothly.
-     Toward the bottom it folds the other way. Scroll velocity adds
-     only a small extra fold that eases away as the scroll settles.
-     No ripple, no wave, no skew, no chromatic shift. The whole
-     card, media and title together, takes the transform. */
-  var lastY = window.scrollY || 0;
-  var vel = 0;        /* smoothed px per frame */
-  var foldBoost = 0;  /* small velocity fold, eased */
-  var running = false;
-
-  function clamp(v, a, b){ return Math.max(a, Math.min(b, v)); }
-
-  function frame(){
-    var y = window.scrollY || 0;
-    var dy = y - lastY;
-    lastY = y;
-    vel += (dy - vel) * 0.18;
-    var boostTarget = clamp(vel * 0.055, -7, 7);
-    foldBoost += (boostTarget - foldBoost) * 0.08;
-    var vh = window.innerHeight || 800;
-    var centre = vh * 0.52;
-    var maxAngle = window.innerWidth <= 640 ? 38 : 30;
-    for (var i = 0; i < cards.length; i++) {
-      var c = cards[i];
-      if (c.wrap.style.display === 'none') continue;
-      var r = c.wrap.getBoundingClientRect();
-      if (r.bottom < -160 || r.top > vh + 160) {
-        if (c.angle) { c.angle = 0; c.card.style.transform = ''; c.card.style.opacity = ''; }
-        continue;
-      }
-      var offset = ((r.top + r.height / 2) - centre) / vh; /* -0.5 top .. 0.5 bottom */
-      var eased = Math.sign(offset) * Math.pow(Math.min(Math.abs(offset) * 2, 1), 1.12);
-      var target = clamp(-eased * maxAngle - foldBoost, -38, 38);
-      if (c.angle == null) c.angle = target;
-      c.angle += (target - c.angle) * 0.14;
-      var depth = -Math.abs(eased) * 90;
-      var fade = 1 - Math.abs(eased) * 0.14;
-      c.card.style.transform = 'rotateX(' + c.angle.toFixed(2) + 'deg) translateZ(' + depth.toFixed(1) + 'px)';
-      c.card.style.opacity = fade.toFixed(3);
-    }
-    var active = Math.abs(vel) > 0.05 || Math.abs(foldBoost) > 0.02 || workNear();
-    if (active) {
-      requestAnimationFrame(frame);
-    } else {
-      running = false;
-    }
-  }
-  function workNear(){
-    var r = grid.getBoundingClientRect();
-    return r.bottom > -200 && r.top < (window.innerHeight || 800) + 200;
-  }
-  function kick(){
-    if (reduce || running) return;
-    running = true;
-    lastY = window.scrollY || 0;
-    requestAnimationFrame(frame);
-  }
-  window.addEventListener('scroll', kick, {passive:true});
-  window.addEventListener('resize', kick);
-  /* verification hook: read the current fold angles */
-  window.__ccdFold = function(){ return cards.map(function(c){ return Math.round((c.angle || 0) * 10) / 10; }); };
 
   var videoObserver = ('IntersectionObserver' in window) ? new IntersectionObserver(function(entries){
     entries.forEach(function(en){
@@ -3438,7 +3384,353 @@ var WHATSAPP_TEXT   = "Hi Cornelius, I found your portfolio and I'd like to disc
         v.pause();
       }
     });
-  }, {threshold: 0.25}) : null;
+  }, {threshold: 0.2}) : null;
+
+  /* ================= WebGL curved surface ================= */
+  var gl = null, glCanvas = null, glProg = null, glLoc = {}, glBuf = null, glIndexCount = 0;
+  var glOn = false, glFailed = false;
+  var smoothY = window.scrollY || 0;
+  var lastY = smoothY, vel = 0, warp = 0, lastT = 0, running = false;
+  var focusedCard = null;
+
+  var VERT = [
+    'attribute vec2 aPos;',
+    'uniform vec4 uRect;',      /* x, y, w, h in CSS px, viewport space */
+    'uniform vec2 uView;',      /* viewport w, h */
+    'uniform float uRadius;',   /* cylinder radius px */
+    'uniform float uCentreY;',  /* curve centre, viewport px */
+    'uniform float uFocal;',
+    'uniform float uWarp;',     /* velocity curvature boost 0..0.4 */
+    'varying vec2 vUv;',
+    'varying float vFade;',
+    'void main(){',
+    '  vUv = aPos;',
+    '  vec2 pos = uRect.xy + aPos * uRect.zw;',
+    '  float R = uRadius / (1.0 + uWarp);',
+    '  float d = pos.y - uCentreY;',
+    '  float theta = d / R;',
+    '  float yCurve = uCentreY + sin(theta) * R;',
+    '  float z = (1.0 - cos(theta)) * R;',
+    '  float persp = uFocal / (uFocal + z);',
+    '  float cx = uView.x * 0.5;',
+    '  vec2 p = vec2(cx + (pos.x - cx) * persp, uCentreY + (yCurve - uCentreY) * persp);',
+    '  vFade = 1.0 - 0.16 * smoothstep(0.38, 0.85, abs(d) / uView.y);',
+    '  vec2 clip = vec2(p.x / uView.x * 2.0 - 1.0, 1.0 - p.y / uView.y * 2.0);',
+    '  gl_Position = vec4(clip, 0.0, 1.0);',
+    '}'
+  ].join('\n');
+
+  var FRAG = [
+    'precision mediump float;',
+    'uniform sampler2D uTex;',
+    'uniform vec2 uRectSize;',
+    'uniform float uImgAspect;',
+    'uniform float uZoom;',
+    'uniform float uRadiusPx;',
+    'uniform float uCover;',     /* 1 media cover-fit, 0 plain */
+    'varying vec2 vUv;',
+    'varying float vFade;',
+    'void main(){',
+    '  vec2 uv = vUv;',
+    '  if (uCover > 0.5) {',
+    '    float ra = uRectSize.x / uRectSize.y;',
+    '    if (uImgAspect > ra) { uv.x = 0.5 + (uv.x - 0.5) * (ra / uImgAspect); }',
+    '    else { uv.y = 0.5 + (uv.y - 0.5) * (uImgAspect / ra); }',
+    '    uv = 0.5 + (uv - 0.5) / uZoom;',
+    '  }',
+    '  vec4 col = texture2D(uTex, uv);',
+    '  float alpha = col.a;',
+    '  if (uRadiusPx > 0.5) {',
+    '    vec2 p = (vUv - 0.5) * uRectSize;',
+    '    vec2 q = abs(p) - (uRectSize * 0.5 - uRadiusPx);',
+    '    float dist = length(max(q, 0.0)) + min(max(q.x, q.y), 0.0) - uRadiusPx;',
+    '    alpha *= smoothstep(0.75, -0.75, dist);',
+    '    float edge = smoothstep(-2.2, -0.6, dist);',
+    '    col.rgb = mix(col.rgb, vec3(0.10, 0.10, 0.14), edge * 0.55);',
+    '  }',
+    '  gl_FragColor = vec4(col.rgb, alpha * vFade);',
+    '}'
+  ].join('\n');
+
+  function makeShader(type, src){
+    var sh = gl.createShader(type);
+    gl.shaderSource(sh, src);
+    gl.compileShader(sh);
+    if (!gl.getShaderParameter(sh, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(sh));
+    return sh;
+  }
+
+  function initGL(){
+    if (reduce || glFailed) return false;
+    try {
+      glCanvas = document.createElement('canvas');
+      glCanvas.id = 'ccdCurve';
+      glCanvas.setAttribute('aria-hidden', 'true');
+      gl = glCanvas.getContext('webgl', {alpha:true, antialias:true, depth:false, stencil:false, powerPreference:'high-performance'})
+        || glCanvas.getContext('experimental-webgl');
+      if (!gl) throw new Error('no webgl');
+      glProg = gl.createProgram();
+      gl.attachShader(glProg, makeShader(gl.VERTEX_SHADER, VERT));
+      gl.attachShader(glProg, makeShader(gl.FRAGMENT_SHADER, FRAG));
+      gl.linkProgram(glProg);
+      if (!gl.getProgramParameter(glProg, gl.LINK_STATUS)) throw new Error('link failed');
+      gl.useProgram(glProg);
+      ['aPos'].forEach(function(n){ glLoc[n] = gl.getAttribLocation(glProg, n); });
+      ['uRect','uView','uRadius','uCentreY','uFocal','uWarp','uTex','uRectSize','uImgAspect','uZoom','uRadiusPx','uCover']
+        .forEach(function(n){ glLoc[n] = gl.getUniformLocation(glProg, n); });
+      /* subdivided plane, dense vertically so the curve is smooth */
+      var cols = 10, rows = 36, verts = [], idx = [], i, j;
+      for (j = 0; j <= rows; j++) for (i = 0; i <= cols; i++) verts.push(i / cols, j / rows);
+      for (j = 0; j < rows; j++) for (i = 0; i < cols; i++) {
+        var a = j * (cols + 1) + i, b = a + 1, c = a + cols + 1, d = c + 1;
+        idx.push(a, c, b, b, c, d);
+      }
+      glBuf = gl.createBuffer();
+      gl.bindBuffer(gl.ARRAY_BUFFER, glBuf);
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(verts), gl.STATIC_DRAW);
+      var ib = gl.createBuffer();
+      gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, ib);
+      gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, new Uint16Array(idx), gl.STATIC_DRAW);
+      glIndexCount = idx.length;
+      gl.enable(gl.BLEND);
+      gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+      gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false);
+      glCanvas.addEventListener('webglcontextlost', function(e){
+        e.preventDefault(); glOn = false; grid.classList.remove('ccd-gl-on');
+      });
+      document.body.appendChild(glCanvas);
+      resizeGL();
+      glOn = true;
+      grid.classList.add('ccd-gl-on');
+      return true;
+    } catch (err) {
+      glFailed = true; glOn = false;
+      if (glCanvas && glCanvas.parentNode) glCanvas.parentNode.removeChild(glCanvas);
+      grid.classList.remove('ccd-gl-on');
+      return false;
+    }
+  }
+
+  function resizeGL(){
+    if (!glCanvas) return;
+    var dpr = Math.min(window.devicePixelRatio || 1, window.innerWidth <= 640 ? 2 : 1.75);
+    glCanvas.width = Math.round(window.innerWidth * dpr);
+    glCanvas.height = Math.round(window.innerHeight * dpr);
+    glCanvas.style.width = window.innerWidth + 'px';
+    glCanvas.style.height = window.innerHeight + 'px';
+    if (gl) gl.viewport(0, 0, glCanvas.width, glCanvas.height);
+  }
+
+  function makeTexture(){
+    var t = gl.createTexture();
+    gl.bindTexture(gl.TEXTURE_2D, t);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, 1, 1, 0, gl.RGBA, gl.UNSIGNED_BYTE, new Uint8Array([16,16,24,255]));
+    return t;
+  }
+  function uploadTexture(tex, source){
+    gl.bindTexture(gl.TEXTURE_2D, tex);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, source);
+  }
+
+  /* Meta texture: title, descriptor, badge and category drawn once
+     per layout, so text bends with the surface exactly like media. */
+  function drawMeta(c){
+    if (!glOn) return;
+    var meta = c.metaEl;
+    var mr = meta.getBoundingClientRect();
+    if (mr.width < 10 || mr.height < 10) return;
+    var scale = 2;
+    var drawW = mr.width;
+    if (c.badgeEl) drawW = Math.max(drawW, c.badgeEl.getBoundingClientRect().right - mr.left);
+    c.metaDrawW = drawW;
+    var cv = c.metaCanvas || (c.metaCanvas = document.createElement('canvas'));
+    cv.width = Math.round(drawW * scale);
+    cv.height = Math.round(mr.height * scale);
+    var ctx = cv.getContext('2d');
+    ctx.scale(scale, scale);
+    ctx.clearRect(0, 0, drawW, mr.height);
+    ctx.textBaseline = 'top';
+    function wrapText(el, colorOverride){
+      if (!el) return;
+      var r = el.getBoundingClientRect();
+      if (r.width < 4) return;
+      var cs = getComputedStyle(el);
+      var size = parseFloat(cs.fontSize);
+      var lh = parseFloat(cs.lineHeight) || size * 1.4;
+      ctx.font = cs.fontWeight + ' ' + size + 'px ' + cs.fontFamily;
+      try { ctx.letterSpacing = cs.letterSpacing === 'normal' ? '0px' : cs.letterSpacing; } catch (e) {}
+      ctx.fillStyle = colorOverride || cs.color;
+      var words = (el.textContent || '').trim().split(/\s+/);
+      var lines = [], line = '';
+      words.forEach(function(w){
+        var test = line ? line + ' ' + w : w;
+        if (ctx.measureText(test).width > r.width + 1 && line) { lines.push(line); line = w; }
+        else line = test;
+      });
+      if (line) lines.push(line);
+      var x = r.left - mr.left, y = r.top - mr.top;
+      lines.forEach(function(ln, i){ ctx.fillText(ln, x, y + i * lh + (lh - size) / 2); });
+    }
+    if (c.badgeEl) {
+      var br = c.badgeEl.getBoundingClientRect();
+      var bx = br.left - mr.left, by = br.top - mr.top;
+      ctx.beginPath();
+      var rad = br.height / 2;
+      if (ctx.roundRect) ctx.roundRect(bx, by, br.width, br.height, rad);
+      else ctx.rect(bx, by, br.width, br.height);
+      ctx.fillStyle = 'rgba(255,183,3,0.10)'; ctx.fill();
+      ctx.strokeStyle = 'rgba(255,183,3,0.4)'; ctx.lineWidth = 1; ctx.stroke();
+    }
+    wrapText(c.titleEl, c.hover ? '#ffb703' : null);
+    wrapText(c.descEl);
+    wrapText(c.catEl);
+    if (c.badgeEl) {
+      var bcs = getComputedStyle(c.badgeEl);
+      var br2 = c.badgeEl.getBoundingClientRect();
+      ctx.font = bcs.fontWeight + ' ' + parseFloat(bcs.fontSize) + 'px ' + bcs.fontFamily;
+      try { ctx.letterSpacing = bcs.letterSpacing === 'normal' ? '0px' : bcs.letterSpacing; } catch (e) {}
+      ctx.fillStyle = bcs.color;
+      ctx.textAlign = 'center';
+      var badgeText = (c.badgeEl.textContent || '').trim().toUpperCase();
+      var badgeSize = parseFloat(bcs.fontSize);
+      while (ctx.measureText(badgeText).width > br2.width - 14 && badgeSize > 6) {
+        badgeSize -= 0.5;
+        ctx.font = bcs.fontWeight + ' ' + badgeSize + 'px ' + bcs.fontFamily;
+      }
+      ctx.fillText(badgeText,
+        br2.left - mr.left + br2.width / 2,
+        br2.top - mr.top + (br2.height - badgeSize) / 2);
+      ctx.textAlign = 'left';
+    }
+    if (!c.metaTex) c.metaTex = makeTexture();
+    uploadTexture(c.metaTex, cv);
+    c.metaW = mr.width; c.metaH = mr.height;
+  }
+
+  function prepareCard(c){
+    if (!glOn) return;
+    c.mediaTex = makeTexture();
+    c.texReady = false; c.imgAspect = 4 / 3;
+    if (c.img) {
+      var setImg = function(){
+        if (c.img.naturalWidth) {
+          try { uploadTexture(c.mediaTex, c.img); c.imgAspect = c.img.naturalWidth / c.img.naturalHeight; c.texReady = true; }
+          catch (e) { c.texReady = false; }
+        }
+      };
+      if (c.img.complete) setImg(); else c.img.addEventListener('load', setImg);
+    } else if (c.video) {
+      var poster = c.video.getAttribute('poster');
+      if (poster) {
+        var pi = new Image(); pi.crossOrigin = 'anonymous';
+        pi.onload = function(){
+          if (!c.texReady) {
+            try { uploadTexture(c.mediaTex, pi); c.imgAspect = pi.naturalWidth / pi.naturalHeight; c.texReady = true; c.posterOnly = true; }
+            catch (e) {}
+          }
+        };
+        pi.src = poster;
+      }
+    }
+    drawMeta(c);
+  }
+
+  function drawPlane(tex, rect, opts){
+    gl.bindTexture(gl.TEXTURE_2D, tex);
+    gl.uniform4f(glLoc.uRect, rect.x, rect.y, rect.w, rect.h);
+    gl.uniform2f(glLoc.uRectSize, rect.w, rect.h);
+    gl.uniform1f(glLoc.uImgAspect, opts.aspect || 1);
+    gl.uniform1f(glLoc.uZoom, opts.zoom || 1);
+    gl.uniform1f(glLoc.uRadiusPx, opts.radius || 0);
+    gl.uniform1f(glLoc.uCover, opts.cover ? 1 : 0);
+    gl.drawElements(gl.TRIANGLES, glIndexCount, gl.UNSIGNED_SHORT, 0);
+  }
+
+  function frame(now){
+    running = false;
+    if (!glOn) return;
+    var dt = Math.min(50, lastT ? now - lastT : 16.7); lastT = now;
+    var y = window.scrollY || 0;
+    var dy = y - lastY; lastY = y;
+    vel += (dy - vel) * Math.min(1, dt / 90);
+    var warpTarget = Math.min(0.22, Math.abs(vel) * 0.0035);
+    warp += (warpTarget - warp) * Math.min(1, dt / (warpTarget > warp ? 70 : 260));
+    /* inertia: rendered position lags native scroll, then settles */
+    smoothY += (y - smoothY) * (1 - Math.exp(-dt / 110));
+    if (Math.abs(y - smoothY) < 0.05) smoothY = y;
+    var lag = Math.max(-80, Math.min(80, y - smoothY));
+
+    var vw = window.innerWidth, vh = window.innerHeight;
+    var gr = grid.getBoundingClientRect();
+    var near = gr.bottom > -240 && gr.top < vh + 240;
+    gl.clearColor(0, 0, 0, 0);
+    gl.clear(gl.COLOR_BUFFER_BIT);
+    if (near) {
+      gl.useProgram(glProg);
+      gl.bindBuffer(gl.ARRAY_BUFFER, glBuf);
+      gl.enableVertexAttribArray(glLoc.aPos);
+      gl.vertexAttribPointer(glLoc.aPos, 2, gl.FLOAT, false, 0, 0);
+      gl.uniform2f(glLoc.uView, vw, vh);
+      gl.uniform1f(glLoc.uRadius, vh * (vw <= 640 ? 0.88 : 0.85));
+      gl.uniform1f(glLoc.uCentreY, vh * 0.54);
+      gl.uniform1f(glLoc.uFocal, vh * 4.0);
+      gl.uniform1f(glLoc.uWarp, warp);
+      gl.uniform1i(glLoc.uTex, 0);
+      gl.activeTexture(gl.TEXTURE0);
+      var radiusPx = vw <= 640 ? 14 : 18;
+      for (var i = 0; i < cards.length; i++) {
+        var c = cards[i];
+        if (c.wrap.style.display === 'none' || c === focusedCard) continue;
+        var mr = c.media.getBoundingClientRect();
+        if (mr.bottom + lag < -80 || mr.top + lag > vh + 80) continue;
+        c.hoverZoom = (c.hoverZoom || 1) + ((c.hover ? 1.04 : 1) - (c.hoverZoom || 1)) * Math.min(1, dt / 160);
+        if (c.video && c.video.readyState >= 2 && !c.video.paused) {
+          try {
+            uploadTexture(c.mediaTex, c.video);
+            c.imgAspect = c.video.videoWidth / c.video.videoHeight;
+            c.texReady = true; c.posterOnly = false;
+          } catch (e) {}
+        }
+        drawPlane(c.mediaTex,
+          {x: mr.left, y: mr.top + lag, w: mr.width, h: mr.height},
+          {cover:true, aspect:c.imgAspect, zoom:c.hoverZoom, radius:radiusPx});
+        var tr = c.metaEl.getBoundingClientRect();
+        if (c.metaTex && tr.bottom + lag > -40 && tr.top + lag < vh + 40) {
+          drawPlane(c.metaTex,
+            {x: tr.left, y: tr.top + lag, w: c.metaDrawW || tr.width, h: tr.height},
+            {cover:false});
+        }
+      }
+    }
+    var settling = Math.abs(y - smoothY) > 0.05 || warp > 0.004 || Math.abs(vel) > 0.05;
+    if (near || settling) { running = true; requestAnimationFrame(frame); }
+  }
+  function kick(){
+    if (!glOn || running) return;
+    running = true; lastT = 0;
+    requestAnimationFrame(frame);
+  }
+  window.addEventListener('scroll', kick, {passive:true});
+  var resizeTimer = null;
+  window.addEventListener('resize', function(){
+    resizeGL();
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(function(){
+      smoothY = window.scrollY || 0;
+      cards.forEach(function(c){ if (c.wrap.style.display !== 'none') drawMeta(c); });
+      kick();
+    }, 160);
+    kick();
+  });
+  /* verification hook */
+  window.__ccdCurve = function(){
+    return {on: glOn, lag: Math.round((window.scrollY - smoothY) * 10) / 10,
+      warp: Math.round(warp * 1000) / 1000, cards: cards.length};
+  };
 
   function render(projects){
     var counts = {All: projects.length};
@@ -3459,9 +3751,20 @@ var WHATSAPP_TEXT   = "Hi Cornelius, I found your portfolio and I'd like to disc
     }).join('');
     cards = Array.prototype.map.call(grid.querySelectorAll('.ccd-card-wrap'), function(wrap){
       var media = wrap.querySelector('.ccd-card-media');
-      var img = media.querySelector('img');
-      var video = media.querySelector('video');
-      var c = {wrap: wrap, card: wrap.querySelector('.ccd-card'), media: media, img: img, video: video, angle: null};
+      var c = {
+        wrap: wrap, card: wrap.querySelector('.ccd-card'), media: media,
+        img: media.querySelector('img'), video: media.querySelector('video'),
+        metaEl: wrap.querySelector('.ccd-card-meta'),
+        titleEl: wrap.querySelector('.ccd-card-title'),
+        descEl: wrap.querySelector('.ccd-card-desc'),
+        badgeEl: wrap.querySelector('.ccd-card-badge'),
+        catEl: wrap.querySelector('.ccd-card-cat'),
+        hover: false, hoverZoom: 1
+      };
+      c.card.addEventListener('mouseenter', function(){ c.hover = true; drawMeta(c); kick(); });
+      c.card.addEventListener('mouseleave', function(){ c.hover = false; drawMeta(c); kick(); });
+      c.card.addEventListener('focus', function(){ focusedCard = c; kick(); });
+      c.card.addEventListener('blur', function(){ if (focusedCard === c) focusedCard = null; kick(); });
       return c;
     });
     if (videoObserver) grid.querySelectorAll('video').forEach(function(v){ videoObserver.observe(v); });
@@ -3473,9 +3776,19 @@ var WHATSAPP_TEXT   = "Hi Cornelius, I found your portfolio and I'd like to disc
       cards.forEach(function(c){
         c.wrap.style.display = (cat === 'All' || c.wrap.dataset.cat === cat) ? '' : 'none';
       });
-      kick();
+      smoothY = window.scrollY || 0;
+      requestAnimationFrame(function(){
+        cards.forEach(function(c){ if (c.wrap.style.display !== 'none') drawMeta(c); });
+        kick();
+      });
     });
-    kick();
+    if (initGL()) {
+      cards.forEach(prepareCard);
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(function(){ cards.forEach(drawMeta); kick(); });
+      }
+      kick();
+    }
   }
 
   fetch('/projects.json').then(function(r){
