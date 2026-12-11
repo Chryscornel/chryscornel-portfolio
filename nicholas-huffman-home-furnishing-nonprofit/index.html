@@ -1,0 +1,68 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Branding for a Home Furnishing Nonprofit</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:#171310;color:#f5ead9;line-height:1.6}
+header{position:sticky;top:0;background:#fff8ec;color:#2b2118;display:flex;justify-content:space-between;align-items:center;padding:12px 18px;z-index:5}
+.logo{font-weight:bold;letter-spacing:.02em}.logo span{color:#c96f2e}
+.approve{background:#c96f2e;color:#fff;border-radius:999px;padding:8px 16px;text-decoration:none;font-family:Arial,sans-serif;font-size:14px}
+main{max-width:820px;margin:auto;padding:28px 18px 60px}
+h1{font-size:clamp(34px,8vw,58px);line-height:1.05;margin:18px 0}
+h2{font-size:28px;margin:0 0 10px}.eyebrow{color:#e8a15c;text-transform:uppercase;letter-spacing:.18em;font-family:Arial,sans-serif;font-size:12px}
+section{background:#221b15;border:1px solid #3a2d20;border-radius:18px;padding:22px;margin:20px 0}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:20px 0}
+.fact{background:#2a2118;border-radius:14px;padding:14px;font-family:Arial,sans-serif;font-size:14px}
+button{font-family:Arial,sans-serif;border:1px solid #e8a15c;background:transparent;color:#f5ead9;border-radius:999px;padding:9px 14px;margin:4px;cursor:pointer}
+button.on{background:#c96f2e;color:#fff}
+.swatch{height:90px;border-radius:14px;display:flex;align-items:end;padding:10px;font-family:Arial,sans-serif;font-size:13px;margin-top:12px}
+.mark{font-size:64px;text-align:center;padding:18px;background:#fff8ec;color:#2b2118;border-radius:14px;margin-top:12px}
+label{display:block;font-family:Arial,sans-serif;margin:10px 0}
+details{border-top:1px solid #3a2d20;padding:12px 0}summary{cursor:pointer;font-weight:bold}
+.reply{background:#0f0c09}textarea{width:100%;min-height:110px;border-radius:12px;padding:12px;font-family:Arial,sans-serif}
+footer{text-align:center;padding:30px 18px;color:#cbb99e;font-family:Arial,sans-serif;font-size:14px}
+a{color:#e8a15c}.note{font-size:15px;color:#e6d5ba}
+</style></head><body>
+<header><div class="logo">HOME<span>WARD</span> <small>(working name)</small></div><a class="approve" href="#reply">Approve</a></header>
+<main>
+<p class="eyebrow">Identity concept for Nicholas Huffman</p>
+<h1>A house becomes a home when someone is welcomed in.</h1>
+<p>Your nonprofit furnishes homes for people in need. I would build an identity that feels warm, dignified and trustworthy at first glance, so donors, volunteers and families all read the same promise: this place will care for you.</p>
+<div class="facts"><div class="fact"><b>Deliverable</b><br>Logo, colour palette, typography</div><div class="fact"><b>Fee</b><br>US$400, inside your range</div><div class="fact"><b>First step</b><br>Two identity directions to choose from</div></div>
+<p class="note">Honest note: your brief does not name the organisation or share existing branding, so the name, palette and marks below are proposals to react to, not assumptions. Send me the real name and any colours you love or hate and I will rebuild around them.</p>
+
+<section><p class="eyebrow">01 · Colour</p><h2>Pick the warmth</h2><p>Tap a direction. The swatch updates live.</p>
+<div id="palettes"></div><div class="swatch" id="swatch"></div><p id="palNote"></p></section>
+
+<section><p class="eyebrow">02 · Mark</p><h2>Three logo ideas</h2><p>A roofline, an open door, and hands forming a home. Tap each to preview.</p>
+<div id="marks"></div><div class="mark" id="markBox">⌂</div><p id="markNote"></p></section>
+
+<section><p class="eyebrow">03 · Scope</p><h2>What you receive</h2><p id="count"></p><div id="checks"></div></section>
+
+<section><p class="eyebrow">04 · Process</p><h2>How we work</h2>
+<details><summary>Week one: directions</summary><p>Two distinct identity directions with logo, palette and type shown on a donor page, a van side and a welcome card, so you judge it in real use, not in isolation.</p></details>
+<details><summary>Week two: refine</summary><p>One free round of changes on the chosen direction, tightening spacing, colour contrast and type sizes for print and screen.</p></details>
+<details><summary>Handover</summary><p>Final logo files for print and web, a one page brand sheet with palette and typography rules, and clear file naming your volunteers can actually find.</p></details>
+<details><summary>Where I stand</summary><p>I design brand identities and social branding for small teams, with case studies on my Behance profile. I have not branded a home furnishing nonprofit before, which is exactly why you see two directions first and only pay in full once the identity feels right.</p></details></section>
+
+<section class="reply" id="reply"><p class="eyebrow">05 · Reply</p><h2>Tell me where to start</h2>
+<textarea id="replyText">Hi Cornelius, the warm direction works for us. Our organisation is called [name]. Please start with the two identity directions.</textarea>
+<p><button onclick="copyReply()">Copy my reply</button> <button onclick="wa()">Open WhatsApp</button></p><p id="copied"></p></section>
+<p style="font-size:22px;text-align:center">Furniture fills a room. Identity makes people believe a home is coming.</p>
+</main>
+<footer><div class="logo" style="color:#f5ead9">HOME<span>WARD</span></div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p></footer>
+<script>
+const palettes=[
+{name:"Warm Hearth",bg:"linear-gradient(135deg,#c96f2e,#e8a15c)",note:"Terracotta and amber. Human, hopeful, easy to spot on a donation page."},
+{name:"Calm Welcome",bg:"linear-gradient(135deg,#2f5d50,#7fb069)",note:"Deep green and soft leaf. Steady and trustworthy for partners and funders."},
+{name:"Open Door",bg:"linear-gradient(135deg,#274156,#e8a15c)",note:"Navy trust with a warm amber door light. Formal enough for grants, warm enough for families."}];
+const marks=[
+{name:"Roofline",glyph:"⌂",note:"A simple roof over a heart of negative space. Reads instantly at small sizes."},
+{name:"Open Door",glyph:"▯",note:"A door left open with light spilling out. Welcome, without saying a word."},
+{name:"Hands Home",glyph:"♡",note:"Two curved hands forming the walls. Care made visible for volunteers and donors."}];
+function render(id,items,fn){const el=document.getElementById(id);items.forEach((it,i)=>{const b=document.createElement('button');b.textContent=it.name;b.onclick=()=>{[...el.children].forEach(c=>c.classList.remove('on'));b.classList.add('on');fn(it)};el.appendChild(b);if(i===0)b.click()})}
+render('palettes',palettes,p=>{swatch.style.background=p.bg;swatch.textContent=p.name;palNote.textContent=p.note});
+render('marks',marks,m=>{markBox.textContent=m.glyph;markNote.textContent=m.note});
+const scope=["Primary logo plus a compact mark","Colour palette with print and screen values","Typography pairing with usage rules","One page brand sheet","Print and web logo files","One free round of changes"];
+const checksEl=document.getElementById('checks');
+scope.forEach(s=>{const l=document.createElement('label');l.innerHTML='<input type="checkbox" checked> '+s;l.querySelector('input').onchange=upd;checksEl.appendChild(l)});
+function upd(){const n=checksEl.querySelectorAll('input:checked').length;count.textContent=n+" of "+scope.length+" items included in the US$400 fee."}upd();
+function copyReply(){navigator.clipboard.writeText(replyText.value);copied.textContent="Copied. Paste it in our Behance thread."}
+function wa(){window.open('https://wa.me/?text='+encodeURIComponent(replyText.value),'_blank')}
+</script></body></html>
