@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>Ads That Look Real and Sell · Chryscornel Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- design-decisions
+ROLE: A private strategy page sent with an Upwork proposal to OVO Talent, a team that generates AI clips for telehealth and DTC brands on Meta and needs an editor to turn them into finished ads that look real and sell.
+STANCE: They own the generation system. They need the last mile: an editor who removes every AI tell, tightens the pacing, keeps the sound clean and turns notes around in 24 hours. The page sells the finished ad, not the editing hours.
+CLAIMS AND INTERACTIONS:
+1. A UGC ad and a drama ad are paced differently: a format switch with a beat scrubber for each.
+2. AI tells are caught before the client sees them: a six point delivery checklist.
+3. A paid 48 hour test is the fair way to choose an editor: a four step path.
+4. Risk sits with me: a test guarantee.
+STING: Send me one real brief. I will turn it into a finished ad in 48 hours.
+HONESTY: No claim of ads that ran on Meta. The page offers the paid test as the proof.
+BRAND: Client brand not confirmed, so the designer's own brand. Navy = structure. Amber = the first three seconds.
+TYPE: Montserrat.
+-->
+<style>
+:root{--navy:#000131;--amber:#ffb703;--amber-text:#8a5d00;--paper:#fff;--tint:#f5f4ef;--line:#e4e2da;--ink:#0c0c1f;--soft:#555570;--r:14px;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Montserrat,system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2{letter-spacing:-.02em;line-height:1.12;font-weight:800}
+section{padding:72px 16px}
+.wrap{max-width:780px;margin:0 auto}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber-text);margin-bottom:12px}
+h2{font-size:clamp(26px,5vw,38px);margin-bottom:14px}
+.lede{color:var(--soft);font-size:16.5px;max-width:640px;margin-bottom:28px}
+.rule{width:44px;height:4px;background:var(--amber);border-radius:2px;margin-bottom:20px}
+.alt{background:var(--tint)}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+.hero{background:var(--navy);color:#fff;padding:96px 16px 76px;position:relative}
+.hero::before,.close::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--amber)}
+.hero .tag{display:inline-block;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#d6d6ea;margin-bottom:26px}
+.hero h1{font-size:clamp(32px,6.6vw,58px);max-width:720px;margin-bottom:20px;line-height:1.1;letter-spacing:-.02em;font-weight:800}
+.hero h1 em,.close h2 em{font-style:normal;color:var(--navy);background:var(--amber);padding:0 .16em;border-radius:6px}
+.hero p{color:#c9c9e3;font-size:17px;max-width:600px;margin-bottom:30px}
+.hero .by{border-top:1px solid rgba(255,255,255,.18);padding-top:16px;font-size:14px;color:#aeaed0;display:flex;flex-wrap:wrap;gap:8px 24px}
+.hero .by b{color:#fff}.hero a{color:var(--amber)}
+
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:4px;background:var(--paper);margin-bottom:16px}
+.seg button{font:inherit;font-weight:700;font-size:14px;border:0;background:transparent;border-radius:999px;padding:10px 20px;cursor:pointer;color:var(--soft);transition:all .25s var(--ease)}
+.seg button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.bar{height:44px;border-radius:10px;overflow:hidden;display:flex;margin:6px 0 14px;border:1px solid var(--line)}
+.bar i{display:block;height:100%;background:var(--tint);transition:background .3s var(--ease)}
+.bar i+i{border-left:1px solid var(--line)}
+.bar i.on{background:var(--amber)}.bar i.past{background:var(--navy)}
+input[type=range]{width:100%;accent-color:var(--navy);height:32px}
+.time{font-weight:800;font-size:22px;margin-bottom:6px}
+.what{border-left:4px solid var(--amber);padding:14px 16px;background:var(--paper);border-radius:0 10px 10px 0;min-height:104px;margin-top:14px}
+.what b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber-text);margin-bottom:4px}
+
+.cl{display:grid;gap:8px}
+@media(min-width:640px){.cl{grid-template-columns:1fr 1fr}}
+.cl button{font:inherit;text-align:left;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:14px 16px;cursor:pointer;display:grid;gap:4px;transition:all .3s var(--ease)}
+.cl button small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--amber-text)}
+.cl button span{font-size:15px;font-weight:600}
+.cl button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy)}
+.cl button[aria-pressed="true"] small{color:var(--amber)}
+.cl button[aria-pressed="true"] span{color:#fff;font-weight:500}
+.tally{font-weight:800;font-size:20px;margin-top:14px}
+.tally span{color:var(--amber-text)}
+
+.path{display:grid;gap:8px}
+@media(min-width:640px){.path{grid-template-columns:repeat(4,1fr)}}
+.path button{font:inherit;text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px;cursor:pointer;display:grid;gap:4px;transition:all .3s var(--ease)}
+.path button b{font-size:11px;letter-spacing:.12em;color:var(--amber-text)}
+.path button span{font-weight:700;font-size:15px}
+.path button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);transform:translateY(-3px)}
+.path button[aria-pressed="true"] span{color:#fff}.path button[aria-pressed="true"] b{color:var(--amber)}
+.pdet{margin-top:14px;border-left:4px solid var(--amber);padding:12px 16px;background:var(--paper);border-radius:0 10px 10px 0;min-height:76px}
+.guar{margin-top:18px;background:var(--amber);color:var(--navy);border-radius:var(--r);padding:20px}
+.guar b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.guar p{font-weight:700;font-size:18px;line-height:1.4}
+
+.close{background:var(--navy);color:#fff;padding:88px 16px;position:relative}
+.close h2{color:#fff;font-size:clamp(30px,6vw,46px);max-width:680px}
+.close p{color:#c9c9e3;max-width:560px;margin-bottom:28px}
+.sign{border-top:1px solid rgba(255,255,255,.18);padding-top:20px;font-size:14px;color:#aeaed0}
+.sign b{display:block;color:var(--amber);letter-spacing:.06em;font-size:15px;margin-bottom:2px}
+.sign a{color:#fff;margin-right:14px}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="tag">Strategy for your ad editor</div>
+    <h1>Your clips are generated. <em>The ad still has to look real.</em></h1>
+    <p>You built the system that makes the footage. I am the last mile: cutting it into ads that hold attention, fixing every AI tell before your client sees it, and turning notes around inside a day.</p>
+    <div class="by">
+      <span>By <b>Cornelius Chiemika</b>, Chryscornel Design</span>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Two formats</div>
+    <h2>A talking head ad and a drama ad are paced differently</h2>
+    <div class="rule"></div>
+    <p class="lede">Choose a format, then drag through a 45 second ad to see what I am doing at each moment.</p>
+    <div class="seg" role="group" aria-label="Format">
+      <button id="f0" aria-pressed="true">AI UGC</button>
+      <button id="f1" aria-pressed="false">AI drama</button>
+    </div>
+    <div class="time" id="time">0:00 to 0:03</div>
+    <div class="bar" id="bar"></div>
+    <input type="range" id="rg" min="0" max="4" step="1" value="0" aria-label="Position in the ad">
+    <div class="what" id="what" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">Before delivery</div>
+    <h2>I find the AI tells before your client does</h2>
+    <div class="rule"></div>
+    <p class="lede">Every ad passes the same six checks. Tap each one to see how I handle it, and watch the count.</p>
+    <div class="cl" id="cl"></div>
+    <div class="tally"><span id="tn">0</span> of 6 checks open. Tap them all.</div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">How we start</div>
+    <h2>Your paid test is the fair way to choose</h2>
+    <div class="rule"></div>
+    <p class="lede">You said the best applicants get a short paid test. Here is how I would run mine.</p>
+    <div class="path" id="path"></div>
+    <div class="pdet" id="pdet" aria-live="polite"></div>
+    <div class="guar"><b>The guarantee</b><p>If you would not run my test ad after one round of notes, tell me within 24 hours and you do not pay for it.</p></div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--amber)">Next step</div>
+    <h2>Send one real brief. <em>Forty eight hours</em> to prove it.</h2>
+    <p>I would rather show you a finished ad than tell you I can make one.</p>
+    <div class="sign">
+      <b>CORNELIUS CHIEMIKA</b>
+      AI Video Ad Editor, Chryscornel Design<br>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a><a href="https://www.behance.net/cornelichiemik" target="_blank" rel="noopener noreferrer">Behance portfolio</a>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var B={
+    0:[
+      ["0:00 to 0:03","The hook","I open on the strongest spoken line, put the hook on screen as a bold caption, and cut any breath or wind up before it."],
+      ["0:03 to 0:12","The problem","Tight cuts between the speaker and a quick cutaway, so it feels like a real person telling a story, not a clip on a loop."],
+      ["0:12 to 0:28","The turn","I keep the voice clear and the music well under it, and match the cut rhythm to how the person speaks."],
+      ["0:28 to 0:40","The offer","The product shown correctly and clearly, with the key line on screen so it works on mute."],
+      ["0:40 to 0:45","The call to action","One clear ask, spoken and on screen, with nothing after it."]
+    ],
+    1:[
+      ["0:00 to 0:03","The cold open","A single striking moment that raises a question, with sound that pulls you in before any dialogue."],
+      ["0:03 to 0:15","The setup","I keep faces and wardrobe consistent between shots and let the scene breathe, so it feels like a film, not a slideshow."],
+      ["0:15 to 0:30","The turn","Pace and music rise together toward the moment of realisation, with lip sync checked frame by frame."],
+      ["0:30 to 0:40","The reveal","The solution lands on screen, with the product shown the right way and the music resolving."],
+      ["0:40 to 0:45","The call to action","A short, clear final line and end card, kept simple so it does not break the mood."]
+    ]
+  };
+  var cur=0,bar=document.getElementById('bar'),tm=document.getElementById('time'),wh=document.getElementById('what'),rg=document.getElementById('rg'),b0=document.getElementById('f0'),b1=document.getElementById('f1');
+  var fl=[1,2,3,2,1];for(var k=0;k<5;k++){var e=document.createElement('i');e.style.flex=String(fl[k]);bar.appendChild(e)}
+  function showB(i){
+    var d=B[cur][i];
+    Array.prototype.forEach.call(bar.children,function(e,k){e.className=k===i?'on':(k<i?'past':'')});
+    tm.textContent=d[0];wh.innerHTML='<b>'+d[1]+'</b>'+d[2];
+  }
+  function setF(f){cur=f;b0.setAttribute('aria-pressed',f===0?'true':'false');b1.setAttribute('aria-pressed',f===1?'true':'false');showB(+rg.value)}
+  b0.addEventListener('click',function(){setF(0)});b1.addEventListener('click',function(){setF(1)});
+  rg.addEventListener('input',function(){showB(+rg.value)});setF(0);
+
+  var C=[
+    ["Face","Faces change between shots","I compare faces across every cut. Any shot where the face drifts gets replaced or regenerated."],
+    ["Hands","Odd hands and fingers","I check every frame where hands appear, and cut away or patch any that look wrong."],
+    ["Product","The product shown wrong","Label, colour and shape are checked against the real product, and any wrong shot is replaced."],
+    ["Cuts","Jumpy or awkward cuts","I smooth jump cuts with cutaways, zooms and sound, so the flow feels natural."],
+    ["Lip sync","Lip sync slips","I check speech against the mouth, nudge timing or regenerate the shot if it cannot be saved."],
+    ["Sound","Voice buried or music too loud","Voice stays clear, music sits well under it, and the levels are checked on phone speakers."]
+  ];
+  var cl=document.getElementById('cl'),tn=document.getElementById('tn');
+  function count(){tn.textContent=6-cl.querySelectorAll('[aria-pressed="true"]').length}
+  C.forEach(function(c){
+    var b=document.createElement('button');b.setAttribute('aria-pressed','false');
+    function draw(){var on=b.getAttribute('aria-pressed')==='true';b.innerHTML='<small>'+c[0]+'</small><span>'+(on?c[2]:c[1])+'</span>'}
+    b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');draw();count()});
+    draw();cl.appendChild(b);
+  });
+  count();
+
+  var S=[
+    {n:"01",t:"Your brief",d:"You send one real brief with the clips, the script and the voice, exactly as you would for a client ad."},
+    {n:"02",t:"48 hours",d:"I cut a finished ad of 30 to 60 seconds, run the six checks, and send it back with a short note on what I fixed."},
+    {n:"03",t:"Your notes",d:"You send notes. I turn them around within 24 hours, so you can judge how I take feedback."},
+    {n:"04",t:"Weekly volume",d:"If the test is the best you see, we agree on a weekly volume and a price per finished ad."}
+  ];
+  var pa=document.getElementById('path'),pd=document.getElementById('pdet');
+  function showS(i){
+    Array.prototype.forEach.call(pa.children,function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false')});
+    pd.innerHTML='<b>'+S[i].t+'.</b> '+S[i].d;
+  }
+  S.forEach(function(s,i){var b=document.createElement('button');b.innerHTML='<b>'+s.n+'</b><span>'+s.t+'</span>';b.addEventListener('click',function(){showS(i)});pa.appendChild(b)});
+  showS(0);
+})();
+</script>
+</body>
+</html>
