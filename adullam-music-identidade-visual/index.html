@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adullam Music, identidade visual completa e banners, um plano para Gilson Medeiros</title>
+<style>
+:root{--bg:#0a0a12;--card:#14141f;--ink:#f5f0e6;--mut:#a8a29a;--acc:#e8b33d;--acc2:#7c5cff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,serif;line-height:1.55}
+header{position:sticky;top:0;background:rgba(10,10,18,.94);display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid #26263a;z-index:5}
+.logo{font-weight:bold;letter-spacing:.1em}.logo span{color:var(--acc)}
+.approve{background:var(--acc);color:#111;padding:9px 18px;border-radius:999px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;font-size:14px}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:clamp(32px,7vw,56px);line-height:1.05;margin:18px 0}h2{font-size:26px;margin:0 0 10px}
+section{background:var(--card);border:1px solid #26263a;border-radius:18px;padding:24px;margin:20px 0}
+p{color:#ddd8cc}.mut{color:var(--mut);font-size:14px}
+.facts{display:flex;gap:10px;flex-wrap:wrap;font-family:Arial,sans-serif;font-size:13px}
+.facts span{border:1px solid #3a3a55;border-radius:999px;padding:6px 12px}
+.routes{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.route{border:2px solid #3a3a55;border-radius:14px;padding:18px;cursor:pointer;background:#0e0e18}
+.route.sel{border-color:var(--acc)}.mark{font-size:42px;font-weight:bold}.route small{color:var(--mut)}
+.swatches{display:flex;gap:12px;flex-wrap:wrap}.sw{width:92px;height:92px;border-radius:14px;cursor:pointer;display:flex;align-items:flex-end;padding:8px;font-family:Arial,sans-serif;font-size:11px;color:#111;font-weight:bold;border:3px solid transparent}
+.sw.sel{border-color:#fff}
+.banner{aspect-ratio:16/6;border-radius:16px;margin-top:16px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px;transition:.3s;background:#1a1430;color:#f5f0e6}
+.banner b{font-size:clamp(24px,5vw,40px);letter-spacing:.06em}.banner small{font-family:Arial,sans-serif;letter-spacing:.25em}
+details{border-top:1px solid #2c2c44;padding:12px 0}summary{cursor:pointer;font-weight:bold}
+.check label{display:block;padding:8px 0;font-family:Arial,sans-serif}
+textarea{width:100%;min-height:110px;border-radius:12px;border:1px solid #3a3a55;background:#0e0e18;color:var(--ink);padding:14px;font-size:15px}
+button{background:var(--acc);color:#111;border:0;border-radius:999px;padding:10px 18px;font-weight:bold;cursor:pointer;font-family:Arial,sans-serif;margin:6px 6px 0 0}
+.dark{background:#05050a}.close{font-size:clamp(24px,5vw,38px);line-height:1.2}
+footer{text-align:center;color:var(--mut);padding:30px 20px;font-size:14px}footer a{color:var(--acc)}
+</style></head><body>
+<header><div class="logo">ADULLAM <span>MUSIC</span></div><a class="approve" href="#resposta">Aprovar</a></header>
+<main>
+<p class="mut">Um plano preparado para Gilson Medeiros, Adullam Music. O seu anúncio pede banners e uma identidade visual completa, consistente e profissional. Nota honesta: não encontrei um site ou logótipo público da Adullam Music na pesquisa, por isso as direções abaixo são propostas de partida, não a sua marca atual. Com os seus materiais atuais, ajusto tudo ao que já existe.</p>
+<h1>Uma identidade que soa tão bem quanto a música.</h1>
+<div class="facts"><span>Identidade visual completa</span><span>Banners personalizados</span><span>Investimento US$5.000</span><span>Uma ronda de alterações incluída</span></div>
+
+<section><h2>1. Três rotas de marca, escolha uma</h2>
+<p>Começo com três rotas de logótipo mostradas já aplicadas em banners reais, para decidir pelo que vê em uso, não por um símbolo isolado. Toque numa rota.</p>
+<div class="routes">
+<div class="route sel" onclick="pick(this,'A · Caverna e luz')"><div class="mark">A&#9679;</div><b>A · Caverna e luz</b><br><small>Adulão como refúgio: um arco simples com um ponto de luz. Calmo, memorável, funciona em tamanho pequeno.</small></div>
+<div class="route" onclick="pick(this,'B · Onda sonora')"><div class="mark">A&#8767;</div><b>B · Onda sonora</b><br><small>A letra A formada por barras de som. Direto, musical, forte em capas e cartazes.</small></div>
+<div class="route" onclick="pick(this,'C · Selo clássico')"><div class="mark">AM</div><b>C · Selo clássico</b><br><small>Monograma AM num selo circular. Atemporal, bom para selos, merchandising e perfis.</small></div>
+</div><p class="mut" id="routepick">Rota escolhida: A · Caverna e luz</p></section>
+
+<section><h2>2. Paleta e tipografia, veja o banner mudar</h2>
+<p>A rota vencedora torna-se um sistema: paleta, tipografia e regras de uso. Toque numa cor e veja o banner de exemplo atualizar.</p>
+<div class="swatches">
+<div class="sw sel" style="background:#1a1430;color:#f5f0e6" onclick="paint(this,'#1a1430','#f5f0e6','Noite profunda')">Noite</div>
+<div class="sw" style="background:#e8b33d" onclick="paint(this,'#e8b33d','#14100a','Dourado palco')">Dourado</div>
+<div class="sw" style="background:#7c5cff;color:#fff" onclick="paint(this,'#7c5cff','#ffffff','Violeta elétrico')">Violeta</div>
+<div class="sw" style="background:#f5f0e6" onclick="paint(this,'#f5f0e6','#14100a','Marfim limpo')">Marfim</div>
+</div>
+<div class="banner" id="banner"><small>ADULLAM MUSIC APRESENTA</small><b>Noite de Louvor</b><small id="bannerpal">Paleta: Noite profunda</small></div></section>
+
+<section><h2>3. Banners que nascem do sistema</h2>
+<details open><summary>Banners de eventos e lançamentos</summary><p>Modelos editáveis para concertos, lançamentos e cultos, nos formatos de redes sociais, YouTube e impressão, sempre com a mesma voz visual.</p></details>
+<details><summary>Capas e perfis</summary><p>Capas de singles e álbuns, fotos de perfil e destaques alinhados com a identidade, para ser reconhecido num relance.</p></details>
+<details><summary>Manual de marca curto</summary><p>Um guia simples de cores, fontes e uso do logótipo, para qualquer pessoa da equipa criar peças sem quebrar a identidade.</p></details></section>
+
+<section class="check"><h2>4. O que recebe, marque e conte</h2>
+<label><input type="checkbox" onchange="count()"> Três rotas de logótipo aplicadas em banners</label>
+<label><input type="checkbox" onchange="count()"> Logótipo final e variações</label>
+<label><input type="checkbox" onchange="count()"> Paleta e tipografia definidas</label>
+<label><input type="checkbox" onchange="count()"> Conjunto de banners personalizados</label>
+<label><input type="checkbox" onchange="count()"> Manual de marca e ficheiros editáveis</label>
+<p class="mut" id="counter">0 de 5 itens marcados</p>
+<p><b>Onde estou, com honestidade:</b> desenho identidades e sistemas sociais para marcas, como Amazing Grace, e trabalho a partir de Owerri, na Nigéria. A comunicação escrita pode ser em português com apoio de tradução; chamadas em inglês. Se a primeira rota não estiver certa, revemos antes de avançar, sem pagar pelo resto do sistema.</p></section>
+
+<section class="dark" id="resposta"><h2>5. Responda em segundos</h2>
+<p class="close">A Adullam já tem o som. Vamos dar-lhe um rosto à altura.</p>
+<textarea id="reply">Olá Cornelius, vi o plano para a Adullam Music e quero avançar. A rota que prefiro é a A. Podemos falar esta semana?</textarea>
+<button onclick="navigator.clipboard.writeText(document.getElementById('reply').value);this.textContent='Copiado'">Copiar a minha resposta</button>
+</section>
+</main>
+<footer>ADULLAM <span style="color:var(--acc)">MUSIC</span><br>Preparado por Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></footer>
+<script>
+function pick(el,name){document.querySelectorAll('.route').forEach(r=>r.classList.remove('sel'));el.classList.add('sel');document.getElementById('routepick').textContent='Rota escolhida: '+name;}
+function paint(el,bg,fg,name){document.querySelectorAll('.sw').forEach(s=>s.classList.remove('sel'));el.classList.add('sel');var b=document.getElementById('banner');b.style.background=bg;b.style.color=fg;document.getElementById('bannerpal').textContent='Paleta: '+name;}
+function count(){var n=document.querySelectorAll('.check input:checked').length;document.getElementById('counter').textContent=n+' de 5 itens marcados';}
+</script></body></html>
