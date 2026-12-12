@@ -2224,6 +2224,36 @@ html{scroll-padding-top:104px;}
   .hero-btns-row{margin-top:30px !important;}
 }
 
+/* 3b. mobile hero, Chryscornel 2026-12-12: phone only, desktop untouched.
+   Compact copy on top, his portrait visible in its own space above the
+   buttons, industries strip below. Fixes the portrait sitting off the
+   right edge on phones (left:50% from desktop plus right:50% here). */
+@media(max-width:640px){
+  .hero{padding-top:96px;padding-bottom:44px;min-height:0;}
+  .hero-top-tag{margin-bottom:16px;}
+  .hero-top-tag .big{font-size:1.3rem;line-height:1.15;}
+  .hero-top-tag .small{font-size:.62rem;letter-spacing:.13em;margin-top:5px;}
+  .hero-hi{font-size:.95rem;margin-bottom:2px;}
+  .hero-name{font-size:2.05rem;line-height:1.08;}
+  .hero-role{font-size:.95rem;line-height:1.45;margin-top:12px;max-width:100%;}
+  .hero-desc{font-size:.92rem;line-height:1.62;margin-top:14px;max-width:100%;}
+  .hero-photo-bg img{
+    left:50%;right:auto;bottom:118px;top:auto;
+    height:400px;max-width:92vw;
+    transform:translateX(-50%);
+    object-position:bottom center;
+    opacity:1;
+  }
+  .hero-photo-bg .scrim-left{
+    background:linear-gradient(180deg, var(--navy) 0%, var(--navy) 34%, rgba(5,5,9,0.55) 46%, rgba(5,5,9,0) 58%, rgba(5,5,9,0) 82%, rgba(5,5,9,0.72) 100%);
+  }
+  .hero-photo-bg .scrim-bottom{height:16%;}
+  .hero-btns-row{margin-top:318px !important;gap:12px;padding:0 20px;box-sizing:border-box;}
+  .hero-btns-row .btn{flex:1 1 0;text-align:center;padding-left:8px;padding-right:8px;}
+  .hero-industries{margin-top:26px !important;}
+  .scroll-cue{display:none;}
+}
+
 /* 4. tool icons sit on a light chip so brand colours stay legible */
 .tool-pill img{
   padding:0;
