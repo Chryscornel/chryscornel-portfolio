@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Healthcare Card and Flyer Plan for Arianna Brown</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#071a1c;color:#e6fff9;line-height:1.6}
+header{position:sticky;top:0;background:#071a1c;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid #2dd4bf55;z-index:5}
+.mark{font-weight:800;letter-spacing:.12em;color:#2dd4bf}.approve{background:#2dd4bf;color:#071a1c;padding:8px 18px;border-radius:99px;text-decoration:none;font-weight:700;font-size:14px}
+main{max-width:880px;margin:auto;padding:0 20px 60px}.hero{padding:60px 0 36px;text-align:center}
+.eyebrow{letter-spacing:.3em;text-transform:uppercase;color:#2dd4bf;font-size:12px}h1{font-size:clamp(34px,6.5vw,58px);line-height:1.12;margin:16px 0}h2{font-size:28px;color:#2dd4bf}
+.facts{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;font-size:14px}.facts span{border:1px solid #2dd4bf66;border-radius:99px;padding:7px 14px}
+section{padding:30px 0;border-top:1px solid #2dd4bf33}.dirs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.dir{border:1px solid #2dd4bf55;border-radius:16px;padding:24px;text-align:center;background:transparent;color:#e6fff9;cursor:pointer;font:inherit}
+.dir.sel{border-color:#2dd4bf;box-shadow:0 0 0 1px #2dd4bf}.mono{font-size:48px;color:#2dd4bf;font-weight:800}
+.sw{display:flex;gap:10px;flex-wrap:wrap}.sw button{border:0;border-radius:12px;padding:18px 14px;cursor:pointer;font-size:12px}
+label{display:block;padding:8px 0}details{border:1px solid #2dd4bf44;border-radius:12px;padding:14px 18px;margin:10px 0}
+textarea{width:100%;min-height:110px;border-radius:12px;padding:14px;font:inherit;background:transparent;color:#e6fff9;border:1px solid #2dd4bf66}
+.btn{display:inline-block;background:#2dd4bf;color:#071a1c;border:0;padding:12px 20px;border-radius:99px;font-weight:700;cursor:pointer;text-decoration:none;margin:8px 8px 0 0}
+footer{text-align:center;padding:36px 20px;border-top:1px solid #2dd4bf33;font-size:14px;opacity:.9}
+</style></head><body>
+<header><div class="mark">ARIANNA BROWN</div><a class="approve" href="#reply">Approve</a></header>
+<main><div class="hero"><div class="eyebrow">Healthcare print design</div><h1>Trust, readable at a glance.</h1><p>A clean business card and flyer system for a healthcare brand that feels modern, simple and easy to read, and prints exactly as it looks on screen.</p>
+<div class="facts"><span>Business card + flyer</span><span>Print ready files</span><span>Source files included</span><span>Fee 250 dollars</span></div>
+<p style="opacity:.75;font-size:14px">Proposed directions, prepared from your Behance brief. No logo, photos or website were listed on the job page, so names and colours here are proposals to confirm with you, not your existing brand.</p></div>
+<section><h2>01 Pick a direction</h2><p>Tap one. It updates your reply at the bottom.</p><div class="dirs"><button class="dir" onclick="sel(this)"><div class="mono">✚</div><b>Calm Cross</b><p>A soft cross built from rounded bars, friendly rather than clinical.</p></button><button class="dir" onclick="sel(this)"><div class="mono">◐</div><b>Care Circle</b><p>A circle split by a pulse line, care and monitoring in one mark.</p></button><button class="dir" onclick="sel(this)"><div class="mono">Aa</div><b>Clear Wordmark</b><p>Type first, generous spacing, nothing to decode at arm's length.</p></button></div></section>
+<section><h2>01 Colour that calms</h2><div class="sw"><button style="background:#0f766e;color:#fff" onclick="navigator.clipboard.writeText('#0f766e')">#0f766e</button><button style="background:#2dd4bf;color:#fff" onclick="navigator.clipboard.writeText('#2dd4bf')">#2dd4bf</button><button style="background:#e6fff9;color:#fff" onclick="navigator.clipboard.writeText('#e6fff9')">#e6fff9</button><button style="background:#134e4a;color:#fff" onclick="navigator.clipboard.writeText('#134e4a')">#134e4a</button></div><p>Tap a colour to copy its code.</p><p>Deep teal for trust, bright teal for the one detail that should catch the eye, plenty of white space so the flyer never feels crowded.</p></section><section><h2>02 What you receive</h2><label><input type="checkbox" onchange="count()"> Print ready business card, front and back</label><label><input type="checkbox" onchange="count()"> Print ready flyer with clear hierarchy</label><label><input type="checkbox" onchange="count()"> Source files you can reuse</label><label><input type="checkbox" onchange="count()"> One free round of changes on both pieces</label><p><b><span id="cnt">0</span> of 4</b> confirmed</p></section><section><h2>03 How it runs</h2><details><summary><b>First step</b></summary><p>I design the flyer front first, free, so you judge the style on your real content before paying for the rest.</p></details><details><summary><b>Print safety</b></summary><p>Bleed, safe margins and print colour set up from the start, so nothing is clipped or muddy.</p></details><details><summary><b>What I need from you</b></summary><p>Your logo if you have one, the exact text, contact details, and any colours you already use.</p></details></section><section><h2>04 Where I stand</h2><p>I design brand identity, social and print pieces as complete systems, including the Amazing Grace brand guidelines. I will not claim a specialist healthcare portfolio. That is why the flyer front comes first and free: judge the work, not a promise.</p></section>
+<section id="reply"><h2>Reply in one tap</h2><textarea id="msg">Hi Cornelius, I like the healthcare card and flyer plan. Let us start with the free flyer front.</textarea><br>
+<button class="btn" onclick="navigator.clipboard.writeText(document.getElementById('msg').value);this.textContent='Copied'">Copy my reply</button>
+<a class="btn" href="https://wa.me/2349052447037" target="_blank" rel="noopener">Open WhatsApp</a>
+<p><b>Clean on the card, clear on the flyer, trusted before the first appointment.</b></p></section></main>
+<footer>ARIANNA BROWN<br>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site" style="color:#2dd4bf">chryscorneldesign.site</a></footer>
+<script>
+let base=document.getElementById('msg').value;
+function sel(el){document.querySelectorAll('.dir').forEach(d=>d.classList.remove('sel'));el.classList.add('sel');
+let t=el.querySelector('b').textContent;document.getElementById('msg').value=base+' My pick: '+t+'.';}
+function count(){let n=document.querySelectorAll('input[type=checkbox]:checked').length;let e=document.getElementById('cnt');if(e)e.textContent=n;}
+</script></body></html>
