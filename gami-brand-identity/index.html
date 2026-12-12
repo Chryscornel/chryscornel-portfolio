@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gami, loud on the shelf. Cornelius Chiemika for Roll the Life</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}:root{--cream:#fff6e8;--brown:#3b1d12;--pink:#ff4f8b;--red:#e8323f;--coral:#ff7a45;--yellow:#ffc61a;--mint:#7fe3c0;--teal:#0e8f8a;--green:#58b368}
+body{font-family:Georgia,serif;background:var(--cream);color:var(--brown);line-height:1.6}a{color:var(--red)}
+header{position:sticky;top:0;z-index:9;background:var(--cream);border-bottom:3px solid var(--brown);display:flex;justify-content:space-between;align-items:center;padding:12px 18px}
+.brand{font-size:30px;font-weight:900;font-style:italic;color:var(--brown);text-decoration:none;letter-spacing:-1px}
+nav{display:flex;gap:14px;align-items:center;font-family:Arial,sans-serif;font-size:13px;font-weight:700}nav a{color:var(--brown);text-decoration:none}
+.approve{background:var(--pink);color:#fff!important;padding:8px 14px;border-radius:999px;border:2px solid var(--brown)}
+.hero{padding:64px 20px 52px;text-align:center;background:repeating-linear-gradient(90deg,#ffd9e6 0 46px,#fff6e8 46px 92px,#d8f6ea 92px 138px,#fff6e8 138px 184px);border-bottom:3px solid var(--brown)}
+.eyebrow{font-family:Arial,sans-serif;letter-spacing:2px;font-size:12px;text-transform:uppercase;color:var(--red);font-weight:900}
+h1{font-size:clamp(40px,8vw,72px);line-height:1.02;margin:16px auto 14px;max-width:860px}h1 em{color:var(--pink)}
+.lead{font-size:19px;max-width:700px;margin:0 auto 22px}
+.facts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-family:Arial,sans-serif}.facts span{background:#fff;border:2px solid var(--brown);border-radius:999px;padding:10px 14px;font-size:14px;font-weight:800;box-shadow:3px 3px 0 var(--brown)}
+.note{font-size:13px;font-family:Arial,sans-serif;margin-top:16px;color:#6b4632}
+section{max-width:920px;margin:0 auto;padding:46px 20px}h2{font-size:clamp(27px,4vw,40px);margin-bottom:12px}h2 em{color:var(--pink)}
+.sub{margin-bottom:22px;max-width:720px;color:#5b3826}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.pick{border:3px solid var(--brown);border-radius:18px;padding:20px;cursor:pointer;text-align:left;font-family:Georgia,serif;font-size:16px;color:var(--brown);box-shadow:4px 4px 0 var(--brown)}
+.pick b{display:block;font-size:20px;margin-bottom:6px}.pick small{font-family:Arial,sans-serif}
+.p1{background:#ffd9e6}.p2{background:#ffe9a8}.p3{background:#c9f2e2}.p4{background:#ffd3c2}
+.pick.on{outline:3px solid var(--red);outline-offset:2px}
+#pickOut{margin-top:16px;background:#fff;border:3px solid var(--brown);border-radius:16px;padding:18px}#pickOut b{color:var(--red)}
+.swatches{display:flex;gap:10px;flex-wrap:wrap}.sw{width:86px;height:86px;border:3px solid var(--brown);border-radius:16px;cursor:pointer;font-family:Arial,sans-serif;font-size:11px;font-weight:800;display:flex;align-items:flex-end;padding:8px}
+#swOut{margin-top:14px;font-family:Arial,sans-serif;font-weight:700}
+.check{display:flex;gap:12px;align-items:flex-start;background:#fff;border:2px solid var(--brown);border-radius:14px;padding:16px;margin-bottom:10px;cursor:pointer;box-shadow:3px 3px 0 var(--brown)}
+.check input{margin-top:5px;accent-color:var(--pink);width:18px;height:18px}.check small{display:block;color:#6b4632;font-family:Arial,sans-serif}
+#count{font-family:Arial,sans-serif;font-weight:800;color:var(--red);margin-top:8px}
+details{background:#fff;border:2px solid var(--brown);border-radius:14px;padding:18px;margin-bottom:10px}summary{cursor:pointer;font-size:18px;font-weight:800}details p{color:#5b3826;margin-top:10px}
+.honest{background:var(--brown);color:var(--cream);border-radius:20px;padding:30px}.honest h2 em{color:var(--yellow)}.honest p{color:#f3ddc8;margin-bottom:12px}
+.reply{background:#fff;border:3px solid var(--brown);border-radius:20px;padding:28px;box-shadow:5px 5px 0 var(--pink)}
+.reply textarea{width:100%;min-height:130px;background:var(--cream);color:var(--brown);border:2px solid var(--brown);border-radius:12px;padding:14px;font-family:Arial,sans-serif;font-size:15px}
+.btn{display:inline-block;margin-top:14px;background:var(--pink);color:#fff;border:2px solid var(--brown);padding:12px 20px;border-radius:999px;font-weight:800;font-family:Arial,sans-serif;cursor:pointer;font-size:15px}
+.close{font-size:clamp(25px,4vw,36px);text-align:center;padding:22px}.close em{color:var(--pink)}
+footer{border-top:3px solid var(--brown);padding:32px 20px;text-align:center;font-family:Arial,sans-serif;font-size:14px;background:repeating-linear-gradient(90deg,#ffd9e6 0 46px,#fff6e8 46px 92px,#d8f6ea 92px 138px,#fff6e8 138px 184px)}
+</style></head><body>
+<header><a class="brand" href="#top">Gami</a><nav><a href="#routes">Routes</a><a href="#colour">Colour</a><a href="#process">Process</a><a class="approve" href="#reply">Approve</a></nav></header>
+<div class="hero" id="top"><div class="eyebrow">A plan for Roll the Life, by Cornelius Chiemika</div>
+<h1>Gami should be the <em>loudest</em> thing on the shelf.</h1>
+<p class="lead">Your vision board says it clearly: retro script, saturated colour, pattern on pattern, flavour led and premium but irreverent. This is how I would turn that board into a logo and core identity for your smoking paper line, filter tips and tubes included.</p>
+<div class="facts"><span>Logo plus core identity $3,500</span><span>First routes before full build</span><span>One free round of changes</span></div>
+<p class="note">Colours and mood are taken from your own Gami Brand Vision board attached to the job. No finished Gami branding exists yet, so every route here is a proposal to react to, not a claim about your current identity.</p></div>
+
+<section id="routes"><h2>1. Four <em>routes</em> for the Gami mark</h2><p class="sub">Tap each one. In the real project you would see these drawn properly, then we build the winner out.</p>
+<div class="grid">
+<button class="pick p1 on" data-t="Retro script wordmark" data-d="Chunky rounded script like the Gami lettering on your board, refined into a ownable mark with a tight underline swash. Instant shelf recognition, works big on a booklet and small on a tube."><b>Retro script</b><small>The board, refined</small></button>
+<button class="pick p2" data-t="Badge and seal" data-d="The script set inside a scalloped seal, like a confectionery stamp. Gives every pack, tip box and tube the same collectable badge and room for flavour names around it."><b>Badge and seal</b><small>Collectable, flavour ready</small></button>
+<button class="pick p3" data-t="Pattern system first" data-d="Stripes, waves and harlequin diamonds from your board become the identity, with a clean wordmark sitting on top. New flavours are new patterns, so the range grows without redesigning."><b>Pattern system</b><small>Flavours as patterns</small></button>
+<button class="pick p4" data-t="Mascot moment" data-d="A small playful character or icon drawn from the paper itself, a rolled corner with a face, paired with the script. The most ownable route for socials, stickers and merch."><b>Mascot moment</b><small>Built for socials</small></button>
+</div><div id="pickOut"></div></section>
+
+<section id="colour"><h2>2. Colour from <em>your board</em></h2><p class="sub">Tap a swatch to see its job in the system. Chocolate brown anchors, everything else shouts in turns.</p>
+<div class="swatches">
+<button class="sw" style="background:#3b1d12;color:#fff6e8" data-d="Chocolate brown: the anchor. Wordmark, outlines and text, so the bright colours never turn to noise.">Brown</button>
+<button class="sw" style="background:#ff4f8b;color:#fff" data-d="Hot pink: the hero flavour colour. Lead pack, lead social posts, the colour people remember first.">Hot pink</button>
+<button class="sw" style="background:#ffc61a" data-d="Sunny yellow: energy and appetite. Second flavour, price flashes, pattern ground.">Yellow</button>
+<button class="sw" style="background:#7fe3c0" data-d="Mint: freshness. Filter tips and lighter variants, and the stripe partner for pink.">Mint</button>
+<button class="sw" style="background:#0e8f8a;color:#fff" data-d="Teal: depth. Tubes and premium variants, grounding the candy colours.">Teal</button>
+<button class="sw" style="background:#ff7a45;color:#fff" data-d="Coral orange: warmth. Seasonal and limited runs without leaving the family.">Coral</button>
+</div><div id="swOut">Brown anchors, colour shouts.</div></section>
+
+<section id="process"><h2>3. How we <em>build it</em></h2><p class="sub">Tick each step as you read. You approve before anything is built out.</p>
+<label class="check"><input type="checkbox" class="step"><span><b>Routes first</b><small>Logo routes drawn from your board, shown on a booklet, a tip box and a tube, not floating on white.</small></span></label>
+<label class="check"><input type="checkbox" class="step"><span><b>Pick and refine</b><small>We choose one route together and refine lettering, spacing and the small size version.</small></span></label>
+<label class="check"><input type="checkbox" class="step"><span><b>Core identity</b><small>Colour, type, patterns and pack layout rules, so every flavour looks like family.</small></span></label>
+<label class="check"><input type="checkbox" class="step"><span><b>Handover</b><small>One free round of changes, then final logo files and a simple brand sheet your printer can use.</small></span></label>
+<div id="count">0 of 4 steps reviewed</div></section>
+
+<section><h2>4. Branding in this <em>spirit</em></h2><p class="sub">Full case studies sit on my Behance profile, attached to my application.</p>
+<details open><summary>Koordi and Linea Nova</summary><p>Brand and social identity work where colour, type and layout carry the personality across every touchpoint, the same discipline Gami needs across booklets, tips and tubes.</p></details>
+<details><summary>Amazing Grace branding</summary><p>A complete brand guideline build: logo, colour palette and usage rules a small team can actually follow. That is the handover standard I would give Roll the Life.</p></details>
+<details><summary>What I need from you</summary><p>Confirmation that Gami is the final name, the pack sizes for papers, tips and tubes, flavour names if they exist, and any legal wording your market requires on pack. With those, scope and timeline are exact.</p></details></section>
+
+<section><div class="honest"><h2>5. Where I <em>stand</em>, honestly</h2>
+<p>I have not branded a smoking paper or cannabis line before, and your brief says that experience is loved but not required. I am comfortable designing for legal, licensed brands, and your board gives a clear direction to work from.</p>
+<p>So we start with routes, not promises. If the first routes do not feel like Gami, you do not pay for the full identity build. My fee is $3,500 for the logo and core identity, inside your stated budget, with final deliverables agreed on a short call.</p></div></section>
+
+<section id="reply"><div class="reply"><h2>Reply in <em>one tap</em></h2><p class="sub">Edit this, copy it, and paste it back in our Behance thread.</p>
+<textarea id="msg">Hi Cornelius, I like the Gami plan. Let us talk this week about the routes, pack sizes and flavours so you can confirm scope and timeline.</textarea>
+<button class="btn" id="copy">Copy my reply</button> <span id="copied" class="note"></span></div>
+<p class="close">Roll it, light it, <em>remember the pack</em>.</p></section>
+
+<footer><div class="brand">Gami</div><p>Prepared by Cornelius Chiemika, CCD Concept, for Roll the Life. <a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p></footer>
+<script>
+var out=document.getElementById('pickOut');
+function show(b){document.querySelectorAll('.pick').forEach(function(x){x.classList.remove('on')});b.classList.add('on');out.innerHTML='<b>'+b.dataset.t+'</b><br>'+b.dataset.d;}
+document.querySelectorAll('.pick').forEach(function(b){b.addEventListener('click',function(){show(b)})});
+show(document.querySelector('.pick.on'));
+var swOut=document.getElementById('swOut');
+document.querySelectorAll('.sw').forEach(function(b){b.addEventListener('click',function(){swOut.textContent=b.dataset.d;})});
+var steps=document.querySelectorAll('.step'),count=document.getElementById('count');
+steps.forEach(function(s){s.addEventListener('change',function(){var n=0;steps.forEach(function(x){if(x.checked)n++});count.textContent=n+' of 4 steps reviewed'+(n===4?', ready when you are.':'');})});
+document.getElementById('copy').addEventListener('click',function(){var t=document.getElementById('msg');t.select();if(navigator.clipboard){navigator.clipboard.writeText(t.value)}document.getElementById('copied').textContent='Copied.';});
+</script></body></html>
