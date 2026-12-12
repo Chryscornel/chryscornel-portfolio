@@ -1,0 +1,72 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brand Design Plan for Daniela De Zamacona</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:#14100c;color:#f3ead9;line-height:1.6}
+header{position:sticky;top:0;background:rgba(20,16,12,.94);display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid #4a3a28;z-index:5}
+.mark{font-size:28px;letter-spacing:.35em;color:#c9a45c}.approve{background:#c9a45c;color:#14100c;padding:8px 18px;border-radius:99px;text-decoration:none;font-family:Arial,sans-serif;font-size:14px;font-weight:700}
+main{max-width:860px;margin:auto;padding:0 20px 60px}.hero{padding:64px 0 40px;text-align:center}
+.eyebrow{letter-spacing:.35em;text-transform:uppercase;color:#c9a45c;font-family:Arial,sans-serif;font-size:12px}
+h1{font-size:clamp(36px,7vw,62px);line-height:1.1;font-weight:400;margin:18px 0}h2{font-size:30px;font-weight:400;color:#e8d5ae}
+.facts{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;font-family:Arial,sans-serif;font-size:14px}
+.facts span{border:1px solid #4a3a28;border-radius:99px;padding:7px 14px}
+section{padding:34px 0;border-top:1px solid #33281c}.note{color:#cbbfa8;font-size:15px}
+.dirs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.dir{border:1px solid #4a3a28;border-radius:16px;padding:26px;text-align:center;background:#1d1712;cursor:pointer;color:#f3ead9;font-family:Georgia,serif}
+.dir.sel{border-color:#c9a45c;box-shadow:0 0 0 1px #c9a45c}.mono{font-size:56px;color:#c9a45c;line-height:1.2}
+.sw{display:flex;gap:10px;flex-wrap:wrap}.sw button{border:0;border-radius:12px;padding:18px 14px;cursor:pointer;font-family:Arial,sans-serif;font-size:12px}
+label{display:block;padding:8px 0;font-family:Arial,sans-serif}details{border:1px solid #4a3a28;border-radius:12px;padding:14px 18px;margin:10px 0;background:#1d1712}
+summary{cursor:pointer;color:#e8d5ae}textarea{width:100%;min-height:110px;border-radius:12px;border:1px solid #4a3a28;background:#0f0c09;color:#f3ead9;padding:14px;font-family:Arial,sans-serif}
+.btn{background:#c9a45c;color:#14100c;border:0;padding:12px 22px;border-radius:99px;font-weight:700;cursor:pointer;font-family:Arial,sans-serif}
+footer{text-align:center;padding:40px 20px;color:#cbbfa8;border-top:1px solid #33281c}a{color:#c9a45c}
+</style></head><body>
+<header><div class="mark">D&middot;Z</div><a class="approve" href="#reply">Approve direction</a></header>
+<main>
+<div class="hero"><div class="eyebrow">A brand identity plan for Daniela De Zamacona</div>
+<h1>Understated luxury,<br>drawn from hacienda heritage.</h1>
+<p>A fashion identity built on architectural arches, crafted initials and quiet confidence. Old money elegance, minimal but distinctive, never a generic font with a name under it.</p>
+<div class="facts"><span>Custom monogram exploration</span><span>Wordmark and secondary mark</span><span>Guidelines and vector files</span></div>
+<p class="note">Proposed direction from your brief. Your brand name, initials and any existing references confirm the final letterforms before design begins.</p></div>
+
+<section><h2>01. Three monogram directions</h2><p>Tap the direction closest to your eye. Each is drawn as letterforms first, then refined, so the mark can sit on a label, a clasp, packaging and a profile image at any size.</p>
+<div class="dirs">
+<button class="dir sel" onclick="pick(this,'Arch monogram')"><div class="mono">&#8745;D</div><b>The Arch</b><p class="note">Initials held inside a hacienda arch. Heritage first, instantly ownable.</p></button>
+<button class="dir" onclick="pick(this,'Interlocked initials')"><div class="mono">D&#8202;Z</div><b>Interlocked</b><p class="note">Two initials sharing one stem. The quietest, most old money route.</p></button>
+<button class="dir" onclick="pick(this,'Crafted wordmark')"><div class="mono" style="font-size:34px;letter-spacing:.2em">DANIELA</div><b>Crafted wordmark</b><p class="note">Custom lettering with one distinctive cut letter as the signature.</p></button>
+</div><p id="picked" class="note">Selected: Arch monogram. Your first direction is drawn free, so you judge it on your own initials before committing.</p></section>
+
+<section><h2>02. Colour and type</h2><p>Tap a swatch to copy its code. Warm stone, deep espresso and aged brass, with a high contrast serif for display and a calm sans for labels and care text.</p>
+<div class="sw">
+<button style="background:#f3ead9;color:#14100c" onclick="cp(this,'#F3EAD9')">Stone<br>#F3EAD9</button>
+<button style="background:#2a1f16;color:#f3ead9" onclick="cp(this,'#2A1F16')">Espresso<br>#2A1F16</button>
+<button style="background:#c9a45c;color:#14100c" onclick="cp(this,'#C9A45C')">Aged brass<br>#C9A45C</button>
+<button style="background:#6b4a2f;color:#f3ead9" onclick="cp(this,'#6B4A2F')">Saddle<br>#6B4A2F</button>
+</div><p id="copied" class="note"></p></section>
+
+<section><h2>03. What you receive</h2><p>Tick items as we agree them. <b id="count">0 of 7 confirmed</b></p>
+<div id="checks">
+<label><input type="checkbox" onchange="cnt()"> Custom lettering and monogram exploration</label>
+<label><input type="checkbox" onchange="cnt()"> Refined initials, wordmark and secondary mark</label>
+<label><input type="checkbox" onchange="cnt()"> Typography direction</label>
+<label><input type="checkbox" onchange="cnt()"> Colour palette with codes</label>
+<label><input type="checkbox" onchange="cnt()"> Basic brand guidelines</label>
+<label><input type="checkbox" onchange="cnt()"> Vector files: AI, EPS, SVG, PDF</label>
+<label><input type="checkbox" onchange="cnt()"> PNG and JPG exports</label>
+</div></section>
+
+<section><h2>04. How we work, and where I stand</h2>
+<details open><summary>Process and timeline</summary><p>Days 1 to 3: three monogram directions. Then one refined route, wordmark and secondary mark, palette and type, guidelines and final files within 10 days. One free round of changes on every piece.</p></details>
+<details><summary>Where I stand, honestly</summary><p>I build complete brand identity systems, including Linea Nova, Koordi and the Amazing Grace brand guidelines. I will not claim a specialist custom lettering portfolio I do not have, which is exactly why your first monogram direction is free: you see the letterforms on your own initials before you pay for the rest.</p></details>
+<details><summary>Fee</summary><p>500 dollars, the top of your band, covering the full deliverables above with one free round of changes. If the first direction is not right, you do not pay for the rest.</p></details>
+</section>
+
+<section id="reply"><h2>05. Reply in one tap</h2>
+<textarea id="msg">Hi Cornelius, I like the Arch monogram direction. Let us start with the free first direction on my initials, then agree the brand name and references on a short call.</textarea>
+<p><button class="btn" onclick="navigator.clipboard.writeText(document.getElementById('msg').value);this.textContent='Copied'">Copy my reply</button></p>
+<p class="note">A mark your granddaughter could inherit, drawn quietly enough to last that long.</p></section>
+</main>
+<footer><div class="mark">D&middot;Z</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p></footer>
+<script>
+function pick(el,name){document.querySelectorAll('.dir').forEach(d=>d.classList.remove('sel'));el.classList.add('sel');document.getElementById('picked').textContent='Selected: '+name+'. Your first direction is drawn free, so you judge it on your own initials before committing.';document.getElementById('msg').value='Hi Cornelius, I like the '+name+' direction. Let us start with the free first direction on my initials, then agree the brand name and references on a short call.'}
+function cp(el,code){navigator.clipboard.writeText(code);document.getElementById('copied').textContent='Copied '+code}
+function cnt(){var n=document.querySelectorAll('#checks input:checked').length;document.getElementById('count').textContent=n+' of 7 confirmed'}
+</script></body></html>
