@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marca Praiana, Plano de Identidade Visual</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:#062a30;color:#f4ead8;line-height:1.6}
+header{position:sticky;top:0;background:#062a30ee;display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid #e8b04b55;z-index:5;font-family:Arial,sans-serif}
+.mark{font-weight:800;letter-spacing:.14em;color:#e8b04b}.approve{background:#ff7a59;color:#062a30;padding:8px 18px;border-radius:99px;text-decoration:none;font-weight:700;font-size:14px}
+main{max-width:880px;margin:auto;padding:0 20px 60px}.hero{padding:60px 0 36px;text-align:center}
+.eyebrow{letter-spacing:.3em;text-transform:uppercase;color:#7fd1c0;font-size:12px;font-family:Arial,sans-serif}h1{font-size:clamp(34px,6.5vw,58px);line-height:1.12;margin:16px 0}h2{font-size:28px;color:#e8b04b}
+.facts{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;font-size:14px;font-family:Arial,sans-serif}.facts span{border:1px solid #7fd1c066;border-radius:99px;padding:7px 14px}
+section{padding:30px 0;border-top:1px solid #7fd1c033}.dirs{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.dir{border:1px solid #7fd1c055;border-radius:16px;padding:24px;text-align:center;background:transparent;color:#f4ead8;cursor:pointer;font:inherit}
+.dir.sel{border-color:#ff7a59;box-shadow:0 0 0 1px #ff7a59}.mono{font-size:48px;color:#e8b04b}
+.sw{display:flex;gap:10px;flex-wrap:wrap}.sw button{border:0;border-radius:12px;padding:18px 14px;cursor:pointer;font-size:12px;font-family:Arial,sans-serif}
+label{display:block;padding:8px 0;font-family:Arial,sans-serif}details{border:1px solid #7fd1c044;border-radius:12px;padding:14px 18px;margin:10px 0}
+textarea{width:100%;min-height:110px;border-radius:12px;padding:14px;font:inherit;background:#0a3a41;color:#f4ead8;border:1px solid #7fd1c066}
+.btn{display:inline-block;background:#ff7a59;color:#062a30;border:0;padding:12px 20px;border-radius:99px;font-weight:700;cursor:pointer;text-decoration:none;margin:8px 8px 0 0;font-family:Arial,sans-serif}
+footer{text-align:center;padding:36px 20px;border-top:1px solid #7fd1c033;font-size:14px;opacity:.9}
+</style></head><body>
+<header><div class="mark">MARCA PRAIANA</div><a class="approve" href="#resposta">Aprovar</a></header>
+<main><div class="hero"><div class="eyebrow">Projeto piloto, vestuário praiano</div><h1>Uma marca que se lê na areia e no bordado.</h1>
+<p>Identidade visual completa para o projeto piloto de Claudio Rocha: logotipo principal e versões secundárias, símbolo isolado para bordado, paleta, tipografia e aplicações em camisetas, etiquetas e embalagens.</p>
+<div class="facts"><span>Logotipo + símbolo</span><span>Bordado + etiquetas</span><span>Paleta + tipografia</span><span>500 dólares</span></div>
+<p style="opacity:.75;font-size:14px">Direções propostas a partir do seu anúncio no Behance, para confirmar consigo. Não são a sua marca atual.</p></div>
+
+<section><h2>01 Escolha uma direção</h2><p>Toque numa direção. Ela entra na sua resposta no fim da página.</p>
+<div class="dirs">
+<button class="dir" data-d="Sol e onda"><div class="mono">☀</div><strong>Sol e onda</strong><br>Um sol sobre uma onda, simples o bastante para bordar em pequeno.</button>
+<button class="dir" data-d="Palmeira geométrica"><div class="mono">🌴</div><strong>Palmeira geométrica</strong><br>Formas limpas, espírito de praia sem cair no cliché turístico.</button>
+<button class="dir" data-d="Letra com maré"><div class="mono">M</div><strong>Letra com maré</strong><br>A inicial da marca cortada por uma linha de maré, forte em etiquetas.</button>
+</div></section>
+
+<section><h2>02 Paleta e tipografia</h2><p>Toque numa cor para a copiar. Areia, mar profundo e coral dão o contraste que a camiseta pede.</p>
+<div class="sw">
+<button style="background:#062a30;color:#f4ead8" onclick="navigator.clipboard&&navigator.clipboard.writeText('#062A30')">Mar profundo<br>#062A30</button>
+<button style="background:#f4ead8;color:#062a30" onclick="navigator.clipboard&&navigator.clipboard.writeText('#F4EAD8')">Areia<br>#F4EAD8</button>
+<button style="background:#ff7a59;color:#062a30" onclick="navigator.clipboard&&navigator.clipboard.writeText('#FF7A59')">Coral<br>#FF7A59</button>
+<button style="background:#e8b04b;color:#062a30" onclick="navigator.clipboard&&navigator.clipboard.writeText('#E8B04B')">Sol<br>#E8B04B</button>
+<button style="background:#7fd1c0;color:#062a30" onclick="navigator.clipboard&&navigator.clipboard.writeText('#7FD1C0')">Espuma<br>#7FD1C0</button>
+</div><p>Tipografia: uma fonte de display com caráter para o logotipo e uma fonte limpa para etiquetas e embalagens, com regras de uso no guia da marca.</p></section>
+
+<section><h2>03 O que recebe</h2><p id="count">0 de 6 itens confirmados</p>
+<label><input type="checkbox" class="ck"> Logotipo principal e versões secundárias</label>
+<label><input type="checkbox" class="ck"> Símbolo isolado pronto para bordado</label>
+<label><input type="checkbox" class="ck"> Paleta de cores e tipografia</label>
+<label><input type="checkbox" class="ck"> Aplicações em camisetas, frente, costas e etiquetas</label>
+<label><input type="checkbox" class="ck"> Tags, etiquetas internas e embalagens</label>
+<label><input type="checkbox" class="ck"> Ficheiros vetoriais e guia de uso</label></section>
+
+<section><h2>04 Perguntas honestas</h2>
+<details><summary>Onde estou, com honestidade</summary><p>Crio sistemas completos de marca, incluindo Linea Nova, Koordi e as diretrizes da Amazing Grace. Não vou afirmar especialização em vestuário praiano nem em facas de embalagem. As aplicações em tags, etiquetas e embalagens entram como desenho da marca aplicado; se precisar de facas técnicas de produção, confirmamos esse âmbito consigo antes de começar. Por isso a primeira direção é gratuita para avaliar.</p></details>
+<details><summary>Como funciona o pagamento e as alterações?</summary><p>500 dólares pela identidade completa, com uma rodada gratuita de alterações em cada peça. A primeira direção de logotipo é gratuita, para julgar pelo nome e pelo conceito antes de se comprometer com o resto.</p></details>
+<details><summary>O símbolo funciona mesmo em bordado?</summary><p>Sim, é desenhado isolado e simples desde o início, testado em tamanho pequeno, sem detalhes finos que o fio não consegue reproduzir.</p></details></section>
+
+<section id="resposta"><h2>05 A sua resposta</h2>
+<textarea id="reply">Olá Cornelius, gostei do plano. Podemos começar pela primeira direção gratuita esta semana.</textarea><br>
+<button class="btn" onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('reply').value)">Copiar a minha resposta</button>
+<a class="btn" href="https://www.behance.net/joblist/freelance/587473/Logotipo-e-identidade-visual-para-projeto-piloto-marca-de-vestirio-praiana">Responder no Behance</a>
+<p><strong>Uma marca de praia não se explica. Veste-se.</strong></p></section>
+</main>
+<footer>Preparado por Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site" style="color:#7fd1c0">chryscorneldesign.site</a></footer>
+<script>
+let dir='';
+document.querySelectorAll('.dir').forEach(b=>b.onclick=()=>{document.querySelectorAll('.dir').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');dir=b.dataset.d;
+document.getElementById('reply').value='Olá Cornelius, gostei do plano, sobretudo da direção '+dir+'. Podemos começar pela primeira direção gratuita esta semana.';});
+document.querySelectorAll('.ck').forEach(c=>c.onchange=()=>{let n=document.querySelectorAll('.ck:checked').length;document.getElementById('count').textContent=n+' de 6 itens confirmados';});
+</script></body></html>
