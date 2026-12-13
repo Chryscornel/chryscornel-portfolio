@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oussama Saih, Tove, Brand Identity and Stand Up Pouch Label Design for Tove Plan</title>
+<style>
+:root{--bg:#0e1a14;--card:#16281e;--ink:#f2f7ea;--mut:#b7c9b2;--acc:#cfe8a8;--acc2:#e8b04b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,serif;line-height:1.55}
+header{position:sticky;top:0;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--acc);z-index:5}
+.logo{font-family:Arial,sans-serif;font-weight:bold;letter-spacing:.04em}.logo i{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--acc);color:#111;font-style:normal;margin-right:8px}
+.approve{background:var(--acc);color:#111;padding:9px 18px;border-radius:999px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;font-size:14px}
+main{max-width:880px;margin:0 auto;padding:28px 20px 60px}h1{font-size:clamp(34px,7vw,58px);line-height:1.05;margin:16px 0}h2{font-size:25px;margin:0 0 10px}
+section{background:var(--card);border:1px solid var(--acc);border-radius:18px;padding:24px;margin:20px 0}
+.facts{display:flex;gap:10px;flex-wrap:wrap;font-family:Arial,sans-serif;font-size:13px}.facts span{border:1px solid var(--acc);border-radius:999px;padding:6px 12px}
+.routes{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}.route{border:2px solid var(--mut);border-radius:14px;padding:16px;cursor:pointer;font-family:Arial,sans-serif}.route.sel{border-color:var(--acc);background:rgba(255,255,255,.06)}
+label{display:block;padding:8px 0;font-family:Arial,sans-serif}button{background:var(--acc);border:0;padding:12px 20px;border-radius:999px;font-weight:bold;cursor:pointer;font-family:Arial,sans-serif}
+details{padding:10px 0;border-top:1px solid var(--mut)}summary{cursor:pointer;font-family:Arial,sans-serif;font-weight:bold}
+.dark{background:#050509;color:#fff}textarea{width:100%;min-height:90px;border-radius:12px;padding:12px;font-family:Arial,sans-serif}
+footer{text-align:center;color:var(--mut);font-family:Arial,sans-serif;font-size:14px;padding:30px 20px}a{color:var(--acc)}
+</style></head><body>
+<header><div class="logo"><i>O</i>Oussama Saih, Tove</div><a class="approve" href="#reply">Approve</a></header>
+<main>
+<div class="facts"><span>Brand identity</span><span>Pouch label, first product</span><span>Fee US$3,200</span></div>
+<h1>Tove, calm on the shelf and clear in the hand.</h1><p>A wellness brand identity built around the first stand up pouch, designed to expand across the wider range without a redesign.</p>
+<section><h2>1. Identity before packaging</h2><p>I build the core identity first, mark, colour, type and tone, then apply it to the pouch so the label is an expression of the brand, not a one off sticker.</p></section><section><h2>2. One pouch, range ready</h2><p>The first product label sets the grid, hierarchy and claims layout, so later products in the wellness range slot in with colour and name changes only.</p></section><section><h2>3. Shelf and screen</h2><p>The system is checked at shelf distance and as a small online thumbnail, because a wellness pouch has to sell in both places.</p></section><section><h2>4. Where I stand</h2><p>I design brand identities and label layouts, and I will need your pouch dieline, copy and any regulatory text from your printer. Structural packaging engineering sits with your supplier.</p></section>
+<section><h2>Pick a starting route</h2><div class="routes">
+<div class="route sel" onclick="pick(this)">Route A, start with the core design first</div>
+<div class="route" onclick="pick(this)">Route B, see two directions before choosing</div>
+<div class="route" onclick="pick(this)">Route C, talk it through on a short call first</div>
+</div><p id="routeOut">Selected: Route A</p></section>
+<section><h2>What I need from you</h2>
+<label><input type="checkbox" onchange="count()"> Your existing logo or brand files, if any</label>
+<label><input type="checkbox" onchange="count()"> Text, photos or product details for the design</label>
+<label><input type="checkbox" onchange="count()"> Sizes, formats or printer and developer specs</label>
+<p id="countOut">0 of 3 ready</p></section>
+<section><h2>Questions, answered</h2>
+<details><summary>What if the first direction is not right?</summary><p>We change direction before the full set is built, with one round of changes included.</p></details>
+<details><summary>What files do I receive?</summary><p>Final exports for use, plus editable source files where the scope includes them.</p></details>
+<details><summary>How do we start?</summary><p>Reply on Behance, confirm the route above, and I begin with the first design stage.</p></details>
+</section>
+<section class="dark" id="reply"><h2>Shall we make Tove the pouch people reach for first?</h2>
+<textarea id="replyText">Hi Cornelius, Route A works for me. Let us start.</textarea>
+<p><button onclick="navigator.clipboard.writeText(document.getElementById('replyText').value)">Copy my reply</button></p></section>
+</main>
+<footer><div class="logo"><i>O</i>Oussama Saih, Tove</div>
+<p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p></footer>
+<script>
+function pick(el){document.querySelectorAll('.route').forEach(r=>r.classList.remove('sel'));el.classList.add('sel');document.getElementById('routeOut').textContent='Selected: '+el.textContent.split(',')[0];document.getElementById('replyText').value='Hi Cornelius, '+el.textContent.split(',')[0]+' works for me. Let us start.'}
+function count(){var n=document.querySelectorAll('input[type=checkbox]:checked').length;document.getElementById('countOut').textContent=n+' of 3 ready'}
+</script></body></html>
