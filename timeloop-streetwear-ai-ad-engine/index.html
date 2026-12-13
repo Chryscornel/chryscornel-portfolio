@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>A Steady Supply of Streetwear Ad Creative · Chryscornel Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- design-decisions
+ROLE: A private strategy page sent with an Upwork proposal to Timeloop Visionz, a streetwear brand running Meta, TikTok and Snapchat ads that needs a steady supply of AI video and static ad creative.
+STANCE: They are not buying single videos. They are buying a testing engine: fresh creative every week, product that looks exactly like the product, and a creator who reads the numbers and changes direction. The page sells the engine and the product lock.
+CLAIMS AND INTERACTIONS:
+1. The product must look like the product: a picker of five things AI gets wrong on clothing, with how I lock each one.
+2. Creative is a loop, not a delivery: a four week slider showing what gets made each week.
+3. Numbers decide the next ad: tap a metric to see the creative decision it triggers.
+4. Risk sits with me: a first concept pack with a guarantee.
+STING: Send me three product photos. The first concept pack comes back in 3 days.
+HONESTY: No claim of scaled results. The first pack is the proof.
+BRAND: Client brand assets not obtainable, so the designer's own brand. Navy = structure. Amber = the winner you scale.
+TYPE: Montserrat.
+-->
+<style>
+:root{--navy:#000131;--amber:#ffb703;--amber-text:#8a5d00;--paper:#fff;--tint:#f5f4ef;--line:#e4e2da;--ink:#0c0c1f;--soft:#555570;--r:14px;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Montserrat,system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2{letter-spacing:-.02em;line-height:1.12;font-weight:800}
+section{padding:72px 16px}
+.wrap{max-width:780px;margin:0 auto}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber-text);margin-bottom:12px}
+h2{font-size:clamp(26px,5vw,38px);margin-bottom:14px}
+.lede{color:var(--soft);font-size:16.5px;max-width:640px;margin-bottom:28px}
+.rule{width:44px;height:4px;background:var(--amber);border-radius:2px;margin-bottom:20px}
+.alt{background:var(--tint)}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+.hero{background:var(--navy);color:#fff;padding:96px 16px 76px;position:relative}
+.hero::before,.close::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--amber)}
+.hero .tag{display:inline-block;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#d6d6ea;margin-bottom:26px}
+.hero h1{font-size:clamp(32px,6.6vw,58px);max-width:720px;margin-bottom:20px;line-height:1.1;letter-spacing:-.02em;font-weight:800}
+.hero h1 em,.close h2 em{font-style:normal;color:var(--navy);background:var(--amber);padding:0 .16em;border-radius:6px}
+.hero p{color:#c9c9e3;font-size:17px;max-width:600px;margin-bottom:30px}
+.hero .by{border-top:1px solid rgba(255,255,255,.18);padding-top:16px;font-size:14px;color:#aeaed0;display:flex;flex-wrap:wrap;gap:8px 24px}
+.hero .by b{color:#fff}.hero a{color:var(--amber)}
+
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.pick button{font:inherit;font-weight:600;font-size:14px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:10px 16px;cursor:pointer;transition:all .25s var(--ease)}
+.pick button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.grid{display:grid;gap:10px}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+.box{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--paper)}
+.box small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--amber-text);margin-bottom:6px}
+.box.hot{background:var(--navy);border-color:var(--navy);color:#fff}
+.box.hot small{color:var(--amber)}
+.box.wide{grid-column:1/-1}
+.q{font-size:19px;font-weight:700;line-height:1.3}
+
+.wk{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:6px 0 14px}
+.wk i{display:block;height:44px;border-radius:10px;background:var(--tint);border:1px solid var(--line);transition:all .3s var(--ease);display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:800;font-size:13px;color:var(--soft)}
+.wk i.on{background:var(--amber);border-color:var(--amber);color:var(--navy)}
+.wk i.past{background:var(--navy);border-color:var(--navy);color:#fff}
+input[type=range]{width:100%;accent-color:var(--navy);height:32px}
+.what{border-left:4px solid var(--amber);padding:14px 16px;background:var(--paper);border-radius:0 10px 10px 0;min-height:104px;margin-top:14px}
+.what b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber-text);margin-bottom:4px}
+
+.cl{display:grid;gap:8px}
+@media(min-width:640px){.cl{grid-template-columns:1fr 1fr}}
+.cl button{font:inherit;text-align:left;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:14px 16px;cursor:pointer;display:grid;gap:4px;transition:all .3s var(--ease)}
+.cl button small{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--amber-text)}
+.cl button span{font-size:15px;font-weight:600}
+.cl button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy)}
+.cl button[aria-pressed="true"] small{color:var(--amber)}
+.cl button[aria-pressed="true"] span{color:#fff;font-weight:500}
+
+.path{display:grid;gap:8px}
+@media(min-width:640px){.path{grid-template-columns:repeat(4,1fr)}}
+.path button{font:inherit;text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px;cursor:pointer;display:grid;gap:4px;transition:all .3s var(--ease)}
+.path button b{font-size:11px;letter-spacing:.12em;color:var(--amber-text)}
+.path button span{font-weight:700;font-size:15px}
+.path button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);transform:translateY(-3px)}
+.path button[aria-pressed="true"] span{color:#fff}.path button[aria-pressed="true"] b{color:var(--amber)}
+.pdet{margin-top:14px;border-left:4px solid var(--amber);padding:12px 16px;background:var(--paper);border-radius:0 10px 10px 0;min-height:76px}
+.guar{margin-top:18px;background:var(--amber);color:var(--navy);border-radius:var(--r);padding:20px}
+.guar b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.guar p{font-weight:700;font-size:18px;line-height:1.4}
+
+.close{background:var(--navy);color:#fff;padding:88px 16px;position:relative}
+.close h2{color:#fff;font-size:clamp(30px,6vw,46px);max-width:680px}
+.close p{color:#c9c9e3;max-width:560px;margin-bottom:28px}
+.sign{border-top:1px solid rgba(255,255,255,.18);padding-top:20px;font-size:14px;color:#aeaed0}
+.sign b{display:block;color:var(--amber);letter-spacing:.06em;font-size:15px;margin-bottom:2px}
+.sign a{color:#fff;margin-right:14px}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="tag">Strategy for Timeloop Visionz</div>
+    <h1>Fresh streetwear creative, <em>every single week.</em></h1>
+    <p>AI video ads and static ads where your pieces look exactly like your pieces, delivered on a schedule, tested, read against your numbers and improved, so you never run out of ads to scale.</p>
+    <div class="by">
+      <span>By <b>Cornelius Chiemika</b>, Chryscornel Design</span>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">The product lock</div>
+    <h2>Your product has to look like your product</h2>
+    <div class="rule"></div>
+    <p class="lede">AI drifts on clothing. Pick a detail to see where it goes wrong and how I lock it.</p>
+    <div class="pick" id="pick"></div>
+    <div class="grid" id="say" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">The testing loop</div>
+    <h2>Creative is a loop, not a delivery</h2>
+    <div class="rule"></div>
+    <p class="lede">Drag through your first four weeks to see what gets made, what gets scaled and what gets dropped.</p>
+    <div class="wk" id="wk"></div>
+    <input type="range" id="rg" min="0" max="3" step="1" value="0" aria-label="Week">
+    <div class="what" id="what" aria-live="polite"></div>
+    <p class="note">The exact volume is agreed with you. This is the shape of the loop.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Your numbers decide</div>
+    <h2>What I make next comes from your data</h2>
+    <div class="rule"></div>
+    <p class="lede">You run the ads, and I read what comes back. Tap a result to see the creative decision it triggers.</p>
+    <div class="cl" id="cl"></div>
+    <p class="note">I will need access to your results or a weekly screenshot of them.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">How we start</div>
+    <h2>Judge a real pack from your own pieces</h2>
+    <div class="rule"></div>
+    <p class="lede">You asked for proof. The fairest proof is a pack made from your own products.</p>
+    <div class="path" id="path"></div>
+    <div class="pdet" id="pdet" aria-live="polite"></div>
+    <div class="guar"><b>The guarantee</b><p>If you would not run my first concept pack after one round of notes, tell me within 24 hours and you do not pay for it.</p></div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--amber)">Next step</div>
+    <h2>Send three product photos. <em>The first pack</em> comes back in 3 days.</h2>
+    <p>Then, if you like what you see, we agree on a weekly rhythm and start the loop.</p>
+    <div class="sign">
+      <b>CORNELIUS CHIEMIKA</b>
+      AI Ad Creator, Chryscornel Design<br>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a><a href="https://www.behance.net/cornelichiemik" target="_blank" rel="noopener noreferrer">Behance portfolio</a>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var P=[
+    {n:"Logos and graphics",r:"AI redraws logos and prints, so letters warp and details change from shot to shot.",l:"I keep your real artwork out of the generator. I add logos and graphics from your files in the edit, so they are exact."},
+    {n:"Colours",r:"Colours shift between clips and under different lighting.",l:"I match every shot against your product photos and correct colour in the edit until it fits."},
+    {n:"Fit and cut",r:"The garment changes shape, length or fit between shots.",l:"I use your product photos as the starting reference and reject any shot where the cut changes."},
+    {n:"Fabric and movement",r:"Fabric moves oddly, which makes the clip look cheap and obviously AI.",l:"I keep movement simple and short, and cut away before the fabric starts to look wrong."},
+    {n:"Details",r:"Zips, pockets, stitching and tags disappear or change.",l:"I check the key details in every frame, and replace any shot where a detail drifts."}
+  ];
+  var pk=document.getElementById('pick'),say=document.getElementById('say');
+  function showP(i){
+    Array.prototype.forEach.call(pk.children,function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false')});
+    say.innerHTML='<div class="box wide"><small>Detail</small><div class="q">'+P[i].n+'</div></div><div class="box"><small>Where it goes wrong</small>'+P[i].r+'</div><div class="box hot"><small>How I lock it</small>'+P[i].l+'</div>';
+  }
+  P.forEach(function(p,i){var b=document.createElement('button');b.textContent=p.n;b.addEventListener('click',function(){showP(i)});pk.appendChild(b)});
+  showP(0);
+
+  var W=[
+    ["Week 1","Explore","Three different angles, each as a few hooks across AI video and static, so we learn what your audience reacts to."],
+    ["Week 2","Double down","The angles that earned attention get new hooks, new openings and new formats. The weak ones are dropped."],
+    ["Week 3","Vary the winner","The best ad gets variations in hook, pacing, model and setting, so you can keep scaling it without it going stale."],
+    ["Week 4","Fresh angle","One or two new angles go in beside the winner, using what competitors run and what we have learned."]
+  ];
+  var wk=document.getElementById('wk'),wh=document.getElementById('what'),rg=document.getElementById('rg');
+  W.forEach(function(w,k){var e=document.createElement('i');e.textContent='W'+(k+1);wk.appendChild(e)});
+  function showW(i){
+    Array.prototype.forEach.call(wk.children,function(e,k){e.className=k===i?'on':(k<i?'past':'')});
+    wh.innerHTML='<b>'+W[i][0]+': '+W[i][1]+'</b>'+W[i][2];
+  }
+  rg.addEventListener('input',function(){showW(+rg.value)});showW(0);
+
+  var M=[
+    ["Low hook rate","Few people stop","The first three seconds are the problem. I make new openings and keep the rest."],
+    ["Good hook, low hold","People stop and then leave","The pacing or the middle is slow. I tighten the cut and change the order."],
+    ["High clicks, few sales","People click and do not buy","That is usually the offer or the page, which is yours to adjust. I will flag it rather than guess."],
+    ["A clear winner","One ad outperforms","I build more variations of it in new hooks, settings and formats, so you can scale it."]
+  ];
+  var cl=document.getElementById('cl');
+  M.forEach(function(c){
+    var b=document.createElement('button');b.setAttribute('aria-pressed','false');
+    function draw(){var on=b.getAttribute('aria-pressed')==='true';b.innerHTML='<small>'+c[0]+'</small><span>'+(on?c[2]:c[1])+'</span>'}
+    b.addEventListener('click',function(){b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');draw()});
+    draw();cl.appendChild(b);
+  });
+
+  var S=[
+    {n:"01",t:"Your products",d:"You send three product photos, the store link and a couple of competitor ads you like."},
+    {n:"02",t:"3 days",d:"I send back a concept pack: one angle in three hooks, as AI video and as static ads, with your product locked."},
+    {n:"03",t:"Your notes",d:"You send one round of notes and I turn them around within 24 hours."},
+    {n:"04",t:"The rhythm",d:"If you like it, we agree on a weekly batch size and a price, and start the loop."}
+  ];
+  var pa=document.getElementById('path'),pd=document.getElementById('pdet');
+  function showS(i){
+    Array.prototype.forEach.call(pa.children,function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false')});
+    pd.innerHTML='<b>'+S[i].t+'.</b> '+S[i].d;
+  }
+  S.forEach(function(s,i){var b=document.createElement('button');b.innerHTML='<b>'+s.n+'</b><span>'+s.t+'</span>';b.addEventListener('click',function(){showS(i)});pa.appendChild(b)});
+  showS(0);
+})();
+</script>
+</body>
+</html>
