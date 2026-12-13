@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CPG Brand Development, a plan for Jace Hollern</title>
+<style>
+:root{--bg:#0c100d;--card:#151b16;--ink:#f5f1e6;--mut:#aab3a4;--acc:#ffb703;--green:#7fb069;--cream:#f5f1e6}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,serif;line-height:1.55}
+header{position:sticky;top:0;background:rgba(12,16,13,.93);backdrop-filter:blur(8px);display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid #2a332a;z-index:5}
+.logo{font-weight:bold;letter-spacing:.08em;font-family:Arial,sans-serif}.logo span{color:var(--acc)}
+.approve{background:var(--acc);color:#111;padding:9px 18px;border-radius:999px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;font-size:14px}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:clamp(32px,7vw,56px);line-height:1.05;margin:18px 0}h2{font-size:26px;margin:0 0 10px}
+section{background:var(--card);border:1px solid #2a332a;border-radius:18px;padding:24px;margin:20px 0}
+p{color:#dde2d5}.mut{color:var(--mut);font-size:14px}
+.facts{display:flex;gap:10px;flex-wrap:wrap;font-family:Arial,sans-serif;font-size:13px}
+.facts span{border:1px solid #3a463a;border-radius:999px;padding:6px 12px}
+.routes{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.route{border:2px solid #3a463a;border-radius:14px;padding:18px;cursor:pointer;background:#0f140f}
+.route.sel{border-color:var(--acc)}.mark{font-size:34px;font-weight:bold}.route small{color:var(--mut)}
+.swatches{display:flex;gap:12px;flex-wrap:wrap}
+.sw{width:92px;height:92px;border-radius:14px;cursor:pointer;display:flex;align-items:flex-end;padding:8px;font-family:Arial,sans-serif;font-size:11px;color:#111;font-weight:bold;border:3px solid transparent}
+.sw.sel{border-color:#fff}
+.pack{max-width:300px;margin:20px auto;aspect-ratio:3/4;border-radius:18px;background:var(--cream);color:#182018;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:26px;transition:.3s;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+.pack b{font-size:36px;line-height:1.05}.pack .band{width:70%;height:10px;border-radius:99px;background:var(--green);margin:16px 0}
+.pack small{font-family:Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.toggle button{background:#0f140f;color:var(--ink);border:1px solid #3a463a;border-radius:999px;padding:9px 16px;cursor:pointer;font-family:Arial,sans-serif;margin:4px}
+.toggle button.on{background:var(--acc);color:#111;font-weight:bold}
+.shelf{display:flex;gap:10px;justify-content:center;align-items:flex-end;margin-top:18px;transition:.3s}
+.shelf div{width:64px;height:110px;border-radius:10px;background:#39423a;display:flex;align-items:center;justify-content:center;font-family:Arial,sans-serif;font-size:11px;color:#cbd3c4;text-align:center;padding:6px}
+.shelf .you{background:var(--cream);color:#182018;font-weight:bold;height:124px}
+.shelf.far{transform:scale(.55);filter:blur(1px)}
+.check label{display:block;padding:8px 0;font-family:Arial,sans-serif}
+textarea{width:100%;min-height:110px;border-radius:12px;border:1px solid #3a463a;background:#0f140f;color:var(--ink);padding:14px;font-size:15px}
+.dark{background:#070a07}.close{font-size:clamp(24px,5vw,38px);line-height:1.2}
+.copy{background:var(--acc);color:#111;border:0;border-radius:999px;padding:11px 20px;font-family:Arial,sans-serif;font-weight:bold;cursor:pointer;margin-top:12px}
+footer{text-align:center;color:var(--mut);padding:30px 20px;font-size:14px}footer a{color:var(--acc)}
+</style></head><body>
+<header><div class="logo">YOUR <span>BRAND</span></div><a class="approve" href="#reply">Approve</a></header>
+<main>
+<p class="mut">A plan prepared for Jace Hollern. Your post says the brand name is already chosen and asks for a logo, colour palette, font and overall identity that feels clean, modern and shelf ready for a packaged food product. The product itself is not named in the post, so every direction below is a proposal to react to, not a claim about your product.</p>
+<h1>Three seconds on shelf. One clear brand.</h1>
+<div class="facts"><span>Logo routes on a pack front</span><span>Colour palette</span><span>Font pairing</span><span>Brand sheet for your printer</span><span>Fee $400</span></div>
+
+<section><h2>1. Pick a route to react to</h2>
+<p>Tap a direction. I would show all three with your real brand name on a simple pack front before we commit to any of them.</p>
+<div class="routes">
+<div class="route sel" data-name="Clean Wordmark"><div class="mark">Aa</div><b>Clean Wordmark</b><br><small>Confident type, one small symbol. Reads fastest from down the aisle.</small></div>
+<div class="route" data-name="Fresh Badge"><div class="mark">◉</div><b>Fresh Badge</b><br><small>A seal like mark that can sit on seals, stickers and social avatars.</small></div>
+<div class="route" data-name="Bold Shelf Block"><div class="mark">▬</div><b>Bold Shelf Block</b><br><small>A strong colour block behind the name, built to hold its own beside bigger brands.</small></div>
+</div><p class="mut" id="routeOut">Selected: Clean Wordmark</p></section>
+
+<section><h2>2. Colour that survives the shelf</h2>
+<p>Tap a palette and watch the pack front change. Final colours get checked for print contrast, not just screen looks.</p>
+<div class="swatches">
+<div class="sw sel" data-bg="#f5f1e6" data-band="#7fb069" style="background:#7fb069">Fresh Green</div>
+<div class="sw" data-bg="#fff3d6" data-band="#ffb703" style="background:#ffb703">Warm Harvest</div>
+<div class="sw" data-bg="#fde8e0" data-band="#e4572e" style="background:#e4572e;color:#fff">Bold Tomato</div>
+<div class="sw" data-bg="#e6eef5" data-band="#2a6f97" style="background:#2a6f97;color:#fff">Cool Pantry</div>
+</div>
+<div class="pack" id="pack"><small>Your product</small><div class="band" id="band"></div><b>Your Brand</b><p style="color:#445">Clean. Modern. Shelf ready.</p><small>Net weight and flavour line</small></div></section>
+
+<section><h2>3. The aisle test</h2>
+<p>Most logos are approved up close and fail from six feet away. Toggle the distance and see whether the name still holds.</p>
+<div class="toggle"><button class="on" id="nearBtn">Up close</button><button id="farBtn">Down the aisle</button></div>
+<div class="shelf" id="shelf"><div>Rival</div><div>Rival</div><div class="you">YOUR BRAND</div><div>Rival</div><div>Rival</div></div></section>
+
+<section><h2>4. What you receive</h2>
+<div class="check" id="check">
+<label><input type="checkbox" checked> Primary logo, plus a small size version for seals and avatars</label>
+<label><input type="checkbox" checked> Colour palette with print and screen values</label>
+<label><input type="checkbox" checked> Font pairing for pack, web and social</label>
+<label><input type="checkbox" checked> One page brand sheet your printer or pack designer can follow</label>
+<label><input type="checkbox"> Social profile and cover set using the new identity</label>
+</div><p class="mut" id="count"></p>
+<p><b>Where I stand, honestly:</b> I build brand identity systems, including Koordi, Linea Nova and Amazing Grace, where the mark, palette and type work as one. I am not claiming a long list of packaged food clients. What you get is a clean identity system and routes shown on a pack front so you can judge them in context, and I will flag anything that needs a specialist packaging check, such as nutrition panel rules, rather than guess at it.</p></section>
+
+<section class="dark" id="reply"><h2>5. Reply in one tap</h2>
+<p class="close">A shelf does not reward the loudest pack. It rewards the clearest one.</p>
+<textarea id="replyText">Hi Cornelius, I like the plan. My brand name and product are below, and the route I want to see first is the one selected on this page. Please send the three routes on a pack front.</textarea>
+<button class="copy" id="copyBtn">Copy my reply</button>
+<p class="mut" id="copyOut"></p></section>
+</main>
+<footer>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></footer>
+<script>
+let route='Clean Wordmark';
+document.querySelectorAll('.route').forEach(r=>r.onclick=()=>{document.querySelectorAll('.route').forEach(x=>x.classList.remove('sel'));r.classList.add('sel');route=r.dataset.name;document.getElementById('routeOut').textContent='Selected: '+route;sync();});
+document.querySelectorAll('.sw').forEach(s=>s.onclick=()=>{document.querySelectorAll('.sw').forEach(x=>x.classList.remove('sel'));s.classList.add('sel');document.getElementById('pack').style.background=s.dataset.bg;document.getElementById('band').style.background=s.dataset.band;});
+const shelf=document.getElementById('shelf'),nearBtn=document.getElementById('nearBtn'),farBtn=document.getElementById('farBtn');
+nearBtn.onclick=()=>{shelf.classList.remove('far');nearBtn.classList.add('on');farBtn.classList.remove('on')};
+farBtn.onclick=()=>{shelf.classList.add('far');farBtn.classList.add('on');nearBtn.classList.remove('on')};
+function count(){const n=document.querySelectorAll('#check input:checked').length;document.getElementById('count').textContent=n+' of 5 items selected. The $400 fee covers the first four; the social set can be added once the identity is set.'}
+document.querySelectorAll('#check input').forEach(c=>c.onchange=count);count();
+function sync(){document.getElementById('replyText').value='Hi Cornelius, I like the plan. My brand name and product are below, and the route I want to see first is '+route+'. Please send the three routes on a pack front.'}
+document.getElementById('copyBtn').onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById('replyText').value);document.getElementById('copyOut').textContent='Copied. Paste it into our Behance thread.'}catch(e){document.getElementById('copyOut').textContent='Select the text above and copy it manually.'}};
+</script></body></html>
