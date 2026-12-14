@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ayaan Sharma Portfolio Plan</title><style>
+:root{--bg:#0d0d12;--ink:#f5f1e8;--acc:#ffb703;--card:#17171f;--line:#2c2c38;--mut:#b8b4a8}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,serif;line-height:1.6}
+.wrap{max-width:780px;margin:0 auto;padding:28px 20px 64px}h1{font-size:2.25rem;line-height:1.12;margin:.35em 0}h2{font-size:1.35rem;margin-top:2.1em;color:var(--acc)}
+.eyebrow{letter-spacing:.25em;text-transform:uppercase;font-size:.72rem;color:var(--acc);font-family:Arial,sans-serif}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:16px 0}
+button{background:transparent;color:var(--ink);border:1px solid var(--acc);border-radius:999px;padding:8px 18px;margin:4px;cursor:pointer;font-family:Arial,sans-serif}
+button.on{background:var(--acc);color:var(--bg);font-weight:bold}
+.stage{min-height:200px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:22px;background:linear-gradient(135deg,var(--card),var(--bg));border:1px solid var(--line)}
+.big{font-size:2rem;line-height:1.15;margin:8px 0}.small{font-family:Arial,sans-serif;font-size:.85rem;opacity:.9}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:var(--card)}
+label{display:block;margin:8px 0;font-family:Arial,sans-serif}small,footer{color:var(--mut)}footer{margin-top:3em;font-size:.9rem}
+input[type=range]{width:100%;accent-color:var(--acc)}a{color:var(--acc)}</style></head><body><div class="wrap">
+<p class="eyebrow">Ayaan Sharma · Design Portfolio</p>
+<h1>One portfolio that opens doors twice: internships first, freelance clients next.</h1>
+<p>Prepared by Cornelius Chiemika, CCD Concept, for Ayaan Sharma: a professional design portfolio presenting your skills and selected projects to employers and clients, delivered as an editable layout you can update yourself as new work lands.</p>
+
+<h2>1. Pick a direction</h2>
+<div class="card"><button class="on" onclick="pick(this,'EDITORIAL','Calm grid, big type, work speaks first','Best for internship panels who skim fast')">Editorial</button><button onclick="pick(this,'BOLD STUDIO','Colour blocks and confident headlines','Best for freelance clients who buy personality')">Bold studio</button><button onclick="pick(this,'MINIMAL','Quiet neutrals, generous white space','Best when the projects themselves are colourful')">Minimal</button>
+<div class="stage" style="margin-top:14px"><div class="small" id="k">EDITORIAL</div><div class="big" id="t">Calm grid, big type, work speaks first</div><div class="small" id="s">Best for internship panels who skim fast</div></div></div>
+
+<h2>2. How the portfolio is structured</h2>
+<details open><summary>Cover and introduction</summary><p>Your name, your strongest visual, and one clear line on the designer you are becoming. Recruiters decide in seconds, so the cover carries the whole pitch.</p></details>
+<details><summary>Selected projects</summary><p>Each project gets the same rhythm: the brief, your role, the process in two or three frames, and the final result large. Consistency is what makes student work read as professional work.</p></details>
+<details><summary>Skills and tools</summary><p>A clean skills page that maps what you can do to evidence in the projects before it, so nothing on the page is an empty claim.</p></details>
+<details><summary>Contact and next step</summary><p>A closing page with your email and links, plus a short line inviting an internship conversation or a first freelance brief.</p></details>
+
+<h2>3. Size it to your work</h2>
+<div class="card"><label>Projects to include: <b id="n">6</b></label><input type="range" min="4" max="10" value="6" oninput="document.getElementById('n').textContent=this.value;document.getElementById('fee').textContent=this.value<=6?'Phase 1 covers the cover, system and first 6 project pages for $85.':'Phase 1 covers the cover, system and first 6 project pages for $85, extra project pages agreed once you have seen Phase 1.'">
+<p id="fee">Phase 1 covers the cover, system and first 6 project pages for $85.</p></div>
+
+<h2>4. What I need from you</h2>
+<div class="card"><label><input type="checkbox"> Your selected project files or links</label><label><input type="checkbox"> A short line on each project: brief, role, result</label><label><input type="checkbox"> Your photo, if you want one on the cover</label><label><input type="checkbox"> The email and links for the contact page</label></div>
+
+<h2>5. Where I stand, honestly</h2>
+<div class="card"><p>My proven ground is presentation and brand design: investor pitch decks such as the Salford and Co. deck, full identity systems such as Amazing Grace, and editorial layouts. A portfolio for a designer presenting their own work is adjacent to that deck work rather than a shipped specialism, and I have not seen your projects yet, so the structure above adapts once your files arrive. Phase 1 is $85 inside your budget, delivery within 5 days of receiving your work, one free round of changes, and the file stays editable so you are never locked out of your own portfolio.</p>
+<p>Relevant samples: <a href="https://drive.google.com/drive/folders/1MDZTqQvdnj2HPIqxTRDKtkF3VQH7jVqx">Pitch Deck Design</a> · <a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p></div>
+
+<p class="big">Your work already exists. Let us make it impossible to overlook.</p>
+<footer>Cornelius Chiemika · CCD Concept · AI Video Ads Expert · Plan prepared for Ayaan Sharma, December 2026</footer>
+</div><script>function pick(b,k,t,s){document.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('k').textContent=k;document.getElementById('t').textContent=t;document.getElementById('s').textContent=s}</script></body></html>
