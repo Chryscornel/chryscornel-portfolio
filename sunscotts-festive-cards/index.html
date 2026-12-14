@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SUNSCOTTS STUDIO — Festive Cards and Logo Plan</title><style>
+*{box-sizing:border-box}body{margin:0;background:#07130d;color:#f6efdd;font-family:Georgia,serif}header{position:sticky;top:0;background:#0a1d13ee;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #d4af3755;z-index:5}.logo{letter-spacing:.28em;font-family:Arial,sans-serif;font-weight:800}.logo span{color:#d4af37}.pill{background:#d4af37;color:#102016;padding:9px 16px;border-radius:99px;text-decoration:none;font-family:Arial,sans-serif;font-weight:700;font-size:14px}
+.hero{padding:72px 22px 54px;max-width:980px;margin:auto}.kicker{color:#d4af37;letter-spacing:.3em;font-family:Arial,sans-serif;font-size:12px}h1{font-size:clamp(38px,8vw,70px);line-height:1.03;margin:18px 0}.hero p{font-size:19px;line-height:1.6;color:#ddd5bd;max-width:720px}.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:30px}.fact{border:1px solid #ffffff22;padding:16px;border-radius:14px;background:#0e2418}.fact b{color:#d4af37;display:block;font-family:Arial,sans-serif;margin-bottom:6px}
+section{max-width:980px;margin:auto;padding:34px 22px}h2{font-size:32px}h2 i{color:#d4af37;font-style:normal}.card{background:#0e2418;border:1px solid #ffffff1c;border-radius:18px;padding:22px;margin:14px 0;line-height:1.65;color:#e3dbc4}
+button.tab{background:#143322;color:#eee;border:1px solid #ffffff33;padding:10px 14px;border-radius:99px;margin:4px;cursor:pointer}button.tab.on{background:#d4af37;color:#102016;font-weight:700}
+details{background:#0e2418;border:1px solid #ffffff1c;border-radius:14px;padding:16px 20px;margin:10px 0}summary{cursor:pointer;font-size:18px}
+label{display:block;padding:10px 0;font-family:Arial,sans-serif}input[type=checkbox]{accent-color:#d4af37;width:18px;height:18px;vertical-align:-3px}
+input[type=range]{width:100%;accent-color:#d4af37}.reply{background:#17251a;border:1px solid #d4af3766;border-radius:20px;padding:26px}textarea{width:100%;min-height:110px;background:#08160e;color:#f6efdd;border:1px solid #ffffff33;border-radius:12px;padding:14px;font-size:16px}
+a.btn{display:inline-block;background:#d4af37;color:#102016;padding:12px 18px;border-radius:99px;text-decoration:none;font-family:Arial,sans-serif;font-weight:700;margin:8px 8px 0 0}
+footer{padding:44px 22px;text-align:center;color:#b7ad8f;border-top:1px solid #ffffff1c;line-height:1.7}.closing{font-size:clamp(26px,5vw,42px);text-align:center;padding:50px 22px;max-width:900px;margin:auto}
+</style></head><body>
+<header><div class="logo">SUNSCOTTS <span>STUDIO</span></div><a class="pill" href="#reply">Approve plan</a></header>
+<div class="hero"><div class="kicker">FESTIVE CARDS · LOGO · BRAND IDENTITY</div><h1>A festive card your customers keep, not one they bin.</h1>
+<p>You asked for both sides of the work: a distinctive logo and visual identity, and festive greeting cards for customers, sponsors and partners, ready for email, social media and print. I can design both as one system, so the card, the logo and your colours all speak the same language.</p>
+<div class="facts"><div class="fact"><b>PHASE 1</b>One festive card concept, US$45</div><div class="fact"><b>THEN</b>Full card set and logo scope agreed together</div><div class="fact"><b>FILES</b>Print ready, digital, and editable source</div></div></div>
+
+<section><h2><i>01</i> Two tracks, one identity</h2>
+<div><button class="tab on" onclick="show(0,this)">Festive cards</button><button class="tab" onclick="show(1,this)">Logo and identity</button><button class="tab" onclick="show(2,this)">Delivery</button></div>
+<div class="card" id="tabbox"></div></section>
+
+<section><h2><i>02</i> What a strong card needs</h2>
+<details open><summary>One clear festive idea</summary><p>Christmas and New Year cards work when one idea leads: elegant type, a seasonal motif, or your own artwork. Everything else supports it. No clip art clutter.</p></details>
+<details><summary>Your brand inside it</summary><p>Your approved logo, brand colours and message sit inside the design from the first concept, with personalised variations for sponsors and key clients where you need them.</p></details>
+<details><summary>Built for every channel</summary><p>One design, prepared properly for email, website and social media, plus a high quality print version with correct bleed and colour. No stretched screenshots.</p></details></section>
+
+<section><h2><i>03</i> How many cards are we planning?</h2><div class="card">
+<input type="range" id="rng" min="1" max="12" value="3" oninput="rngUpd()">
+<p id="rngOut"></p></div></section>
+
+<section><h2><i>04</i> What I need from you</h2><div class="card"><div id="count">0 of 4 ready</div>
+<label><input type="checkbox" onchange="upd()"> Your current logo, or a note that the logo comes first</label>
+<label><input type="checkbox" onchange="upd()"> Brand colours and any artwork you want featured</label>
+<label><input type="checkbox" onchange="upd()"> The greeting message and recipient types, customers, sponsors, partners</label>
+<label><input type="checkbox" onchange="upd()"> Print, digital, or both, and your send date</label></div></section>
+
+<section><h2><i>05</i> Where I stand, honestly</h2><div class="card">Social media branding and brand design are my core work, including Canva brand design systems you can see here: <a style="color:#d4af37" href="https://drive.google.com/drive/folders/1vzaL10geJuGrzFItBIl1YZ2vlxJUoYmM">Canva Brand Designs samples</a>. My cards are led by typography, layout, photography and decorative design rather than hand drawn illustration, so if you want original hand illustration as the centrepiece, I will say so plainly before we start. Your listing shows US$20 to 45 per year, which looks like the period may have been entered by mistake, so I have framed US$45 as Phase 1, one festive card concept with one round of changes. The full card set and any logo work are scoped and priced together in chat once I see the quantity. If the first concept is not right, we change direction before the full set is built.</div></section>
+
+<div class="closing">One identity, one festive system, remembered long after the season.</div>
+
+<section id="reply"><div class="reply"><h2>Reply in one tap</h2><textarea id="msg">Hi Cornelius, I like the plan for our festive cards and logo. Let us talk about quantity, timing and the full scope.</textarea><br>
+<a class="btn" href="#" onclick="navigator.clipboard.writeText(document.getElementById('msg').value);this.textContent='Copied';return false">Copy my reply</a>
+<a class="btn" id="wa" target="_blank" href="#">Open WhatsApp</a></div></section>
+<footer><div class="logo">SUNSCOTTS <span>STUDIO</span></div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a style="color:#d4af37" href="https://chryscorneldesign.site">chryscorneldesign.site</a></p></footer>
+<script>
+const tabs=["I design original festive concepts for Christmas, New Year and seasonal occasions, elegant and contemporary, for corporate and individual recipients. We start with one card concept so you approve the direction before a full set.","Distinctive, memorable logo concepts in modern, elegant or minimalist directions, with primary and alternative variations for web, social media and documents, plus colour and typography guidance so the identity stays consistent.","Final files in high resolution and editable formats, print ready versions where needed, and digital sizes for email and social media. One round of changes is included on the Phase 1 concept."];
+const box=document.getElementById('tabbox');box.textContent=tabs[0];
+function show(i,b){box.textContent=tabs[i];document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));b.classList.add('on')}
+function upd(){const n=document.querySelectorAll('input[type=checkbox]:checked').length;document.getElementById('count').textContent=n+' of 4 ready'}
+function rngUpd(){const n=document.getElementById('rng').value;document.getElementById('rngOut').textContent=n+(n==1?' card design':' card designs')+': we agree the full set price together once the quantity and personalisation are clear. Phase 1 stays one concept at US$45.'}
+rngUpd();
+const wa=document.getElementById('wa');function setWa(){wa.href='https://wa.me/2349052447037?text='+encodeURIComponent(document.getElementById('msg').value)}document.getElementById('msg').addEventListener('input',setWa);setWa();
+</script></body></html>

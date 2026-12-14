@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alex Mirapeix — YouTube Thumbnail Plan</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#050505;color:#f7f7f2;line-height:1.55}
+header{position:sticky;top:0;background:#fff;color:#111;display:flex;justify-content:space-between;align-items:center;padding:12px 18px;z-index:5}
+.logo{font-weight:900;letter-spacing:.14em}.approve{background:#fe2c55;color:#fff;border-radius:999px;padding:8px 16px;text-decoration:none;font-weight:700}
+main{max-width:880px;margin:auto;padding:28px 18px 60px}h1{font-family:Georgia,serif;font-size:clamp(38px,8vw,70px);line-height:1.02;margin:18px 0}
+h2{font-family:Georgia,serif;font-size:32px;margin:0 0 12px}section{background:#101012;border:1px solid #2a2a2e;border-radius:20px;padding:24px;margin:20px 0}
+.accent{color:#25f4ee}.pink{color:#fe2c55}.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.fact{background:#1a1a1e;border-radius:14px;padding:16px}
+button,.btn{background:#fe2c55;color:#fff;border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+label{display:block;padding:10px 0;border-bottom:1px solid #2a2a2e}input[type=range],input[type=text]{width:100%}
+input[type=text]{padding:13px;border-radius:12px;border:1px solid #333;background:#0b0b0d;color:#fff;font-size:17px}
+.thumb{aspect-ratio:16/9;border-radius:16px;background:linear-gradient(135deg,#111 55%,#fe2c55 130%);display:grid;align-content:center;padding:24px;overflow:hidden}
+.thumb b{font-size:clamp(30px,7vw,58px);line-height:.98;text-transform:uppercase;max-width:75%}
+.thumb span{color:#25f4ee;font-weight:900;letter-spacing:.12em}
+details{padding:12px 0;border-bottom:1px solid #2a2a2e}summary{cursor:pointer;font-weight:700}
+textarea{width:100%;min-height:130px;border-radius:14px;padding:14px;background:#0b0b0d;color:#fff;border:1px solid #333}
+a{color:#25f4ee}footer{text-align:center;color:#aaa;padding:30px}.small{color:#bbb}
+</style></head><body>
+<header><div class="logo">ALEX MIRAPEIX</div><a class="approve" href="#reply">Approve</a></header>
+<main>
+<p class="accent"><strong>Prepared for Alex Mirapeix, TikTok Shop Formula</strong></p>
+<h1>Thumbnails that promise one clear result.</h1>
+<p>Your Spanish language channel teaches TikTok Shop and affiliate marketing. Each thumbnail should sell the outcome in one glance, with bold type, one focal image and contrast that survives a small phone screen.</p>
+<div class="facts"><div class="fact"><strong>Volume</strong><br>About 15 a month</div><div class="fact"><strong>Turnaround</strong><br>48 to 72 hours</div><div class="fact"><strong>Start</strong><br>1 paid test thumbnail</div></div>
+
+<section><h2>01. Try the headline live</h2><p>Type a short Spanish headline and watch the thumbnail hierarchy update. Three to five words, one promise, nothing competing with your photo.</p>
+<input type="text" id="headline" value="Vende sin enseñar tu cara" maxlength="42">
+<div class="thumb" style="margin-top:16px"><span>TIKTOK SHOP</span><b id="thumbText">Vende sin enseñar tu cara</b></div>
+<p class="small">Your photo sits on the right third, cut out clean, with a subtle rim light so you separate from the background.</p></section>
+
+<section><h2>02. What every thumbnail gets</h2><p>Tick the pieces you want as standard. <strong id="count">0 of 5 selected</strong></p>
+<label><input type="checkbox" class="pick"> One promise, readable at phone size</label>
+<label><input type="checkbox" class="pick"> Bold premium type in your reference style</label>
+<label><input type="checkbox" class="pick"> Clean photo cutout with strong contrast</label>
+<label><input type="checkbox" class="pick"> Colour accent that stays consistent across the channel</label>
+<label><input type="checkbox" class="pick"> Revisions included, final file ready to upload</label></section>
+
+<section><h2>03. Volume and price</h2><p>Move the slider to the monthly volume you expect. My price is $12 per thumbnail, inside your stated range, confirmed after the paid test.</p>
+<input type="range" id="vol" min="5" max="30" value="15" step="1">
+<p><strong id="volOut">15 thumbnails a month</strong> <span class="small" id="feeOut">about $180 a month at $12 each.</span></p></section>
+
+<section><h2>04. Proof and where I stand</h2>
+<details open><summary>Relevant samples</summary><p>Social and brand design samples: <a href="https://drive.google.com/drive/folders/1vzaL10geJuGrzFItBIl1YZ2vlxJUoYmM">view the folder</a>. More work: <a href="https://chryscorneldesign.site">chryscorneldesign.site</a> and Behance attaches my profile to the application.</p></details>
+<details><summary>Honest limits</summary><p>I will work from your exact Spanish titles and reference thumbnails so the wording stays correct, and I will not promise click through numbers no designer can guarantee. The paid test is how you judge the style before we commit to the monthly rhythm.</p></details>
+<details><summary>How we start</summary><p>Send two or three reference thumbnails you like, your photo, and the exact title for the test video. I return the test inside 48 hours, you request changes, then we set the monthly flow.</p></details></section>
+
+<section id="reply"><h2>05. Reply in one tap</h2><textarea id="msg">Hi Cornelius, let us start with the paid test thumbnail. I will send my references, photo and the exact Spanish title.</textarea>
+<p><button onclick="navigator.clipboard.writeText(document.getElementById('msg').value);this.textContent='Copied'">Copy my reply</button></p>
+<p class="small">Prepared by Cornelius Chiemika, CCD Concept. <a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p></section>
+<p style="font-family:Georgia,serif;font-size:28px">Give me one title and one photo. I will give you a thumbnail worth clicking.</p>
+</main><footer>ALEX MIRAPEIX · TikTok Shop Formula</footer>
+<script>
+const h=document.getElementById('headline'),t=document.getElementById('thumbText');
+h.addEventListener('input',()=>{t.textContent=h.value||'Tu titular aquí'});
+const picks=[...document.querySelectorAll('.pick')],count=document.getElementById('count');
+picks.forEach(p=>p.addEventListener('change',()=>{count.textContent=picks.filter(x=>x.checked).length+' of 5 selected'}));
+const vol=document.getElementById('vol'),volOut=document.getElementById('volOut'),feeOut=document.getElementById('feeOut');
+vol.addEventListener('input',()=>{volOut.textContent=vol.value+' thumbnails a month';feeOut.textContent='about $'+(vol.value*12)+' a month at $12 each.'});
+</script></body></html>

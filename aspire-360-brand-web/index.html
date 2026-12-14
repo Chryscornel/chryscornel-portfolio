@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aspire 360, Brand Identity and Portfolio Website Plan</title>
+<style>
+:root{--bg:#0b0e13;--card:#141a22;--ink:#f4f1e8;--mut:#aeb8c4;--acc:#d8b45a;--line:#2a3442}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,serif;line-height:1.6}
+header{position:sticky;top:0;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--line);z-index:5}
+.logo{font-family:Arial,sans-serif;font-weight:bold;letter-spacing:.14em}.logo b{color:var(--acc)}
+.approve{background:var(--acc);color:#111;padding:9px 18px;border-radius:999px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;font-size:14px}
+main{max-width:880px;margin:0 auto;padding:32px 20px 64px}h1{font-size:clamp(34px,7vw,58px);line-height:1.05;margin:16px 0;font-weight:normal}h1 em{color:var(--acc)}
+h2{font-size:25px;margin:0 0 10px;font-weight:normal}section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;margin:20px 0}
+.facts{display:flex;gap:10px;flex-wrap:wrap;font-family:Arial,sans-serif;font-size:13px}.facts span{border:1px solid var(--acc);border-radius:999px;padding:6px 12px}
+.routes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.route{border:2px solid var(--line);border-radius:14px;padding:16px;cursor:pointer;font-family:Arial,sans-serif;background:none;color:var(--ink);text-align:left}.route.sel{border-color:var(--acc)}
+label{display:block;padding:8px 0;font-family:Arial,sans-serif}button.cta{background:var(--acc);border:0;padding:12px 20px;border-radius:999px;font-weight:bold;cursor:pointer;font-family:Arial,sans-serif}
+details{padding:10px 0;border-top:1px solid var(--line)}summary{cursor:pointer;font-family:Arial,sans-serif;font-weight:bold}
+a{color:var(--acc)}footer{color:var(--mut);font-family:Arial,sans-serif;font-size:14px;padding:24px 20px;border-top:1px solid var(--line);text-align:center}
+#reply{white-space:pre-wrap;background:#0b0e13;border:1px solid var(--line);border-radius:12px;padding:16px;font-family:Arial,sans-serif}
+</style></head><body>
+<header><div class="logo">ASPIRE <b>360</b></div><a class="approve" href="#reply-panel">Approve</a></header>
+<main>
+<p style="font-family:Arial,sans-serif;letter-spacing:.14em;color:var(--acc)">FOR ARPANA BHANDARI</p>
+<h1>A consultancy that looks as sharp as its <em>advice.</em></h1>
+<p>Aspire 360 is an independent marketing consultancy, so the identity has to do quiet, confident work: a clean typographic mark, a restrained colour system, and portfolio layouts that let two client case studies carry the proof.</p>
+<div class="facts"><span>Phase 1 identity, US$450, 7 days</span><span>Phase 2 web layouts, US$400, 7 days</span><span>Total US$850</span><span>One round of changes each phase</span></div>
+
+<section><h2>1. Pick a direction</h2><p>Tap the route that feels closest. We refine one route, we do not spread thin across three.</p>
+<div class="routes">
+<button class="route" onclick="pick(this,'Editorial wordmark')"><strong>Editorial wordmark</strong><br>Serif led, calm, boardroom ready.</button>
+<button class="route" onclick="pick(this,'Geometric 360 mark')"><strong>Geometric 360 mark</strong><br>A circular device built from the name itself.</button>
+<button class="route" onclick="pick(this,'Minimal sans system')"><strong>Minimal sans system</strong><br>Modern, direct, built for digital first.</button>
+</div><p id="picked" style="font-family:Arial,sans-serif;color:var(--mut)">No route picked yet.</p></section>
+
+<section><h2>2. What you receive</h2>
+<label><input type="checkbox" checked onchange="count()"> Logo suite, primary, stacked and icon forms</label>
+<label><input type="checkbox" checked onchange="count()"> Colour palette and typography pairing</label>
+<label><input type="checkbox" checked onchange="count()"> Basic usage guide, spacing, do and do not</label>
+<label><input type="checkbox" checked onchange="count()"> Portfolio website layouts around two case studies</label>
+<label><input type="checkbox" checked onchange="count()"> Visual direction your developer can build from</label>
+<p id="counter" style="font-family:Arial,sans-serif;color:var(--acc)"></p></section>
+
+<section><h2>3. Examples you asked for</h2>
+<p>Identity example: my brand design work, including identity and template systems, is collected here: <a href="https://drive.google.com/drive/folders/1vzaL10geJuGrzFItBIl1YZ2vlxJUoYmM">Canva Brand Designs Portfolio</a>.</p>
+<p>Website and case study example: my own portfolio presents project case studies in a clean layout system: <a href="https://chryscorneldesign.site">chryscorneldesign.site</a>. Aspire 360 would get the same clarity, in your own identity.</p></section>
+
+<section><h2>4. Where I stand, honestly</h2>
+<details><summary>What I design, and what I do not build</summary><p>I design the identity and the website layouts with full visual direction. I do not code the live website, so Phase 2 is delivered as build ready layouts for your developer or platform. If the first identity direction is not right, we change direction before any layouts are built, so you are not paying to decorate the wrong mark.</p></details>
+<details><summary>What I need from you</summary><p>The two case study stories, any existing logo or colours to keep, and the words Aspire 360 should be known for. Everything else, I bring.</p></details></section>
+
+<section id="reply-panel"><h2>5. Your reply, ready</h2>
+<div id="reply"></div><br><button class="cta" onclick="copyReply()">Copy my reply</button>
+<p style="font-family:Arial,sans-serif;color:var(--mut)">Aspire 360 should look like the advice it gives: clear, considered, and impossible to mistake for anyone else.</p></section>
+</main>
+<footer>ASPIRE <b style="color:var(--acc)">360</b><br>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></footer>
+<script>
+let route='Editorial wordmark';
+function render(){document.getElementById('reply').textContent='Hi Cornelius, let us start Aspire 360 with the '+route+' route. Phase 1 identity at US$450 in 7 days, then Phase 2 layouts at US$400. I will send the two case studies and anything to keep.'}
+function pick(el,r){document.querySelectorAll('.route').forEach(x=>x.classList.remove('sel'));el.classList.add('sel');route=r;document.getElementById('picked').textContent='Picked: '+r;render()}
+function count(){let n=document.querySelectorAll('input[type=checkbox]:checked').length;document.getElementById('counter').textContent=n+' of 5 deliverables included.'}
+function copyReply(){navigator.clipboard.writeText(document.getElementById('reply').textContent)}
+count();render();
+</script></body></html>

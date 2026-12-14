@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Piranha — Short Form Video Editing Plan</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#070708;color:#f5f2ea;line-height:1.55}
+header{position:sticky;top:0;background:#fff;color:#111;display:flex;justify-content:space-between;align-items:center;padding:12px 18px;z-index:5}
+.logo{font-weight:900;letter-spacing:.18em}.approve{background:#e10600;color:#fff;border-radius:999px;padding:8px 16px;text-decoration:none;font-weight:700}
+main{max-width:880px;margin:auto;padding:28px 18px 60px}h1{font-family:Georgia,serif;font-size:clamp(38px,8vw,72px);line-height:1.02;margin:18px 0}
+h2{font-family:Georgia,serif;font-size:32px;margin:0 0 12px}section{background:#121214;border:1px solid #2a2a2e;border-radius:20px;padding:24px;margin:20px 0}
+.accent{color:#ff3b30}.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.fact{background:#1b1b1f;border-radius:14px;padding:16px}
+button,.btn{background:#e10600;color:#fff;border:0;border-radius:999px;padding:11px 18px;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}
+button.alt{background:#26262b}label{display:block;padding:10px 0;border-bottom:1px solid #2a2a2e}input[type=range]{width:100%}
+.caption{font-size:clamp(24px,6vw,44px);font-weight:900;text-align:center;min-height:110px;display:grid;place-items:center;background:#000;border-radius:16px;padding:20px}
+details{padding:12px 0;border-bottom:1px solid #2a2a2e}summary{cursor:pointer;font-weight:700}textarea{width:100%;min-height:130px;border-radius:14px;padding:14px;background:#0b0b0d;color:#fff;border:1px solid #333}
+a{color:#ff6b61}footer{text-align:center;color:#aaa;padding:30px}.small{color:#bbb}
+</style></head><body>
+<header><div class="logo">PIRANHA</div><a class="approve" href="#reply">Approve</a></header>
+<main>
+<p class="accent"><strong>Prepared for Karime Sanchez, Piranha Talent Management Agency</strong></p>
+<h1>Short clips that make talent impossible to scroll past.</h1>
+<p>Piranha promises creators growth, stronger accounts and long term fans. I would edit TikToks, Reels and Shorts that carry that promise in the first two seconds, then keep attention with captions, sound, pace and a clean finish.</p>
+<div class="facts"><div class="fact"><strong>Platforms</strong><br>TikTok, Reels, Shorts</div><div class="fact"><strong>Monthly range</strong><br>$1,000 to $2,000</div><div class="fact"><strong>Start</strong><br>One trial batch</div></div>
+
+<section><h2>01. The hook, live</h2><p>Tap play and watch how a caption led opening would be timed. Every edit starts with the strongest line, not a slow introduction.</p>
+<div class="caption" id="cap">Stop scrolling.</div><p style="text-align:center"><button onclick="playCap()">Play caption sequence</button></p></section>
+
+<section><h2>02. What every edit gets</h2><p>Tick the pieces you want as standard. <strong id="count">0 of 5 selected</strong></p>
+<label><input type="checkbox" class="pick"> Hook in the first two seconds</label>
+<label><input type="checkbox" class="pick"> Burned in captions, checked word by word</label>
+<label><input type="checkbox" class="pick"> Trending sound where it fits the creator</label>
+<label><input type="checkbox" class="pick"> Cuts, zooms and transitions that serve the point</label>
+<label><input type="checkbox" class="pick"> Publish ready exports for each platform</label></section>
+
+<section><h2>03. Volume and monthly fee</h2><p>Move the slider to the monthly volume you expect. My proposed starting point is $1,500 a month inside your stated range, confirmed once volume and turnaround are agreed.</p>
+<input type="range" id="vol" min="10" max="60" value="30" step="5"><p><strong id="volOut">30 videos a month</strong> <span class="small">at the proposed $1,500 monthly fee, subject to footage and turnaround.</span></p></section>
+
+<section><h2>04. Proof and where I stand</h2>
+<details open><summary>Relevant samples</summary><p>UGC and product ad clips: <a href="https://drive.google.com/drive/folders/1j-LIlqqfjqJnaN_5CjV5UV0ltH4mdlZB">view the folder</a>. More work: <a href="https://chryscorneldesign.site">chryscorneldesign.site</a> and Behance attaches my profile to the application.</p></details>
+<details><summary>Honest limits</summary><p>I do not yet know your creators, niches, footage source or weekly volume, so I will not promise growth numbers. I can promise clean edits, clear captions, agreed deadlines and one free round of changes on the trial batch.</p></details>
+<details><summary>How we start</summary><p>Send a small trial batch of raw clips and two reference edits you like. I return publish ready versions, you judge the fit, then we set the monthly rhythm.</p></details></section>
+
+<section id="reply"><h2>05. Reply in one tap</h2><textarea id="msg">Hi Cornelius, send us your trial batch plan. Our creators are in this niche, we need this many videos a week, and footage will come from here.</textarea>
+<p><button onclick="navigator.clipboard.writeText(document.getElementById('msg').value);this.textContent='Copied'">Copy my reply</button></p>
+<p class="small">Prepared by Cornelius Chiemika, CCD Concept. <a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p></section>
+<p style="font-family:Georgia,serif;font-size:28px">Give me the raw clips. I will give your talent the cut that stops the thumb.</p>
+</main><footer>PIRANHA · Talent Management Agency</footer>
+<script>
+const lines=["Stop scrolling.","This creator does it differently.","Watch the payoff.","Follow for the next one."];let t;
+function playCap(){let i=0;clearInterval(t);document.getElementById('cap').textContent=lines[0];t=setInterval(()=>{i++;if(i>=lines.length){clearInterval(t);return}document.getElementById('cap').textContent=lines[i]},900)}
+const picks=[...document.querySelectorAll('.pick')];picks.forEach(p=>p.onchange=()=>document.getElementById('count').textContent=picks.filter(x=>x.checked).length+' of 5 selected');
+const vol=document.getElementById('vol');vol.oninput=()=>document.getElementById('volOut').textContent=vol.value+' videos a month';
+</script></body></html>
