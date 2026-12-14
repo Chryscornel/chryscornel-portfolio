@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>Video Editing for Your Pet Brand · Chryscornel Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- design-decisions
+ROLE: A private strategy page sent with an Upwork proposal to an ecommerce pet brand that needs a part time, ongoing editor for short form social, product demos and brand storytelling, and wants help shaping a consistent visual style.
+STANCE: They are not buying cuts, they are buying a look that people recognise as theirs, delivered regularly by someone who works closely with the team. The page sells consistency and the working rhythm.
+CLAIMS AND INTERACTIONS:
+1. Three kinds of video do three different jobs: a picker with the job and what I do in the edit.
+2. A consistent style is chosen, not guessed: three switches build a one line style sheet.
+3. Ongoing work needs a rhythm: a four step week stepper.
+4. Risk sits with me: a first edit guarantee.
+STING: Send me one batch of raw footage. The first edit comes back in 48 hours.
+HONESTY: No claim of past pet brand work. The first edit is the proof.
+BRAND: Client brand not supplied, so the designer's own brand. Navy = structure. Amber = the moment that makes someone stop.
+TYPE: Montserrat.
+-->
+<style>
+:root{--navy:#000131;--amber:#ffb703;--amber-text:#8a5d00;--paper:#fff;--tint:#f5f4ef;--line:#e4e2da;--ink:#0c0c1f;--soft:#555570;--r:14px;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Montserrat,system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2{letter-spacing:-.02em;line-height:1.12;font-weight:800}
+section{padding:72px 16px}
+.wrap{max-width:780px;margin:0 auto}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber-text);margin-bottom:12px}
+h2{font-size:clamp(26px,5vw,38px);margin-bottom:14px}
+.lede{color:var(--soft);font-size:16.5px;max-width:640px;margin-bottom:28px}
+.rule{width:44px;height:4px;background:var(--amber);border-radius:2px;margin-bottom:20px}
+.alt{background:var(--tint)}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+.hero{background:var(--navy);color:#fff;padding:96px 16px 76px;position:relative}
+.hero::before,.close::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--amber)}
+.hero .tag{display:inline-block;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#d6d6ea;margin-bottom:26px}
+.hero h1{font-size:clamp(32px,6.6vw,58px);max-width:720px;margin-bottom:20px;line-height:1.1;letter-spacing:-.02em;font-weight:800}
+.hero h1 em,.close h2 em{font-style:normal;color:var(--navy);background:var(--amber);padding:0 .16em;border-radius:6px}
+.hero p{color:#c9c9e3;font-size:17px;max-width:600px;margin-bottom:30px}
+.hero .by{border-top:1px solid rgba(255,255,255,.18);padding-top:16px;font-size:14px;color:#aeaed0;display:flex;flex-wrap:wrap;gap:8px 24px}
+.hero .by b{color:#fff}.hero a{color:var(--amber)}
+
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.pick button{font:inherit;font-weight:600;font-size:14px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:10px 16px;cursor:pointer;transition:all .25s var(--ease)}
+.pick button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.grid{display:grid;gap:10px}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+.box{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--paper)}
+.box small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--amber-text);margin-bottom:6px}
+.box.hot{background:var(--navy);border-color:var(--navy);color:#fff}
+.box.hot small{color:var(--amber)}
+.box.wide{grid-column:1/-1}
+.q{font-size:19px;font-weight:700;line-height:1.3}
+
+.sw{display:grid;gap:12px;margin-bottom:16px}
+.sw div b{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber-text);margin-bottom:6px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:4px;background:var(--paper)}
+.seg button{font:inherit;font-weight:700;font-size:14px;border:0;background:transparent;border-radius:999px;padding:9px 18px;cursor:pointer;color:var(--soft);transition:all .25s var(--ease)}
+.seg button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.sheet{background:var(--navy);color:#fff;border-radius:var(--r);padding:20px}
+.sheet small{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--amber);margin-bottom:8px}
+.sheet p{font-size:17px;font-weight:600;line-height:1.5}
+.sheet p span{color:var(--amber)}
+
+.path{display:grid;gap:8px}
+@media(min-width:640px){.path{grid-template-columns:repeat(4,1fr)}}
+.path button{font:inherit;text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px;cursor:pointer;display:grid;gap:4px;transition:all .3s var(--ease)}
+.path button b{font-size:11px;letter-spacing:.12em;color:var(--amber-text)}
+.path button span{font-weight:700;font-size:15px}
+.path button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);transform:translateY(-3px)}
+.path button[aria-pressed="true"] span{color:#fff}.path button[aria-pressed="true"] b{color:var(--amber)}
+.pdet{margin-top:14px;border-left:4px solid var(--amber);padding:12px 16px;background:var(--paper);border-radius:0 10px 10px 0;min-height:76px}
+.guar{margin-top:18px;background:var(--amber);color:var(--navy);border-radius:var(--r);padding:20px}
+.guar b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.guar p{font-weight:700;font-size:18px;line-height:1.4}
+
+.close{background:var(--navy);color:#fff;padding:88px 16px;position:relative}
+.close h2{color:#fff;font-size:clamp(30px,6vw,46px);max-width:680px}
+.close p{color:#c9c9e3;max-width:560px;margin-bottom:28px}
+.sign{border-top:1px solid rgba(255,255,255,.18);padding-top:20px;font-size:14px;color:#aeaed0}
+.sign b{display:block;color:var(--amber);letter-spacing:.06em;font-size:15px;margin-bottom:2px}
+.sign a{color:#fff;margin-right:14px}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="tag">Strategy for your pet brand</div>
+    <h1>Raw footage in. <em>A look people recognise</em> as yours, out.</h1>
+    <p>An ongoing editor for your short form social, product demos and brand stories, who helps shape one consistent visual style and delivers it regularly, so pet owners know it is you before they read the name.</p>
+    <div class="by">
+      <span>By <b>Cornelius Chiemika</b>, Chryscornel Design</span>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Three kinds of video</div>
+    <h2>Each video has a different job</h2>
+    <div class="rule"></div>
+    <p class="lede">You asked for three types of content. Pick one to see its job and what I do in the edit.</p>
+    <div class="pick" id="pick"></div>
+    <div class="grid" id="say" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">Your visual style</div>
+    <h2>A consistent style is chosen, not guessed</h2>
+    <div class="rule"></div>
+    <p class="lede">You want help shaping a look. Choose a direction in each row and watch the style sheet I would build the edits from.</p>
+    <div class="sw">
+      <div><b>Pace</b><div class="seg" id="g0"></div></div>
+      <div><b>Captions</b><div class="seg" id="g1"></div></div>
+      <div><b>Colour</b><div class="seg" id="g2"></div></div>
+    </div>
+    <div class="sheet" aria-live="polite"><small>Your style sheet</small><p id="sheet"></p></div>
+    <p class="note">This is a starting point. We refine it together with your team and your existing brand.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">The rhythm</div>
+    <h2>Ongoing work needs a routine</h2>
+    <div class="rule"></div>
+    <p class="lede">You should never have to chase me. Tap a step to see how a typical week runs.</p>
+    <div class="path" id="path"></div>
+    <div class="pdet" id="pdet" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">Zero risk start</div>
+    <h2>Judge the first edit before you commit</h2>
+    <div class="rule"></div>
+    <p class="lede">The simplest way to know if we fit is to see your own footage edited.</p>
+    <div class="guar"><b>The guarantee</b><p>If you would not use my first edit after one round of notes, tell me within 24 hours and you do not pay for it.</p></div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--amber)">Next step</div>
+    <h2>Send one batch of raw footage. <em>The first edit</em> is back in 48 hours.</h2>
+    <p>Then, if you like what you see, we agree on a weekly volume and settle into a rhythm.</p>
+    <div class="sign">
+      <b>CORNELIUS CHIEMIKA</b>
+      Video Editor, Chryscornel Design<br>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a><a href="https://www.behance.net/cornelichiemik" target="_blank" rel="noopener noreferrer">Behance portfolio</a>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var V=[
+    {n:"Short form social",j:"Stop the scroll and earn a follow, a share or a click in the first three seconds.",d:"I open on the cutest or strongest moment, add a bold hook caption, keep cuts quick but readable, and add sound that fits."},
+    {n:"Product demos",j:"Make it obvious what the product does and why a pet owner would want it.",d:"I show the product clearly in use, with the pet in frame, and add simple on screen text for each benefit so it works on mute."},
+    {n:"Brand storytelling",j:"Build trust and affection, so people care about the brand and not just the product.",d:"I let the real moments breathe, keep a warm and consistent look, and use music and pacing to carry the feeling."}
+  ];
+  var pk=document.getElementById('pick'),say=document.getElementById('say');
+  function showV(i){
+    Array.prototype.forEach.call(pk.children,function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false')});
+    say.innerHTML='<div class="box wide"><small>Video type</small><div class="q">'+V[i].n+'</div></div><div class="box"><small>Its job</small>'+V[i].j+'</div><div class="box hot"><small>What I do in the edit</small>'+V[i].d+'</div>';
+  }
+  V.forEach(function(v,i){var b=document.createElement('button');b.textContent=v.n;b.addEventListener('click',function(){showV(i)});pk.appendChild(b)});
+  showV(0);
+
+  var G=[
+    ["Calm and warm","Fast and playful"],
+    ["Clean and simple","Bold and loud"],
+    ["Soft and natural","Bright and punchy"]
+  ];
+  var W=[
+    ["a calm, warm pace that lets cute moments breathe","a fast, playful pace with quick cuts and bounce"],
+    ["clean, simple captions that stay out of the way","bold, large captions that carry the message"],
+    ["soft, natural colour that feels like home","bright, punchy colour that pops on a phone"]
+  ];
+  var sel=[0,0,0],sh=document.getElementById('sheet');
+  function drawSheet(){sh.innerHTML='Every video uses <span>'+W[0][sel[0]]+'</span>, <span>'+W[1][sel[1]]+'</span> and <span>'+W[2][sel[2]]+'</span>, so the whole feed looks like one brand.'}
+  G.forEach(function(opts,r){
+    var c=document.getElementById('g'+r);
+    opts.forEach(function(o,k){
+      var b=document.createElement('button');b.textContent=o;b.setAttribute('aria-pressed',k===0?'true':'false');
+      b.addEventListener('click',function(){sel[r]=k;Array.prototype.forEach.call(c.children,function(x,m){x.setAttribute('aria-pressed',m===k?'true':'false')});drawSheet()});
+      c.appendChild(b);
+    });
+  });
+  drawSheet();
+
+  var S=[
+    {n:"01",t:"You upload",d:"Drop the raw footage in one shared folder with a short note on the goal for each video."},
+    {n:"02",t:"I edit",d:"Short form comes back within 24 hours, longer product and story videos within 48 hours, in your style."},
+    {n:"03",t:"You review",d:"Send your notes in one message, and I turn them around quickly, then deliver platform ready files."},
+    {n:"04",t:"We refine",d:"Each week I learn what your team likes, so the notes shrink and the style gets tighter."}
+  ];
+  var pa=document.getElementById('path'),pd=document.getElementById('pdet');
+  function showS(i){
+    Array.prototype.forEach.call(pa.children,function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false')});
+    pd.innerHTML='<b>'+S[i].t+'.</b> '+S[i].d;
+  }
+  S.forEach(function(s,i){var b=document.createElement('button');b.innerHTML='<b>'+s.n+'</b><span>'+s.t+'</span>';b.addEventListener('click',function(){showS(i)});pa.appendChild(b)});
+  showS(0);
+})();
+</script>
+</body>
+</html>
