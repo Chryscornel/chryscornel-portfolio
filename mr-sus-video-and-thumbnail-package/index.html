@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>One Creator for the Video and the Thumbnail · Chryscornel Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- design-decisions
+ROLE: A private strategy page sent with an Upwork proposal to Mr. Sus LLC, a YouTube channel that makes funny AI chat videos and has posted separate jobs for the video creator and the thumbnail artist.
+STANCE: One creator who makes the video and the thumbnail removes a handoff, keeps the joke consistent between the two, and gives him one person to manage. The page sells that package and shows the price breakdown plainly.
+CLAIMS AND INTERACTIONS:
+1. Two freelancers or one: a switch comparing handoffs, consistency and contact.
+2. One video's journey: a five step stepper with a working time estimate for each step, thumbnail included.
+3. The price is transparent: a slider for videos per day and a switch for the thumbnail add on, showing hours and cost at the hourly rate.
+STING: One person, one thread, a thumbnail that matches the joke.
+HONESTY: Time and cost figures are working estimates, confirmed after the first approved sample. The page makes no claim about results or years of experience.
+BRAND: Client brand not supplied, so the designer's own brand. Navy = structure. Amber = the punchline.
+TYPE: Montserrat.
+-->
+<style>
+:root{--navy:#000131;--amber:#ffb703;--amber-text:#8a5d00;--paper:#fff;--tint:#f5f4ef;--line:#e4e2da;--ink:#0c0c1f;--soft:#555570;--r:14px;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Montserrat,system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2{letter-spacing:-.02em;line-height:1.12;font-weight:800}
+section{padding:72px 16px}
+.wrap{max-width:780px;margin:0 auto}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber-text);margin-bottom:12px}
+h2{font-size:clamp(26px,5vw,38px);margin-bottom:14px}
+.lede{color:var(--soft);font-size:16.5px;max-width:640px;margin-bottom:28px}
+.rule{width:44px;height:4px;background:var(--amber);border-radius:2px;margin-bottom:20px}
+.alt{background:var(--tint)}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+.hero{background:var(--navy);color:#fff;padding:96px 16px 76px;position:relative}
+.hero::before,.close::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--amber)}
+.hero .tag{display:inline-block;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#d6d6ea;margin-bottom:26px}
+.hero h1{font-size:clamp(32px,6.6vw,58px);max-width:720px;margin-bottom:20px;line-height:1.1;letter-spacing:-.02em;font-weight:800}
+.hero h1 em,.close h2 em{font-style:normal;color:var(--navy);background:var(--amber);padding:0 .16em;border-radius:6px}
+.hero p{color:#c9c9e3;font-size:17px;max-width:600px;margin-bottom:30px}
+.hero .by{border-top:1px solid rgba(255,255,255,.18);padding-top:16px;font-size:14px;color:#aeaed0;display:flex;flex-wrap:wrap;gap:8px 24px}
+.hero .by b{color:#fff}.hero a{color:var(--amber)}
+
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:4px;background:var(--paper);margin-bottom:16px}
+.seg button{font:inherit;font-weight:700;font-size:14px;border:0;background:transparent;border-radius:999px;padding:10px 20px;cursor:pointer;color:var(--soft);transition:all .25s var(--ease)}
+.seg button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.grid{display:grid;gap:10px}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+.box{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--paper)}
+.box small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--amber-text);margin-bottom:6px}
+.box.hot{background:var(--navy);border-color:var(--navy);color:#fff}
+.box.hot small{color:var(--amber)}
+.box.wide{grid-column:1/-1}
+.q{font-size:19px;font-weight:700;line-height:1.3}
+
+.path{display:grid;gap:8px}
+@media(min-width:640px){.path{grid-template-columns:repeat(5,1fr)}}
+.path button{font:inherit;text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px;cursor:pointer;display:grid;gap:4px;transition:all .3s var(--ease)}
+.path button b{font-size:11px;letter-spacing:.12em;color:var(--amber-text)}
+.path button span{font-weight:700;font-size:14px}
+.path button[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);transform:translateY(-3px)}
+.path button[aria-pressed="true"] span{color:#fff}.path button[aria-pressed="true"] b{color:var(--amber)}
+.pdet{margin-top:14px;border-left:4px solid var(--amber);padding:12px 16px;background:var(--paper);border-radius:0 10px 10px 0;min-height:88px}
+.pdet em{font-style:normal;font-weight:800;color:var(--amber-text)}
+
+.big{display:flex;align-items:baseline;gap:10px;margin:6px 0 4px}
+.big b{font-size:52px;line-height:1;font-weight:800}
+.big span{color:var(--soft);font-size:15px}
+.row{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px;margin:4px 0 14px}
+.row b{font-weight:800}
+input[type=range]{width:100%;accent-color:var(--navy);height:32px}
+.lbl{font-weight:700;font-size:14px;margin-top:10px}
+
+.close{background:var(--navy);color:#fff;padding:88px 16px;position:relative}
+.close h2{color:#fff;font-size:clamp(30px,6vw,46px);max-width:680px}
+.close p{color:#c9c9e3;max-width:560px;margin-bottom:28px}
+.sign{border-top:1px solid rgba(255,255,255,.18);padding-top:20px;font-size:14px;color:#aeaed0}
+.sign b{display:block;color:var(--amber);letter-spacing:.06em;font-size:15px;margin-bottom:2px}
+.sign a{color:#fff;margin-right:14px}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="tag">Strategy for Mr. Sus LLC</div>
+    <h1>One creator for <em>the video and the thumbnail.</em></h1>
+    <p>You posted two roles for the same videos. I can do both, so the joke in the thumbnail matches the joke in the video, and you manage one person instead of two.</p>
+    <div class="by">
+      <span>By <b>Cornelius Chiemika</b>, Chryscornel Design</span>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Two freelancers or one</div>
+    <h2>The thumbnail should sell the same joke as the video</h2>
+    <div class="rule"></div>
+    <p class="lede">A thumbnail made by someone who has not watched the video often promises a different joke. Compare the two setups.</p>
+    <div class="seg" role="group" aria-label="Setup">
+      <button id="s0" aria-pressed="true">Two freelancers</button>
+      <button id="s1" aria-pressed="false">One package</button>
+    </div>
+    <div class="grid" id="cmp" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">One video's journey</div>
+    <h2>From prompt to a video and thumbnail ready to post</h2>
+    <div class="rule"></div>
+    <p class="lede">Tap each step to see what I do and a working estimate of the time it takes.</p>
+    <div class="path" id="path"></div>
+    <div class="pdet" id="pdet" aria-live="polite"></div>
+    <p class="note">These times are working estimates. I confirm them after your first approved sample.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">The price</div>
+    <h2>A price you can see before you commit</h2>
+    <div class="rule"></div>
+    <p class="lede">Set how many videos you want each day, and switch the thumbnail on or off, to see the hours and the cost at my hourly rate.</p>
+    <div class="lbl">Videos per day: <span id="vn">3</span></div>
+    <input type="range" id="rg" min="1" max="3" step="1" value="3" aria-label="Videos per day">
+    <div class="seg" role="group" aria-label="Thumbnail" style="margin-top:14px">
+      <button id="t0" aria-pressed="false">Video only</button>
+      <button id="t1" aria-pressed="true">Video and thumbnail</button>
+    </div>
+    <div class="big"><b id="wk">$0</b><span>per week at 5 days</span></div>
+    <div class="row"><span><b id="dh">0</b> hours a day</span><span><b id="pv">$0</b> per finished video</span></div>
+    <p class="note">Rate: $15 an hour. A video is estimated at 1.5 hours and a thumbnail at 0.5 hours. Adding the thumbnail costs about $7.50 per video.</p>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--amber)">Next step</div>
+    <h2>One person, one thread, <em>a thumbnail that matches the joke.</em></h2>
+    <p>Send me your brief and I will take it from prompt to a video and thumbnail ready to post.</p>
+    <div class="sign">
+      <b>CORNELIUS CHIEMIKA</b>
+      AI Video Creator, Chryscornel Design<br>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a><a href="https://www.behance.net/cornelichiemik" target="_blank" rel="noopener noreferrer">Behance portfolio</a>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var C=[
+    {n:"Two freelancers",a:"Two onboardings, two sets of notes and two people to chase when something is late.",b:"The thumbnail artist works from a description of the video, so the promise on the thumbnail can drift from the joke in the video."},
+    {n:"One package",a:"One onboarding, one thread and one person who owns the finished result.",b:"I pick the funniest moment myself and design the thumbnail around it, so the video and the thumbnail tell the same joke."}
+  ];
+  var cm=document.getElementById('cmp'),s0=document.getElementById('s0'),s1=document.getElementById('s1');
+  function showC(i){
+    s0.setAttribute('aria-pressed',i===0?'true':'false');s1.setAttribute('aria-pressed',i===1?'true':'false');
+    cm.innerHTML='<div class="box wide"><small>Setup</small><div class="q">'+C[i].n+'</div></div><div class="box"><small>Managing it</small>'+C[i].a+'</div><div class="box'+(i?' hot':'')+'"><small>The result</small>'+C[i].b+'</div>';
+  }
+  s0.addEventListener('click',function(){showC(0)});s1.addEventListener('click',function(){showC(1)});showC(1);
+
+  var S=[
+    {n:"01",t:"Prompt",m:15,d:"I write the prompt in Claude: the characters, the chat, the jokes and the pacing, following your example format."},
+    {n:"02",t:"Build",m:55,d:"Claude builds the video from my prompts, and I refine the prompts until the timing and the jokes land."},
+    {n:"03",t:"Polish",m:10,d:"I check the video from start to finish for mistakes, and fix anything that breaks the joke."},
+    {n:"04",t:"Thumbnail",m:30,d:"I pick the funniest frame and design a clear, clickable thumbnail around it, with big readable text."},
+    {n:"05",t:"Deliver",m:10,d:"I send the finished video and thumbnail together, named clearly and ready to post."}
+  ];
+  var pa=document.getElementById('path'),pd=document.getElementById('pdet');
+  function showS(i){
+    Array.prototype.forEach.call(pa.children,function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false')});
+    pd.innerHTML='<b>'+S[i].t+'.</b> '+S[i].d+' <em>About '+S[i].m+' minutes.</em>';
+  }
+  S.forEach(function(s,i){var b=document.createElement('button');b.innerHTML='<b>'+s.n+'</b><span>'+s.t+'</span>';b.addEventListener('click',function(){showS(i)});pa.appendChild(b)});
+  showS(0);
+
+  var rg=document.getElementById('rg'),vn=document.getElementById('vn'),wk=document.getElementById('wk'),dh=document.getElementById('dh'),pv=document.getElementById('pv'),t0=document.getElementById('t0'),t1=document.getElementById('t1'),th=true;
+  function calc(){
+    var v=+rg.value,per=1.5+(th?0.5:0),h=v*per,rate=15;
+    vn.textContent=v;dh.textContent=(Math.round(h*10)/10);pv.textContent='$'+(per*rate).toFixed(2).replace('.00','');
+    wk.textContent='$'+Math.round(h*rate*5);
+    t0.setAttribute('aria-pressed',th?'false':'true');t1.setAttribute('aria-pressed',th?'true':'false');
+  }
+  rg.addEventListener('input',calc);t0.addEventListener('click',function(){th=false;calc()});t1.addEventListener('click',function(){th=true;calc()});calc();
+})();
+</script>
+</body>
+</html>
