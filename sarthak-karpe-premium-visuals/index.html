@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Premium Website Visuals plan by Cornelius Chiemika</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#141210;color:#f4f1ea;line-height:1.55}
+header{position:sticky;top:0;background:#fff;color:#111;display:flex;justify-content:space-between;align-items:center;padding:12px 18px;z-index:5}
+.logo{font-weight:900;letter-spacing:.04em}.pill{background:#d8b36a;color:#111;padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:700}
+main{max-width:880px;margin:auto;padding:28px 18px 50px}h1{font-size:clamp(2.2rem,8vw,4.4rem);line-height:.98;margin:.3em 0;font-family:Georgia,serif}
+.eyebrow{color:#d8b36a;font-weight:800;text-transform:uppercase;letter-spacing:.14em}.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:24px 0}
+.fact,.card{border:1px solid #d8b36a66;border-radius:18px;padding:18px;background:#ffffff10}.fact b{display:block;font-size:1.2rem}
+.card{margin:16px 0}h2{margin:.2em 0}.num{color:#d8b36a;font-weight:900}button{background:#d8b36a;color:#111;border:0;border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;margin:4px}
+button.alt{background:transparent;color:#f4f1ea;border:1px solid #d8b36a}details{margin:10px 0}summary{cursor:pointer;font-weight:700}
+label{display:block;margin:8px 0}textarea{width:100%;min-height:110px;border-radius:12px;padding:12px}footer{text-align:center;padding:30px 18px;opacity:.9}
+.demo{border-radius:16px;padding:22px;background:linear-gradient(135deg,#d8b36a,#ffffff22);color:#111;min-height:150px;display:grid;place-items:center;text-align:center;font-weight:900;font-size:clamp(1.4rem,5vw,2.4rem);transition:.3s}
+a{color:#d8b36a}
+</style></head><body>
+<header><div class="logo">YOUR BRAND · PREMIUM VISUALS</div><a class="pill" href="#reply">Approve plan</a></header>
+<main><p class="eyebrow">Premium website visuals and banners</p><h1>Premium is what you leave out.</h1><p>Website visuals and banners built from your product photos, references and brand information, with content that aligns to your brand identity.</p>
+<div class="facts"><div class="fact"><b>First piece</b>$85</div><div class="fact"><b>Includes</b>One hero visual, matching banner</div><div class="fact"><b>Start</b>First concept approved first</div></div>
+<section class="card"><p class="num">01</p><h2>Premium means restraint</h2><p>Strong hierarchy, generous space and product photos given room to breathe. One message per visual, so the product feels considered rather than crowded.</p><div class="demo" id="sarDemo">ONE PRODUCT. ONE MESSAGE.</div><p><button onclick="swap('sarDemo','QUIET LUXURY, CLEARLY STATED')">Softer direction</button><button class="alt" onclick="swap('sarDemo','BOLD, SIMPLE, PREMIUM')">Bolder direction</button></p></section><section class="card"><p class="num">02</p><h2>Built from your materials</h2><p>Your product photos, design references and brand information set the direction. I match the premium feel of your references instead of imposing a generic template.</p><details><summary>What I need from you</summary><p>Product photos, your references, brand information, and where each visual will sit on the site.</p></details><details><summary>What you approve first</summary><p>The first hero concept, before the matching banner and any wider set.</p></details></section><section class="card"><p class="num">03</p><h2>Hero and banner, one family</h2><p>The hero visual and banners share type, colour and spacing, so the site reads as one brand from the first screen to the last section.</p><div class="demo" id="banDemo">HERO VISUAL</div><p><button onclick="swap('banDemo','MATCHING BANNER')">See the banner</button><button class="alt" onclick="swap('banDemo','HERO VISUAL')">Back to hero</button></p></section><section class="card"><p class="num">04</p><h2>Content that matches</h2><p>Headlines and supporting lines shaped to sit with the visuals and your brand identity, short enough to read at a glance and specific enough to mean something.</p><label><input type="checkbox" checked> Website visuals</label><label><input type="checkbox" checked> Banners</label><label><input type="checkbox" checked> Matching content lines</label></section>
+<section class="card"><p class="num">Honest note</p><h2>Where I stand</h2><p>Your brief does not name the brand or product category, so this page shows a proposed premium direction until I see your brand information and references. Quantities and sizes for the full set are agreed after the first piece, inside a price we confirm together.</p></section>
+<section class="card" id="reply"><p class="num">Next step</p><h2>Shall I start with the hero visual?</h2>
+<label><input type="checkbox" class="chk"> I like this direction</label>
+<label><input type="checkbox" class="chk"> Let us agree quantities and timing</label>
+<p id="count">0 of 2 ticked</p>
+<textarea id="replyText">Hello Cornelius, I like this plan. Let us start with the first piece and agree the rest after I see it.</textarea>
+<p><button onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('replyText').value)">Copy my reply</button></p></section>
+</main><footer><div class="logo">YOUR BRAND · PREMIUM VISUALS</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p></footer>
+<script>
+document.querySelectorAll('.chk').forEach(c=>c.addEventListener('change',()=>{let n=document.querySelectorAll('.chk:checked').length;document.getElementById('count').textContent=n+' of 2 ticked';}));
+function swap(id,txt){document.getElementById(id).textContent=txt;}
+</script></body></html>
