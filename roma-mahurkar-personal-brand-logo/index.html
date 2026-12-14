@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Personal Brand Logo Plan for Roma Mahurkar</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:#101014;color:#f7f2ea;line-height:1.6}
+header{position:sticky;top:0;background:rgba(10,10,14,.92);padding:14px 20px;display:flex;justify-content:space-between;align-items:center;z-index:5}
+header b{letter-spacing:.12em} .approve{background:#ffb703;color:#111;padding:8px 16px;border-radius:999px;text-decoration:none;font-family:Arial}
+main{max-width:820px;margin:auto;padding:28px 20px 60px} .kicker{color:#ffb703;letter-spacing:.18em;font-family:Arial;font-size:12px}
+h1{font-size:clamp(34px,7vw,58px);line-height:1.05} h2{margin-top:44px} .facts{display:flex;flex-wrap:wrap;gap:10px}
+.facts span{border:1px solid #ffb703;border-radius:999px;padding:6px 12px;font-family:Arial;font-size:14px}
+.card,label,details{display:block;background:rgba(255,255,255,.07);border-radius:14px;padding:14px 16px;margin:10px 0}
+.pick{background:transparent;color:inherit;border:1px solid #ffb703;border-radius:999px;padding:10px 14px;margin:6px;cursor:pointer}
+.pick.on{background:#ffb703;color:#111} a{color:#ffb703} textarea{width:100%;min-height:90px;border-radius:12px;padding:12px}
+button.act{background:#ffb703;border:0;border-radius:999px;padding:12px 18px;margin:8px 6px 0 0;cursor:pointer;font-weight:bold}
+footer{text-align:center;padding:30px;opacity:.85} .close{font-size:24px;text-align:center;margin:40px 0}
+</style></head><body>
+<header><b>ROMA MAHURKAR</b><a class="approve" href="#reply">Approve</a></header>
+<main><p class="kicker">STRATEGY PLAN BY CORNELIUS CHIEMIKA, CCD CONCEPT</p><h1>A clean mark with a <em>creative pulse.</em></h1><p>Roma, your brief asks for a personal brand logo that is clean, modern and professional, while still showing a creative and innovative personality. I would start with simple letter based concepts, test each one small and in black and white, then refine the strongest route into a flexible logo system you can use everywhere.</p>
+<div class="facts"><span>Phase 1 US$85</span><span>Concepts in 3 days</span><span>Full logo files</span></div>
+<section><h2>1. First, the idea</h2><p>A personal brand mark has to work on a profile photo, a document and a social post without losing itself.</p><div class="card">Your initials as a simple geometric mark</div><div class="card">A wordmark with one memorable letter detail</div><div class="card">A symbol you can use alone as an icon</div></section><section><h2>2. Pick a direction</h2><p>Three routes, one decision. Tap the route that feels most like you.</p><div class="picks"><button class="pick" onclick="pick(this)">Minimal monogram</button><button class="pick" onclick="pick(this)">Modern wordmark</button><button class="pick" onclick="pick(this)">Creative symbol plus name</button></div><p id="picked">Tap a direction to preview the route.</p></section><section><h2>3. Scope checklist</h2><p>Phase 1 covers the first piece. The full identity set can follow once the mark is approved.</p><p id="count">0 of 5 selected</p><label><input type="checkbox" onchange="cnt()"> 3 logo concepts</label><label><input type="checkbox" onchange="cnt()"> 1 refined primary logo</label><label><input type="checkbox" onchange="cnt()"> Black, white and colour versions</label><label><input type="checkbox" onchange="cnt()"> Social profile version</label><label><input type="checkbox" onchange="cnt()"> Editable source files and exports</label></section><section><h2>4. How it runs</h2><p>Short, clear steps with your approval at each stage.</p><details><summary>Days 1 to 3</summary><p> concepts presented with mockups</p></details><details><summary>Then</summary><p> your chosen route refined with type and colour</p></details><details><summary>Finally</summary><p> final files prepared for print and screen</p></details></section>
+<section><h2>Where I stand</h2><div class="card">Honest note: your brief does not yet say your field, audience or where the logo will mainly live, and no existing brand colours or logo were shared, so this page uses a clean neutral direction from your brief rather than your own branding. I will ask those questions first. Samples: <a href='https://drive.google.com/drive/folders/1vzaL10geJuGrzFItBIl1YZ2vlxJUoYmM'>Canva Brand Designs portfolio</a> and <a href='https://chryscorneldesign.site'>chryscorneldesign.site</a>. If the first concepts miss, we change direction before final files, so Phase 1 stays low risk.</div></section>
+<section id="reply"><h2>Your reply</h2><textarea id="msg">Hi Cornelius, I saw your plan for my personal brand logo. I would like to start with Phase 1. Roma</textarea>
+<button class="act" onclick="navigator.clipboard.writeText(document.getElementById('msg').value)">Copy my reply</button>
+<button class="act" onclick="window.open('https://wa.me/2349052447037?text='+encodeURIComponent(document.getElementById('msg').value))">Open WhatsApp</button></section>
+<p class="close">One mark, recognised in a second.</p></main>
+<footer>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></footer>
+<script>
+function pick(b){document.querySelectorAll('.pick').forEach(x=>x.classList.remove('on'));b.classList.add('on');document.getElementById('picked').textContent='Direction chosen: '+b.textContent+'. We refine this route first.'}
+function cnt(){let n=document.querySelectorAll('input:checked').length;let t=document.querySelectorAll('input[type=checkbox]').length;document.getElementById('count').textContent=n+' of '+t+' selected'}
+</script></body></html>
