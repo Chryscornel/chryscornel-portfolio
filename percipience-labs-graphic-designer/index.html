@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Graphic Design Plan for Percipience Labs LLP</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#071014;color:#eef6f4;line-height:1.6}header{position:sticky;top:0;background:#fff;color:#0b1c22;display:flex;justify-content:space-between;align-items:center;padding:12px 20px}header b{letter-spacing:.12em}.pill{background:#ffb703;color:#111;padding:8px 16px;border-radius:999px;text-decoration:none;font-weight:700}main{max-width:920px;margin:auto;padding:24px 20px 64px}h1{font-family:Georgia,serif;font-size:clamp(38px,8vw,70px);line-height:1.03;margin:34px 0 14px}h2{font-family:Georgia,serif;font-size:30px;margin-top:50px}.lead{font-size:20px;color:#c8dcd6}.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:28px 0}.card,.box{background:#10222a;border:1px solid #274652;border-radius:16px;padding:18px}.card b{color:#ffb703;font-size:24px;display:block}button{background:#17313d;color:#fff;border:1px solid #3c6374;border-radius:999px;padding:10px 16px;margin:4px;cursor:pointer}button.on{background:#ffb703;color:#111;font-weight:700}label{display:block;padding:8px 0}details{background:#10222a;border-radius:12px;padding:14px;margin:10px 0}summary{cursor:pointer;font-weight:700}a{color:#ffb703}textarea{width:100%;min-height:110px;border-radius:12px;padding:12px;background:#fff;color:#111}footer{border-top:1px solid #274652;margin-top:50px;padding-top:20px;color:#a9c2bb}.note{border-left:4px solid #ffb703;padding-left:16px}
+</style></head><body>
+<header><b>PERCIPIENCE LABS LLP</b><a class="pill" href="#reply">Approve direction</a></header>
+<main>
+<p>Prepared for Kirti Purbia and the Percipience Labs LLP team · Graphic Designer</p>
+<h1>Social creatives your marketing team can ship every week, on brand.</h1>
+<p class="lead">I will turn your campaign briefs into clean social posts, banners and marketing creatives in Canva, Photoshop and Illustrator, with one consistent look across every channel and deadlines your team can plan around.</p>
+<div class="facts"><div class="card"><b>4+ years</b>social media branding and design for international clients</div><div class="card"><b>Remote</b>full time, working from Owerri, Nigeria</div><div class="card"><b>₹25,000</b>per month, top of your stated band</div></div>
+
+<h2>1. Pick a first week</h2>
+<p>Tap what your team needs first. I will start there and build the template set around it.</p>
+<div id="picks"><button>Social post set</button><button>Campaign banners</button><button>Brand template kit</button><button>Festive creatives</button></div>
+<p class="box" id="pickOut">Choose one and I will make it the first deliverable.</p>
+
+<h2>2. How a week runs</h2>
+<details open><summary>Monday, briefs in</summary><p>You send campaign goals, copy and any brand files. I confirm sizes, counts and delivery times the same day.</p></details>
+<details><summary>Midweek, first drafts</summary><p>First creatives land early enough for your marketing team to comment, not at the deadline.</p></details>
+<details><summary>Friday, final files</summary><p>Approved files exported in every size you need, plus editable source files your team can reuse.</p></details>
+
+<h2>3. What I will keep consistent</h2>
+<div class="box">
+<label><input type="checkbox" class="chk"> One colour and type system across posts and banners</label>
+<label><input type="checkbox" class="chk"> Templates your team can reuse without me</label>
+<label><input type="checkbox" class="chk"> Every size exported, named and organised</label>
+<label><input type="checkbox" class="chk"> Deadlines confirmed before I start, not after</label>
+<p><b id="count">0 of 4</b> selected. Tick what matters most to your team.</p></div>
+
+<h2>4. Where I stand, honestly</h2>
+<p class="note">Your listing says Indian candidates are preferred. I am based in Owerri, Nigeria, and I work remotely full time, so I am applying openly on that basis. I could not find your public brand guidelines, so I will design from the files and direction your team shares, not from guesses. My matching work is social media branding, campaign creatives and Canva template systems for small teams.</p>
+<p>Relevant samples, shared with permission: <a href="https://drive.google.com/drive/folders/1vzaL10geJuGrzFItBIl1YZ2vlxJUoYmM">Canva brand designs portfolio</a> and <a href="https://drive.google.com/drive/folders/1SA4RVWcbtUdBFb6ORQSOhgfzZUe1E40C">wellness product ads</a>.</p>
+
+<h2>5. Start with one paid trial week</h2>
+<p>Before any long commitment, give me one real campaign week at the agreed rate. If the first set is not right, we stop there and you keep the files. If it works, we roll into the full time rhythm.</p>
+
+<h2 id="reply">Reply in one tap</h2>
+<textarea id="replyText">Hi Cornelius, let us start with a paid trial week. I will send the first brief and our brand files.</textarea>
+<p><button id="copyBtn">Copy my reply</button></p>
+<footer><p>Good design is quiet consistency, repeated every week until the brand is recognised at a glance.</p><p>PERCIPIENCE LABS LLP</p><p>Prepared by Cornelius Chiemika, CCD Concept · <a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p></footer>
+</main>
+<script>
+document.querySelectorAll('#picks button').forEach(function(b){b.onclick=function(){document.querySelectorAll('#picks button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');document.getElementById('pickOut').textContent='First deliverable: '+b.textContent+'. Send the brief and brand files and I will confirm sizes and delivery time the same day.'}});
+function upd(){var n=document.querySelectorAll('.chk:checked').length;document.getElementById('count').textContent=n+' of 4'}document.querySelectorAll('.chk').forEach(function(c){c.onchange=upd});
+document.getElementById('copyBtn').onclick=function(){var t=document.getElementById('replyText');t.select();document.execCommand('copy');this.textContent='Copied'};
+</script></body></html>
