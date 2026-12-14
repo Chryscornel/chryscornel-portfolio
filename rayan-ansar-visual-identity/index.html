@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Visual Identity Plan for Rayan Ansar</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:#0b0b10;color:#f4efe6;line-height:1.6}header{position:sticky;top:0;background:#fff;color:#111;display:flex;justify-content:space-between;align-items:center;padding:12px 20px;font-family:Arial,sans-serif}header b{letter-spacing:.15em}.pill{background:#ffb703;color:#111;padding:8px 16px;border-radius:999px;text-decoration:none;font-weight:700}main{max-width:900px;margin:auto;padding:24px 20px 60px}h1{font-size:clamp(38px,8vw,72px);line-height:1.02;margin:36px 0 14px}h2{font-size:30px;margin-top:48px}.lead{font-size:20px;color:#d8d0bf}.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:28px 0}.card,.box{background:#171722;border:1px solid #333344;border-radius:16px;padding:18px}.card b{color:#ffb703;font-size:24px;display:block}button{background:#232333;color:#fff;border:1px solid #555;border-radius:999px;padding:10px 16px;margin:4px;cursor:pointer}button.on{background:#ffb703;color:#111;font-weight:700}label{display:block;padding:8px 0}details{background:#171722;border-radius:12px;padding:14px;margin:10px 0}summary{cursor:pointer;font-weight:700}a{color:#ffb703}textarea{width:100%;min-height:110px;border-radius:12px;padding:12px;background:#fff;color:#111}footer{border-top:1px solid #333;margin-top:50px;padding-top:20px;color:#bbb}.note{border-left:4px solid #ffb703;padding-left:16px}
+</style></head><body>
+<header><b>CCD CONCEPT</b><a class="pill" href="#reply">Approve direction</a></header>
+<main>
+<p>Prepared for Rayan Ansar · Identité Visuelle Pour Une Marque</p>
+<h1>An identity recognised before the name is read.</h1>
+<p class="lead">A complete visual identity with an artistic, editorial sensibility: logo system, typography, colour, layout grid and applications that hold together everywhere the brand appears.</p>
+<div class="facts"><div class="card"><b>US$4,800</b>Proposed total fee</div><div class="card"><b>Week 1</b>First concepts</div><div class="card"><b>About 21 days</b>Full delivery</div></div>
+
+<h2>01 · Choose the territory</h2><p>Tap a direction. The plan below updates, and we refine it together on a call.</p>
+<div id="dirs"><button data-d="Editorial minimal: large serif type, generous white space, one restrained accent.">Editorial minimal</button><button data-d="Artistic expressive: bold colour fields, cropped imagery, confident oversized type.">Artistic expressive</button><button data-d="Timeless premium: refined marks, quiet palette, precise spacing and print led details.">Timeless premium</button></div>
+<p class="box" id="dirOut">Editorial minimal: large serif type, generous white space, one restrained accent.</p>
+
+<h2>02 · What gets built</h2><p id="count">0 of 6 selected</p>
+<div class="box" id="checks">
+<label><input type="checkbox"> Logo and variations</label><label><input type="checkbox"> Typography system</label><label><input type="checkbox"> Colour palette</label><label><input type="checkbox"> Editorial layout grid</label><label><input type="checkbox"> Social and print applications</label><label><input type="checkbox"> Brand guideline and source files</label></div>
+
+<h2>03 · How it runs</h2>
+<details open><summary>Week 1, concepts</summary><p>Two or three distinct directions from your brand story, audience and references. We pick one together.</p></details>
+<details><summary>Week 2, system</summary><p>The chosen direction becomes a full system: type, colour, grid, imagery rules and applications.</p></details>
+<details><summary>Week 3, delivery</summary><p>Guideline, editable source files and export packs for social and print.</p></details>
+
+<h2>04 · Where I stand, honestly</h2>
+<p class="note">Your brief does not yet name the brand, its sector or its audience, so this page uses an editorial treatment rather than your own logo and photography. Share those and the concepts will be built in your world, not a generic one. I work in English, so your French copy stays yours and I will typeset it carefully. Relevant brand work, including Amazing Grace branding and Origin Biotics, is in my Behance portfolio and this sample folder: <a href="https://drive.google.com/drive/folders/1vzaL10geJuGrzFItBIl1YZ2vlxJUoYmM">brand design samples</a>.</p>
+<p>If the first concepts miss, we change direction before applications begin. That is the risk reversal.</p>
+
+<h2 id="reply">05 · Reply in one tap</h2>
+<textarea id="msg">Hi Cornelius, I like the editorial direction. Let us start with concepts this week. I will share the brand name, sector and references.</textarea>
+<p><button onclick="navigator.clipboard.writeText(document.getElementById('msg').value);this.textContent='Copied'">Copy my reply</button></p>
+<p><strong>A mark people remember, a system your team can actually use.</strong></p>
+<footer>Prepared by Cornelius Chiemika, CCD Concept · <a href="https://chryscorneldesign.site">chryscorneldesign.site</a></footer>
+</main><script>
+document.querySelectorAll('#dirs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#dirs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');dirOut.textContent=b.dataset.d});
+const boxes=[...document.querySelectorAll('#checks input')];boxes.forEach(b=>b.onchange=()=>count.textContent=boxes.filter(x=>x.checked).length+' of 6 selected');
+</script></body></html>
