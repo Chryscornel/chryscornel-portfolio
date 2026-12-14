@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TMGM plan by Cornelius Chiemika</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#07131f;color:#eef7f2;line-height:1.55}
+header{position:sticky;top:0;background:#fff;color:#111;display:flex;justify-content:space-between;align-items:center;padding:12px 18px;z-index:5}
+.logo{font-weight:900;letter-spacing:.04em}.pill{background:#0a7a5c;color:#fff;padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:700}
+main{max-width:880px;margin:auto;padding:28px 18px 50px}h1{font-size:clamp(2.2rem,8vw,4.5rem);line-height:.98;margin:.3em 0}
+.eyebrow{color:#2ee6a8;font-weight:800;text-transform:uppercase;letter-spacing:.14em}.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:24px 0}
+.fact,.card{border:1px solid #0a7a5c55;border-radius:18px;padding:18px;background:#ffffff10}.fact b{display:block;font-size:1.25rem}
+.card{margin:16px 0}h2{margin:.2em 0}.num{color:#2ee6a8;font-weight:900}button{background:#0a7a5c;color:#fff;border:0;border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;margin:4px}
+button.alt{background:transparent;color:#eef7f2;border:1px solid #0a7a5c}details{margin:10px 0}summary{cursor:pointer;font-weight:700}
+label{display:block;margin:8px 0}textarea{width:100%;min-height:110px;border-radius:12px;padding:12px}footer{text-align:center;padding:30px 18px;opacity:.9}
+.barwrap{display:flex;align-items:flex-end;gap:8px;height:140px;margin:16px 0}.bar{flex:1;background:linear-gradient(#2ee6a8,#0a7a5c);border-radius:8px 8px 0 0;transition:height .6s}
+.pack{height:180px;border-radius:20px;display:grid;place-items:center;font-size:2rem;font-weight:900;color:#111;background:#2ee6a8;transition:.3s}
+.spec{font-size:clamp(2rem,7vw,3.6rem);font-weight:900;line-height:1}a{color:#2ee6a8}
+</style></head><body>
+<header><div class="logo">TMGM</div><a class="pill" href="#reply">Approve plan</a></header>
+<main><p class="eyebrow">Fintech motion graphics</p><h1>Data people can feel in three seconds.</h1><p>A motion system that turns market numbers into clear, confident stories for social, product and campaign screens.</p>
+<div class="facts"><div class="fact"><b>First set</b>agreed formats</div><div class="fact"><b>Fee</b>€1,850 first set</div><div class="fact"><b>Start</b>first scene first</div></div>
+<section class="card"><p class="num">01</p><h2>Bring the data to life</h2><p>Animated charts, counters and callouts that land one message at a time, never a wall of numbers.</p><div class="barwrap"><div class="bar" style="height:40%"></div><div class="bar" style="height:65%"></div><div class="bar" style="height:50%"></div><div class="bar" style="height:85%"></div></div><button onclick="bars()">Play the idea</button></section><section class="card"><p class="num">02</p><h2>Formats that fit the feed</h2><p>Pick the first batch and I will build each piece to size, safe areas and caption space from the start.</p><p id="cnt">0 selected</p><label><input type="checkbox" onchange="count()"> Vertical social cut</label><label><input type="checkbox" onchange="count()"> Square feed cut</label><label><input type="checkbox" onchange="count()"> Wide product screen</label><label><input type="checkbox" onchange="count()"> Looping banner motion</label></section><section class="card"><p class="num">03</p><h2>A calm process</h2><p>Script and storyboard first, style frame for approval, then animation, sound polish and exports.</p><details><summary>What do you need from us?</summary><p>Brand files, the data story, and where each video will run.</p></details><details><summary>What if the style misses?</summary><p>The first scene is approved before the full set is animated.</p></details></section><section class="card"><p class="num">04</p><h2>Trust on screen</h2><p>Clean type, measured movement and honest claims, so the brand feels expert rather than noisy.</p><button onclick="pack('#2ee6a8','TMGM')">See the accent</button><div class="pack" id="pack">TMGM</div></section>
+<section class="card"><h2>Where I stand</h2><p>Honest note: my motion work is short form explainer and product style animation, not long broadcast packages. Your brief does not state piece count or formats yet, and the band differs from the €2,000 note, so I have priced a first set inside that note and we agree the exact count before I start.</p><p>Relevant samples: <a href="https://drive.google.com/drive/folders/1Zhe4vpLUAdxE5RJe0ltL22luv0awZLkL">Explainer and AI content samples</a></p></section>
+<section class="card" id="reply"><h2>Reply in one tap</h2><p>Shall I start with one data story first? Just reply yes.</p>
+<textarea id="msg">Hello, your plan for TMGM works for me. Please start with the first piece and share the timeline and next step.</textarea>
+<button onclick="navigator.clipboard.writeText(document.getElementById('msg').value);this.textContent='Copied'">Copy my reply</button></section>
+</main><footer><div class="logo">TMGM</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p></footer>
+<script>
+function bars(){document.querySelectorAll('.bar').forEach((b,i)=>b.style.height=(35+Math.random()*60)+'%')}
+function pack(c,t){let p=document.getElementById('pack');if(p){p.style.background=c;p.textContent=t}}
+function count(){let n=document.querySelectorAll('input[type=checkbox]:checked').length;let e=document.getElementById('cnt');if(e)e.textContent=n+' selected'}
+</script></body></html>

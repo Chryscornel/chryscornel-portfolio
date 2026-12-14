@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PERSEVERANCE plan by Cornelius Chiemika</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,serif;background:#f4ead8;color:#201713;line-height:1.55}
+header{position:sticky;top:0;background:#fff;color:#111;display:flex;justify-content:space-between;align-items:center;padding:12px 18px;z-index:5}
+.logo{font-weight:900;letter-spacing:.04em}.pill{background:#a31621;color:#fff;padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:700}
+main{max-width:880px;margin:auto;padding:28px 18px 50px}h1{font-size:clamp(2.2rem,8vw,4.5rem);line-height:.98;margin:.3em 0}
+.eyebrow{color:#c99700;font-weight:800;text-transform:uppercase;letter-spacing:.14em}.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:24px 0}
+.fact,.card{border:1px solid #a3162155;border-radius:18px;padding:18px;background:#ffffff10}.fact b{display:block;font-size:1.25rem}
+.card{margin:16px 0}h2{margin:.2em 0}.num{color:#c99700;font-weight:900}button{background:#a31621;color:#fff;border:0;border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;margin:4px}
+button.alt{background:transparent;color:#201713;border:1px solid #a31621}details{margin:10px 0}summary{cursor:pointer;font-weight:700}
+label{display:block;margin:8px 0}textarea{width:100%;min-height:110px;border-radius:12px;padding:12px}footer{text-align:center;padding:30px 18px;opacity:.9}
+.barwrap{display:flex;align-items:flex-end;gap:8px;height:140px;margin:16px 0}.bar{flex:1;background:linear-gradient(#c99700,#a31621);border-radius:8px 8px 0 0;transition:height .6s}
+.pack{height:180px;border-radius:20px;display:grid;place-items:center;font-size:2rem;font-weight:900;color:#111;background:#c99700;transition:.3s}
+.spec{font-size:clamp(2rem,7vw,3.6rem);font-weight:900;line-height:1}a{color:#c99700}
+</style></head><body>
+<header><div class="logo">PERSEVERANCE</div><a class="pill" href="#reply">Approve plan</a></header>
+<main><p class="eyebrow">Vintage wrestling identity</p><h1>A name with grit, set in type with history.</h1><p>A vintage wrestling inspired identity built on strong lettering, clear rules and a social kit ready for launch.</p>
+<div class="facts"><div class="fact"><b>Total fee</b>$250</div><div class="fact"><b>Timeline</b>7 days</div><div class="fact"><b>Kit</b>logo to social</div></div>
+<section class="card"><p class="num">01</p><h2>Typography leads</h2><p>A primary wordmark with real presence, supported by a secondary lockup and a compact icon.</p><p class="spec">PERSEVERANCE</p><button onclick="pack('#c99700','P')">Gold icon</button><button onclick="pack('#a31621','P')">Red icon</button><div class="pack" id="pack">P</div></section><section class="card"><p class="num">02</p><h2>The full kit</h2><p>Everything in your brief, delivered as one tidy system.</p><p id="cnt">0 selected</p><label><input type="checkbox" onchange="count()"> Primary logo</label><label><input type="checkbox" onchange="count()"> Secondary logo and icon</label><label><input type="checkbox" onchange="count()"> Colour and typography</label><label><input type="checkbox" onchange="count()"> Brand guidelines</label><label><input type="checkbox" onchange="count()"> Social media kit</label></section><section class="card"><p class="num">03</p><h2>Bilingual, handled honestly</h2><p>English and Emirati Arabic lockups designed side by side, with spacing that respects both scripts.</p><details><summary>Who checks the Arabic wording?</summary><p>You supply or approve the exact Arabic text, and I design the lockup around it.</p></details><details><summary>What files arrive?</summary><p>Vector, print and web files, plus editable social templates.</p></details></section><section class="card"><p class="num">04</p><h2>Approach and timeline</h2><p>Day 1 to 2 concepts, day 3 to 4 refinement, day 5 guidelines, day 6 to 7 social kit and final files.</p><p class="spec">Built to last<br>every round.</p></section>
+<section class="card"><h2>Where I stand</h2><p>Honest note: I am not a native Arabic speaker, so the Arabic wording needs your approved text or a native check, while I handle the typography, layout and identity system. That keeps the bilingual work accurate rather than guessed.</p><p>Relevant samples: <a href="https://drive.google.com/drive/folders/1vzaL10geJuGrzFItBIl1YZ2vlxJUoYmM">Brand design samples</a></p></section>
+<section class="card" id="reply"><h2>Reply in one tap</h2><p>Shall I start with the first wordmark concepts? Just reply yes.</p>
+<textarea id="msg">Hello, your plan for PERSEVERANCE works for me. Please start with the first piece and share the timeline and next step.</textarea>
+<button onclick="navigator.clipboard.writeText(document.getElementById('msg').value);this.textContent='Copied'">Copy my reply</button></section>
+</main><footer><div class="logo">PERSEVERANCE</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p></footer>
+<script>
+function bars(){document.querySelectorAll('.bar').forEach((b,i)=>b.style.height=(35+Math.random()*60)+'%')}
+function pack(c,t){let p=document.getElementById('pack');if(p){p.style.background=c;p.textContent=t}}
+function count(){let n=document.querySelectorAll('input[type=checkbox]:checked').length;let e=document.getElementById('cnt');if(e)e.textContent=n+' selected'}
+</script></body></html>

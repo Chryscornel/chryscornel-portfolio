@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HOLYSHEET plan by Cornelius Chiemika</title><style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#fff7e8;color:#191919;line-height:1.55}
+header{position:sticky;top:0;background:#fff;color:#111;display:flex;justify-content:space-between;align-items:center;padding:12px 18px;z-index:5}
+.logo{font-weight:900;letter-spacing:.04em}.pill{background:#e63b7a;color:#fff;padding:8px 14px;border-radius:999px;text-decoration:none;font-weight:700}
+main{max-width:880px;margin:auto;padding:28px 18px 50px}h1{font-size:clamp(2.2rem,8vw,4.5rem);line-height:.98;margin:.3em 0}
+.eyebrow{color:#ffc61a;font-weight:800;text-transform:uppercase;letter-spacing:.14em}.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:24px 0}
+.fact,.card{border:1px solid #e63b7a55;border-radius:18px;padding:18px;background:#ffffff10}.fact b{display:block;font-size:1.25rem}
+.card{margin:16px 0}h2{margin:.2em 0}.num{color:#ffc61a;font-weight:900}button{background:#e63b7a;color:#fff;border:0;border-radius:999px;padding:10px 16px;font-weight:700;cursor:pointer;margin:4px}
+button.alt{background:transparent;color:#191919;border:1px solid #e63b7a}details{margin:10px 0}summary{cursor:pointer;font-weight:700}
+label{display:block;margin:8px 0}textarea{width:100%;min-height:110px;border-radius:12px;padding:12px}footer{text-align:center;padding:30px 18px;opacity:.9}
+.barwrap{display:flex;align-items:flex-end;gap:8px;height:140px;margin:16px 0}.bar{flex:1;background:linear-gradient(#ffc61a,#e63b7a);border-radius:8px 8px 0 0;transition:height .6s}
+.pack{height:180px;border-radius:20px;display:grid;place-items:center;font-size:2rem;font-weight:900;color:#111;background:#ffc61a;transition:.3s}
+.spec{font-size:clamp(2rem,7vw,3.6rem);font-weight:900;line-height:1}a{color:#ffc61a}
+</style></head><body>
+<header><div class="logo">HOLYSHEET</div><a class="pill" href="#reply">Approve plan</a></header>
+<main><p class="eyebrow">Bold tissue branding</p><h1>Ordinary tissue. Unforgettable shelf.</h1><p>Playful colour, confident type and packaging that makes people smile before they even pick the pack up.</p>
+<div class="facts"><div class="fact"><b>Starter fee</b>$750</div><div class="fact"><b>Focus</b>pack and social</div><div class="fact"><b>Style</b>bold, never bland</div></div>
+<section class="card"><p class="num">01</p><h2>Colour with courage</h2><p>Tap a direction and picture the pack stopping thumbs and shoppers alike.</p><div class="pack" id="pack">HOLYSHEET</div><button onclick="pack('#ffc61a','HOLYSHEET')">Sunny</button><button onclick="pack('#ff8fb5','HOLYSHEET')">Playful pink</button><button onclick="pack('#7fd4ff','HOLYSHEET')">Fresh blue</button></section><section class="card"><p class="num">02</p><h2>One system, every touchpoint</h2><p>Pack, social posts, highlights and launch teasers sharing the same voice and shapes.</p><p id="cnt">0 selected</p><label><input type="checkbox" onchange="count()"> Pack front concepts</label><label><input type="checkbox" onchange="count()"> Social launch posts</label><label><input type="checkbox" onchange="count()"> Story highlights</label><label><input type="checkbox" onchange="count()"> Shelf and promo cards</label></section><section class="card"><p class="num">03</p><h2>Beyond templates</h2><p>Custom layouts and illustration led details built around your product, not stock templates with a logo swapped in.</p><details><summary>What comes first?</summary><p>Two pack directions, then social designs in the winning style.</p></details><details><summary>Can you match our printer needs?</summary><p>Yes, final files are prepared print ready once sizes are confirmed.</p></details></section><section class="card"><p class="num">04</p><h2>Made to be shared</h2><p>Short, funny, useful content ideas that give a tissue brand a personality people remember.</p><p class="spec">Soft. Bold.<br>Very HOLYSHEET.</p></section>
+<section class="card"><h2>Where I stand</h2><p>Honest note: your brief asks for portfolio and expected pay by email, but the email shown is a placeholder, so I am applying here with my fee stated. I have branding, packaging and social samples, not a past tissue brand, so the first pack direction comes to you for approval before the full set.</p><p>Relevant samples: <a href="https://drive.google.com/drive/folders/1vzaL10geJuGrzFItBIl1YZ2vlxJUoYmM">Brand design samples</a></p></section>
+<section class="card" id="reply"><h2>Reply in one tap</h2><p>Shall I start with the first pack direction? Just reply yes.</p>
+<textarea id="msg">Hello, your plan for HOLYSHEET works for me. Please start with the first piece and share the timeline and next step.</textarea>
+<button onclick="navigator.clipboard.writeText(document.getElementById('msg').value);this.textContent='Copied'">Copy my reply</button></section>
+</main><footer><div class="logo">HOLYSHEET</div><p>Prepared by Cornelius Chiemika, CCD Concept<br><a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p></footer>
+<script>
+function bars(){document.querySelectorAll('.bar').forEach((b,i)=>b.style.height=(35+Math.random()*60)+'%')}
+function pack(c,t){let p=document.getElementById('pack');if(p){p.style.background=c;p.textContent=t}}
+function count(){let n=document.querySelectorAll('input[type=checkbox]:checked').length;let e=document.getElementById('cnt');if(e)e.textContent=n+' selected'}
+</script></body></html>
