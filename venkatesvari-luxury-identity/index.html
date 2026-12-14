@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VENKATESVARI Luxury Brand Identity Plan</title><style>
+:root{--bg:#101010;--ink:#f2ead8;--acc:#c9a45c;--card:#1a1814;--line:#3d3627;--mut:#b8ab8d;--stage:linear-gradient(135deg,#1c1a16,#3a3122);--stageink:#f2ead8}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,serif;line-height:1.6}
+.wrap{max-width:780px;margin:0 auto;padding:28px 20px 64px}h1{font-size:2.25rem;line-height:1.12;margin:.35em 0}h2{font-size:1.35rem;margin-top:2.1em;color:var(--acc)}
+.eyebrow{letter-spacing:.25em;text-transform:uppercase;font-size:.72rem;color:var(--acc);font-family:Arial,sans-serif}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:16px 0}
+button{background:transparent;color:var(--ink);border:1px solid var(--acc);border-radius:999px;padding:8px 18px;margin:4px;cursor:pointer;font-family:Arial,sans-serif}
+button.on{background:var(--acc);color:var(--bg);font-weight:bold}input[type=range]{width:100%}
+.stage{min-height:210px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:22px;transition:all .4s;background:var(--stage);color:var(--stageink)}
+.big{font-size:2.1rem;line-height:1.15;margin:8px 0}.small{font-family:Arial,sans-serif;font-size:.85rem;opacity:.9}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:var(--card)}
+label{display:block;margin:8px 0;font-family:Arial,sans-serif}small,footer{color:var(--mut)}footer{margin-top:3em;font-size:.9rem}
+textarea{width:100%;min-height:90px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px}
+</style></head><body><div class="wrap">
+<p class="eyebrow">VENKATESVARI · London Luxury Art Brand</p><h1>An identity stitched from a single line, elegant enough for a gallery wall.</h1><p>Prepared by Cornelius Chiemika, CCD Concept, for Veronika Barska and VENKATESVARI, the London based luxury art brand turning personal photographs into embroidered works of art.</p>
+
+<h2>1. The mark: three starting directions</h2><div class="card" id="dir">
+<button class="on" onclick="pick('dir',this);document.getElementById('vstage').innerHTML='<div class=small>VENKATESVARI</div><div class=big>V, drawn as one flowing thread</div><div class=small>Embroidery line becomes letterform</div>'">Thread letter</button>
+<button onclick="pick('dir',this);document.getElementById('vstage').innerHTML='<div class=small>VENKATESVARI</div><div class=big>A sculptural V monogram</div><div class=small>Gallery object, timeless and quiet</div>'">Sculptural V</button>
+<button onclick="pick('dir',this);document.getElementById('vstage').innerHTML='<div class=small>VENKATESVARI</div><div class=big>Custom wordmark, stitched rhythm</div><div class=small>Avant garde type with British restraint</div>'">Wordmark</button>
+<div class="stage" id="vstage" style="margin-top:14px"><div class="small">VENKATESVARI</div><div class="big">V, drawn as one flowing thread</div><div class="small">Embroidery line becomes letterform</div></div>
+<p><small>Concept directions only. The final artwork is drawn as original vector lettering for VENKATESVARI, with no stock and no AI generated elements in the final mark.</small></p></div>
+
+<h2>2. The complete package</h2><div class="card">
+<label><input type="checkbox" class="pkg" checked onchange="count('pkg','pkgout')"> Logo: primary, alternative and simplified, colour and monochrome, AI, SVG and EPS</label>
+<label><input type="checkbox" class="pkg" checked onchange="count('pkg','pkgout')"> Identity: palette with HEX, RGB, CMYK and Pantone, typography system, patterns and textures</label>
+<label><input type="checkbox" class="pkg" checked onchange="count('pkg','pkgout')"> Brand guidelines PDF with usage, spacing, sizing, rules and mockups</label>
+<label><input type="checkbox" class="pkg" checked onchange="count('pkg','pkgout')"> Social starter kit: profile mark, highlight covers and 3 to 5 templates</label>
+<p id="pkgout">4 selected</p></div>
+
+<h2>3. Milestones, approved in stages</h2>
+<details open><summary>Milestone 1, logo direction</summary><p>Concept routes first. You approve one direction before the system is built around it, so the identity grows from a mark you already love.</p></details>
+<details><summary>Milestone 2, identity system</summary><p>Palette, typography, embroidery inspired patterns and graphic elements, tested on real applications.</p></details>
+<details><summary>Milestone 3, guidelines and social kit</summary><p>The PDF guidelines and Instagram starter kit, with source files and full commercial rights on completion.</p></details>
+<p><small>Revisions run at each milestone until that stage is approved, inside the chosen direction.</small></p>
+
+<h2>4. Fee and where I stand</h2><div class="card"><p class="big">$500 fixed</p>
+<p>Your stated fixed budget for the complete branding package above, agreed in clear milestones before work starts.</p>
+<p>Honest note: I build brand identities and guidelines, and I have not branded an embroidered art label before. That is exactly why the logo direction is approved first, before the rest is built.</p></div>
+
+<h2>5. Reply in one tap</h2><div class="card">
+<textarea id="reply2">Hello Cornelius, please start with the logo direction concepts for VENKATESVARI.</textarea>
+<button onclick="copyReply('reply2')">Copy my reply</button>
+<p><small>A photograph becomes thread. The mark should carry that same transformation.</small></p></div>
+
+<footer>No existing logo or brand files were in the brief, so this plan is built from your British luxury and embroidery direction.<br>Prepared by Cornelius Chiemika, CCD Concept. <a style="color:var(--acc)" href="https://chryscorneldesign.site">chryscorneldesign.site</a></footer>
+</div><script>
+function pick(id,btn){document.querySelectorAll('#'+id+' button').forEach(b=>b.classList.remove('on'));btn.classList.add('on');}
+function count(box,out){let n=[...document.querySelectorAll('.'+box+':checked')].length;document.getElementById(out).textContent=n+' selected';}
+function copyReply(id){navigator.clipboard.writeText(document.getElementById(id).value);}
+</script></body></html>

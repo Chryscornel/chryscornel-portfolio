@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grade 12 Graduation Concert Poster Plan</title><style>
+:root{--bg:#120e1c;--ink:#f4efff;--acc:#ffb703;--card:#1d1730;--line:#3a2f5c;--mut:#bdb2d9;--stage:linear-gradient(135deg,#3b1d6e,#8a2be2);--stageink:#fff}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,serif;line-height:1.6}
+.wrap{max-width:780px;margin:0 auto;padding:28px 20px 64px}h1{font-size:2.25rem;line-height:1.12;margin:.35em 0}h2{font-size:1.35rem;margin-top:2.1em;color:var(--acc)}
+.eyebrow{letter-spacing:.25em;text-transform:uppercase;font-size:.72rem;color:var(--acc);font-family:Arial,sans-serif}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:16px 0}
+button{background:transparent;color:var(--ink);border:1px solid var(--acc);border-radius:999px;padding:8px 18px;margin:4px;cursor:pointer;font-family:Arial,sans-serif}
+button.on{background:var(--acc);color:var(--bg);font-weight:bold}input[type=range]{width:100%}
+.stage{min-height:210px;border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:22px;transition:all .4s;background:var(--stage);color:var(--stageink)}
+.big{font-size:2.1rem;line-height:1.15;margin:8px 0}.small{font-family:Arial,sans-serif;font-size:.85rem;opacity:.9}
+details{border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:10px 0;background:var(--card)}
+label{display:block;margin:8px 0;font-family:Arial,sans-serif}small,footer{color:var(--mut)}footer{margin-top:3em;font-size:.9rem}
+textarea{width:100%;min-height:90px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px}
+</style></head><body><div class="wrap">
+<p class="eyebrow">Pracharakamol Prempluem · Concert Poster</p><h1>A graduation concert poster that looks like the night itself feels.</h1><p>Prepared by Cornelius Chiemika, CCD Concept, for Pracharakamol Prempluem. Your photos, given a professional stage.</p>
+
+<h2>1. The poster idea: choose the feeling</h2><div class="card" id="mood">
+<button class="on" onclick="pick('mood',this);document.getElementById('stage').innerHTML='<div class=small>GRADE 12 GRADUATION CONCERT</div><div class=big>One Last Song Together</div><div class=small>Your photos, staged like a headline act</div>'">Celebration</button>
+<button onclick="pick('mood',this);document.getElementById('stage').innerHTML='<div class=small>GRADE 12 GRADUATION CONCERT</div><div class=big>The Final Bow</div><div class=small>Elegant, emotional, keepsake worthy</div>'">Elegant</button>
+<button onclick="pick('mood',this);document.getElementById('stage').innerHTML='<div class=small>GRADE 12 GRADUATION CONCERT</div><div class=big>Turn It Up, Class Of Now</div><div class=small>Bold type, festival energy</div>'">Bold</button>
+<div class="stage" id="stage" style="margin-top:14px"><div class="small">GRADE 12 GRADUATION CONCERT</div><div class="big">One Last Song Together</div><div class="small">Your photos, staged like a headline act</div></div>
+<p><small>Direction mock only. Your supplied photos become the heroes, with names, date and venue set in a clear hierarchy.</small></p></div>
+
+<h2>2. What I need from you</h2><div class="card">
+<label><input type="checkbox" class="need" onchange="count('need','needout')"> Best group and performer photos</label>
+<label><input type="checkbox" class="need" onchange="count('need','needout')"> Concert name, date, time and venue</label>
+<label><input type="checkbox" class="need" onchange="count('need','needout')"> School name or logo, if it should appear</label>
+<label><input type="checkbox" class="need" onchange="count('need','needout')"> Poster size and where it will be shown</label>
+<p id="needout">0 selected</p></div>
+
+<h2>3. How it runs</h2>
+<details open><summary>First layout for approval</summary><p>I build one strong layout with your photos first. You approve the direction before final polish, so there is no surprise at the end.</p></details>
+<details><summary>Refinement</summary><p>Two revision rounds on type, colour and photo treatment inside the approved direction.</p></details>
+<details><summary>Delivery</summary><p>Print ready PDF plus a JPG for sharing, and one resized social version of the same design.</p></details>
+
+<h2>4. Fee and where I stand</h2><div class="card"><p class="big">$180</p>
+<p>Inside your US$100 to 250 range, for one main poster design as described above. Extra poster versions can be agreed before design starts.</p>
+<p>Honest note: I design posters and social graphics, and I have not designed for your school before, which is why the first layout approval comes before final polish.</p></div>
+
+<h2>5. Reply in one tap</h2><div class="card">
+<textarea id="reply1">Hello Cornelius, please start with the first layout. I will send the photos and concert details.</textarea>
+<button onclick="copyReply('reply1')">Copy my reply</button>
+<p><small>A graduation concert happens once. The poster should feel like it.</small></p></div>
+
+<footer>No school logo or photos were in the brief, so this plan uses a brief led stage look until your files arrive.<br>Prepared by Cornelius Chiemika, CCD Concept. <a style="color:var(--acc)" href="https://chryscorneldesign.site">chryscorneldesign.site</a></footer>
+</div><script>
+function pick(id,btn){document.querySelectorAll('#'+id+' button').forEach(b=>b.classList.remove('on'));btn.classList.add('on');}
+function count(box,out){let n=[...document.querySelectorAll('.'+box+':checked')].length;document.getElementById(out).textContent=n+' selected';}
+function copyReply(id){navigator.clipboard.writeText(document.getElementById(id).value);}
+</script></body></html>
