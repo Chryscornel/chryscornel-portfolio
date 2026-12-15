@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>Your Drama Ad Engine for Beauty · Chryscornel Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- design-decisions
+ROLE: Private strategy page sent with an Upwork proposal to a beauty brand hiring a full time AI video ad editor, drama ads first, paid per approved video plus hook variations.
+STANCE: The client wants volume and a proven drama ad. I cannot claim past drama ads, so the page shows how I would build one and offers to make one on request, paid only if approved.
+INTERACTIONS: 1. A beat scrubber that walks a 30 second drama ad from hook to call to action. 2. A hook variation slider showing one story becoming several testable ads. 3. A first week stepper from brief to approved batch.
+STING: Give me one beauty product. Pay only if you approve the ad.
+HONESTY: No claim of past drama ads or Meta results. Numbers on the page are plans and estimates.
+BRAND: Client brand not supplied, so the designer's own. Navy = structure. Amber = the turn and the payoff.
+TYPE: Montserrat.
+-->
+<style>
+:root{--navy:#000131;--amber:#ffb703;--amber-text:#8a5d00;--paper:#fff;--tint:#f5f4ef;--line:#e4e2da;--ink:#0c0c1f;--soft:#555570;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Montserrat,system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2{letter-spacing:-.02em;line-height:1.12;font-weight:800}
+section{padding:72px 16px}
+.wrap{max-width:780px;margin:0 auto}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber-text);margin-bottom:12px}
+h2{font-size:clamp(26px,5vw,38px);margin-bottom:14px}
+.lede{color:var(--soft);font-size:16.5px;max-width:640px;margin-bottom:28px}
+.rule{width:44px;height:4px;background:var(--amber);border-radius:2px;margin-bottom:20px}
+.alt{background:var(--tint)}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+.hero{background:var(--navy);color:#fff;padding:96px 16px 76px;position:relative}
+.hero::before,.close::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--amber)}
+.hero .tag{display:inline-block;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#d6d6ea;margin-bottom:26px}
+.hero h1{font-size:clamp(32px,6.6vw,58px);max-width:720px;margin-bottom:20px;line-height:1.1}
+.hero h1 em,.close h2 em{font-style:normal;color:var(--navy);background:var(--amber);padding:0 .16em;border-radius:6px}
+.hero p{color:#c9c9e3;font-size:17px;max-width:600px;margin-bottom:30px}
+.hero .by{border-top:1px solid rgba(255,255,255,.18);padding-top:16px;font-size:14px;color:#aeaed0;display:flex;flex-wrap:wrap;gap:8px 24px}
+.hero .by b{color:#fff}.hero a{color:var(--amber)}
+input[type=range]{width:100%;accent-color:var(--navy);height:32px}
+.bar{height:44px;border-radius:10px;overflow:hidden;display:flex;margin:6px 0 10px;border:1px solid var(--line)}
+.bar i{display:block;height:100%;background:var(--paper);transition:background .3s var(--ease)}
+.bar i+i{border-left:1px solid var(--line)}
+.bar i.on{background:var(--amber)}.bar i.past{background:var(--navy)}
+.time{font-weight:800;font-size:24px;margin-bottom:4px}
+.what{border-left:4px solid var(--amber);padding:14px 16px;background:var(--paper);border-radius:0 10px 10px 0;min-height:92px;margin-top:14px}
+.what b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber-text);margin-bottom:4px}
+.nums{display:flex;gap:28px;margin:8px 0}
+.nums div b{display:block;font-size:44px;line-height:1;font-weight:800}
+.nums div span{font-size:13px;color:var(--soft);font-weight:600}
+.dots{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 6px;min-height:22px}
+.dots i{width:18px;height:18px;border-radius:4px;background:var(--navy)}
+.dots i.h{background:var(--amber)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:6px 0 14px}
+.steps button{font:inherit;font-weight:700;font-size:13px;height:48px;border-radius:10px;background:var(--paper);border:1px solid var(--line);cursor:pointer;transition:all .25s var(--ease)}
+.steps button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.close{background:var(--navy);color:#fff;padding:88px 16px;position:relative}
+.close h2{color:#fff;font-size:clamp(30px,6vw,46px);max-width:680px}
+.close p{color:#c9c9e3;max-width:560px;margin-bottom:28px}
+.sign{border-top:1px solid rgba(255,255,255,.18);padding-top:20px;font-size:14px;color:#aeaed0}
+.sign b{display:block;color:var(--amber);letter-spacing:.06em;font-size:15px;margin-bottom:2px}
+.sign a{color:#fff;margin-right:14px}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="tag">Strategy for your drama ad seat</div>
+    <h1>One story. <em>Many hooks.</em> Ads that scale your beauty brand.</h1>
+    <p>A full time editor who builds drama ads for Meta, turns each winning story into hook variations, and delivers at volume, with the first ad made on request so you can judge it before anything else.</p>
+    <div class="by">
+      <span>By <b>Cornelius Chiemika</b>, Chryscornel Design</span>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">The structure</div>
+    <h2>A drama ad is five beats in thirty seconds</h2>
+    <div class="rule"></div>
+    <p class="lede">Drama ads work because the viewer needs to know what happens next. Drag through the beats to see how I would build one for a beauty product.</p>
+    <div class="time" id="tt">0 to 3 seconds</div>
+    <div class="bar" id="bar"></div>
+    <input type="range" id="rg" min="0" max="4" step="1" value="0" aria-label="Beat">
+    <div class="what" id="what" aria-live="polite"></div>
+    <p class="note">An example structure to react to, not a promise for every ad.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">The volume</div>
+    <h2>One story becomes many tests</h2>
+    <div class="rule"></div>
+    <p class="lede">You pay for hook variations too. Slide to see how one approved drama ad turns into a set you can test on Meta.</p>
+    <input type="range" id="hk" min="1" max="6" step="1" value="3" aria-label="Hook variations">
+    <div class="nums"><div><b id="hn">3</b><span>hook variations</span></div><div><b id="ha">4</b><span>ads to test</span></div></div>
+    <div class="dots" id="dots" aria-hidden="true"></div>
+    <div class="what" id="hw" aria-live="polite"></div>
+    <p class="note">Amber is the extra hook versions. Navy is the main ad.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">The first week</div>
+    <h2>From brief to approved batch</h2>
+    <div class="rule"></div>
+    <p class="lede">Tap each step to see what happens and what you get.</p>
+    <div class="steps" id="st"></div>
+    <div class="what" id="sw" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--amber)">Next step</div>
+    <h2>Give me one beauty product. <em>Pay only if you approve the ad.</em></h2>
+    <p>I will make a drama ad within 48 hours, and you decide.</p>
+    <div class="sign">
+      <b>CORNELIUS CHIEMIKA</b>
+      AI Video Ad Editor, Chryscornel Design<br>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a><a href="https://www.behance.net/cornelichiemik" target="_blank" rel="noopener noreferrer">Behance portfolio</a>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var B=[
+    ["0 to 3 seconds","Hook","Open on the conflict, not the product. A face, a line or a moment that makes the viewer ask what is going on."],
+    ["3 to 10 seconds","Tension","Build the problem fast: the skin, the insult, the mirror, the argument. The viewer feels it."],
+    ["10 to 18 seconds","The turn","Someone discovers the product, and the story changes direction. This is the beat people remember."],
+    ["18 to 26 seconds","The payoff","The change is shown, with a reaction that feels earned and a clear look at the product."],
+    ["26 to 30 seconds","Call to action","One direct line and an offer, placed right after the emotional high point."]
+  ];
+  var bar=document.getElementById('bar'),tt=document.getElementById('tt'),wh=document.getElementById('what'),rg=document.getElementById('rg');
+  var fl=[3,7,8,8,4];
+  for(var k=0;k<5;k++){var e=document.createElement('i');e.style.flex=String(fl[k]);bar.appendChild(e)}
+  function showB(i){Array.prototype.forEach.call(bar.children,function(e,k){e.className=k===i?'on':(k<i?'past':'')});tt.textContent=B[i][0];wh.innerHTML='<b>'+B[i][1]+'</b>'+B[i][2];}
+  rg.addEventListener('input',function(){showB(+rg.value)});showB(0);
+
+  var hk=document.getElementById('hk'),hn=document.getElementById('hn'),ha=document.getElementById('ha'),dots=document.getElementById('dots'),hw=document.getElementById('hw');
+  function showH(n){
+    hn.textContent=n;ha.textContent=n+1;dots.innerHTML='';
+    var m=document.createElement('i');dots.appendChild(m);
+    for(var k=0;k<n;k++){var d=document.createElement('i');d.className='h';dots.appendChild(d)}
+    hw.innerHTML='<b>What changes</b>Only the first three seconds: a new opening line, a new face or a new first image. The story after the hook stays the same, so I can deliver variations quickly and your testing shows which opening wins.';
+  }
+  hk.addEventListener('input',function(){showH(+hk.value)});showH(3);
+
+  var T=[
+    ["Day 1","Brief","You choose the product, the audience and one winning ad you like. I send two story ideas, and you pick one."],
+    ["Day 2","Build","I write the script, generate the scenes with AI, and cut the first drama ad with captions and sound."],
+    ["Day 3","Review","You send notes in one round, and I fix them the same day. You approve it, or you do not pay."],
+    ["Day 4+","Scale","I add hook variations and start the next story. Volume rises as I learn what your brand approves."]
+  ];
+  var st=document.getElementById('st'),sw=document.getElementById('sw');
+  function showT(i){Array.prototype.forEach.call(st.children,function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false')});sw.innerHTML='<b>'+T[i][0]+': '+T[i][1]+'</b>'+T[i][2];}
+  T.forEach(function(t,i){var b=document.createElement('button');b.textContent=t[0];b.addEventListener('click',function(){showT(i)});st.appendChild(b)});
+  showT(0);
+})();
+</script>
+</body>
+</html>
