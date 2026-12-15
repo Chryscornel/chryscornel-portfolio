@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Collectibles app logo plan for Daanyaal Shafiq</title><style>
+*{box-sizing:border-box}body{margin:0;background:#16121f;color:#f1eefc;font-family:Georgia,serif;line-height:1.6}
+header,footer{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;gap:12px;flex-wrap:wrap;border-bottom:1px solid #ffffff2a}
+.wordmark{font-family:Arial,sans-serif;font-weight:900;letter-spacing:.18em}.wordmark b{color:#b7f04a}
+.approve{background:#b7f04a;color:#16121f;border-radius:999px;padding:8px 16px;text-decoration:none;font-family:Arial,sans-serif;font-weight:700}
+.wrap{max-width:840px;margin:0 auto;padding:24px 20px 64px}h1{font-size:2.2rem;line-height:1.15}h2{color:#8f7ff5;margin-top:2em;font-family:Arial,sans-serif}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;color:#b7f04a;font-weight:700;font-family:Arial,sans-serif}
+.card{background:#211a33;border:1px solid #ffffff2a;border-radius:16px;padding:18px;margin:14px 0}
+.scenes{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.scene{border-radius:14px;padding:18px;min-height:130px;font-family:Arial,sans-serif}
+.s1{background:linear-gradient(135deg,#5b4bc4,#241a4d)}.s2{background:linear-gradient(135deg,#b7f04a,#3d5a12);color:#16121f}.s3{background:linear-gradient(135deg,#ff7a59,#5c1f10)}
+.scene strong{display:block;font-size:1.4rem;line-height:1.1}.scene span{opacity:.85;font-size:.85rem}
+button{background:transparent;color:#f1eefc;border:1px solid #b7f04a;border-radius:999px;padding:8px 16px;margin:4px;cursor:pointer;font-family:Arial,sans-serif}
+button.on{background:#b7f04a;color:#16121f;font-weight:700}.stage{border:1px dashed #b7f04a;border-radius:14px;padding:18px;margin-top:12px;min-height:70px}
+textarea{width:100%;min-height:90px;border-radius:10px;padding:12px}details{margin:10px 0}summary{cursor:pointer;font-weight:700}
+</style></head><body>
+<header><span class="wordmark">COLLECT<b>◆</b></span><a class="approve" href="#reply">Approve this plan</a></header>
+<div class="wrap"><p class="eyebrow">Collectibles app logo plan for Daanyaal Shafiq</p>
+<h1>A mark collectors recognise at app icon size, and remember at full size.</h1>
+<p>Your brief asks for a modern, eye catching logo for a collectibles app, memorable and versatile across platforms and sizes, with variations for app icon, website and social media, plus a short explanation of the design rationale. The hard test is the small one: if the mark reads clearly as a tiny phone icon, it will work everywhere else.</p>
+<p><strong>Fee $85 as Phase 1</strong> inside your under $100 band, first concept free, one free round of changes. Prepared by Cornelius Chiemika, CCD Concept, Owerri, Nigeria.</p>
+<p><em>Honest note on branding: your brief does not name the app or give existing colours, so the name treatment and palette on this page are proposed directions, not your current identity. Share the app name and I will set the concepts in the real name.</em></p>
+<h2>Three concept routes I would open with</h2>
+<div class="scenes">
+<div class="scene s1"><strong>THE VAULT GEM</strong><span>A faceted gem cut into a vault door shape, rarity and safekeeping in one mark.</span></div>
+<div class="scene s2"><strong>THE STACK</strong><span>Overlapping cards or coins forming a bold initial, collection and trading at a glance.</span></div>
+<div class="scene s3"><strong>THE SPARK SEAL</strong><span>A circular seal with a spark cut out, the moment a rare find lands in your collection.</span></div>
+</div>
+<h2>Pick a route to preview</h2>
+<div id="routes"></div><div class="stage" id="stage">Choose a route above and I will show how it behaves as an app icon.</div>
+<h2>How the work runs</h2>
+<div class="card"><strong>1. Concepts.</strong> Two or three routes, each shown at large size and at true app icon size, first concept free.</div>
+<div class="card"><strong>2. Refinement.</strong> The chosen route tightened for shape, spacing and colour, tested on light and dark backgrounds.</div>
+<div class="card"><strong>3. Handover.</strong> Final files for app icon, website and social use, in vector and PNG, with a short rationale note explaining the idea.</div>
+<h2>Questions you may have</h2>
+<details><summary>What do you need from me to start?</summary><p>The app name, what people collect on it, and any colours or competitor marks you like or want to avoid. That is enough for the free first concept.</p></details>
+<details><summary>Have you designed a collectibles app logo before?</summary><p>Logo and brand identity is my core work for international clients. I have not shipped a collectibles app mark yet, and I will say so plainly, which is why the first concept is free.</p></details>
+<details><summary>What if none of the routes feel right?</summary><p>You tell me what misses, I revise the direction once free, and you only continue if a route feels right.</p></details>
+<h2 id="reply">Reply</h2>
+<p>Tell me the app name and which route feels closest, and I will start with the free first concept.</p>
+<textarea id="msg">Hi Cornelius, the app is called: . The route I like is: </textarea>
+<p><button onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('msg').value);this.textContent='Copied'">Copy reply</button></p>
+</div>
+<footer><span class="wordmark">COLLECT<b>◆</b></span><span>Plan by Cornelius Chiemika, CCD Concept</span></footer>
+<script>
+var routes={gem:"The Vault Gem: strong silhouette, reads at 16 pixels, and the facet gives you a pattern for splash screens and empty states.",stack:"The Stack: overlapping shapes suggest a growing collection, and the overlap can become your loading animation.",seal:"The Spark Seal: a stamp of authenticity, good for verified items, badges and rarity tiers inside the app."};
+var box=document.getElementById('routes'),stage=document.getElementById('stage');
+Object.keys(routes).forEach(function(k){var b=document.createElement('button');b.textContent=k;b.onclick=function(){document.querySelectorAll('#routes button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');stage.textContent=routes[k]};box.appendChild(b)});
+</script></body></html>

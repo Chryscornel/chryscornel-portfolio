@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Pastry box packaging plan for Lazo</title><style>
+*{box-sizing:border-box}body{margin:0;background:#2b1710;color:#fdf3e7;font-family:Georgia,serif;line-height:1.6}
+header,footer{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;gap:12px;flex-wrap:wrap;border-bottom:1px solid #ffffff2a}
+.wordmark{font-family:Arial,sans-serif;font-weight:900;letter-spacing:.28em}.wordmark b{color:#e8a2b4}
+.approve{background:#e8a2b4;color:#2b1710;border-radius:999px;padding:8px 16px;text-decoration:none;font-family:Arial,sans-serif;font-weight:700}
+.wrap{max-width:840px;margin:0 auto;padding:24px 20px 64px}h1{font-size:2.2rem;line-height:1.15}h2{color:#a8c69f;margin-top:2em;font-family:Arial,sans-serif}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-size:.72rem;color:#e8a2b4;font-weight:700;font-family:Arial,sans-serif}
+.card{background:#3a2016;border:1px solid #ffffff2a;border-radius:16px;padding:18px;margin:14px 0}
+.scenes{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.scene{border-radius:14px;padding:18px;min-height:130px;font-family:Arial,sans-serif;color:#2b1710}
+.s1{background:linear-gradient(135deg,#f6d7de,#e8a2b4)}.s2{background:linear-gradient(135deg,#d9e6cf,#a8c69f)}.s3{background:linear-gradient(135deg,#f3e2c7,#d9a05b)}
+.scene strong{display:block;font-size:1.4rem;line-height:1.1}.scene span{opacity:.85;font-size:.85rem}
+button{background:transparent;color:#fdf3e7;border:1px solid #e8a2b4;border-radius:999px;padding:8px 16px;margin:4px;cursor:pointer;font-family:Arial,sans-serif}
+button.on{background:#e8a2b4;color:#2b1710;font-weight:700}.stage{border:1px dashed #e8a2b4;border-radius:14px;padding:18px;margin-top:12px;min-height:70px}
+textarea{width:100%;min-height:90px;border-radius:10px;padding:12px}details{margin:10px 0}summary{cursor:pointer;font-weight:700}
+</style></head><body>
+<header><span class="wordmark">LA<b>ZO</b></span><a class="approve" href="#reply">Approve this plan</a></header>
+<div class="wrap"><p class="eyebrow">Pastry box packaging plan for Dina Shafie</p>
+<h1>Elegant pastry boxes that make quality visible before the first bite.</h1>
+<p>Your brief asks for elegant, eye catching packaging for a pastry brand, conveying quality and sophistication, aligned with the brand identity, across various box sizes, with creative concepts, mock ups and print ready files. That is a system, not one pretty lid: the same identity must hold on a small box for one pastry and a large box for a celebration order.</p>
+<p><strong>Fee $375</strong> inside your $250 to $500 range, first concept free, one free round of changes on the chosen route. Prepared by Cornelius Chiemika, CCD Concept, Owerri, Nigeria.</p>
+<p><em>Honest note on branding: your brief names no website, logo or existing colours, so the palette and wordmark treatment on this page are my proposed direction for Lazo, not your current identity. Send your logo and colours and I will rebuild the concepts in your exact branding before any print file is made.</em></p>
+<h2>Three concept routes I would open with</h2>
+<div class="scenes">
+<div class="scene s1"><strong>BLUSH ATELIER</strong><span>Soft blush with cocoa type and a fine line motif, quiet luxury for gift orders.</span></div>
+<div class="scene s2"><strong>PISTACHIO FRESH</strong><span>Pistachio green with cream and cocoa, signalling fresh ingredients and lightness.</span></div>
+<div class="scene s3"><strong>BAKERY HERITAGE</strong><span>Warm wheat tones with a stamped seal, craft and tradition for everyday boxes.</span></div>
+</div>
+<h2>Pick a route to preview</h2>
+<div id="routes"></div><div class="stage" id="stage">Choose a route above and I will show how it carries across box sizes.</div>
+<h2>How the work runs</h2>
+<div class="card"><strong>1. Concepts.</strong> Two or three routes on your lead box size, shown as realistic mock ups, first concept free so you judge the direction before paying for the full set.</div>
+<div class="card"><strong>2. System.</strong> The chosen route adapted across every box size, with typography, spacing and motif rules so sizes look like one family on the shelf.</div>
+<div class="card"><strong>3. Print ready.</strong> Final artwork with bleed, safe margins and colour set for print, plus the editable source files and a short note for your printer.</div>
+<h2>Questions you may have</h2>
+<details><summary>What do you need from me to start?</summary><p>Your logo if you have one, box sizes and dielines from your printer if available, and any colours or references you love. If dielines are not ready, I design to standard sizes and adapt when they arrive.</p></details>
+<details><summary>Have you designed pastry packaging before?</summary><p>My shipped work is branding, social design and AI video for international clients, and packaging sits inside that branding work. I will not claim a finished pastry box range I have not shipped, which is why the first concept is free.</p></details>
+<details><summary>What if the first concept misses?</summary><p>You tell me what feels off, I revise the direction once free, and you only continue if the route feels right for Lazo.</p></details>
+<h2 id="reply">Reply</h2>
+<p>Tell me which route feels closest, or send your logo and box sizes and I will start with the free first concept.</p>
+<textarea id="msg">Hi Cornelius, I like the route shown on your plan. Our box sizes are: </textarea>
+<p><button onclick="navigator.clipboard&&navigator.clipboard.writeText(document.getElementById('msg').value);this.textContent='Copied'">Copy reply</button></p>
+</div>
+<footer><span class="wordmark">LA<b>ZO</b></span><span>Plan by Cornelius Chiemika, CCD Concept</span></footer>
+<script>
+var routes={blush:"Blush Atelier: blush lid, cocoa wordmark, fine line motif repeated on the sides. Small box stays minimal, large box carries the full motif and a gift message panel.",pistachio:"Pistachio Fresh: pistachio base, cream type, a small cocoa seal. Works well with flavour stickers, so each pastry type gets its own colour dot without redesigning the box.",heritage:"Bakery Heritage: wheat tones, stamped seal, generous type. The most traditional route, built for repeat everyday orders and a strong shelf presence."};
+var box=document.getElementById('routes'),stage=document.getElementById('stage');
+Object.keys(routes).forEach(function(k){var b=document.createElement('button');b.textContent=k;b.onclick=function(){document.querySelectorAll('#routes button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');stage.textContent=routes[k]};box.appendChild(b)});
+</script></body></html>
