@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>Your 2027 Talking Head Series, Edited to Earn the Scroll · Chryscornel Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- design-decisions
+ROLE: Private strategy page sent with an Upwork proposal to a creator hiring a short form editor for a 2027 Talking Head series on TikTok and Reels.
+STANCE: The client wants an editor who finds the best moment alone, not one who only cuts and captions. The page shows that judgment as a process, then makes pricing easy to pick.
+INTERACTIONS: 1. A scrubber that shrinks raw footage to a finished reel in four decisions. 2. A picker for the four editing tools and when each is used. 3. A package switch for 4, 8 or 10 videos with price and delivery.
+STING: Send me one raw talking head clip and watch the editor decide.
+HONESTY: No claim of viral results. Prices and delivery times are my proposed estimates.
+BRAND: Client brand not supplied, so the designer's own. Navy = structure. Amber = the moment that is kept.
+TYPE: Montserrat.
+-->
+<style>
+:root{--navy:#000131;--amber:#ffb703;--amber-text:#8a5d00;--paper:#fff;--tint:#f5f4ef;--line:#e4e2da;--ink:#0c0c1f;--soft:#555570;--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:Montserrat,system-ui,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+h1,h2{letter-spacing:-.02em;line-height:1.12;font-weight:800}
+section{padding:72px 16px}
+.wrap{max-width:780px;margin:0 auto}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--amber-text);margin-bottom:12px}
+h2{font-size:clamp(26px,5vw,38px);margin-bottom:14px}
+.lede{color:var(--soft);font-size:16.5px;max-width:640px;margin-bottom:28px}
+.rule{width:44px;height:4px;background:var(--amber);border-radius:2px;margin-bottom:20px}
+.alt{background:var(--tint)}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+.hero{background:var(--navy);color:#fff;padding:96px 16px 76px;position:relative}
+.hero::before,.close::before{content:"";position:absolute;left:0;top:0;bottom:0;width:8px;background:var(--amber)}
+.hero .tag{display:inline-block;border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 14px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:#d6d6ea;margin-bottom:26px}
+.hero h1{font-size:clamp(32px,6.6vw,58px);max-width:720px;margin-bottom:20px;line-height:1.1}
+.hero h1 em,.close h2 em{font-style:normal;color:var(--navy);background:var(--amber);padding:0 .16em;border-radius:6px}
+.hero p{color:#c9c9e3;font-size:17px;max-width:600px;margin-bottom:30px}
+.hero .by{border-top:1px solid rgba(255,255,255,.18);padding-top:16px;font-size:14px;color:#aeaed0;display:flex;flex-wrap:wrap;gap:8px 24px}
+.hero .by b{color:#fff}.hero a{color:var(--amber)}
+input[type=range]{width:100%;accent-color:var(--navy);height:32px}
+.bar{height:44px;border-radius:10px;overflow:hidden;display:flex;margin:6px 0 10px;border:1px solid var(--line);background:var(--tint)}
+.bar i{display:block;height:100%;background:var(--navy);transition:width .45s var(--ease)}
+.bar i.k{background:var(--amber)}
+.time{font-weight:800;font-size:40px;line-height:1;margin:6px 0}
+.time small{font-size:13px;font-weight:600;color:var(--soft);margin-left:8px}
+.what{border-left:4px solid var(--amber);padding:14px 16px;background:var(--paper);border-radius:0 10px 10px 0;min-height:92px;margin-top:14px}
+.what b{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber-text);margin-bottom:4px}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.pick button{font:inherit;font-weight:600;font-size:14px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:10px 16px;cursor:pointer;transition:all .25s var(--ease)}
+.pick button[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.grid{display:grid;gap:10px}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}}
+.box{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--paper)}
+.box small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--amber-text);margin-bottom:6px}
+.box.hot{background:var(--navy);border-color:var(--navy);color:#fff}
+.box.hot small{color:var(--amber)}
+.box.wide{grid-column:1/-1}
+.q{font-size:19px;font-weight:700;line-height:1.3}
+.price{font-size:48px;font-weight:800;line-height:1}
+.close{background:var(--navy);color:#fff;padding:88px 16px;position:relative}
+.close h2{color:#fff;font-size:clamp(30px,6vw,46px);max-width:680px}
+.close p{color:#c9c9e3;max-width:560px;margin-bottom:28px}
+.sign{border-top:1px solid rgba(255,255,255,.18);padding-top:20px;font-size:14px;color:#aeaed0}
+.sign b{display:block;color:var(--amber);letter-spacing:.06em;font-size:15px;margin-bottom:2px}
+.sign a{color:#fff;margin-right:14px}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="tag">Strategy for your 2027 series</div>
+    <h1>Raw talking head in. <em>Reels that earn the scroll</em> out.</h1>
+    <p>An editor who finds the strongest moment on their own, builds the hook, cuts the rest, and delivers short videos ready for TikTok and Instagram Reels, without needing constant direction.</p>
+    <div class="by">
+      <span>By <b>Cornelius Chiemika</b>, Chryscornel Design</span>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">The judgment</div>
+    <h2>Four decisions turn raw footage into a reel</h2>
+    <div class="rule"></div>
+    <p class="lede">Drag through the four decisions to see how a ten minute raw clip becomes a thirty second video.</p>
+    <div class="time" id="tt">10:00<small>of footage</small></div>
+    <div class="bar" id="bar"><i id="fill" style="width:100%"></i></div>
+    <input type="range" id="rg" min="0" max="4" step="1" value="0" aria-label="Decision">
+    <div class="what" id="what" aria-live="polite"></div>
+    <p class="note">Durations are an example of the process, not a promise for every clip.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="eyebrow">The toolkit</div>
+    <h2>Every effect has a job</h2>
+    <div class="rule"></div>
+    <p class="lede">You asked for jump cuts, dynamic captions, strategic zoom ins and occasional motion graphics. Pick one to see why and when I use it.</p>
+    <div class="pick" id="pick"></div>
+    <div class="grid" id="say" aria-live="polite"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="eyebrow">Package pricing</div>
+    <h2>Pick the pack, see the plan</h2>
+    <div class="rule"></div>
+    <p class="lede">Bulk orders cost less per video. Prices are in US dollars and cover editing, captions and one round of revisions.</p>
+    <div class="pick" id="pp"></div>
+    <div class="grid" id="pk" aria-live="polite"></div>
+    <p class="note">Proposed prices and delivery times, open to discussion for a long term series.</p>
+  </div>
+</section>
+
+<section class="close">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--amber)">Next step</div>
+    <h2>Send me one raw clip. <em>Watch the editor decide.</em></h2>
+    <p>Start with the 4 video pack, and we grow into the series from there.</p>
+    <div class="sign">
+      <b>CORNELIUS CHIEMIKA</b>
+      Short Form Video Editor, Chryscornel Design<br>
+      <a href="https://chryscorneldesign.site" target="_blank" rel="noopener noreferrer">chryscorneldesign.site</a><a href="https://www.behance.net/cornelichiemik" target="_blank" rel="noopener noreferrer">Behance portfolio</a>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var S=[
+    ["10:00","of footage",100,"Raw clip","Everything you recorded, with pauses, repeats and false starts. Nothing is cut yet, and I watch it all."],
+    ["1:30","strongest moment",15,"1. Pick the moment","I mark the lines that make people feel something, learn something or disagree. Only one idea survives per video."],
+    ["0:50","after the cut",8.3,"2. Build the hook","I move the sharpest line to the first two seconds and trim anything that delays the point."],
+    ["0:35","tight edit",5.8,"3. Cut the air","Jump cuts remove every pause and filler, so each second earns the next one."],
+    ["0:30","finished reel",5,"4. Style and finish","Dynamic captions, zoom ins on key words, a motion graphic where it helps, clean sound, and an ending that makes people watch again."]
+  ];
+  var tt=document.getElementById('tt'),fill=document.getElementById('fill'),wh=document.getElementById('what'),rg=document.getElementById('rg');
+  function showS(i){var s=S[i];tt.innerHTML=s[0]+'<small>'+s[1]+'</small>';fill.style.width=s[2]+'%';fill.className=i===4?'k':'';wh.innerHTML='<b>'+s[3]+'</b>'+s[4];}
+  rg.addEventListener('input',function(){showS(+rg.value)});showS(0);
+
+  var X=[
+    {n:"Jump cuts",j:"Remove every pause so the pace never drops.",u:"Throughout, with a slightly different rhythm in the hook and the payoff."},
+    {n:"Dynamic captions",j:"Make the video work on mute and highlight key words as they are said.",u:"On every video, in your brand colours and fonts."},
+    {n:"Strategic zoom ins",j:"Add emphasis and a visual reset without changing the footage.",u:"On the punchline, the number or the turning point."},
+    {n:"Motion graphics",j:"Explain something faster than words can.",u:"Occasionally, for a stat, a list or a before and after, and never as decoration."}
+  ];
+  var pk=document.getElementById('pick'),say=document.getElementById('say');
+  function showX(i){
+    Array.prototype.forEach.call(pk.children,function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false')});
+    say.innerHTML='<div class="box wide"><small>Tool</small><div class="q">'+X[i].n+'</div></div><div class="box"><small>What it does</small>'+X[i].j+'</div><div class="box hot"><small>Where I use it</small>'+X[i].u+'</div>';
+  }
+  X.forEach(function(x,i){var b=document.createElement('button');b.textContent=x.n;b.addEventListener('click',function(){showX(i)});pk.appendChild(b)});
+  showX(0);
+
+  var P=[
+    {n:4,p:120,t:"3 days",w:"A good start, so I learn your voice and style."},
+    {n:8,p:224,t:"5 days",w:"Two weeks of posting, with a steady rhythm."},
+    {n:10,p:260,t:"6 days",w:"The best price per video, ideal for a weekly series."}
+  ];
+  var pp=document.getElementById('pp'),pb=document.getElementById('pk');
+  function showP(i){
+    Array.prototype.forEach.call(pp.children,function(b,k){b.setAttribute('aria-pressed',k===i?'true':'false')});
+    var p=P[i],per=(p.p/p.n).toFixed(2).replace(/\.00$/,'');
+    pb.innerHTML='<div class="box hot"><small>Total</small><div class="price">$'+p.p+'</div></div><div class="box"><small>Per video</small><div class="price">$'+per+'</div></div><div class="box"><small>Delivery</small><div class="q">About '+p.t+'</div></div><div class="box"><small>Best for</small>'+p.w+'</div>';
+  }
+  P.forEach(function(x,i){var b=document.createElement('button');b.textContent=x.n+' videos';b.addEventListener('click',function(){showP(i)});pp.appendChild(b)});
+  showP(0);
+})();
+</script>
+</body>
+</html>
