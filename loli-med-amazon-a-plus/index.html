@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Amazon A+ Content plan for Loli-Med</title><style>
+*{box-sizing:border-box}body{margin:0;background:#fff8ec;color:#243447;font-family:Verdana,sans-serif;line-height:1.6}
+header,footer{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;gap:12px;flex-wrap:wrap;border-bottom:3px solid #ffb703;background:#fff}
+.wordmark{font-weight:900;letter-spacing:.14em;font-size:1.2rem}.wordmark b{color:#e63946}.wordmark i{color:#2a9d8f;font-style:normal}
+.approve{background:#e63946;color:#fff;border-radius:999px;padding:8px 16px;text-decoration:none;font-weight:700}
+.wrap{max-width:840px;margin:0 auto;padding:24px 20px 64px}h1{font-size:2.2rem;line-height:1.15}h2{color:#1d6f65;margin-top:2em}
+.eyebrow{letter-spacing:.2em;text-transform:uppercase;font-size:.72rem;color:#e63946;font-weight:700}
+.card{background:#fff;border:2px solid #ffe1a8;border-radius:16px;padding:18px;margin:14px 0}
+.scenes{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.scene{border-radius:14px;padding:18px;min-height:130px;color:#243447}
+.s1{background:linear-gradient(135deg,#ffe29a,#ffb703)}.s2{background:linear-gradient(135deg,#b8ecdf,#2a9d8f);color:#fff}.s3{background:linear-gradient(135deg,#ffc2cc,#e63946);color:#fff}
+.scene strong{display:block;font-size:1.35rem;line-height:1.1}.scene span{opacity:.9;font-size:.85rem}
+button{background:#fff;color:#243447;border:2px solid #2a9d8f;border-radius:999px;padding:8px 16px;margin:4px;cursor:pointer;font-family:inherit}
+button.on{background:#2a9d8f;color:#fff;font-weight:700}.stage{border:2px dashed #ffb703;border-radius:14px;padding:18px;margin-top:12px;min-height:70px;background:#fff}
+textarea{width:100%;min-height:90px;border-radius:10px;padding:12px}details{margin:10px 0}summary{cursor:pointer;font-weight:700}
+label{display:block;margin:8px 0}
+</style></head><body>
+<header><span class="wordmark">LOLI<b>-</b><i>MED</i></span><a class="approve" href="#reply">Approve this plan</a></header>
+<div class="wrap"><p class="eyebrow">Amazon A+ Content plan for Loli-Med</p>
+<h1>A+ Content a parent scans in seconds, and a child wants.</h1>
+<p>Your brief asks for Amazon A+ Content for a children's product: module designs that present features and benefits in an engaging, parent friendly format, export ready for the listing. On Amazon the parent is scrolling fast, so each module must carry one clear benefit, one strong visual, and type that reads on a phone.</p>
+<p><strong>Fee $175</strong> inside your $100 to $250 range for the A+ module set, first module concept free, one free round of changes. Prepared by Cornelius Chiemika, CCD Concept, Owerri, Nigeria.</p>
+<p><em>Honest note on branding: your brief names no website, logo or existing colours, so the palette and wordmark treatment on this page are my proposed direction for Loli-Med, not your current identity. Send your logo, guidelines and product details and I will rebuild the concepts in your exact branding before final modules are exported.</em></p>
+<h2>Three concept routes I would open with</h2>
+<div class="scenes">
+<div class="scene s1"><strong>SUNNY TRUST</strong><span>Warm yellow with deep navy type, cheerful for children, clear and credible for parents comparing benefits.</span></div>
+<div class="scene s2"><strong>FRESH CARE</strong><span>Teal and mint with rounded shapes, calm and clean, one bright accent per benefit module.</span></div>
+<div class="scene s3"><strong>PLAYFUL POP</strong><span>Coral red with cream and bold rounded type, maximum scroll stopping energy, kept tidy by a strict grid.</span></div>
+</div>
+<h2>Pick a route to preview</h2>
+<div id="routes"></div><div class="stage" id="stage">Choose a route above and I will show how it runs across the modules.</div>
+<h2>How the work runs</h2>
+<div class="card"><strong>1. Concepts.</strong> Two or three routes for the first module, shown at listing size, first concept free so you judge real work, not promises.</div>
+<div class="card"><strong>2. Modules.</strong> The chosen route becomes a set: hero benefit, feature modules, comparison or usage module, each one idea, readable on mobile.</div>
+<div class="card"><strong>3. Export ready.</strong> Final assets sized and formatted for Amazon A+ modules, plus editable sources so your team can update copy later.</div>
+<h2>What I need from you</h2>
+<label><input type="checkbox" class="chk"> Product photos and the features that matter most</label>
+<label><input type="checkbox" class="chk"> Logo and brand guidelines, if they exist</label>
+<label><input type="checkbox" class="chk"> Text and claims that must appear, including age guidance</label>
+<label><input type="checkbox" class="chk"> Your Amazon module layout, if you already have one</label>
+<p id="count">0 of 4 ready</p>
+<h2>Honest note</h2>
+<details><summary>Where I stand</summary><p>Ecommerce and social design sit inside my work for international clients. I have not shipped a children's product line yet, which is exactly why the first module concept is free: you see the direction on your own product before you commit to the full fee.</p></details>
+<h2 id="reply">Reply in one tap</h2>
+<textarea id="msg">Hi Cornelius, I approve the Loli-Med Amazon A+ plan. Start with the free first module concept, fee $175 if we continue.</textarea>
+<p><button onclick="navigator.clipboard.writeText(document.getElementById('msg').value);this.textContent='Copied'">Copy my reply</button></p>
+</div>
+<footer><span class="wordmark">LOLI<b>-</b><i>MED</i></span><span>Prepared by Cornelius Chiemika, CCD Concept, <a href="https://chryscorneldesign.site">chryscorneldesign.site</a></span></footer>
+<script>
+const routes={Sunny:"Sunny Trust: yellow hero module, each benefit gets its own accent colour and icon, parent reassurance sits in a clean navy module.",Fresh:"Fresh Care: teal base with mint panels, rounded type, one bright accent per benefit so the listing reads as one family.",Playful:"Playful Pop: coral hero energy, calm cream grid for feature details, bold shapes children spot first and clear type parents scan fast."};
+const box=document.getElementById('routes'),stage=document.getElementById('stage');
+Object.keys(routes).forEach(k=>{const b=document.createElement('button');b.textContent=k;b.onclick=()=>{document.querySelectorAll('#routes button').forEach(x=>x.classList.remove('on'));b.classList.add('on');stage.textContent=routes[k]};box.appendChild(b)});
+const chks=document.querySelectorAll('.chk'),count=document.getElementById('count');
+chks.forEach(c=>c.onchange=()=>count.textContent=[...chks].filter(x=>x.checked).length+' of 4 ready');
+</script></body></html>
