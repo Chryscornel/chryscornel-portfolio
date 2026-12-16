@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tour Life Reels Plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+<!-- Design decisions: navy and amber brand, one clear offer, three interactive sections in different shapes, estimates labelled, no claimed results, no contact details. -->
+<style>
+:root{--navy:#000131;--amber:#ffb703;--ink:#f7f7ff;--muted:#c9cbe8;--card:#0b0b3d;--line:#2a2a6b}
+*{box-sizing:border-box}body{margin:0;font-family:Montserrat,Arial,sans-serif;background:var(--navy);color:var(--ink);line-height:1.6}
+main{max-width:920px;margin:0 auto;padding:28px 18px 56px}
+.eyebrow{color:var(--amber);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(34px,8vw,64px);line-height:1.05;margin:10px 0 14px}
+h2{font-size:clamp(24px,5vw,36px);margin:0 0 10px}
+p{color:var(--muted);max-width:720px}
+.hero{padding:34px 0 22px}
+.pill{display:inline-block;border:1px solid var(--amber);color:var(--amber);border-radius:999px;padding:6px 12px;font-weight:700;font-size:14px;margin:6px 6px 0 0}
+section{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;margin:18px 0}
+button{font:inherit;cursor:pointer;border-radius:999px;border:1px solid var(--amber);background:transparent;color:var(--ink);padding:10px 16px;font-weight:700;margin:6px 6px 6px 0}
+button.active{background:var(--amber);color:#171200}
+.output{border-left:4px solid var(--amber);padding:6px 0 6px 16px;margin-top:16px}
+.output strong{color:var(--amber)}
+input[type=range]{width:100%;accent-color:var(--amber)}
+.big{font-size:44px;font-weight:800;color:var(--amber);line-height:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:16px}
+.mini{border:1px solid var(--line);border-radius:16px;padding:16px}
+.mini b{color:var(--amber)}
+label{display:block;padding:10px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+input[type=checkbox]{accent-color:var(--amber);width:18px;height:18px;vertical-align:middle;margin-right:10px}
+a{color:var(--amber);word-break:break-word}
+.close{border-left:8px solid var(--amber)}
+.sting{font-size:clamp(24px,5vw,38px);font-weight:800;color:var(--ink);line-height:1.2}
+.small{font-size:14px}
+</style>
+</head>
+<body>
+<main>
+<div class="hero">
+<div class="eyebrow">Creative Instagram Reels</div>
+<h1>Tour life reels that move with the music.</h1>
+<p>Your Athens example sets the bar: the energy of the night, the city around it, and a life that keeps moving. This plan turns your raw footage into 4 to 8 vertical reels a month that viewers watch to the end.</p>
+<span class="pill">30 to 60 seconds</span><span class="pill">Vertical 9:16</span><span class="pill">Delivery in 48 hours</span><span class="pill">Two revision rounds</span>
+</div>
+
+<section>
+<h2>Pick the feel for reel one</h2>
+<p>Tap a direction. The edit recipe changes with it, so we agree the style before the first cut.</p>
+<button class="styleBtn active" data-style="event">Event energy</button>
+<button class="styleBtn" data-style="travel">Travel cinematic</button>
+<button class="styleBtn" data-style="lifestyle">Lifestyle story</button>
+<div class="output" id="styleOut"></div>
+</section>
+
+<section>
+<h2>Your monthly batch, at a glance</h2>
+<p>Move the slider. Figures are estimates for planning, based on one paid first reel at €20 and a monthly rate we agree together after the test.</p>
+<div class="big"><span id="count">4</span> reels</div>
+<input id="range" type="range" min="4" max="8" step="1" value="4" aria-label="Reels per month">
+<div class="grid">
+<div class="mini"><b>Posting rhythm</b><p id="rhythm"></p></div>
+<div class="mini"><b>Estimate at test rate</b><p id="estimate"></p></div>
+<div class="mini"><b>Every reel includes</b><p>Cover frame, caption hook idea, saved colour look, clean vertical export.</p></div>
+</div>
+</section>
+
+<section>
+<h2>From raw footage to posted reel</h2>
+<p>Tick each step to see the flow. We are one hour apart in time, so feedback can move the same day.</p>
+<label><input type="checkbox" class="step"> You send raw footage and the track you want</label>
+<label><input type="checkbox" class="step"> First cut back within 48 hours, cuts on the beat</label>
+<label><input type="checkbox" class="step"> Your notes, then revision rounds until it feels right</label>
+<label><input type="checkbox" class="step"> Final vertical export with cover frame and caption hook</label>
+<p id="progress"><strong>0 of 4 steps ready.</strong> Send the first footage and we start.</p>
+</section>
+
+<section>
+<h2>What you get beyond the edit</h2>
+<div class="grid">
+<div class="mini"><b>A series look</b><p>Your colour grade and caption style saved from reel one, so every month feels like one story.</p></div>
+<div class="mini"><b>An editor who thinks in hooks</b><p>If your strongest moment sits late in the footage, I open with it and tell you why.</p></div>
+<div class="mini"><b>Ready to post</b><p>A free cover frame and a suggested caption with every reel, so posting takes minutes.</p></div>
+</div>
+<p class="small">Samples closest to your style:
+<a href="https://drive.google.com/drive/folders/1JWxD8OtoaYBQlHJK2pWcYf_KLkNtiMZ8">travel and hospitality videos</a>,
+<a href="https://drive.google.com/drive/folders/12380p3XYYrP5p5IuHJ8QymHi-zu16Aef">product videos</a>,
+<a href="https://drive.google.com/drive/folders/1j-LIlqqfjqJnaN_5CjV5UV0ltH4mdlZB">UGC ads</a>,
+<a href="https://www.behance.net/cornelichiemik">Behance portfolio</a>.</p>
+</section>
+
+<section class="close">
+<h2>Start with one paid reel</h2>
+<p>If you hire within 48 hours, I build your reel kit before the first batch, free: saved colour look, cover frame style, and a caption hook bank for your first month. If the first reel misses your brief on transitions or grading, I rework it free.</p>
+<p class="sting">Your next reel should feel like the night itself.</p>
+<p>Shall we start with your Athens footage, or is there a newer event you want edited first?</p>
+<p class="small">Cornelius Chiemika, Chryscornel Design</p>
+</section>
+</main>
+<script>
+var styles={
+event:{title:"Event energy",body:"Fast cuts on the beat, speed ramps into the drop, seamless transitions between crowd, decks and city lights. The first two seconds carry the loudest moment of the night."},
+travel:{title:"Travel cinematic",body:"Smooth movement, slower reveals, rich colour on sea, stone and sunset. Music leads the pace, and every location earns its own beat."},
+lifestyle:{title:"Lifestyle story",body:"A clear start, middle and end from your day: arrival, the room, the night, the morning after. Warm grade, honest moments, captions that carry the story."}
+};
+var out=document.getElementById('styleOut');
+function showStyle(k){out.innerHTML='<strong>'+styles[k].title+'</strong><p>'+styles[k].body+'</p>';}
+document.querySelectorAll('.styleBtn').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.styleBtn').forEach(function(x){x.classList.remove('active')});b.classList.add('active');showStyle(b.dataset.style);});});
+showStyle('event');
+var range=document.getElementById('range');
+function batch(){var n=Number(range.value);document.getElementById('count').textContent=n;
+document.getElementById('rhythm').textContent=n<=4?'One reel a week, steady and easy to plan around events.':'Up to two reels a week, built for tour weeks and busy months.';
+document.getElementById('estimate').textContent='About €'+(n*20)+' a month at the €20 test rate, final monthly rate agreed after reel one.';}
+range.addEventListener('input',batch);batch();
+var steps=document.querySelectorAll('.step');
+function prog(){var done=0;steps.forEach(function(s){if(s.checked)done++});
+document.getElementById('progress').innerHTML='<strong>'+done+' of 4 steps ready.</strong> '+(done===4?'That is the full flow, every single month.':'Send the first footage and we start.');}
+steps.forEach(function(s){s.addEventListener('change',prog)});
+</script>
+</body>
+</html>
