@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Bootcamp for Techies Social Plan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+<!-- Design decisions: navy and amber brand system, Montserrat, three interactive shapes (pillar picker, 30 day slider, weekly checklist), amber left bar close. Estimates labelled. No claimed results. -->
+<style>
+:root{--navy:#000131;--amber:#ffb703;--ink:#101033;--paper:#fffaf0;--card:#ffffff;--muted:#5a5a72}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Montserrat',sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px 64px}
+header{background:var(--navy);color:#fff;padding:56px 20px 48px;text-align:center}
+header .kicker{color:var(--amber);font-weight:700;letter-spacing:2px;font-size:12px;text-transform:uppercase}
+header h1{font-size:clamp(28px,6vw,44px);line-height:1.15;margin:14px auto;max-width:700px}
+header p{max-width:620px;margin:0 auto;color:#d9d9ee;font-size:16px}
+section{margin-top:44px}
+h2{font-size:24px;margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:18px;font-size:15px}
+.pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.pillar{background:var(--card);border:2px solid #e8e2d2;border-radius:14px;padding:16px;cursor:pointer;text-align:left;font-family:inherit;font-size:14px;font-weight:700;color:var(--ink)}
+.pillar.active{border-color:var(--amber);background:#fff6dd}
+.pillar span{display:block;font-weight:400;color:var(--muted);margin-top:6px;font-size:13px}
+.detail{background:var(--navy);color:#fff;border-radius:16px;padding:22px;margin-top:16px}
+.detail h3{color:var(--amber);margin-bottom:8px;font-size:18px}
+.detail p{font-size:15px;color:#e6e6f5}
+.sliderbox{background:var(--card);border:1px solid #e8e2d2;border-radius:16px;padding:22px}
+input[type=range]{width:100%;accent-color:var(--amber);margin:14px 0}
+.big{font-size:34px;font-weight:800;color:var(--navy)}
+.check{list-style:none}
+.check li{background:var(--card);border:1px solid #e8e2d2;border-radius:12px;padding:14px 16px;margin-bottom:10px;font-size:15px;display:flex;gap:12px;align-items:flex-start}
+.check b{color:var(--navy)}
+.tick{color:var(--amber);font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid #e8e2d2;border-radius:14px;padding:18px;font-size:14px}
+.card b{display:block;margin-bottom:6px;color:var(--navy)}
+a{color:#9a6b00;font-weight:600;word-break:break-all}
+.close{border-left:6px solid var(--amber);background:var(--card);border-radius:0 16px 16px 0;padding:24px;margin-top:48px}
+.close p{font-size:16px;margin-bottom:12px}
+.sting{font-weight:800;font-size:19px;color:var(--navy)}
+footer{text-align:center;color:var(--muted);font-size:13px;margin-top:40px}
+</style>
+</head>
+<body>
+<header>
+<div class="kicker">Bootcamp for Techies</div>
+<h1>Instagram and TikTok built from scratch, around the career question techies already ask.</h1>
+<p>Coding is getting cheaper. Business and strategy skills are what keep a tech career paying. That is the story your content tells every week.</p>
+</header>
+<div class="wrap">
+
+<section>
+<h2>Four content pillars</h2>
+<p class="sub">Tap a pillar to see the video formats inside it. Every post maps to one pillar, so the feed stays focused while we test.</p>
+<div class="pillars">
+<button class="pillar active" data-p="0">Career fear<span>Will my skills still pay?</span></button>
+<button class="pillar" data-p="1">Business skills<span>Strategy in plain words</span></button>
+<button class="pillar" data-p="2">Career moves<span>Promotions and pivots</span></button>
+<button class="pillar" data-p="3">Bootcamp proof<span>Inside the live sessions</span></button>
+</div>
+<div class="detail"><h3 id="dTitle"></h3><p id="dBody"></p></div>
+</section>
+
+<section>
+<h2>The first 30 days</h2>
+<p class="sub">Slide through the launch month. Volumes are estimates to agree together before posting starts.</p>
+<div class="sliderbox">
+<div class="big" id="weekLabel">Week 1</div>
+<p id="weekBody" style="margin-top:8px;font-size:15px"></p>
+<input type="range" id="weekRange" min="1" max="4" step="1" value="1" aria-label="Launch week">
+<p style="font-size:13px;color:var(--muted)">Estimate: 5 short form videos a week across both platforms, plus stories and comment engagement daily.</p>
+</div>
+</section>
+
+<section>
+<h2>How every week runs</h2>
+<p class="sub">One approval sitting for you, everything else handled.</p>
+<ul class="check">
+<li><span class="tick">1</span><span><b>Research.</b> Your suggested sources plus my own finds, filtered for ideas a tech professional would stop for.</span></li>
+<li><span class="tick">2</span><span><b>Hooks and scripts with Claude.</b> Human judgment picks the angle, AI speeds up the drafting.</span></li>
+<li><span class="tick">3</span><span><b>Production.</b> Short form videos, cover frames and captions, in one recognisable template system.</span></li>
+<li><span class="tick">4</span><span><b>Publish and engage.</b> Calendar managed across Instagram and TikTok, comments answered daily.</span></li>
+<li><span class="tick">5</span><span><b>Weekly analytics note.</b> What worked, what we stop, what we test next. Short enough to read in two minutes.</span></li>
+</ul>
+</section>
+
+<section>
+<h2>What you get beyond posting</h2>
+<div class="grid">
+<div class="card"><b>Accounts from scratch</b>Profiles, bios, highlights and link setup on both platforms, ready before the first post.</div>
+<div class="card"><b>Template kit</b>Cover frames, caption style and title cards built in week one, so every video looks like Bootcamp for Techies.</div>
+<div class="card"><b>Content calendar</b>A 30 day calendar you approve in one sitting, refreshed weekly from the analytics.</div>
+<div class="card"><b>Strategy advice</b>Positioning and organic growth input each week, based on what the numbers actually say.</div>
+</div>
+</section>
+
+<section>
+<h2>Samples of the content work</h2>
+<div class="grid">
+<div class="card"><b>Claude animation samples</b>Educational short form made with Claude.<br><a href="https://drive.google.com/drive/folders/1-Wgv64EgZpDQ3rrLMgJODITzlvdlAVui">Open folder</a></div>
+<div class="card"><b>AI video portfolio</b>AI video creation and editing.<br><a href="https://drive.google.com/drive/folders/1dI5aowQJORX8cc942wi5uLdNzGQ-0Bnr">Open folder</a></div>
+<div class="card"><b>Static ads and social design</b>Design system and social graphics.<br><a href="https://drive.google.com/drive/folders/11ZLLZNq0sLSCTvGa-SzjbrNd7Nj3COVX">Open folder</a></div>
+</div>
+</section>
+
+<div class="close">
+<p>If you hire within 48 hours, I will build your first 30 day content calendar and template kit free before we start posting. If anything is not right, I rework it at no extra cost.</p>
+<p class="sting">Shall I start with the account setup and the first week of content ideas for your approval?</p>
+<p style="margin-top:12px">Cornelius Chiemika, Chryscornel Design</p>
+</div>
+
+<footer>Prepared for Bootcamp for Techies. Volumes and timelines are estimates to confirm together.</footer>
+</div>
+<script>
+var pillars=[
+{t:"Career fear",b:"Short videos naming the worry directly: AI writing code, rates falling, skills ageing. Each one ends with the business skill that answers the fear, which is the bridge into the bootcamp."},
+{t:"Business skills",b:"One strategy idea per video in plain words: pricing, positioning, reading a market, talking to decision makers. Curated from your sources, scripted with Claude, checked by human judgment."},
+{t:"Career moves",b:"Promotion stories, pivot paths and negotiation moments tech professionals save and share. This pillar earns followers who are planning their next move."},
+{t:"Bootcamp proof",b:"Clips and moments from live instructor led sessions, student questions answered on camera, and what a week inside the bootcamp actually looks like. Proof turns followers into enquiries."}
+];
+var weeks=[
+{t:"Week 1: Setup and first posts",b:"Both accounts created and dressed, template kit built, first five videos published across the four pillars to set the baseline."},
+{t:"Week 2: Find the hooks",b:"Double down on the opening lines and topics that held attention in week one. First analytics note lands with clear keep, stop and test calls."},
+{t:"Week 3: Series take shape",b:"Winning formats become named weekly series, so returning viewers know what to expect and new viewers can binge."},
+{t:"Week 4: Review and plan month two",b:"Full 30 day review: best pillars, best hooks, posting times that worked, and the month two calendar built from evidence."}
+];
+function setPillar(i){document.getElementById('dTitle').textContent=pillars[i].t;document.getElementById('dBody').textContent=pillars[i].b;
+document.querySelectorAll('.pillar').forEach(function(el,j){el.classList.toggle('active',j===i);});}
+document.querySelectorAll('.pillar').forEach(function(el){el.addEventListener('click',function(){setPillar(parseInt(el.dataset.p,10));});});
+setPillar(0);
+function setWeek(i){document.getElementById('weekLabel').textContent=weeks[i-1].t;document.getElementById('weekBody').textContent=weeks[i-1].b;}
+document.getElementById('weekRange').addEventListener('input',function(){setWeek(parseInt(this.value,10));});
+setWeek(1);
+</script>
+</body>
+</html>
