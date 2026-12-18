@@ -2,9 +2,10 @@
 :root{--cream:#f7f2e7;--paper:#fffdf7;--green:#123c2a;--green2:#1d5c3d;--lime:#d7e94f;--sage:#dce8d8;--ink:#17231c;--muted:#5c6b61;--line:#d9dfd2}
 *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
 a{color:inherit}.wrap{max-width:1120px;margin:auto;padding:0 24px}
-header{position:sticky;top:0;z-index:5;background:rgba(247,242,231,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}.logo{font-family:Fraunces,serif;font-size:30px;font-weight:600;letter-spacing:-.02em;color:var(--green)}.logo span{color:#8aa51f}.tag{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700}
-.hero{padding:64px 0 56px}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+header{position:sticky;top:0;z-index:5;background:rgba(7,24,16,.96);backdrop-filter:blur(10px);border-bottom:1px solid rgba(215,233,79,.25)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}.logo{font-family:Fraunces,serif;font-size:30px;font-weight:600;letter-spacing:-.02em;color:var(--green)}header .logo{color:#fff}.logo span{color:#8aa51f}header .logo span{color:var(--lime)}.tag{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700}header .tag{color:#c8d8ca}
+.hero{padding:84px 0 76px;color:#fff;background:linear-gradient(90deg,rgba(4,18,11,.94) 0%,rgba(7,32,20,.88) 48%,rgba(7,32,20,.45) 100%),url('https://fortisana.de/cdn/shop/files/fortisana-kernversprechen-paar-v2.jpg?v=1794232013&width=1800') center/cover no-repeat #071810}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{color:#fff}.hero .lead{color:#e6efe2}.hero .eyebrow{color:var(--lime)}.hero .pill{background:rgba(215,233,79,.16);color:#f2f8d8;border:1px solid rgba(215,233,79,.45)}.hero .prepared{color:#c8d8ca!important}.hero-img{border:1px solid rgba(255,255,255,.28)}
 .eyebrow{color:var(--green2);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:12px}
 h1,h2,h3{font-family:Fraunces,serif;line-height:1.08;color:var(--green);margin:0}h1{font-size:clamp(42px,6vw,72px);letter-spacing:-.03em;margin:14px 0 20px}h2{font-size:clamp(32px,4vw,48px);letter-spacing:-.02em;margin-bottom:16px}h3{font-size:26px}
 .lead{font-size:19px;color:#3d4c42;max-width:620px}.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}.pill{background:var(--sage);color:var(--green);padding:8px 14px;border-radius:999px;font-size:13px;font-weight:600}
@@ -23,12 +24,12 @@ footer{padding:36px 0 48px;color:var(--muted);font-size:14px}.foot{display:flex;
 </style></head><body>
 <header><div class="wrap nav"><div class="logo">Fortisana<span>.</span></div><div class="tag">AI Video Strategy · CCD Concept</div></div></header>
 <main>
-<div class="wrap hero"><div class="hero-grid"><div>
+<div class="hero"><div class="wrap hero-grid"><div>
 <div class="eyebrow">Prepared for Max Wenger, Berlin</div>
 <h1>Strength to keep doing what matters.</h1>
 <p class="lead">A focused AI video testing strategy for Fortisana, built around independence, a simple daily ritual, and science explained in plain language.</p>
 <div class="meta"><span class="pill">5 angles to test</span><span class="pill">German voiceover available</span><span class="pill">No full shoot needed</span></div>
-<p style="margin-top:26px;color:var(--muted)">Prepared by Cornelius Chiemika<br>Chryscornel Design / CCD Concept</p>
+<p class="prepared" style="margin-top:26px;color:var(--muted)">Prepared by Cornelius Chiemika<br>Chryscornel Design / CCD Concept</p>
 </div><div class="hero-img"><img src="https://fortisana.de/cdn/shop/files/fortisana-kernversprechen-paar-v2.jpg?v=1794232013&width=1200" alt="A couple laughing at a kitchen table, holding a glass of Fortisana"></div></div></div>
 
 <section class="alt"><div class="wrap grid2"><div>
