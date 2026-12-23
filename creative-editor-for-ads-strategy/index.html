@@ -1,0 +1,88 @@
+<!doctype html>
+<!-- Design decisions: Chryscornel navy and amber because no client brand assets were supplied. Hero states the strategist plus editor fit. Angle picker, timeline scrubber and approval checklist give three different interactive shapes. Copy stays honest with no claimed results. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Creative Editor for Ads Strategy</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#000131;--amber:#ffb703;--ink:#f7f7ff;--muted:#c9cbe8;--card:#0a0a45;--line:#2a2a72}
+*{box-sizing:border-box}body{margin:0;font-family:Montserrat,Arial,sans-serif;background:var(--navy);color:var(--ink);line-height:1.55}
+main{max-width:980px;margin:auto;padding:28px 20px 56px}section{margin:34px 0}.eyebrow{color:var(--amber);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(36px,7vw,68px);line-height:1.02;margin:12px 0}h2{font-size:clamp(26px,4vw,38px);margin:0 0 10px}p{color:var(--muted);max-width:760px}
+.hero{padding:42px 0 10px}.pill{display:inline-block;border:1px solid var(--amber);color:var(--amber);border-radius:999px;padding:7px 12px;font-weight:700;margin:4px 4px 4px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+button{font:inherit;font-weight:800;border:1px solid var(--amber);background:transparent;color:var(--ink);border-radius:999px;padding:11px 16px;margin:5px;cursor:pointer}
+button.active,button:hover{background:var(--amber);color:var(--navy)}input[type=range]{width:100%;accent-color:var(--amber)}
+.output{background:#05052b;border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:14px;min-height:92px}
+label{display:block;padding:12px 0;border-bottom:1px solid var(--line)}input[type=checkbox]{accent-color:var(--amber);transform:scale(1.25);margin-right:10px}
+a{color:var(--amber);font-weight:800;overflow-wrap:anywhere}.close{border-left:8px solid var(--amber);padding:8px 0 8px 20px}.sting{font-size:clamp(24px,4vw,36px);font-weight:800;color:var(--ink)}
+.small{font-size:14px}
+</style></head><body><main>
+<header class="hero"><div class="eyebrow">Chryscornel Design</div>
+<h1>You bring the strategy. I make the ad move.</h1>
+<p>Creative strategy needs an editor who can create with AI, cut with intent, and protect the angle from first frame to final call to action.</p>
+<span class="pill">AI video ads</span><span class="pill">UGC style creative</span><span class="pill">Video editing</span>
+</header>
+
+<section><h2>Pick the angle. See the opening.</h2>
+<p>Choose one direction and the first scene changes. This is how a test batch can learn fast without making every video feel the same.</p>
+<div id="angles">
+<button class="active" data-angle="problem">Problem first</button>
+<button data-angle="demo">Product in use</button>
+<button data-angle="proof">Trust first</button>
+</div>
+<div class="output" id="angleOut" aria-live="polite"></div>
+</section>
+
+<section><h2>Scrub the thirty second cut.</h2>
+<p>Move the slider through the edit. Voice, captions, product action and end frame each have a job.</p>
+<input id="scrub" type="range" min="0" max="30" value="3" aria-label="Video timeline in seconds">
+<div class="output" id="scrubOut" aria-live="polite"></div>
+</section>
+
+<section><h2>Approval before scale.</h2>
+<p>Tick each step. Video one sets the style, then the batch follows the approved direction.</p>
+<div class="card" id="checklist">
+<label><input type="checkbox">Angle and product confirmed</label>
+<label><input type="checkbox">Hook options reviewed</label>
+<label><input type="checkbox">Video one approved</label>
+<label><input type="checkbox">Captions and cover frame checked</label>
+<label><input type="checkbox">Next batch released</label>
+</div>
+<div class="output" id="checkOut">0 of 5 steps ready.</div>
+</section>
+
+<section><h2>Samples to review.</h2>
+<div class="grid">
+<div class="card"><h3>Ecommerce UGC ads</h3><p>Product led clips built to stop the scroll and show use fast.</p><a href="https://drive.google.com/drive/folders/1j-LIlqqfjqJnaN_5CjV5UV0ltH4mdlZB">Open sample folder</a></div>
+<div class="card"><h3>Product videos</h3><p>Product scenes, texture, benefit and brand feel in short form.</p><a href="https://drive.google.com/drive/folders/12380p3XYYrP5p5IuHJ8QymHi-zu16Aef">Open sample folder</a></div>
+</div>
+<p class="small">Tools: Veo 3, Higgsfield, Premiere Pro, CapCut, Photoshop, Canva and Figma.</p>
+</section>
+
+<section class="close"><p class="sting">Strategy gives the ad a reason. Editing gives it a chance.</p>
+<p>Send the product and the angle you want tested first. Video one comes back for approval before the rest.</p>
+<p><strong>Cornelius Chiemika, Chryscornel Design</strong></p></section>
+</main>
+<script>
+const angles={
+problem:"<strong>Seconds 0 to 3:</strong> Open on the frustration your buyer already feels. Product enters as the answer, not as a logo.",
+demo:"<strong>Seconds 0 to 3:</strong> Open with the product in hand and in use. Texture, action and result carry the hook.",
+proof:"<strong>Seconds 0 to 3:</strong> Open with a calm trust moment. Clear claim, clean scene, then product proof in motion."
+};
+const angleOut=document.getElementById('angleOut');
+function setAngle(k){angleOut.innerHTML=angles[k];document.querySelectorAll('#angles button').forEach(b=>b.classList.toggle('active',b.dataset.angle===k));}
+document.querySelectorAll('#angles button').forEach(b=>b.addEventListener('click',()=>setAngle(b.dataset.angle)));setAngle('problem');
+const scrub=document.getElementById('scrub'),scrubOut=document.getElementById('scrubOut');
+function setScrub(){const s=+scrub.value;let t="";
+if(s<=3)t="Hook. One clear promise, product visible, no slow intro.";
+else if(s<=10)t="Problem and use. Show the moment your buyer recognises.";
+else if(s<=20)t="Benefit in motion. Voice carries the point while captions land in sync.";
+else if(s<=26)t="Proof and detail. Texture, result and brand cues build trust.";
+else t="Close. One call to action, clean end frame, cover frame ready.";
+scrubOut.innerHTML="<strong>Second "+s+":</strong> "+t;}
+scrub.addEventListener('input',setScrub);setScrub();
+const boxes=[...document.querySelectorAll('#checklist input')],checkOut=document.getElementById('checkOut');
+function setCheck(){const n=boxes.filter(b=>b.checked).length;checkOut.textContent=n+" of 5 steps ready."+(n===5?" Batch is clear to scale.":"");}
+boxes.forEach(b=>b.addEventListener('change',setCheck));setCheck();
+</script></body></html>
