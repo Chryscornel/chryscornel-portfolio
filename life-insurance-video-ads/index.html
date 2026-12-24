@@ -1,0 +1,78 @@
+<!doctype html>
+<!-- Design decisions: no client brand given, so Chryscornel navy amber Montserrat. Audience picker, edit stepper, hook checklist. Honest estimates, no claimed results. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Life Insurance Video Ads, Strategy</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#000131;--amber:#ffb703;--ink:#12122b;--mut:#5a5a72;--card:#fff;--bg:#f6f6fb}
+*{box-sizing:border-box}body{margin:0;font-family:Montserrat,Arial,sans-serif;color:var(--ink);background:var(--bg);overflow-x:hidden}
+.wrap{max-width:980px;margin:auto;padding:24px 18px 48px}
+.hero{background:var(--navy);color:#fff;border-radius:24px;padding:38px 28px}
+.eyebrow{color:var(--amber);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+h1{font-size:clamp(30px,6vw,54px);line-height:1.05;margin:12px 0}
+.hero p{font-size:18px;line-height:1.6;max-width:720px;color:#e8e8ff}
+.pill{display:inline-block;background:var(--amber);color:#111;padding:8px 14px;border-radius:999px;font-weight:800;margin-top:10px}
+section{background:var(--card);border-radius:20px;padding:26px;margin-top:20px;box-shadow:0 8px 30px rgba(0,1,49,.07)}
+h2{margin:0 0 10px;font-size:26px}.mut{color:var(--mut);line-height:1.6}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+button{font:inherit;font-weight:800;border:2px solid var(--navy);background:#fff;border-radius:999px;padding:11px 16px;cursor:pointer}
+button.active{background:var(--amber);border-color:var(--amber)}
+.panel{background:#fff8e6;border-left:6px solid var(--amber);border-radius:14px;padding:18px;line-height:1.65}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:16px}
+.step{border:2px solid #e6e6f2;border-radius:16px;padding:16px;cursor:pointer;background:#fff;text-align:left;width:100%}
+.step.active{border-color:var(--amber);background:#fff8e6}.step b{display:block;margin-bottom:8px}
+label{display:flex;gap:12px;align-items:flex-start;padding:13px 0;border-bottom:1px solid #eee;line-height:1.5;cursor:pointer}
+input{width:20px;height:20px;accent-color:var(--amber);flex:0 0 auto}
+input[type=range]{width:100%;accent-color:var(--amber)}
+.score{font-size:20px;font-weight:800;margin-top:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.card{background:#f6f6fb;border-radius:16px;padding:18px;line-height:1.6}.card b{color:var(--navy)}
+.close{border-left:10px solid var(--amber);background:var(--navy);color:#fff}
+.close p{font-size:22px;line-height:1.5;font-weight:700}
+small{color:var(--mut);line-height:1.6;display:block;margin-top:14px}
+@media(max-width:430px){.wrap{padding:14px 12px 36px}.hero,section{padding:22px 18px}}
+</style></head><body><main class="wrap">
+<header class="hero"><div class="eyebrow">Strategy for your life insurance client</div>
+<h1>One talking video.<br>Two audiences.<br>Two reasons to stop scrolling.</h1>
+<p>Your agent already has the hardest part, a real person speaking with care. The edit gives that recording a strong first two seconds, clear captions, family moments on screen, and a different opening and call to action for each customer group.</p>
+<span class="pill">Estimate: $75 per video, two revision rounds included</span></header>
+
+<section><h2>1. Pick the audience, see the angle change</h2>
+<p class="mut">Same core recording, different first line, on screen words and closing invitation. Tap each group.</p>
+<div class="btns"><button id="a1" class="active" onclick="aud(1)">Young families</button><button id="a2" onclick="aud(2)">Home owners and providers</button></div>
+<div class="panel" id="audPanel"></div></section>
+
+<section><h2>2. How a simple talking video becomes an ad</h2>
+<p class="mut">Tap each stage. This is the edit path for every video in the first batch.</p>
+<div class="steps" id="steps"></div><div class="panel" id="stepPanel" style="margin-top:14px"></div></section>
+
+<section><h2>3. Hook strength checklist</h2>
+<p class="mut">Tick what the current recording already has. The score shows what the edit needs to add. This is a planning guide, not a results claim.</p>
+<div id="checks"></div>
+<label style="border:0"><span style="flex:1">Caption size and pace<br><small>Drag to the reading comfort you want on a phone.</small><input type="range" min="1" max="10" value="7" id="capRange" oninput="cap()"></span><b id="capVal">7/10</b></label>
+<div class="score" id="score"></div></section>
+
+<section><h2>What you receive</h2><div class="grid">
+<div class="card"><b>Polished short ad</b><br>Clean cuts, punch zooms, word by word captions, lower thirds and a clear end card.</div>
+<div class="card"><b>Two audience versions</b><br>Different opening line, on screen hook and call to action for each customer group, from the same recording where the footage allows.</div>
+<div class="card"><b>Trust on screen</b><br>Agent name and role lower third, calm family B roll, no fear based pressure, clear next step.</div>
+<div class="card"><b>Revisions included</b><br>Estimate $75 per video including two revision rounds. First video can be the paid test before ongoing work.</div>
+</div><small>Honest note: no life insurance ad sample is claimed here. The transferable proof is talking head and product ad editing, captions, motion graphics and hooks. Prices and timings are estimates to confirm before work starts.</small></section>
+
+<section class="close"><div class="eyebrow">First step</div><p>Send one recording and name the two customer groups. The first cut will show exactly how the agent should sound on Facebook.</p></section>
+</main><script>
+const audData={1:"<b>Young families.</b> Opening line: If something happened to you tomorrow, who pays the rent next month? On screen: Protect the people who count on you. B roll: school run, family table, parent and child at home. Call to action: Message us for a simple family cover check.",2:"<b>Home owners and providers.</b> Opening line: Your mortgage does not stop if your income does. On screen: Keep the home, whatever life brings. B roll: front door, keys, family in the living room, bills put away calmly. Call to action: Book a short cover review this week."};
+function aud(n){document.getElementById('audPanel').innerHTML=audData[n];document.getElementById('a1').classList.toggle('active',n===1);document.getElementById('a2').classList.toggle('active',n===2)}
+aud(1);
+const stepData=[["0 to 2 seconds","Pattern interrupt. Start on the strongest line, big captions, slight punch zoom, no logo intro."],["Trust beat","Agent name and role lower third, clean audio, eye line kept natural."],["Family proof","Short B roll moments that match the words, so viewers see their own life."],["Clear offer","One simple next step on screen, repeated in the end card, no clutter."],["Audience version","Swap opening, hook text and call to action for group two, keep the trusted core."]];
+const stepsEl=document.getElementById('steps');
+stepData.forEach((s,i)=>{const b=document.createElement('button');b.className='step'+(i===0?' active':'');b.innerHTML='<b>'+s[0]+'</b>Tap to view';b.onclick=()=>{document.querySelectorAll('.step').forEach(x=>x.classList.remove('active'));b.classList.add('active');document.getElementById('stepPanel').innerHTML='<b>'+s[0]+'.</b> '+s[1]};stepsEl.appendChild(b)});
+document.getElementById('stepPanel').innerHTML='<b>'+stepData[0][0]+'.</b> '+stepData[0][1];
+const checkItems=["A clear hook line in the first two seconds","Captions viewers can read with sound off","A named agent and role on screen","Family moments that match the message","One call to action, said and shown","A clean end card with the next step"];
+const checksEl=document.getElementById('checks');
+checkItems.forEach(t=>{const l=document.createElement('label');l.innerHTML='<input type="checkbox" onchange="score()"><span>'+t+'</span>';checksEl.appendChild(l)});
+function score(){const n=document.querySelectorAll('#checks input:checked').length;document.getElementById('score').textContent=n+' of 6 hook elements present. '+(n>=5?'Strong base, polish and publish.':n>=3?'Good base, the edit adds the missing pieces.':'The edit will build the hook around the recording.')}
+score();
+function cap(){document.getElementById('capVal').textContent=document.getElementById('capRange').value+'/10'}
+</script></body></html>
