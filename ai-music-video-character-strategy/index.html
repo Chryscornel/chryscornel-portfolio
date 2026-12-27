@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>AI Music Video Strategy | Chryscornel Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+/* Design decisions: navy #000131 and amber #ffb703 from Chryscornel Design, since no client brand assets were supplied. Montserrat for bold music poster energy with clean reading. Scene picker, workflow stepper and approval checklist give three different interactive shapes. */
+:root{--navy:#000131;--amber:#ffb703;--ink:#f5f2e8;--muted:#b9bce0;--card:#0a0a3d;--line:#2a2a6b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Montserrat,Arial,sans-serif;background:var(--navy);color:var(--ink);line-height:1.6;overflow-x:hidden}
+.wrap{max-width:960px;margin:0 auto;padding:24px 20px 64px}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 0 28px;flex-wrap:wrap;gap:8px}
+.brand{font-weight:900;letter-spacing:.08em}.brand span{color:var(--amber)}
+.tag{font-size:12px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase}
+.hero{padding:36px 0 28px;border-top:3px solid var(--amber)}
+.kicker{color:var(--amber);font-weight:800;letter-spacing:.18em;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(34px,7vw,64px);line-height:1.05;font-weight:900;margin:14px 0}
+h1 em{color:var(--amber);font-style:normal}
+.lead{font-size:18px;color:var(--muted);max-width:720px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.pill{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:600}
+.pill b{color:var(--amber)}
+section{margin-top:44px}
+h2{font-size:28px;font-weight:900;margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:18px;max-width:700px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+button{font-family:inherit;cursor:pointer}
+.tab{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-weight:700;font-size:14px}
+.tab.active{background:var(--amber);color:var(--navy);border-color:var(--amber)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.panel h3{font-size:22px;margin-bottom:8px;color:var(--amber)}
+.panel p{color:var(--muted)}
+.panel ul{margin:14px 0 0 20px;color:var(--ink)}
+.panel li{margin:6px 0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;text-align:left;color:var(--ink);width:100%}
+.step .n{font-size:30px;font-weight:900;color:var(--amber)}
+.step h3{font-size:16px;margin:8px 0 6px}
+.step p{font-size:13px;color:var(--muted)}
+.step.active{border-color:var(--amber);outline:2px solid var(--amber)}
+.detail{margin-top:14px;background:#050522;border-left:5px solid var(--amber);border-radius:12px;padding:18px;color:var(--muted)}
+.detail b{color:var(--ink)}
+.check{display:grid;gap:10px}
+.check label{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;cursor:pointer}
+.check input{width:20px;height:20px;accent-color:var(--amber);flex:none;margin-top:2px}
+.check small{display:block;color:var(--muted)}
+.progress{height:12px;background:#050522;border-radius:999px;overflow:hidden;margin:16px 0 8px}
+.bar{height:100%;width:0;background:var(--amber);transition:width .3s}
+.quote{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.qcard .amt{font-size:36px;font-weight:900;color:var(--amber)}
+.qcard p{color:var(--muted);font-size:14px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.links a{color:var(--navy);background:var(--amber);text-decoration:none;font-weight:800;border-radius:999px;padding:11px 18px;font-size:14px}
+.links a.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.closing{margin-top:48px;border-left:6px solid var(--amber);padding:8px 0 8px 20px}
+.closing p{font-size:22px;font-weight:800;line-height:1.35}
+.closing small{color:var(--muted);display:block;margin-top:10px;font-size:14px}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:480px){.wrap{padding:16px 16px 48px}.panel{padding:18px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand">CHRYS<span>CORNEL</span> DESIGN</div><div class="tag">AI Video Strategy</div></header>
+
+<div class="hero">
+<div class="kicker">Custom 2 Minute Music Video</div>
+<h1>One artist. Four worlds. <em>Same face in every scene.</em></h1>
+<p class="lead">A fully generated Hip Hop and R&amp;B music video built around your likeness, your audio mashup and your storyboard. Late 90s swagger meets modern high fashion stage presence, made for private sharing with family and friends.</p>
+<div class="pills">
+<div class="pill"><b>2 minutes</b> full video</div>
+<div class="pill"><b>1080p</b> MP4 delivery</div>
+<div class="pill"><b>$250</b> fixed price</div>
+<div class="pill"><b>$50</b> paid test first</div>
+<div class="pill"><b>5 to 7 days</b> after test approval</div>
+</div>
+</div>
+
+<section>
+<h2>The four scenes</h2>
+<p class="sub">Tap each scene to see how it will be built. Every scene starts from a locked reference of you, so face, build and presence stay consistent across wardrobe changes.</p>
+<div class="tabs" role="tablist">
+<button class="tab active" data-scene="0">Luxury Cars</button>
+<button class="tab" data-scene="1">Beach Party</button>
+<button class="tab" data-scene="2">Concert Stage</button>
+<button class="tab" data-scene="3">Fashion Runway</button>
+</div>
+<div class="panel"><h3 id="sceneTitle"></h3><p id="sceneText"></p><ul id="sceneList"></ul></div>
+</section>
+
+<section>
+<h2>How consistency is locked</h2>
+<p class="sub">This is the honest workflow. Tools in daily use are Veo 3, Higgsfield, Claude for prompts and scene planning, Premiere Pro, CapCut and Photoshop. No claim of daily Kling, Runway, Flux or LoRA work. The paid test proves the likeness before the full build.</p>
+<div class="steps" id="steps"></div>
+<div class="detail" id="stepDetail"></div>
+</section>
+
+<section>
+<h2>Approval path</h2>
+<p class="sub">You approve in stages, so there are no surprises at the end. Tick each stage to see the path.</p>
+<div class="check" id="checks">
+<label><input type="checkbox"><span><b>Assets received</b><small>Final audio mashup, clear front photo, 45 degree photos, full body photo and reference video if available.</small></span></label>
+<label><input type="checkbox"><span><b>Character reference approved</b><small>One locked reference sheet for face, build, hair and styling direction.</small></span></label>
+<label><input type="checkbox"><span><b>10 second paid test approved</b><small>Performance close up with lip sync to your audio. This is the proof point.</small></span></label>
+<label><input type="checkbox"><span><b>Four scenes built and cut to the beat</b><small>Cars, beach, concert stage and runway, paced to the rhythm and mood of the track.</small></span></label>
+<label><input type="checkbox"><span><b>Final 1080p MP4 delivered</b><small>Clean file ready for private sharing by Drive or WhatsApp.</small></span></label>
+</div>
+<div class="progress"><div class="bar" id="bar"></div></div>
+<p class="sub" id="progressText">0 of 5 stages</p>
+</section>
+
+<section>
+<h2>Quote and timing</h2>
+<p class="sub">Simple fixed pricing, with the test inside the total. No extra charge for the test when you continue to the full video.</p>
+<div class="quote">
+<div class="qcard"><div class="amt">$50</div><p>10 second paid test clip with lip sync performance close up.</p></div>
+<div class="qcard"><div class="amt">$200</div><p>Balance after test approval, for the remaining full video build.</p></div>
+<div class="qcard"><div class="amt">$250</div><p>Total for the full 2 minute video, 1080p MP4, private use.</p></div>
+<div class="qcard"><div class="amt">5 to 7 days</div><p>Turnaround after assets arrive and the test is approved.</p></div>
+</div>
+<div class="links">
+<a href="https://drive.google.com/drive/folders/1dI5aowQJORX8cc942wi5uLdNzGQ-0Bnr" target="_blank" rel="noopener">AI Video Portfolio</a>
+<a class="ghost" href="https://drive.google.com/drive/folders/12380p3XYYrP5p5IuHJ8QymHi-zu16Aef" target="_blank" rel="noopener">Product Videos</a>
+<a class="ghost" href="https://www.behance.net/cornelichiemik" target="_blank" rel="noopener">Behance</a>
+</div>
+</section>
+
+<div class="closing">
+<p>Send the audio and your clearest front photo, and the first proof is a 10 second test with your face performing to your own track.</p>
+<small>Prepared by Cornelius Chiemika, Chryscornel Design. Private personal use video, built from newly generated scenes only.</small>
+</div>
+
+<footer><span>Chryscornel Design</span><span>AI video ads and music visuals</span></footer>
+</div>
+<script>
+var scenes=[
+{title:"Luxury Cars",text:"Golden hour on a coastal highway. You drive a red and black Ferrari, then cruise in a convertible Rolls Royce. Big arrival energy to open the video.",items:["Same locked face and build behind the wheel","Coastal light and moving background for speed","Cut points matched to the beat of the mashup"]},
+{title:"Beach Party",text:"Sunny beach, dancers around you, relaxed confidence. Bright colour and movement to lift the energy after the car opening.",items:["Dancing and vibing at the centre of the frame","Backup dancers kept behind your performance","Wide shots mixed with closer performance angles"]},
+{title:"Concert Stage",text:"Centre stage under concert lighting. Oversized luxury streetwear, sunglasses, gold chains and wide angle shots with that relaxed head nod, shoulder bounce and confident hand gestures.",items:["Classic late 90s Hip Hop styling","Lip sync on close and medium performance shots","Crowd energy without losing your face"]},
+{title:"Fashion Runway",text:"A sleek spotlighted catwalk with supermodels walking the runway. Moody cinematic lighting, tailored luxury evening wear and smooth vocal delivery with dramatic camera tracking.",items:["Modern high fashion contrast to the 90s scenes","Slow tracking shots for a premium finish","Strong final image to close the video"]}
+];
+var titleEl=document.getElementById("sceneTitle"),textEl=document.getElementById("sceneText"),listEl=document.getElementById("sceneList");
+function showScene(i){var s=scenes[i];titleEl.textContent=s.title;textEl.textContent=s.text;listEl.innerHTML="";s.items.forEach(function(x){var li=document.createElement("li");li.textContent=x;listEl.appendChild(li);});document.querySelectorAll(".tab").forEach(function(t,j){t.classList.toggle("active",j===i);});}
+document.querySelectorAll(".tab").forEach(function(t){t.addEventListener("click",function(){showScene(Number(t.dataset.scene));});});
+showScene(0);
+var steps=[
+{n:"01",h:"Lock the character",p:"Reference sheet from your photos.",d:"<b>Lock the character.</b> Your front, 45 degree and full body photos become one reference sheet for face, build, hair and styling. Every scene prompt starts from that same locked reference."},
+{n:"02",h:"Image first",p:"Scene image before motion.",d:"<b>Image first.</b> Each scene is generated as a still image first, with your face, build and wardrobe checked before any motion is added. Wrong face means regenerate the still, not waste video credits."},
+{n:"03",h:"Animate the image",p:"Motion from the approved still.",d:"<b>Animate the image.</b> The approved scene image is animated with Veo 3 and Higgsfield, so the person in motion is the same person approved in the still."},
+{n:"04",h:"Lip sync performance",p:"Close ups matched to audio.",d:"<b>Lip sync performance.</b> Close and medium performance shots are synced to your 2 minute mashup, with head nod, shoulder bounce and hand gestures timed to the rhythm."},
+{n:"05",h:"Cut to the beat",p:"Edit, polish, deliver 1080p.",d:"<b>Cut to the beat.</b> Premiere Pro and CapCut for pacing, transitions and final polish. Clean 1080p MP4 delivered for private Drive or WhatsApp sharing."}
+];
+var stepsEl=document.getElementById("steps"),detailEl=document.getElementById("stepDetail");
+steps.forEach(function(s,i){var b=document.createElement("button");b.className="step"+(i===0?" active":"");b.innerHTML="<div class='n'>"+s.n+"</div><h3>"+s.h+"</h3><p>"+s.p+"</p>";b.addEventListener("click",function(){detailEl.innerHTML=s.d;document.querySelectorAll(".step").forEach(function(x,j){x.classList.toggle("active",j===i);});});stepsEl.appendChild(b);});
+detailEl.innerHTML=steps[0].d;
+var boxes=document.querySelectorAll("#checks input"),bar=document.getElementById("bar"),ptext=document.getElementById("progressText");
+function upd(){var c=0;boxes.forEach(function(b){if(b.checked)c++;});bar.style.width=(c/boxes.length*100)+"%";ptext.textContent=c+" of "+boxes.length+" stages";}
+boxes.forEach(function(b){b.addEventListener("change",upd);});upd();
+</script>
+</body>
+</html>
