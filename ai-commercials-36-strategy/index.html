@@ -1,0 +1,87 @@
+<!doctype html>
+<!-- Design decisions: Chryscornel navy #000131 and amber #ffb703 with Montserrat because the post gave no brand name, logo, colours or product assets, so no client assets are invented. Hero states the 36 ad system. Scene picker, batch slider and approval checklist give three different interactive shapes. Copy stays honest with no claimed results. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>36 AI Commercials Strategy</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#000131;--amber:#ffb703;--ink:#f7f7ff;--muted:#c9cbe8;--card:#0a0a45;--line:#2a2a72}
+*{box-sizing:border-box}body{margin:0;font-family:Montserrat,Arial,sans-serif;background:var(--navy);color:var(--ink);line-height:1.55}
+main{max-width:980px;margin:auto;padding:28px 20px 56px}section{margin:34px 0}.eyebrow{color:var(--amber);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:13px}
+h1{font-size:clamp(36px,7vw,66px);line-height:1.02;margin:12px 0}h2{font-size:clamp(26px,4vw,38px);margin:0 0 10px}p{color:var(--muted);max-width:760px}
+.hero{padding:42px 0 10px}.pill{display:inline-block;border:1px solid var(--amber);color:var(--amber);border-radius:999px;padding:7px 12px;font-weight:700;margin:4px 4px 4px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+button{font:inherit;font-weight:800;border:1px solid var(--amber);background:transparent;color:var(--ink);border-radius:999px;padding:11px 16px;margin:5px;cursor:pointer}
+button.active,button:hover{background:var(--amber);color:var(--navy)}input[type=range]{width:100%;accent-color:var(--amber)}
+.output{background:#05052b;border:1px solid var(--line);border-radius:16px;padding:18px;margin-top:14px;min-height:92px}
+label{display:block;padding:12px 0;border-bottom:1px solid var(--line)}input[type=checkbox]{accent-color:var(--amber);transform:scale(1.25);margin-right:10px}
+a{color:var(--amber);font-weight:800;overflow-wrap:anywhere}.close{border-left:8px solid var(--amber);padding:8px 0 8px 20px}.sting{font-size:clamp(24px,4vw,36px);font-weight:800;color:var(--ink)}
+.small{font-size:14px}.big{font-size:clamp(30px,6vw,48px);font-weight:800;color:var(--amber)}
+</style></head><body><main>
+<header class="hero"><div class="eyebrow">Chryscornel Design</div>
+<h1>36 ads. One owner. Every opening impossible to ignore.</h1>
+<p>Your YouTube samples give the inspiration. Your scripts give the message. Each ad gets its own stunning owner scene, product in hand, then a clean closing scene with your final message attached.</p>
+<span class="pill">36 AI commercials</span><span class="pill">30 seconds to 1 minute each</span><span class="pill">Owner scene in every ad</span><span class="pill">Product in hand</span>
+<p class="small">The post did not include a brand name, logo or product assets, so this page uses Chryscornel Design branding. Nothing about your product has been invented here.</p>
+</header>
+
+<section><h2>Pick a scene. See the opening.</h2>
+<p>Tap one direction. This is the few second owner scene that makes each ad unique before the main message and closing scene carry the sale.</p>
+<div id="scenes">
+<button data-scene="Running from lions, product held high, dust and danger behind him, then a hard cut to calm confidence.">Lions</button>
+<button data-scene="Standing on top of a famous tower at sunrise, city far below, product raised to camera.">Tower top</button>
+<button data-scene="Running through New York traffic, taxis and lights moving around him, product clear in his hand.">New York traffic</button>
+<button data-scene="Escaping the Titanic deck as water rises, product safe in his hand, pure drama in seconds.">Titanic</button>
+<button data-scene="Hanging from a space plane above the earth, product in hand, stars and speed around him.">Space plane</button>
+<button data-scene="Sitting on top of a Formula 1 car, crowd blurred behind him, product presented like a trophy.">Formula 1</button>
+<button data-scene="Running beside a fast train, wind in his clothes, product steady and clear to camera.">Fast train</button>
+<button data-scene="Sitting in a grand library full of books, quiet power, product on the table beside him.">Library</button>
+</div>
+<div class="output" id="sceneOut"><strong>Running from lions, product held high, dust and danger behind him, then a hard cut to calm confidence.</strong><p class="small">More directions from your list stay in the plan: bridge jump, underground rise, jungle run, falling from the sky, India traffic, taxi top in Africa, baseball field, basketball field, private jet, bicycle with no hands, coffee sign and the top of big company buildings.</p></div>
+</section>
+
+<section><h2>How each ad is built</h2>
+<div class="grid">
+<div class="card"><h3>1. Inspiration, not copying</h3><p>YouTube samples guide the scene and energy. The finished ad is built fresh for your product, so it feels similar in spirit and still stands on its own.</p></div>
+<div class="card"><h3>2. Text becomes scene</h3><p>Ads with no sample start from your script. I turn the words into a clear visual idea, a strong opening line and a simple story the viewer follows fast.</p></div>
+<div class="card"><h3>3. Owner scene</h3><p>A few stunning seconds with the owner inside the action, product in hand in every scene, so people remember the face and the product together.</p></div>
+<div class="card"><h3>4. Closing message</h3><p>Your closing scene is attached to every ad with the final message clear and readable, so each wild opening still ends with one action to take.</p></div>
+</div>
+</section>
+
+<section><h2>Batch size and budget</h2>
+<p>Move the slider. Price shown is an estimate at $65 for one finished ad, the rate for this proposal.</p>
+<input type="range" id="count" min="1" max="36" value="36" aria-label="Number of ads">
+<div class="output"><div class="big" id="total">$2,340</div><p id="countText">36 ads at $65 each. Start with one paid test ad first, approve the owner scene and closing style, then release the full batch in groups.</p></div>
+</section>
+
+<section><h2>Approval path</h2>
+<p>Simple checks keep 36 ads moving without confusion.</p>
+<label><input type="checkbox"> Owner image and product image received, clear and high quality</label>
+<label><input type="checkbox"> Scripts and YouTube inspiration links received for the first group</label>
+<label><input type="checkbox"> First paid test ad approved for scene style, voice, captions and closing message</label>
+<label><input type="checkbox"> Batch delivered in groups, each ad checked for product in hand and closing scene attached</label>
+<p class="small">Samples: <a href="https://drive.google.com/drive/folders/12380p3XYYrP5p5IuHJ8QymHi-zu16Aef">Product videos</a> and <a href="https://drive.google.com/drive/folders/1j-LIlqqfjqJnaN_5CjV5UV0ltH4mdlZB">Ecommerce UGC ads</a>. Portfolio: <a href="https://www.behance.net/cornelichiemik">behance.net/cornelichiemik</a></p>
+</section>
+
+<section class="close"><p class="sting">Wild opening. Clear product. One closing message people remember.</p>
+<p>Send the owner image, the product image and the first script. The first test ad will show the exact style before the full 36 move.</p>
+<p><strong>Cornelius Chiemika, Chryscornel Design</strong></p></section>
+</main>
+<script>
+const out=document.getElementById('sceneOut');
+document.querySelectorAll('#scenes button').forEach(function(b,i){
+  if(i===0)b.classList.add('active');
+  b.addEventListener('click',function(){
+    document.querySelectorAll('#scenes button').forEach(function(x){x.classList.remove('active')});
+    b.classList.add('active');
+    out.innerHTML='<strong>'+b.dataset.scene+'</strong><p class="small">Owner in the action, product in hand, then your closing message scene attached at the end.</p>';
+  });
+});
+const count=document.getElementById('count'),total=document.getElementById('total'),ct=document.getElementById('countText');
+count.addEventListener('input',function(){
+  const n=Number(count.value);
+  total.textContent='$'+(n*65).toLocaleString('en-US');
+  ct.textContent=n+(n===1?' ad':' ads')+' at $65 each. Start with one paid test ad first, approve the owner scene and closing style, then release the full batch in groups.';
+});
+</script></body></html>
