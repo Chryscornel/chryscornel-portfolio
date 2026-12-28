@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Editor Strategy for PhotoAI Group | Cornelius Chiemika</title>
+<meta name="description" content="A short plan from Cornelius Chiemika for AI short dramas, episode variants and social cuts at PhotoAI Group.">
+<style>
+  :root{
+    --ink:#111111; --paper:#ffffff; --soft:#f4f4f2; --line:#e3e3df;
+    --muted:#5c5c58; --accent:#111111; --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+  header{position:sticky;top:0;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0}
+  .logo{font-weight:800;letter-spacing:-.03em;font-size:1.25rem;text-decoration:none;white-space:nowrap}
+  .logo span{font-weight:500;color:var(--muted)}
+  nav{display:flex;gap:22px;font-size:.92rem}
+  nav a{text-decoration:none;color:var(--muted)}
+  nav a:hover{color:var(--ink)}
+  .btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:13px 22px;border-radius:999px;font-weight:650;font-size:.95rem}
+  .btn.light{background:#fff;color:var(--ink);border:1px solid var(--line)}
+  .btn:hover{opacity:.86}
+  .hero{padding:72px 0 56px}
+  .eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.75rem;font-weight:700;color:var(--muted);margin:0 0 18px}
+  h1{font-size:clamp(2.4rem,6vw,4.6rem);line-height:.98;letter-spacing:-.045em;margin:0 0 22px;max-width:12ch}
+  h2{font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.05;letter-spacing:-.035em;margin:0 0 16px}
+  h3{font-size:1.12rem;letter-spacing:-.015em;margin:0 0 8px}
+  .lede{font-size:1.18rem;color:var(--muted);max-width:62ch;margin:0 0 28px}
+  .actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:44px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .stat{padding:22px 18px 22px 0}
+  .stat b{display:block;font-size:1.9rem;letter-spacing:-.04em}
+  .stat span{color:var(--muted);font-size:.9rem}
+  .team{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px}
+  figure{margin:0}
+  figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--radius);background:var(--soft);display:block}
+  figcaption{color:var(--muted);font-size:.88rem;padding-top:10px}
+  figcaption b{color:var(--ink)}
+  section{padding:64px 0;border-top:1px solid var(--line)}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+  .grid.two{grid-template-columns:repeat(2,1fr)}
+  .card{background:var(--soft);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .card p,.card li{color:var(--muted)}
+  .num{font-size:.82rem;font-weight:800;letter-spacing:.12em;color:var(--muted);margin-bottom:28px}
+  ul{padding-left:1.1rem;margin:10px 0 0}
+  li{margin:7px 0}
+  .note{background:var(--ink);color:#fff;border-radius:24px;padding:36px}
+  .note p{color:#d8d8d2;max-width:70ch}
+  .note .btn{background:#fff;color:var(--ink)}
+  .proof{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+  .proof a{display:block;text-decoration:none;background:var(--soft);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .proof a:hover{border-color:var(--ink)}
+  .proof small{color:var(--muted);word-break:break-all}
+  footer{border-top:1px solid var(--line);padding:44px 0 56px}
+  .foot{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
+  .foot p{color:var(--muted);max-width:52ch}
+  @media(max-width:820px){
+    nav{display:none}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .team,.grid,.grid.two,.proof{grid-template-columns:1fr}
+    .hero{padding-top:48px}
+    section{padding:48px 0}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="https://www.photoai.group/">PhotoAI <span>Group</span></a>
+    <nav aria-label="Page">
+      <a href="#fit">Fit</a>
+      <a href="#system">Episode system</a>
+      <a href="#first30">First 30 days</a>
+      <a href="#workflow">Workflow</a>
+      <a href="#proof">Proof</a>
+    </nav>
+    <a class="btn" href="mailto:adams@photoai.group?subject=Application%20%E2%80%93%20Video%20Editor">Apply by email</a>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <p class="eyebrow">Creative, full time, remote. Video Editor.</p>
+    <h1>Short dramas people come back for.</h1>
+    <p class="lede">PhotoAI Group turns frontier generative models into consumer AI apps used in more than 60 countries. This page is my plan, as Cornelius Chiemika, for directing AI footage into serialised short dramas and platform ready variants that keep a clear story in the first seconds and a reason to watch the next episode.</p>
+    <div class="actions">
+      <a class="btn" href="mailto:adams@photoai.group?subject=Application%20%E2%80%93%20Video%20Editor">Email adams@photoai.group</a>
+      <a class="btn light" href="#proof">See my work first</a>
+    </div>
+
+    <div class="stats" aria-label="PhotoAI Group facts from photoai.group">
+      <div class="stat"><b>1M+</b><span>Users worldwide</span></div>
+      <div class="stat"><b>60+</b><span>Countries served</span></div>
+      <div class="stat"><b>200k+</b><span>In app actions a month</span></div>
+      <div class="stat"><b>4.9</b><span>Average app rating</span></div>
+    </div>
+
+    <div class="team">
+      <figure>
+        <img src="https://www.photoai.group/ad.png" alt="Ādams Taranda, CEO of PhotoAI Group" loading="eager">
+        <figcaption><b>Ādams Taranda</b><br>CEO, PhotoAI Group</figcaption>
+      </figure>
+      <figure>
+        <img src="https://www.photoai.group/re.png" alt="Reinis Vaivars, COO of PhotoAI Group" loading="lazy">
+        <figcaption><b>Reinis Vaivars</b><br>COO, PhotoAI Group</figcaption>
+      </figure>
+      <figure>
+        <img src="https://www.photoai.group/ar.png" alt="Artūrs Braucs, CTO of PhotoAI Group" loading="lazy">
+        <figcaption><b>Artūrs Braucs</b><br>CTO, PhotoAI Group</figcaption>
+      </figure>
+    </div>
+    <p style="color:var(--muted);font-size:.88rem">Team photos and company facts above are from photoai.group. This is a candidate strategy page, not a PhotoAI Group page.</p>
+  </div>
+
+  <section id="fit">
+    <div class="wrap">
+      <p class="eyebrow">Why this role fits</p>
+      <h2>I think in scenes, then I cut for the platform.</h2>
+      <p class="lede">I am a freelance designer, social media manager and AI video creator with more than four years of project work for international clients. My recent work sits where this role sits: short AI video ads, acted short drama scenes, hooks, captions, voiceover over B roll, and variants made for TikTok, Reels and Shorts.</p>
+      <div class="grid">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>AI short dramas</h3>
+          <p>I build a scene around one clear want, one turn, and one open question. Character look, wardrobe, location and voice stay locked from scene to scene, so an episode feels like one story and not a set of clips.</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>Tools, stated plainly</h3>
+          <p>Higgsfield and Veo 3 are in my current AI video workflow, with Premiere Pro and CapCut for the edit, and Photoshop, Canva and Figma for titles and supporting design. Kling, Seedance, Runway and Sora are not my daily tools yet. I will learn your preferred stack fast, and I will not claim depth I do not have.</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>Social first editing</h3>
+          <p>Strong first frame, captions in sync word by word, clean dialogue, music ducked under voice, no silent gaps, and an ending that points to the next episode or the app action.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="system">
+    <div class="wrap">
+      <p class="eyebrow">Episode variant system</p>
+      <h2>One episode. Every surface covered.</h2>
+      <p class="lede">Each story is planned once, then finished as a small family of cuts. The story does not change. The opening, length, framing and caption safe area change for where it will play.</p>
+      <div class="grid">
+        <article class="card">
+          <h3>Master episode</h3>
+          <ul>
+            <li>Full short drama for in app playback</li>
+            <li>Locked characters, palette, title card and transition style</li>
+            <li>Clean ending with a next episode hook</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>TikTok, Reels, Shorts</h3>
+          <ul>
+            <li>9:16 cut with the turn moved earlier</li>
+            <li>Hook text inside the safe area</li>
+            <li>Captions checked against platform UI</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Promo and test cuts</h3>
+          <ul>
+            <li>15 and 30 second promo versions</li>
+            <li>Two hook options for the same episode</li>
+            <li>One variable changed at a time, so results teach us something</li>
+          </ul>
+        </article>
+      </div>
+      <div class="grid two">
+        <article class="card">
+          <h3>Story bank</h3>
+          <p>Every concept is logged with character, conflict, turn, ending question, app tie in, and which variants were made. Good stories can return as a series instead of starting from zero each week.</p>
+        </article>
+        <article class="card">
+          <h3>Visual language per app</h3>
+          <p>Each product keeps its own palette, title cards, caption style and transition rules in a shared template pack, so output stays consistent even when turnaround is tight.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="first30">
+    <div class="wrap">
+      <p class="eyebrow">First 30 days</p>
+      <h2>Learn the apps. Ship. Then improve the playbook.</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="num">DAYS 1 TO 7</div>
+          <h3>Study and set up</h3>
+          <ul>
+            <li>Use each app and watch the current content library</li>
+            <li>Learn the file structure, naming and review rhythm</li>
+            <li>Build caption, title and variant templates</li>
+            <li>Deliver a first test episode for review</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="num">DAYS 8 TO 18</div>
+          <h3>Ship a small series</h3>
+          <ul>
+            <li>Script and produce a short run of linked episodes</li>
+            <li>Deliver in app, TikTok, Reels and Shorts variants</li>
+            <li>Take feedback in review and iterate quickly</li>
+          </ul>
+        </article>
+        <article class="card">
+          <div class="num">DAYS 19 TO 30</div>
+          <h3>Read retention, refine</h3>
+          <ul>
+            <li>Compare hooks, lengths and endings on real data</li>
+            <li>Keep what holds attention, retire what does not</li>
+            <li>Add the learnings to the content playbook</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="workflow">
+    <div class="wrap">
+      <p class="eyebrow">Workflow</p>
+      <h2>Fast, organised, and easy to review.</h2>
+      <div class="grid">
+        <article class="card"><div class="num">01</div><h3>Concept and script</h3><p>One page per episode: hook, beats, dialogue, ending question, and the app moment it supports.</p></article>
+        <article class="card"><div class="num">02</div><h3>Generate and select</h3><p>Scenes generated in Higgsfield and Veo 3, with your preferred tools added as I learn them. Only takes with clear action, stable faces and clean movement move forward.</p></article>
+        <article class="card"><div class="num">03</div><h3>Edit and finish</h3><p>Premiere Pro edit, colour grade, dialogue clean up, music and effects, synced captions, then every platform variant exported and checked.</p></article>
+      </div>
+      <p class="lede" style="margin-top:28px">Project files and asset libraries stay in a clear, team accessible structure: script, prompts, selected takes, project file, exports and performance notes in one place per episode.</p>
+    </div>
+  </section>
+
+  <section id="proof">
+    <div class="wrap">
+      <p class="eyebrow">Proof</p>
+      <h2>Judge the work, not the claims.</h2>
+      <p class="lede">No invented results on this page. The piece I am most proud of is the acted AI drama work where character, voice and captions hold together across scenes, because that is the exact discipline serialised episodes need. You can see the range here.</p>
+      <div class="proof">
+        <a href="https://chryscorneldesign.site" target="_blank" rel="noopener">
+          <h3>Portfolio</h3>
+          <small>chryscorneldesign.site</small>
+          <p style="color:var(--muted)">Design, social and AI video work by Cornelius Chiemika, CCD Concept.</p>
+        </a>
+        <a href="https://drive.google.com/drive/folders/1dI5aowQJORX8cc942wi5uLdNzGQ-0Bnr" target="_blank" rel="noopener">
+          <h3>Video samples</h3>
+          <small>drive.google.com/drive/folders/1dI5aowQJORX8cc942wi5uLdNzGQ-0Bnr</small>
+          <p style="color:var(--muted)">Sample videos to review pacing, captions, voice and scene continuity.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="note">
+        <p class="eyebrow" style="color:#bdbdb6">Location, stated honestly</p>
+        <h2>I work remotely from Owerri, Nigeria.</h2>
+        <p>I am not based in Latvia or elsewhere in Europe. I work remote, I keep agreed hours and deadlines, and I am happy to overlap with the team day for reviews and fast turnarounds. If a paid test episode helps you judge fit, I welcome it.</p>
+        <a class="btn" href="mailto:adams@photoai.group?subject=Application%20%E2%80%93%20Video%20Editor">Write to adams@photoai.group</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <a class="logo" href="https://www.photoai.group/">PhotoAI <span>Group</span></a>
+      <p>Candidate strategy page prepared by Cornelius Chiemika for the Video Editor role. Company facts and team photos are from photoai.group.</p>
+    </div>
+    <div>
+      <p><b style="color:var(--ink)">Cornelius Chiemika</b><br>
+      AI Video Ads Expert, CCD Concept<br>
+      Owerri, Nigeria, remote<br>
+      <a href="https://chryscorneldesign.site">chryscorneldesign.site</a></p>
+      <a class="btn" href="mailto:adams@photoai.group?subject=Application%20%E2%80%93%20Video%20Editor">Apply via email</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
